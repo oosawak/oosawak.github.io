@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-11-28T07:39:43+09:00",
+ "generatedAt": "2026-11-29T07:39:41+09:00",
  "windowDays": 45,
  "sources": {
   "宮城県": {
-   "status": "ok",
+   "status": "unchanged",
    "page": "https://www.pref.miyagi.jp/soshiki/sizenhogo/r8kumamokugeki.html"
   },
   "福島県": {
@@ -1481,51 +1481,6 @@
    "urban": "住居集合地域等",
    "note": null,
    "source": "宮城県「令和8年度クマ目撃等情報」"
-  },
-  {
-   "date": "2026-10-14",
-   "time": "16:40",
-   "pref": "宮城県",
-   "muni": "柴田町",
-   "area": "柴田町",
-   "district": "四日市場字日当山",
-   "kind": "目撃",
-   "count": 1,
-   "lat": 38.092846,
-   "lon": 140.821623,
-   "urban": "住居集合地域等以外",
-   "note": null,
-   "source": "宮城県「令和8年度クマ目撃等情報」"
-  },
-  {
-   "date": "2026-10-14",
-   "time": "14:50",
-   "pref": "宮城県",
-   "muni": "大崎市",
-   "area": "大崎市",
-   "district": "鳴子温泉字町西",
-   "kind": "目撃",
-   "count": 1,
-   "lat": 38.736373,
-   "lon": 140.770537,
-   "urban": "住居集合地域等",
-   "note": null,
-   "source": "宮城県「令和8年度クマ目撃等情報」"
-  },
-  {
-   "date": "2026-10-14",
-   "time": "04:00",
-   "pref": "福島県",
-   "muni": "郡山市",
-   "area": "郡山市",
-   "district": "田村町徳定字蚕沢",
-   "kind": "目撃",
-   "count": 1,
-   "lat": null,
-   "lon": null,
-   "urban": "その他",
-   "note": "車両運転中、ゴミステーション付近にいる熊1頭(体長約1m)を目撃したもの。",
-   "source": "福島県クマ目撃情報（県警発表に基づく）"
   }
  ]
 }
