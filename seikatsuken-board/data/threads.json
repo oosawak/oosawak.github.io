@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-11-29T14:57:33+09:00",
+  "generatedAt": "2026-11-29T16:57:22+09:00",
   "places": {
     "仙台": {
       "query": "仙台",
-      "fetchedAt": "2026-11-29T14:57:33+09:00",
+      "fetchedAt": "2026-11-29T16:57:22+09:00",
       "posts": [
         {
           "username": "trafficlip",
@@ -415,7 +415,7 @@
     },
     "松島": {
       "query": "松島",
-      "fetchedAt": "2026-11-29T14:57:33+09:00",
+      "fetchedAt": "2026-11-29T16:57:22+09:00",
       "posts": [
         {
           "username": "hanapyon.87",
@@ -437,7 +437,7 @@
     },
     "山形": {
       "query": "山形",
-      "fetchedAt": "2026-11-29T14:57:33+09:00",
+      "fetchedAt": "2026-11-29T16:57:22+09:00",
       "posts": [
         {
           "username": "hiiroyui_0328",
@@ -453,6 +453,21 @@
           "watched": true,
           "community": "#宮城県道路情報",
           "spot": "国道13号"
+        },
+        {
+          "username": "hiiroyui_0328",
+          "url": "https://www.threads.com/@hiiroyui_0328/post/DgUGW-5knIm",
+          "text": "山形県新庄市入りました〜(ᐠ ᐛ )ᐟ 吹雪〜(ᐠ ᐛ )ᐟ ⁡ #宮城県 #山形県 #山形県新庄市 ⁡",
+          "likeCount": 7,
+          "takenAt": "2026-11-29T14:39:00+09:00",
+          "hasImage": true,
+          "imageCount": 1,
+          "promo": false,
+          "scene": true,
+          "liked": false,
+          "watched": true,
+          "community": "#山形県道路情報",
+          "spot": "山形"
         },
         {
           "username": "tc_highway",
@@ -1299,7 +1314,7 @@
     },
     "東根": {
       "query": "東根",
-      "fetchedAt": "2026-11-29T14:57:33+09:00",
+      "fetchedAt": "2026-11-29T16:57:22+09:00",
       "posts": [
         {
           "username": "hiroshi0700",
@@ -1336,7 +1351,7 @@
     },
     "米沢": {
       "query": "米沢",
-      "fetchedAt": "2026-11-29T14:57:33+09:00",
+      "fetchedAt": "2026-11-29T16:57:22+09:00",
       "posts": [
         {
           "username": "da0510n",
@@ -1478,7 +1493,7 @@
     },
     "福島": {
       "query": "福島",
-      "fetchedAt": "2026-11-29T14:57:33+09:00",
+      "fetchedAt": "2026-11-29T16:57:22+09:00",
       "posts": [
         {
           "username": "mypl.aizu",
