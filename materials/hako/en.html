@@ -148,93 +148,93 @@
 </div>
 
 <header>
-  <span class="badge" data-i18n="badge">開発中・基盤初版 v0.1</span>
-  <h1 data-i18n="h1">Mac の中に、約1秒で立つ<br>Linux の箱ができました。<span class="sub">hako@linux.mac ― Mac で動く Hako@Linux</span></h1>
-  <p class="lead" data-i18n="lead">Android 版に続いて、Mac 版の基盤初版ができました。アプリを開くと、約1秒で Linux のデスクトップが立ち上がります。作った本人は、日常の YouTube プレイヤーとして使っています。</p>
+  <span class="badge" data-i18n="badge">NEW — In development, baseline v0.1</span>
+  <h1 data-i18n="h1">A Linux box on your Mac,<br>up in about a second.<span class="sub">hako@linux.mac — Hako@Linux on Mac</span></h1>
+  <p class="lead" data-i18n="lead">After the Android version, the Mac version's baseline (v0.1) is ready. Open the app and a Linux desktop is there in about a second. Its maker uses it as an everyday YouTube player.</p>
   <figure class="video">
     <div class="frame"><iframe src="https://www.youtube-nocookie.com/embed/Vcf6ha3fGGs" title="hako@linux.mac 紹介動画" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>
-    <figcaption data-i18n="capVideo">紹介動画（約105秒）。起動からデスクトップ、Firefox、Mac の日本語入力、テーマ変更までを実時間で収録しています。</figcaption>
+    <figcaption data-i18n="capVideo">Intro video (about 105 seconds): boot, the desktop, Firefox, Mac Japanese input and a theme change, recorded in real time.</figcaption>
   </figure>
   <div class="cta">
-    <a class="primary" href="https://youtu.be/Vcf6ha3fGGs" data-i18n="cta1">紹介動画を見る（YouTube）</a>
-    <a class="ghost" href="https://oosawak.github.io/materials/hako-at-linux/" data-i18n="cta2">Android 版を見る</a>
+    <a class="primary" href="https://youtu.be/Vcf6ha3fGGs" data-i18n="cta1">Watch the intro video (YouTube)</a>
+    <a class="ghost" href="https://oosawak.github.io/materials/hako-at-linux/" data-i18n="cta2">See the Android version</a>
   </div>
 </header>
 
 <section>
-  <h2 data-i18n="i0h">「箱」の考え方</h2>
-  <p class="sec-lead" data-i18n="i0lead">Hako@Linux は、Linux そのものではなく「箱」を作る仕組みです。</p>
+  <h2 data-i18n="i0h">The idea of the “box”</h2>
+  <p class="sec-lead" data-i18n="i0lead">Hako@Linux does not build Linux itself — it builds the box around it.</p>
   <div class="cards">
-    <div class="card"><h3 data-i18n="i1h">中身を替えても、入口が残る</h3><p data-i18n="i1p">箱の中の Linux（土台）を切り替えても、SSH の入口はホスト側に残ります。接続中の作業は切れず、新しい接続だけ新しい土台へ入ります。</p></div>
-    <div class="card"><h3 data-i18n="i2h">複製して、捨てられる</h3><p data-i18n="i2p">箱の複製とスナップショットは約5ミリ秒。試して、壊れたら、巻き戻す。実験用の箱を気軽に作って、気軽に捨てられます。</p></div>
-    <div class="card"><h3 data-i18n="i3h">人にも、AI にも渡せる</h3><p data-i18n="i3p">ターミナルとブラウザとファイルを、そのまま渡せる作業場です。AI エージェントに仕事を任せるための場所として作っています。</p></div>
-    <div class="card"><h3 data-i18n="i4h">本体は軽いまま</h3><p data-i18n="i4p">基本機能は軽く保ち、必要な道具は後から足します。土台やソフトを同梱せず、レシピから組み立てるのが Hako@Linux のやり方です。</p></div>
+    <div class="card"><h3 data-i18n="i1h">Swap the inside, keep the entrance</h3><p data-i18n="i1p">Switch the Linux base inside the box, and the SSH entrance stays on the host side. Work in progress is not cut off; only new connections land in the new base.</p></div>
+    <div class="card"><h3 data-i18n="i2h">Clone it, throw it away</h3><p data-i18n="i2p">Cloning a box and taking a snapshot take about 5 milliseconds. Try things, break things, roll back. Experiment boxes are cheap to make and cheap to discard.</p></div>
+    <div class="card"><h3 data-i18n="i3h">Hand it to a person — or an AI</h3><p data-i18n="i3p">A workplace with a terminal, a browser and files, ready to hand over as-is. It is built as a place where AI agents can be given work.</p></div>
+    <div class="card"><h3 data-i18n="i4h">The core stays light</h3><p data-i18n="i4p">The basics stay small, and tools are added later. Bases and software are not bundled; they are assembled from recipes — that is the Hako@Linux way.</p></div>
   </div>
 </section>
 
 <section>
-  <h2 data-i18n="s1h">できること</h2>
-  <p class="sec-lead" data-i18n="s1lead">基盤初版（v0.1）で、実機で確認したことです。</p>
+  <h2 data-i18n="s1h">What it does</h2>
+  <p class="sec-lead" data-i18n="s1lead">What baseline v0.1 does, verified on a real machine.</p>
   <div class="cards">
-    <div class="card"><h3 data-i18n="c1h">約1秒でデスクトップ</h3><p data-i18n="c1p">起動から約1秒で、Wayland デスクトップ（labwc）が使えます。待ち時間の無い Linux が、Mac の中に常駐します。</p></div>
-    <div class="card"><h3 data-i18n="c2h">音が出る</h3><p data-i18n="c2p">音声は virtio-snd から Mac の CoreAudio へ出ます。Firefox で YouTube の音も再生できます。</p></div>
-    <div class="card"><h3 data-i18n="c3h">Mac の日本語入力が届く</h3><p data-i18n="c3p">Mac 側の日本語入力（IME）が、そのまま箱の中のアプリへ届きます。届くまでの往復は実測で約66ミリ秒です。</p></div>
-    <div class="card"><h3 data-i18n="c4h">メモリ2GBでも動く</h3><p data-i18n="c4p">メモリ2GBの設定で、Firefox と YouTube の再生を確認しました。解像度（1024×768〜1920×1080）とメモリ・CPU（2コア/2GB〜6コア/12GB）は、メニューで切り替えられます。</p></div>
-    <div class="card"><h3 data-i18n="c5h">Mac とファイル共有</h3><p data-i18n="c5p">共有フォルダ（~/Mac）が、箱の中から読み書きできます。Mac と箱の間で、ファイルをそのままやり取りできます。</p></div>
-    <div class="card"><h3 data-i18n="c6h">hako install</h3><p data-i18n="c6p">GitHub CLI や Codex などの道具は、<code>hako install</code> で必要な時に足せます。本体は軽いままです。</p></div>
+    <div class="card"><h3 data-i18n="c1h">Desktop in about a second</h3><p data-i18n="c1p">A Wayland desktop (labwc) is usable about a second after launch. A Linux with no waiting, resident on your Mac.</p></div>
+    <div class="card"><h3 data-i18n="c2h">Sound works</h3><p data-i18n="c2p">Audio goes from virtio-snd to macOS CoreAudio. YouTube sound plays in Firefox, too.</p></div>
+    <div class="card"><h3 data-i18n="c3h">Mac Japanese input arrives</h3><p data-i18n="c3p">Your Mac's Japanese IME input reaches apps inside the box as-is. The round trip measured about 66 milliseconds.</p></div>
+    <div class="card"><h3 data-i18n="c4h">Runs in 2 GB of memory</h3><p data-i18n="c4p">Firefox and YouTube playback were verified with a 2 GB memory setting. Resolution (1024×768 to 1920×1080) and memory/CPU (2 cores/2 GB to 6 cores/12 GB) switch from a menu.</p></div>
+    <div class="card"><h3 data-i18n="c5h">File sharing with the Mac</h3><p data-i18n="c5p">A shared folder (~/Mac) is readable and writable from inside the box. Files move between Mac and box directly.</p></div>
+    <div class="card"><h3 data-i18n="c6h">hako install</h3><p data-i18n="c6p">Tools such as the GitHub CLI and Codex can be added with <code>hako install</code> when you need them. The core stays light.</p></div>
   </div>
 </section>
 
 <section>
-  <h2 data-i18n="u0h">使い方の場面</h2>
-  <p class="sec-lead" data-i18n="u0lead">例えば、こんな使い方を想定しています。</p>
+  <h2 data-i18n="u0h">Where it fits</h2>
+  <p class="sec-lead" data-i18n="u0lead">For example, in ways like these.</p>
   <div class="cards">
-    <div class="card"><h3 data-i18n="u1h">AI エージェントの作業場</h3><p data-i18n="u1p">複製できる箱を AI に渡して、作業させる場所に。失敗したら、スナップショットから巻き戻せます。</p></div>
-    <div class="card"><h3 data-i18n="u2h">壊してもいい実験場</h3><p data-i18n="u2p">新しい土台やソフトを試す場所に。本体の Mac を汚さず、箱の中だけで試せます。</p></div>
-    <div class="card"><h3 data-i18n="u3h">日常の小さな Linux</h3><p data-i18n="u3p">約1秒で立つので、ちょっとした作業のたびに開けます。作った本人は、日常の YouTube プレイヤーとして普通に使っています。</p></div>
+    <div class="card"><h3 data-i18n="u1h">A workplace for AI agents</h3><p data-i18n="u1p">Hand a clonable box to an AI and let it work there. If it fails, roll back from a snapshot.</p></div>
+    <div class="card"><h3 data-i18n="u2h">A lab you may break</h3><p data-i18n="u2p">A place to try new bases and software — inside the box only, without dirtying the Mac itself.</p></div>
+    <div class="card"><h3 data-i18n="u3h">An everyday small Linux</h3><p data-i18n="u3p">It comes up in about a second, so you can open it for every small job. Its maker uses it as an ordinary, everyday YouTube player.</p></div>
   </div>
 </section>
 
 <section>
-  <h2 data-i18n="s4h">数字で見る</h2>
-  <p class="sec-lead" data-i18n="s4lead">実機で測った数字です（MacBook Pro 16、Apple M1 Max）。</p>
+  <h2 data-i18n="s4h">Measured numbers</h2>
+  <p class="sec-lead" data-i18n="s4lead">Numbers measured on a real machine (MacBook Pro 16, Apple M1 Max).</p>
   <div class="stats">
-    <div class="stat"><div class="num" data-i18n="st1num">約1<small> 秒</small></div><div class="cap" data-i18n="st1cap">起動からデスクトップまで</div></div>
-    <div class="stat"><div class="num" data-i18n="st2num">約5<small> ミリ秒</small></div><div class="cap" data-i18n="st2cap">箱の複製・スナップショット</div></div>
-    <div class="stat"><div class="num" data-i18n="st3num">66<small> ミリ秒</small></div><div class="cap" data-i18n="st3cap">Mac の日本語入力が届くまで</div></div>
-    <div class="stat"><div class="num">2<small> GB</small></div><div class="cap" data-i18n="st4cap">YouTube 再生を確認したメモリ</div></div>
+    <div class="stat"><div class="num" data-i18n="st1num">≈1<small> sec</small></div><div class="cap" data-i18n="st1cap">From launch to desktop</div></div>
+    <div class="stat"><div class="num" data-i18n="st2num">≈5<small> ms</small></div><div class="cap" data-i18n="st2cap">Cloning a box / taking a snapshot</div></div>
+    <div class="stat"><div class="num" data-i18n="st3num">66<small> ms</small></div><div class="cap" data-i18n="st3cap">For Mac Japanese input to arrive</div></div>
+    <div class="stat"><div class="num">2<small> GB</small></div><div class="cap" data-i18n="st4cap">Memory YouTube playback was verified with</div></div>
   </div>
 </section>
 
 <section>
-  <h2 data-i18n="s3h">機能一覧</h2>
-  <p class="sec-lead" data-i18n="s3lead">基盤初版（v0.1）に入っているものです。</p>
+  <h2 data-i18n="s3h">Features</h2>
+  <p class="sec-lead" data-i18n="s3lead">What is in baseline v0.1.</p>
   <div class="cards">
-    <div class="card"><h3 data-i18n="f1h">箱の基本</h3><p data-i18n="f1p">土台は Ubuntu 24.04 系で、デスクトップは Wayland（labwc）です。ディスクは 16GB（空き約9.3GB）。アプリの名前は Hako@Linux.app です。</p></div>
-    <div class="card"><h3 data-i18n="f2h">入り口</h3><p data-i18n="f2p">Rust 製の SSH サーバー（russh）がホスト側に常駐します。接続は実測 0.0311 秒。土台を切り替えても再起動せず、接続中のセッションは維持されます。</p></div>
-    <div class="card"><h3 data-i18n="f3h">箱の管理</h3><p data-i18n="f3p">APFS の Copy-on-Write を使った複製・スナップショット・切り替えと巻き戻し。巻き戻しの前には、自動で退避が作られます。</p></div>
-    <div class="card"><h3 data-i18n="f4h">見た目の切り替え</h3><p data-i18n="f4p">Hako Look で、テーマとフォント（12/18/24pt）が切り替えられます。ステータスバーには解像度と CPU・メモリの使用量が出ます。</p></div>
-    <div class="card"><h3 data-i18n="f5h">道具の追加</h3><p data-i18n="f5p"><code>hako list</code> / <code>hako install</code> で、道具をオンデマンドで導入できます。基本機能は軽く保ち、要る物だけを足す形です。</p></div>
+    <div class="card"><h3 data-i18n="f1h">The box itself</h3><p data-i18n="f1p">The base is Ubuntu 24.04-based, with a Wayland desktop (labwc). The disk is 16 GB (about 9.3 GB free). The app is named Hako@Linux.app.</p></div>
+    <div class="card"><h3 data-i18n="f2h">The entrance</h3><p data-i18n="f2p">An SSH server written in Rust (russh) stays resident on the host side. A connection measured 0.0311 seconds. Switching bases does not restart it, and live sessions are kept.</p></div>
+    <div class="card"><h3 data-i18n="f3h">Box management</h3><p data-i18n="f3p">Clone, snapshot, switch and roll back, using APFS copy-on-write. Before a rollback, a backup is saved automatically.</p></div>
+    <div class="card"><h3 data-i18n="f4h">Look switching</h3><p data-i18n="f4p">Hako Look switches themes and fonts (12/18/24pt). The status bar shows the resolution and CPU/memory usage.</p></div>
+    <div class="card"><h3 data-i18n="f5h">Adding tools</h3><p data-i18n="f5p"><code>hako list</code> / <code>hako install</code> add tools on demand. The basics stay light; you add only what you need.</p></div>
   </div>
 </section>
 
 <section>
-  <h2 data-i18n="s6h">仕組み（技術者向け）</h2>
+  <h2 data-i18n="s6h">How it works (for the technical reader)</h2>
   <div class="tech">
-    <p data-i18n="tech1"><b>土台は libkrun と Hypervisor.framework です。</b>Apple Silicon の Mac 上で Linux の仮想マシンを動かし、ゲストは Ubuntu 24.04 系に labwc（Wayland）を載せています。表示は virtio-gpu の直接表示です。</p>
-    <p data-i18n="tech2"><b>入口はホスト側に常駐します。</b>Rust の russh で作った SSH サーバーが土台の外側にいて、土台を切り替えても接続が残ります。通信は gvproxy で、日本語入力の直通しもこの経路で約66ミリ秒まで詰めました。</p>
-    <p data-i18n="tech2b"><b>Vulkan は実験で実証済みです。</b>Venus 経由で Vulkan の3D描画が動き、1080p のシェーダで CPU 描画の約188倍（1,340 fps 対 7.12 fps）を実測しました。画面表示とは分けて、計算とオフスクリーン描画に GPU を使うための線です。教育型で Blender を実用に動かすには、この線が効いてきます。基盤初版にはまだ入っていません。</p>
-    <p data-i18n="tech3">Android 版の仕組みと実測は <a href="https://oosawak.github.io/materials/hako-at-linux/">Android 版のページ</a> にあります。コミュニティは <a href="https://www.reddit.com/r/hakolinux/">r/hakolinux</a> です。</p>
+    <p data-i18n="tech1"><b>The foundation is libkrun and Hypervisor.framework.</b> A Linux virtual machine runs on Apple Silicon Macs; the guest is Ubuntu 24.04-based with labwc (Wayland). The display is virtio-gpu direct display.</p>
+    <p data-i18n="tech2"><b>The entrance lives on the host side.</b> An SSH server built with Rust's russh sits outside the base, so connections survive base switches. Networking goes through gvproxy — the Japanese input path uses the same route, tuned down to about 66 milliseconds.</p>
+    <p data-i18n="tech2b"><b>Vulkan is verified in experiments.</b> 3D rendering over Venus works, measured at about 188x the CPU renderer on a 1080p shader (1,340 fps vs 7.12 fps). Kept separate from the display path, this is the line for GPU compute and offscreen rendering — and the one that matters for making Blender practical in the education edition. It is not in baseline v0.1 yet.</p>
+    <p data-i18n="tech3">The Android version's design and measurements are on the <a href="https://oosawak.github.io/materials/hako-at-linux/">Android version page</a>. The community is <a href="https://www.reddit.com/r/hakolinux/">r/hakolinux</a>.</p>
   </div>
 </section>
 
 <section>
-  <h2 data-i18n="l0h">今の制限</h2>
-  <p class="sec-lead" data-i18n="l0lead">正直に書いておきます。</p>
+  <h2 data-i18n="l0h">Current limits</h2>
+  <p class="sec-lead" data-i18n="l0lead">Stated honestly.</p>
   <div class="cards">
-    <div class="card"><h3 data-i18n="l1h">描画はソフトウェア2D</h3><p data-i18n="l1p">表示の描画はソフトウェア2D（pixman）です。YouTube の再生はできますが、表示そのものに3D加速は使っていません。Vulkan は実験で動作確認済みで、製品版への統合はこれからです。</p></div>
-    <div class="card"><h3 data-i18n="l2h">解像度は起動時に選ぶ</h3><p data-i18n="l2p">解像度は起動時の設定で決まります。窓の大きさを変えても、ゲストの解像度は自動では追随しません。</p></div>
-    <div class="card"><h3 data-i18n="l3h">まだ基盤初版です</h3><p data-i18n="l3p">これは基盤初版（v0.1）です。AI 特化型と教育型のディストリビューションは、この土台の上にこれから作ります。内容は変わることがあります。</p></div>
+    <div class="card"><h3 data-i18n="l1h">Rendering is software 2D</h3><p data-i18n="l1p">Display rendering is software 2D (pixman); the display itself uses no 3D acceleration, though YouTube plays fine. Vulkan is verified in experiments; product integration is still to come.</p></div>
+    <div class="card"><h3 data-i18n="l2h">Resolution is chosen at launch</h3><p data-i18n="l2p">The resolution is set at launch. Resizing the window does not make the guest resolution follow automatically yet.</p></div>
+    <div class="card"><h3 data-i18n="l3h">Still a baseline</h3><p data-i18n="l3p">This is baseline v0.1. The AI-specialised and education distributions will be built on top of this foundation. Details may change.</p></div>
   </div>
 </section>
 
@@ -245,7 +245,7 @@
 </div>
 
 <header>
-  <span class="badge" data-i18n="badge">In development</span>
+  <span class="badge" data-i18n="badge">In closed beta testing</span>
   <h1 data-i18n="h1">The old phone in your drawer<br>becomes a server.<span class="sub">Hako@Linux — a Linux box inside your phone</span></h1>
   <p class="lead" data-i18n="lead">Install one app, and your Android phone turns into a small Linux server. No new hardware to buy — the phone you already have is all you need.</p>
   <div class="cover-pair">
