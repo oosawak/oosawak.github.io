@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-11-29T12:57:29+09:00",
+  "generatedAt": "2026-11-29T13:57:26+09:00",
   "places": {
     "仙台": {
       "query": "仙台",
-      "fetchedAt": "2026-11-29T12:57:29+09:00",
+      "fetchedAt": "2026-11-29T13:57:26+09:00",
       "posts": [
         {
           "username": "trafficlip",
@@ -415,7 +415,7 @@
     },
     "松島": {
       "query": "松島",
-      "fetchedAt": "2026-11-29T12:57:29+09:00",
+      "fetchedAt": "2026-11-29T13:57:26+09:00",
       "posts": [
         {
           "username": "hanapyon.87",
@@ -437,8 +437,23 @@
     },
     "山形": {
       "query": "山形",
-      "fetchedAt": "2026-11-29T12:57:29+09:00",
+      "fetchedAt": "2026-11-29T13:57:26+09:00",
       "posts": [
+        {
+          "username": "tc_highway",
+          "url": "https://www.threads.com/@tc_highway/post/DgT8jy1EwhD",
+          "text": "#東北中央道 上山市内で事故復旧緊急工事 一部通行止め #tc_highway #通行止 #山形県道路情報 NEXCO東日本などによると、11月29日12:00過ぎ、山形県上山市の東北中央自動車道で発生した事故の復旧緊急工事のため、13:10から、上下線の南陽高畠IC＝かみのやま温泉IC間で通行止めとなっています。 https://news.jp/i/1499624675867820070",
+          "likeCount": 0,
+          "takenAt": "2026-11-29T13:14:00+09:00",
+          "hasImage": false,
+          "imageCount": 0,
+          "promo": false,
+          "scene": true,
+          "liked": false,
+          "watched": true,
+          "community": "#山形県道路情報",
+          "spot": "山形"
+        },
         {
           "username": "trafficlip",
           "url": "https://www.threads.com/@trafficlip/post/DgR_GulGO08",
@@ -1254,7 +1269,7 @@
     },
     "東根": {
       "query": "東根",
-      "fetchedAt": "2026-11-29T12:57:29+09:00",
+      "fetchedAt": "2026-11-29T13:57:26+09:00",
       "posts": [
         {
           "username": "hiroshi0700",
@@ -1291,7 +1306,7 @@
     },
     "米沢": {
       "query": "米沢",
-      "fetchedAt": "2026-11-29T12:57:29+09:00",
+      "fetchedAt": "2026-11-29T13:57:26+09:00",
       "posts": [
         {
           "username": "da0510n",
@@ -1433,7 +1448,7 @@
     },
     "福島": {
       "query": "福島",
-      "fetchedAt": "2026-11-29T12:57:29+09:00",
+      "fetchedAt": "2026-11-29T13:57:26+09:00",
       "posts": [
         {
           "username": "mypl.aizu",
