@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light" />
+<link rel="icon" href="data:," />
+<title>作っているもの ― Markdown CMS／CVE見張り／Hako@Linux</title>
+<meta name="description" content="ホームページを作るMarkdown CMS、作ったあとの安全を見張るCVE見張り、スマホの中にLinuxの箱を作るHako@Linux。3つの仕組みの入口ページです。" />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#faf7f1;
+    --surface:#ffffff;
+    --ink:#22303a;
+    --ink-2:#475a66;
+    --muted:#7d8b93;
+    --line:#e6ddcb;
+    --teal:#0f766e;
+    --teal-dark:#0a544e;
+    --teal-soft:#e2f2ec;
+    --radius:18px;
+    --shadow:0 10px 28px rgba(34,48,58,.07);
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0;background:var(--bg);color:var(--ink);
+    font-family:"Noto Sans JP",system-ui,-apple-system,"Hiragino Kaku Gothic ProN",sans-serif;
+    line-height:1.8;-webkit-font-smoothing:antialiased;
+  }
+  a{color:var(--teal);text-underline-offset:3px}
+  .wrap{max-width:780px;margin:0 auto;padding:0 20px}
+  @media(min-width:900px){.wrap{max-width:840px;padding:0 28px}}
+
+  .hero{padding:52px 0 6px}
+  .hero-eyebrow{
+    display:inline-block;font-size:13px;font-weight:700;color:var(--teal-dark);
+    background:var(--teal-soft);padding:7px 14px;border-radius:999px;letter-spacing:.02em;
+  }
+  .hero h1{
+    font-weight:900;font-size:clamp(28px,7vw,42px);
+    line-height:1.45;letter-spacing:.01em;margin:20px 0 0;
+  }
+  .hero-lead{margin:18px 0 0;font-size:16.5px;line-height:1.95;color:var(--ink-2);max-width:38em}
+
+  .cards{padding:30px 0 8px;display:grid;gap:20px}
+  .card{
+    background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+    box-shadow:var(--shadow);padding:26px 24px;
+  }
+  .card-num{
+    display:inline-block;font-size:12.5px;font-weight:900;color:var(--teal-dark);
+    background:var(--teal-soft);padding:4px 11px;border-radius:999px;letter-spacing:.06em;
+  }
+  .card h2{font-size:23px;font-weight:900;margin:13px 0 2px;line-height:1.5}
+  .card-role{font-size:14px;font-weight:700;color:var(--teal);margin:0}
+  .card p.body{margin:13px 0 0;font-size:15.5px;line-height:1.9;color:var(--ink-2)}
+  .card-link{margin-top:18px}
+  .card-link a{
+    display:inline-flex;align-items:center;gap:8px;
+    background:var(--teal);color:#fff;font-weight:700;font-size:15px;text-decoration:none;
+    padding:11px 20px;border-radius:999px;
+  }
+  .card-link a:hover{background:var(--teal-dark)}
+
+  footer{padding:38px 0 46px;color:var(--muted);font-size:14px;line-height:1.9}
+  footer p{margin:0}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <span class="hero-eyebrow">制作物・サービス</span>
+    <h1>3つの仕組みを<br>作っています</h1>
+    <p class="hero-lead">ホームページを作る仕組み。作ったあとの安全を見張る仕組み。スマホの中にLinuxの箱を作る仕組み。どれも、現場の困りごとを仕組みに変えてきたものです。</p>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="cards">
+
+    <section class="card">
+      <span class="card-num">01</span>
+      <h2>Markdown CMS</h2>
+      <p class="card-role">ホームページを作る</p>
+      <p class="body">Markdownで文章を書くと、そのままホームページになるCMSです。管理画面もデータベースも持たず、静的なページを生成するので、壊れにくく、速く、長く使えます。お店や小さな事業のホームページ制作に使っています。</p>
+      <p class="card-link"><a href="https://oosawak.github.io/materials/markdown-cms-lp/">詳しく見る →</a></p>
+    </section>
+
+    <section class="card">
+      <span class="card-num">02</span>
+      <h2>CVE見張り</h2>
+      <p class="card-role">作ったあとを見張る</p>
+      <p class="body">納めたホームページで使っているソフトを棚卸しし、脆弱性の情報と毎朝照合する見張りの仕組みです。当たったものだけを知らせるので、情報を全部追いかける必要はありません。公開版の見張り台では、CISAのKEVカタログ全件を検索できます。</p>
+      <p class="card-link"><a href="https://oosawak.github.io/materials/cve-watch/">見張り台を見る →</a></p>
+    </section>
+
+    <section class="card">
+      <span class="card-num">03</span>
+      <h2>Hako@Linux</h2>
+      <p class="card-role">スマホの中のLinux</p>
+      <p class="body">Androidスマホの中に、Linuxの「箱」を作るアプリです。土台を切り替えて使えるので、壊しても作り直せます。ネットのない場所に置きっぱなしにする使い方を想定しています。Google Playでクローズドテストを実施中です。</p>
+      <p class="card-link"><a href="https://oosawak.github.io/materials/hako-at-linux/">詳しく見る →</a></p>
+    </section>
+
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>作ったものはGitHubでも公開しています。<br><a href="https://github.com/oosawak">github.com/oosawak</a></p>
+  </div>
+</footer>
+
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "cdf4ee53507948e4a412f503875833cd"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
