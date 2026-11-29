@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-11-29T16:57:22+09:00",
+  "generatedAt": "2026-11-29T18:57:14+09:00",
   "places": {
     "仙台": {
       "query": "仙台",
-      "fetchedAt": "2026-11-29T16:57:22+09:00",
+      "fetchedAt": "2026-11-29T18:57:14+09:00",
       "posts": [
         {
           "username": "trafficlip",
@@ -415,7 +415,7 @@
     },
     "松島": {
       "query": "松島",
-      "fetchedAt": "2026-11-29T16:57:22+09:00",
+      "fetchedAt": "2026-11-29T18:57:14+09:00",
       "posts": [
         {
           "username": "hanapyon.87",
@@ -437,8 +437,23 @@
     },
     "山形": {
       "query": "山形",
-      "fetchedAt": "2026-11-29T16:57:22+09:00",
+      "fetchedAt": "2026-11-29T18:57:14+09:00",
       "posts": [
+        {
+          "username": "sayyes147",
+          "url": "https://www.threads.com/@sayyes147/post/DgUI7AIkzvS",
+          "text": "上山市でも 雪が強く降ってきました #山形 #上山市 #雪景色",
+          "likeCount": 23,
+          "takenAt": "2026-11-29T15:02:00+09:00",
+          "hasImage": true,
+          "imageCount": 1,
+          "promo": false,
+          "scene": true,
+          "liked": false,
+          "watched": true,
+          "community": "#山形県道路情報",
+          "spot": "山形"
+        },
         {
           "username": "hiiroyui_0328",
           "url": "https://www.threads.com/@hiiroyui_0328/post/DgUHswHk8lb",
@@ -1314,7 +1329,7 @@
     },
     "東根": {
       "query": "東根",
-      "fetchedAt": "2026-11-29T16:57:22+09:00",
+      "fetchedAt": "2026-11-29T18:57:14+09:00",
       "posts": [
         {
           "username": "hiroshi0700",
@@ -1351,7 +1366,7 @@
     },
     "米沢": {
       "query": "米沢",
-      "fetchedAt": "2026-11-29T16:57:22+09:00",
+      "fetchedAt": "2026-11-29T18:57:14+09:00",
       "posts": [
         {
           "username": "da0510n",
@@ -1493,7 +1508,7 @@
     },
     "福島": {
       "query": "福島",
-      "fetchedAt": "2026-11-29T16:57:22+09:00",
+      "fetchedAt": "2026-11-29T18:57:14+09:00",
       "posts": [
         {
           "username": "mypl.aizu",

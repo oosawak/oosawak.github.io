@@ -61,6 +61,9 @@ fetch_threads.py が liked と合わせて threads.json へ反映する。
 ## 松島
 
 ## 山形
+- [2026-11-29 15:02] @sayyes147 いいね23 画像つき コミュニティ:#山形県道路情報 地名:山形
+  - 上山市でも 雪が強く降ってきました #山形 #上山市 #雪景色
+  - https://www.threads.com/@sayyes147/post/DgUI7AIkzvS
 - [2026-11-29 14:51] @hiiroyui_0328 いいね0 画像つき コミュニティ:#宮城県道路情報 地名:国道13号
   - そろそろ国道13号線から南下して ぼちぼち戻るみたい〜 (ᐠ ᐛ )ᐟ(まだ雪みたいのに〜笑) ⁡ #宮城県 #山形県 #ゆき
   - https://www.threads.com/@hiiroyui_0328/post/DgUHswHk8lb
