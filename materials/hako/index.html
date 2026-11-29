@@ -139,6 +139,9 @@
   .vids video{width:100%;display:block;border-radius:12px;border:1px solid var(--line);background:#000}
   .vids figcaption{font-size:12.5px;color:var(--muted);padding:6px 2px 0}
   @media (max-width:720px){ .vids{grid-template-columns:1fr} }
+
+  /* top-level blocks outside .wrap get the same container */
+  body>header, body>section, body>footer{max-width:860px;margin-left:auto;margin-right:auto;padding-left:24px;padding-right:24px}
 </style>
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "cdf4ee53507948e4a412f503875833cd"}'></script>
 </head>
