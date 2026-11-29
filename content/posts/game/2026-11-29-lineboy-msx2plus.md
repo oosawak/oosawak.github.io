@@ -12,8 +12,7 @@ type: article
 
 [LINE BOY](https://oosawak.github.io/rustgames/play/lineboy/) は、もともと Pyxel で作った横スクロールアクションです。\
 ネオンのような線描きで、地形はシードから生成します。\
-この LINE BOY を、MSX2+ の ROM に作り直しました。\
-作り直しは Codex に頼んで、1日で形になりました。
+この LINE BOY を、MSX2+ の ROM に作り直しました。
 
 ![MSX2+ 版 LINE BOY のタイトル画面](game/lineboy-msx-title.png)
 
@@ -78,3 +77,9 @@ Volcano を終えると全ワールドクリアの表示が出ます。
 ソースとビルドの仕組みは [Lineboy リポジトリ](https://github.com/oosawak/Lineboy/tree/msx2plus-rom/msx) の msx フォルダにあります。
 
 LINE BOY はこれで、Pyxel、pyxel-rust、JavaScript、rustgames に続く5つ目の実装になりました。
+
+## 今日の宿題
+
+今日の宿題は、これを Hako@Linux.android.sdl で動かすことです。\
+画面つき版の Hako で、ネイティブの SDL の上に MSX2+ のエミュレータを載せる話を進めています。\
+この ROM は、その実証のテスト ROM になります。
