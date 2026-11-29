@@ -13,7 +13,7 @@ type: 'article'
 [hako@linux](https://oosawak.github.io/materials/hako-at-linux/) という仕組みを作りました。\
 スマホや Mac の中に Linux の箱が立つ仕組みです。\
 Android 版（hako@linux.android）と Mac 版（hako@linux.mac）があります。\
-今回 Reddit へ出したのは、Android 版です。\
+今回、Android 版を Reddit で紹介しようと考えました。\
 日本より海外で広まってほしいと考えていて、紹介する場所に Reddit を選びました。\
 2026年11月28日の1日で、投稿と削除と BAN と自分の板の開設まで全部起きました。\
 その記録です。
@@ -110,6 +110,8 @@ Mac 版の紹介では、[動画](https://youtu.be/Vcf6ha3fGGs) と [英語版�
 
 ## 日本から海外へ売る人へ
 
+Android 版のテスター募集と紹介で、色々と失敗しましたが、いい経験でした。\
+次は Mac 版と、Android 版の SDL 表示版の紹介をメインに、Reddit を使っていきたいと思います。\
 削除も BAN もありましたが、結論は前向きです。\
 日本でアプリを作って海外へ売りたい人には、Reddit はいい場所だと思います。\
 技術の話をそのまま置けて、興味のある人が集まってきます。\
