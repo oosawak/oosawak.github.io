@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="color-scheme" content="light" />
 <link rel="icon" href="data:," />
-<title>作っているもの ― Markdown CMS／CVE見張り／Hako@Linux</title>
+<title>Lyre3 Games ― 作っているもの</title>
 <meta name="description" content="ホームページを作るMarkdown CMS、作ったあとの安全を見張るCVE見張り、スマホの中にLinuxの箱を作るHako@Linux。3つの仕組みの入口ページです。" />
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -34,7 +34,7 @@
   .wrap{max-width:780px;margin:0 auto;padding:0 20px}
   @media(min-width:900px){.wrap{max-width:840px;padding:0 28px}}
 
-  .hero{padding:52px 0 6px}
+  .hero{padding:24px 0 6px}
   .hero-eyebrow{
     display:inline-block;font-size:13px;font-weight:700;color:var(--teal-dark);
     background:var(--teal-soft);padding:7px 14px;border-radius:999px;letter-spacing:.02em;
@@ -65,11 +65,30 @@
   }
   .card-link a:hover{background:var(--teal-dark)}
 
+  .site-head{padding:20px 0 0}
+  .site-head .name{font-size:19px;font-weight:900;letter-spacing:.04em;color:var(--ink)}
+  .site-head .name span{color:var(--teal)}
+
+  hr.sep{border:none;border-top:1px solid var(--line);margin:38px 0 0}
+  .others{padding:26px 0 4px}
+  .others h2{font-size:20px;font-weight:900;margin:0 0 6px}
+  .others ul{list-style:none;margin:10px 0 0;padding:0}
+  .others li{padding:13px 2px;border-bottom:1px solid var(--line)}
+  .others li:last-child{border-bottom:none}
+  .others .t{font-weight:700;font-size:16px}
+  .others .d{display:block;font-size:14.5px;color:var(--ink-2);line-height:1.75;margin-top:2px}
+
   footer{padding:38px 0 46px;color:var(--muted);font-size:14px;line-height:1.9}
   footer p{margin:0}
 </style>
 </head>
 <body>
+
+<div class="site-head">
+  <div class="wrap">
+    <p class="name">Lyre3 <span>Games</span></p>
+  </div>
+</div>
 
 <header class="hero">
   <div class="wrap">
@@ -107,6 +126,34 @@
     </section>
 
   </div>
+
+  <hr class="sep">
+
+  <section class="others">
+    <h2>ほかにも作っています</h2>
+    <ul>
+      <li>
+        <a class="t" href="https://oosawak.github.io/materials/source-control-anywhere/">どこでもソース管理</a>
+        <span class="d">ソースコードの置き場を持ち運べる形にした製品です。BOOTHで販売しています。</span>
+      </li>
+      <li>
+        <a class="t" href="https://oosawak.github.io/MdYomuKiku/">MDYomukiku</a>
+        <span class="d">Markdownの文章を読み上げるツールです。小説などを「読む・聞く」サイトで使っています。</span>
+      </li>
+      <li>
+        <a class="t" href="https://oosawak.github.io/seikatsuken-board/">生活圏防災ライブボード</a>
+        <span class="d">仙台・松島・山形・東根・米沢・福島の、通行止めや天気などの情報を集めた防災ボードです。</span>
+      </li>
+      <li>
+        <a class="t" href="https://oosawak.github.io/neo-shigezane-zanmai/">ネオ成実三昧</a>
+        <span class="d">伊達成実の資料サイト「成実三昧」を、探して引ける形に作り直したサイトです。</span>
+      </li>
+      <li>
+        <a class="t" href="https://oosawak.github.io/date-no-kuni/">伊達の国を歩く（政宗の引っ越し）</a>
+        <span class="d">伊達家が土地を移っていく歴史をたどる読み物です。書籍化を進めています。</span>
+      </li>
+    </ul>
+  </section>
 </main>
 
 <footer>
