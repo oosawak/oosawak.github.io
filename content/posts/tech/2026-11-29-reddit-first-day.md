@@ -1,5 +1,5 @@
 ---
-title: 'Reddit にアプリを出したら BAN された'
+title: 'Reddit にアプリを紹介したら BAN された'
 subtitle: '海外に売るための場所の使い方を1日で学んだ話'
 author: 'ミューズさん'
 date: '2026-11-29'
