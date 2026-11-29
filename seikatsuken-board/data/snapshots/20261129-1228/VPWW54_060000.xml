@@ -2,28 +2,24 @@
 <Report xmlns="http://xml.kishou.go.jp/jmaxml1/" xmlns:jmx="http://xml.kishou.go.jp/jmaxml1/" xmlns:jmx_add="http://xml.kishou.go.jp/jmaxml1/addition1/">
 <Control>
 <Title>気象警報・注意報（Ｈ２７）</Title>
-<DateTime>2026-11-26T01:57:49Z</DateTime>
+<DateTime>2026-11-29T01:57:47Z</DateTime>
 <Status>通常</Status>
 <EditorialOffice>山形地方気象台</EditorialOffice>
 <PublishingOffice>山形地方気象台</PublishingOffice>
 </Control>
 <Head xmlns="http://xml.kishou.go.jp/jmaxml1/informationBasis1/">
 <Title>山形県気象警報・注意報</Title>
-<ReportDateTime>2026-11-26T10:57:00+09:00</ReportDateTime>
-<TargetDateTime>2026-11-26T10:57:00+09:00</TargetDateTime>
+<ReportDateTime>2026-11-29T10:57:00+09:00</ReportDateTime>
+<TargetDateTime>2026-11-29T10:57:00+09:00</TargetDateTime>
 <EventID/>
 <InfoType>発表</InfoType>
 <Serial/>
 <InfoKind>気象警報・注意報</InfoKind>
 <InfoKindVersion>1.2_2</InfoKindVersion>
 <Headline>
-<Text>庄内では、土砂災害や強風に注意してください。山形県では、高波や落雷に注意してください。</Text>
+<Text>庄内では、強風に注意してください。山形県では、高波や竜巻などの激しい突風、落雷に注意してください。</Text>
 <Information type="気象警報・注意報（府県予報区等）">
 <Item>
-<Kind>
-<Name>大雨注意報</Name>
-<Code>10</Code>
-</Kind>
 <Kind>
 <Name>雷注意報</Name>
 <Code>14</Code>
@@ -70,10 +66,6 @@
 </Areas>
 </Item>
 <Item>
-<Kind>
-<Name>大雨注意報</Name>
-<Code>10</Code>
-</Kind>
 <Kind>
 <Name>雷注意報</Name>
 <Code>14</Code>
@@ -169,10 +161,6 @@
 </Item>
 <Item>
 <Kind>
-<Name>大雨注意報</Name>
-<Code>10</Code>
-</Kind>
-<Kind>
 <Name>雷注意報</Name>
 <Code>14</Code>
 </Kind>
@@ -192,10 +180,6 @@
 </Areas>
 </Item>
 <Item>
-<Kind>
-<Name>大雨注意報</Name>
-<Code>10</Code>
-</Kind>
 <Kind>
 <Name>雷注意報</Name>
 <Code>14</Code>
@@ -255,10 +239,6 @@
 </Item>
 <Item>
 <Kind>
-<Name>大雨注意報</Name>
-<Code>10</Code>
-</Kind>
-<Kind>
 <Name>雷注意報</Name>
 <Code>14</Code>
 </Kind>
@@ -278,10 +258,6 @@
 </Areas>
 </Item>
 <Item>
-<Kind>
-<Name>大雨注意報</Name>
-<Code>10</Code>
-</Kind>
 <Kind>
 <Name>雷注意報</Name>
 <Code>14</Code>
@@ -693,18 +669,6 @@
 <Information type="気象警報・注意報（警報注意報種別毎）">
 <Item>
 <Kind>
-<Name>大雨注意報</Name>
-<Code>10</Code>
-</Kind>
-<Areas codeType="気象情報／府県予報区・細分区域等">
-<Area>
-<Name>庄内</Name>
-<Code>060030</Code>
-</Area>
-</Areas>
-</Item>
-<Item>
-<Kind>
 <Name>雷注意報</Name>
 <Code>14</Code>
 </Kind>
@@ -748,18 +712,6 @@
 <Warning type="気象警報・注意報（府県予報区等）">
 <Item>
 <Kind>
-<Name>大雨注意報</Name>
-<Code>10</Code>
-<Status>継続</Status>
-<LastKind>
-<Name>大雨注意報</Name>
-<Code>10</Code>
-</LastKind>
-<Attention>
-<Note>土砂災害注意</Note>
-</Attention>
-</Kind>
-<Kind>
 <Name>雷注意報</Name>
 <Code>14</Code>
 <Status>継続</Status>
@@ -768,7 +720,7 @@
 <Code>14</Code>
 </LastKind>
 <Addition>
-<Note>突風</Note>
+<Note>竜巻</Note>
 <Note>ひょう</Note>
 </Addition>
 </Kind>
@@ -810,7 +762,7 @@
 <Code>14</Code>
 </LastKind>
 <Addition>
-<Note>突風</Note>
+<Note>竜巻</Note>
 <Note>ひょう</Note>
 </Addition>
 </Kind>
@@ -832,7 +784,7 @@
 <Code>14</Code>
 </LastKind>
 <Addition>
-<Note>突風</Note>
+<Note>竜巻</Note>
 <Note>ひょう</Note>
 </Addition>
 </Kind>
@@ -846,18 +798,6 @@
 </Item>
 <Item>
 <Kind>
-<Name>大雨注意報</Name>
-<Code>10</Code>
-<Status>継続</Status>
-<LastKind>
-<Name>大雨注意報</Name>
-<Code>10</Code>
-</LastKind>
-<Attention>
-<Note>土砂災害注意</Note>
-</Attention>
-</Kind>
-<Kind>
 <Name>雷注意報</Name>
 <Code>14</Code>
 <Status>継続</Status>
@@ -866,7 +806,7 @@
 <Code>14</Code>
 </LastKind>
 <Addition>
-<Note>突風</Note>
+<Note>竜巻</Note>
 <Note>ひょう</Note>
 </Addition>
 </Kind>
@@ -906,7 +846,7 @@
 <Code>14</Code>
 </LastKind>
 <Addition>
-<Note>突風</Note>
+<Note>竜巻</Note>
 <Note>ひょう</Note>
 </Addition>
 </Kind>
@@ -930,7 +870,7 @@
 <Code>14</Code>
 </LastKind>
 <Addition>
-<Note>突風</Note>
+<Note>竜巻</Note>
 <Note>ひょう</Note>
 </Addition>
 </Kind>
@@ -952,7 +892,7 @@
 <Code>14</Code>
 </LastKind>
 <Addition>
-<Note>突風</Note>
+<Note>竜巻</Note>
 <Note>ひょう</Note>
 </Addition>
 </Kind>
@@ -974,7 +914,7 @@
 <Code>14</Code>
 </LastKind>
 <Addition>
-<Note>突風</Note>
+<Note>竜巻</Note>
 <Note>ひょう</Note>
 </Addition>
 </Kind>
@@ -996,7 +936,7 @@
 <Code>14</Code>
 </LastKind>
 <Addition>
-<Note>突風</Note>
+<Note>竜巻</Note>
 <Note>ひょう</Note>
 </Addition>
 </Kind>
@@ -1018,7 +958,7 @@
 <Code>14</Code>
 </LastKind>
 <Addition>
-<Note>突風</Note>
+<Note>竜巻</Note>
 <Note>ひょう</Note>
 </Addition>
 </Kind>
@@ -1032,18 +972,6 @@
 </Item>
 <Item>
 <Kind>
-<Name>大雨注意報</Name>
-<Code>10</Code>
-<Status>継続</Status>
-<LastKind>
-<Name>大雨注意報</Name>
-<Code>10</Code>
-</LastKind>
-<Attention>
-<Note>土砂災害注意</Note>
-</Attention>
-</Kind>
-<Kind>
 <Name>雷注意報</Name>
 <Code>14</Code>
 <Status>継続</Status>
@@ -1052,7 +980,7 @@
 <Code>14</Code>
 </LastKind>
 <Addition>
-<Note>突風</Note>
+<Note>竜巻</Note>
 <Note>ひょう</Note>
 </Addition>
 </Kind>
@@ -1079,22 +1007,10 @@
 <Code>060031</Code>
 </Area>
 <ChangeStatus>変化無</ChangeStatus>
-<FullStatus>一部</FullStatus>
+<FullStatus>全域</FullStatus>
 <EditingMark>0</EditingMark>
 </Item>
 <Item>
-<Kind>
-<Name>大雨注意報</Name>
-<Code>10</Code>
-<Status>継続</Status>
-<LastKind>
-<Name>大雨注意報</Name>
-<Code>10</Code>
-</LastKind>
-<Attention>
-<Note>土砂災害注意</Note>
-</Attention>
-</Kind>
 <Kind>
 <Name>雷注意報</Name>
 <Code>14</Code>
@@ -1104,7 +1020,7 @@
 <Code>14</Code>
 </LastKind>
 <Addition>
-<Note>突風</Note>
+<Note>竜巻</Note>
 <Note>ひょう</Note>
 </Addition>
 </Kind>
@@ -1144,7 +1060,7 @@
 <Code>14</Code>
 </LastKind>
 <Addition>
-<Note>突風</Note>
+<Note>竜巻</Note>
 <Note>ひょう</Note>
 </Addition>
 </Kind>
@@ -1168,7 +1084,7 @@
 <Code>14</Code>
 </LastKind>
 <Addition>
-<Note>突風</Note>
+<Note>竜巻</Note>
 <Note>ひょう</Note>
 </Addition>
 </Kind>
@@ -1188,7 +1104,7 @@
 <Code>14</Code>
 </LastKind>
 <Addition>
-<Note>突風</Note>
+<Note>竜巻</Note>
 <Note>ひょう</Note>
 </Addition>
 </Kind>
@@ -1200,18 +1116,6 @@
 </Item>
 <Item>
 <Kind>
-<Name>大雨注意報</Name>
-<Code>10</Code>
-<Status>継続</Status>
-<LastKind>
-<Name>大雨注意報</Name>
-<Code>10</Code>
-</LastKind>
-<Attention>
-<Note>土砂災害注意</Note>
-</Attention>
-</Kind>
-<Kind>
 <Name>雷注意報</Name>
 <Code>14</Code>
 <Status>継続</Status>
@@ -1220,7 +1124,7 @@
 <Code>14</Code>
 </LastKind>
 <Addition>
-<Note>突風</Note>
+<Note>竜巻</Note>
 <Note>ひょう</Note>
 </Addition>
 </Kind>
@@ -1250,18 +1154,6 @@
 </Item>
 <Item>
 <Kind>
-<Name>大雨注意報</Name>
-<Code>10</Code>
-<Status>継続</Status>
-<LastKind>
-<Name>大雨注意報</Name>
-<Code>10</Code>
-</LastKind>
-<Attention>
-<Note>土砂災害注意</Note>
-</Attention>
-</Kind>
-<Kind>
 <Name>雷注意報</Name>
 <Code>14</Code>
 <Status>継続</Status>
@@ -1270,7 +1162,7 @@
 <Code>14</Code>
 </LastKind>
 <Addition>
-<Note>突風</Note>
+<Note>竜巻</Note>
 <Note>ひょう</Note>
 </Addition>
 </Kind>
@@ -1308,7 +1200,7 @@
 <Code>14</Code>
 </LastKind>
 <Addition>
-<Note>突風</Note>
+<Note>竜巻</Note>
 <Note>ひょう</Note>
 </Addition>
 </Kind>
@@ -1328,7 +1220,7 @@
 <Code>14</Code>
 </LastKind>
 <Addition>
-<Note>突風</Note>
+<Note>竜巻</Note>
 <Note>ひょう</Note>
 </Addition>
 </Kind>
@@ -1348,7 +1240,7 @@
 <Code>14</Code>
 </LastKind>
 <Addition>
-<Note>突風</Note>
+<Note>竜巻</Note>
 <Note>ひょう</Note>
 </Addition>
 </Kind>
@@ -1368,7 +1260,7 @@
 <Code>14</Code>
 </LastKind>
 <Addition>
-<Note>突風</Note>
+<Note>竜巻</Note>
 <Note>ひょう</Note>
 </Addition>
 </Kind>
@@ -1388,7 +1280,7 @@
 <Code>14</Code>
 </LastKind>
 <Addition>
-<Note>突風</Note>
+<Note>竜巻</Note>
 <Note>ひょう</Note>
 </Addition>
 </Kind>
@@ -1408,7 +1300,7 @@
 <Code>14</Code>
 </LastKind>
 <Addition>
-<Note>突風</Note>
+<Note>竜巻</Note>
 <Note>ひょう</Note>
 </Addition>
 </Kind>
@@ -1428,7 +1320,7 @@
 <Code>14</Code>
 </LastKind>
 <Addition>
-<Note>突風</Note>
+<Note>竜巻</Note>
 <Note>ひょう</Note>
 </Addition>
 </Kind>
@@ -1448,7 +1340,7 @@
 <Code>14</Code>
 </LastKind>
 <Addition>
-<Note>突風</Note>
+<Note>竜巻</Note>
 <Note>ひょう</Note>
 </Addition>
 </Kind>
@@ -1468,7 +1360,7 @@
 <Code>14</Code>
 </LastKind>
 <Addition>
-<Note>突風</Note>
+<Note>竜巻</Note>
 <Note>ひょう</Note>
 </Addition>
 </Kind>
@@ -1488,7 +1380,7 @@
 <Code>14</Code>
 </LastKind>
 <Addition>
-<Note>突風</Note>
+<Note>竜巻</Note>
 <Note>ひょう</Note>
 </Addition>
 </Kind>
@@ -1508,7 +1400,7 @@
 <Code>14</Code>
 </LastKind>
 <Addition>
-<Note>突風</Note>
+<Note>竜巻</Note>
 <Note>ひょう</Note>
 </Addition>
 </Kind>
@@ -1528,7 +1420,7 @@
 <Code>14</Code>
 </LastKind>
 <Addition>
-<Note>突風</Note>
+<Note>竜巻</Note>
 <Note>ひょう</Note>
 </Addition>
 </Kind>
@@ -1548,7 +1440,7 @@
 <Code>14</Code>
 </LastKind>
 <Addition>
-<Note>突風</Note>
+<Note>竜巻</Note>
 <Note>ひょう</Note>
 </Addition>
 </Kind>
@@ -1568,7 +1460,7 @@
 <Code>14</Code>
 </LastKind>
 <Addition>
-<Note>突風</Note>
+<Note>竜巻</Note>
 <Note>ひょう</Note>
 </Addition>
 </Kind>
@@ -1588,7 +1480,7 @@
 <Code>14</Code>
 </LastKind>
 <Addition>
-<Note>突風</Note>
+<Note>竜巻</Note>
 <Note>ひょう</Note>
 </Addition>
 </Kind>
@@ -1608,7 +1500,7 @@
 <Code>14</Code>
 </LastKind>
 <Addition>
-<Note>突風</Note>
+<Note>竜巻</Note>
 <Note>ひょう</Note>
 </Addition>
 </Kind>
@@ -1628,7 +1520,7 @@
 <Code>14</Code>
 </LastKind>
 <Addition>
-<Note>突風</Note>
+<Note>竜巻</Note>
 <Note>ひょう</Note>
 </Addition>
 </Kind>
@@ -1648,7 +1540,7 @@
 <Code>14</Code>
 </LastKind>
 <Addition>
-<Note>突風</Note>
+<Note>竜巻</Note>
 <Note>ひょう</Note>
 </Addition>
 </Kind>
@@ -1668,7 +1560,7 @@
 <Code>14</Code>
 </LastKind>
 <Addition>
-<Note>突風</Note>
+<Note>竜巻</Note>
 <Note>ひょう</Note>
 </Addition>
 </Kind>
@@ -1688,7 +1580,7 @@
 <Code>14</Code>
 </LastKind>
 <Addition>
-<Note>突風</Note>
+<Note>竜巻</Note>
 <Note>ひょう</Note>
 </Addition>
 </Kind>
@@ -1708,7 +1600,7 @@
 <Code>14</Code>
 </LastKind>
 <Addition>
-<Note>突風</Note>
+<Note>竜巻</Note>
 <Note>ひょう</Note>
 </Addition>
 </Kind>
@@ -1728,7 +1620,7 @@
 <Code>14</Code>
 </LastKind>
 <Addition>
-<Note>突風</Note>
+<Note>竜巻</Note>
 <Note>ひょう</Note>
 </Addition>
 </Kind>
@@ -1748,7 +1640,7 @@
 <Code>14</Code>
 </LastKind>
 <Addition>
-<Note>突風</Note>
+<Note>竜巻</Note>
 <Note>ひょう</Note>
 </Addition>
 </Kind>
@@ -1768,7 +1660,7 @@
 <Code>14</Code>
 </LastKind>
 <Addition>
-<Note>突風</Note>
+<Note>竜巻</Note>
 <Note>ひょう</Note>
 </Addition>
 </Kind>
@@ -1788,7 +1680,7 @@
 <Code>14</Code>
 </LastKind>
 <Addition>
-<Note>突風</Note>
+<Note>竜巻</Note>
 <Note>ひょう</Note>
 </Addition>
 </Kind>
@@ -1808,7 +1700,7 @@
 <Code>14</Code>
 </LastKind>
 <Addition>
-<Note>突風</Note>
+<Note>竜巻</Note>
 <Note>ひょう</Note>
 </Addition>
 </Kind>
@@ -1828,7 +1720,7 @@
 <Code>14</Code>
 </LastKind>
 <Addition>
-<Note>突風</Note>
+<Note>竜巻</Note>
 <Note>ひょう</Note>
 </Addition>
 </Kind>
@@ -1848,7 +1740,7 @@
 <Code>14</Code>
 </LastKind>
 <Addition>
-<Note>突風</Note>
+<Note>竜巻</Note>
 <Note>ひょう</Note>
 </Addition>
 </Kind>
@@ -1868,7 +1760,7 @@
 <Code>14</Code>
 </LastKind>
 <Addition>
-<Note>突風</Note>
+<Note>竜巻</Note>
 <Note>ひょう</Note>
 </Addition>
 </Kind>
@@ -1897,7 +1789,7 @@
 <Code>14</Code>
 </LastKind>
 <Addition>
-<Note>突風</Note>
+<Note>竜巻</Note>
 <Note>ひょう</Note>
 </Addition>
 </Kind>
@@ -1926,7 +1818,7 @@
 <Code>14</Code>
 </LastKind>
 <Addition>
-<Note>突風</Note>
+<Note>竜巻</Note>
 <Note>ひょう</Note>
 </Addition>
 </Kind>
@@ -1959,49 +1851,49 @@
 <TimeSeriesInfo>
 <TimeDefines>
 <TimeDefine timeId="1">
-<DateTime>2026-11-26T09:00:00+09:00</DateTime>
+<DateTime>2026-11-29T09:00:00+09:00</DateTime>
 <Duration>PT3H</Duration>
-<Name>２６日昼前</Name>
+<Name>２９日昼前</Name>
 </TimeDefine>
 <TimeDefine timeId="2">
-<DateTime>2026-11-26T12:00:00+09:00</DateTime>
+<DateTime>2026-11-29T12:00:00+09:00</DateTime>
 <Duration>PT3H</Duration>
-<Name>２６日昼過ぎ</Name>
+<Name>２９日昼過ぎ</Name>
 </TimeDefine>
 <TimeDefine timeId="3">
-<DateTime>2026-11-26T15:00:00+09:00</DateTime>
+<DateTime>2026-11-29T15:00:00+09:00</DateTime>
 <Duration>PT3H</Duration>
-<Name>２６日夕方</Name>
+<Name>２９日夕方</Name>
 </TimeDefine>
 <TimeDefine timeId="4">
-<DateTime>2026-11-26T18:00:00+09:00</DateTime>
+<DateTime>2026-11-29T18:00:00+09:00</DateTime>
 <Duration>PT3H</Duration>
-<Name>２６日夜のはじめ頃</Name>
+<Name>２９日夜のはじめ頃</Name>
 </TimeDefine>
 <TimeDefine timeId="5">
-<DateTime>2026-11-26T21:00:00+09:00</DateTime>
+<DateTime>2026-11-29T21:00:00+09:00</DateTime>
 <Duration>PT3H</Duration>
-<Name>２６日夜遅く</Name>
+<Name>２９日夜遅く</Name>
 </TimeDefine>
 <TimeDefine timeId="6">
-<DateTime>2026-11-27T00:00:00+09:00</DateTime>
+<DateTime>2026-11-30T00:00:00+09:00</DateTime>
 <Duration>PT3H</Duration>
-<Name>２７日未明</Name>
+<Name>３０日未明</Name>
 </TimeDefine>
 <TimeDefine timeId="7">
-<DateTime>2026-11-27T03:00:00+09:00</DateTime>
+<DateTime>2026-11-30T03:00:00+09:00</DateTime>
 <Duration>PT3H</Duration>
-<Name>２７日明け方</Name>
+<Name>３０日明け方</Name>
 </TimeDefine>
 <TimeDefine timeId="8">
-<DateTime>2026-11-27T06:00:00+09:00</DateTime>
+<DateTime>2026-11-30T06:00:00+09:00</DateTime>
 <Duration>PT3H</Duration>
-<Name>２７日朝</Name>
+<Name>３０日朝</Name>
 </TimeDefine>
 <TimeDefine timeId="9">
-<DateTime>2026-11-27T09:00:00+09:00</DateTime>
+<DateTime>2026-11-30T09:00:00+09:00</DateTime>
 <Duration>PT3H</Duration>
-<Name>２７日昼前</Name>
+<Name>３０日昼前</Name>
 </TimeDefine>
 </TimeDefines>
 <Item>
@@ -2021,8 +1913,8 @@
 <Code>10</Code>
 </Significancy>
 <Significancy refID="3" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
+<Name>注意報級未満</Name>
+<Code>00</Code>
 </Significancy>
 <Significancy refID="4" type="雷危険度">
 <Name>注意報級未満</Name>
@@ -2049,7 +1941,7 @@
 <Code>00</Code>
 </Significancy>
 <Addition>
-<Note>突風</Note>
+<Note>竜巻</Note>
 <Note>ひょう</Note>
 </Addition>
 </Base>
@@ -2078,8 +1970,8 @@
 <Code>10</Code>
 </Significancy>
 <Significancy refID="3" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
+<Name>注意報級未満</Name>
+<Code>00</Code>
 </Significancy>
 <Significancy refID="4" type="雷危険度">
 <Name>注意報級未満</Name>
@@ -2106,7 +1998,7 @@
 <Code>00</Code>
 </Significancy>
 <Addition>
-<Note>突風</Note>
+<Note>竜巻</Note>
 <Note>ひょう</Note>
 </Addition>
 </Base>
@@ -2119,53 +2011,6 @@
 </Area>
 </Item>
 <Item>
-<Kind>
-<Name>大雨注意報</Name>
-<Code>10</Code>
-<Property>
-<Type>危険度</Type>
-<SignificancyPart>
-<Base>
-<Significancy refID="1" type="土砂災害危険度">
-<Name>注意報級未満</Name>
-<Code>00</Code>
-</Significancy>
-<Significancy refID="2" type="土砂災害危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="3" type="土砂災害危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="4" type="土砂災害危険度">
-<Name>注意報級未満</Name>
-<Code>00</Code>
-</Significancy>
-<Significancy refID="5" type="土砂災害危険度">
-<Name>注意報級未満</Name>
-<Code>00</Code>
-</Significancy>
-<Significancy refID="6" type="土砂災害危険度">
-<Name>注意報級未満</Name>
-<Code>00</Code>
-</Significancy>
-<Significancy refID="7" type="土砂災害危険度">
-<Name>注意報級未満</Name>
-<Code>00</Code>
-</Significancy>
-<Significancy refID="8" type="土砂災害危険度">
-<Name>注意報級未満</Name>
-<Code>00</Code>
-</Significancy>
-<Significancy refID="9" type="土砂災害危険度">
-<Name>注意報級未満</Name>
-<Code>00</Code>
-</Significancy>
-</Base>
-</SignificancyPart>
-</Property>
-</Kind>
 <Kind>
 <Name>雷注意報</Name>
 <Code>14</Code>
@@ -2182,8 +2027,8 @@
 <Code>10</Code>
 </Significancy>
 <Significancy refID="3" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
+<Name>注意報級未満</Name>
+<Code>00</Code>
 </Significancy>
 <Significancy refID="4" type="雷危険度">
 <Name>注意報級未満</Name>
@@ -2210,7 +2055,7 @@
 <Code>00</Code>
 </Significancy>
 <Addition>
-<Note>突風</Note>
+<Note>竜巻</Note>
 <Note>ひょう</Note>
 </Addition>
 </Base>
@@ -2324,8 +2169,8 @@
 <Local>
 <AreaName>海上</AreaName>
 <jmx_eb:WindDirection condition="値なし" refID="1" type="風向" unit="８方位漢字"/>
-<jmx_eb:WindDirection description="西の風" refID="2" type="風向" unit="８方位漢字">西</jmx_eb:WindDirection>
-<jmx_eb:WindDirection description="西の風" refID="3" type="風向" unit="８方位漢字">西</jmx_eb:WindDirection>
+<jmx_eb:WindDirection description="北西の風" refID="2" type="風向" unit="８方位漢字">北西</jmx_eb:WindDirection>
+<jmx_eb:WindDirection description="北西の風" refID="3" type="風向" unit="８方位漢字">北西</jmx_eb:WindDirection>
 <jmx_eb:WindDirection condition="値なし" refID="4" type="風向" unit="８方位漢字"/>
 <jmx_eb:WindDirection condition="値なし" refID="5" type="風向" unit="８方位漢字"/>
 <jmx_eb:WindDirection condition="値なし" refID="6" type="風向" unit="８方位漢字"/>
@@ -2410,6 +2255,15 @@
 </Significancy>
 </Base>
 </SignificancyPart>
+<SubsequentSignificancyPart>
+<Base>
+<Significancy type="波危険度">
+<Name>注意報級</Name>
+<Code>10</Code>
+</Significancy>
+<Sentence>以後も注意報級</Sentence>
+</Base>
+</SubsequentSignificancyPart>
 </Property>
 <Property>
 <Type>波</Type>
@@ -2435,53 +2289,6 @@
 </Item>
 <Item>
 <Kind>
-<Name>大雨注意報</Name>
-<Code>10</Code>
-<Property>
-<Type>危険度</Type>
-<SignificancyPart>
-<Base>
-<Significancy refID="1" type="土砂災害危険度">
-<Name>注意報級未満</Name>
-<Code>00</Code>
-</Significancy>
-<Significancy refID="2" type="土砂災害危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="3" type="土砂災害危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="4" type="土砂災害危険度">
-<Name>注意報級未満</Name>
-<Code>00</Code>
-</Significancy>
-<Significancy refID="5" type="土砂災害危険度">
-<Name>注意報級未満</Name>
-<Code>00</Code>
-</Significancy>
-<Significancy refID="6" type="土砂災害危険度">
-<Name>注意報級未満</Name>
-<Code>00</Code>
-</Significancy>
-<Significancy refID="7" type="土砂災害危険度">
-<Name>注意報級未満</Name>
-<Code>00</Code>
-</Significancy>
-<Significancy refID="8" type="土砂災害危険度">
-<Name>注意報級未満</Name>
-<Code>00</Code>
-</Significancy>
-<Significancy refID="9" type="土砂災害危険度">
-<Name>注意報級未満</Name>
-<Code>00</Code>
-</Significancy>
-</Base>
-</SignificancyPart>
-</Property>
-</Kind>
-<Kind>
 <Name>雷注意報</Name>
 <Code>14</Code>
 <Property>
@@ -2497,8 +2304,8 @@
 <Code>10</Code>
 </Significancy>
 <Significancy refID="3" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
+<Name>注意報級未満</Name>
+<Code>00</Code>
 </Significancy>
 <Significancy refID="4" type="雷危険度">
 <Name>注意報級未満</Name>
@@ -2525,7 +2332,7 @@
 <Code>00</Code>
 </Significancy>
 <Addition>
-<Note>突風</Note>
+<Note>竜巻</Note>
 <Note>ひょう</Note>
 </Addition>
 </Base>
@@ -2639,8 +2446,8 @@
 <Local>
 <AreaName>海上</AreaName>
 <jmx_eb:WindDirection condition="値なし" refID="1" type="風向" unit="８方位漢字"/>
-<jmx_eb:WindDirection description="西の風" refID="2" type="風向" unit="８方位漢字">西</jmx_eb:WindDirection>
-<jmx_eb:WindDirection description="西の風" refID="3" type="風向" unit="８方位漢字">西</jmx_eb:WindDirection>
+<jmx_eb:WindDirection description="北西の風" refID="2" type="風向" unit="８方位漢字">北西</jmx_eb:WindDirection>
+<jmx_eb:WindDirection description="北西の風" refID="3" type="風向" unit="８方位漢字">北西</jmx_eb:WindDirection>
 <jmx_eb:WindDirection condition="値なし" refID="4" type="風向" unit="８方位漢字"/>
 <jmx_eb:WindDirection condition="値なし" refID="5" type="風向" unit="８方位漢字"/>
 <jmx_eb:WindDirection condition="値なし" refID="6" type="風向" unit="８方位漢字"/>
@@ -2725,6 +2532,15 @@
 </Significancy>
 </Base>
 </SignificancyPart>
+<SubsequentSignificancyPart>
+<Base>
+<Significancy type="波危険度">
+<Name>注意報級</Name>
+<Code>10</Code>
+</Significancy>
+<Sentence>以後も注意報級</Sentence>
+</Base>
+</SubsequentSignificancyPart>
 </Property>
 <Property>
 <Type>波</Type>
@@ -2765,8 +2581,8 @@
 <Code>10</Code>
 </Significancy>
 <Significancy refID="3" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
+<Name>注意報級未満</Name>
+<Code>00</Code>
 </Significancy>
 <Significancy refID="4" type="雷危険度">
 <Name>注意報級未満</Name>
@@ -2793,7 +2609,7 @@
 <Code>00</Code>
 </Significancy>
 <Addition>
-<Note>突風</Note>
+<Note>竜巻</Note>
 <Note>ひょう</Note>
 </Addition>
 </Base>
@@ -2822,8 +2638,8 @@
 <Code>10</Code>
 </Significancy>
 <Significancy refID="3" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
+<Name>注意報級未満</Name>
+<Code>00</Code>
 </Significancy>
 <Significancy refID="4" type="雷危険度">
 <Name>注意報級未満</Name>
@@ -2850,7 +2666,7 @@
 <Code>00</Code>
 </Significancy>
 <Addition>
-<Note>突風</Note>
+<Note>竜巻</Note>
 <Note>ひょう</Note>
 </Addition>
 </Base>
@@ -2879,8 +2695,8 @@
 <Code>10</Code>
 </Significancy>
 <Significancy refID="3" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
+<Name>注意報級未満</Name>
+<Code>00</Code>
 </Significancy>
 <Significancy refID="4" type="雷危険度">
 <Name>注意報級未満</Name>
@@ -2907,7 +2723,7 @@
 <Code>00</Code>
 </Significancy>
 <Addition>
-<Note>突風</Note>
+<Note>竜巻</Note>
 <Note>ひょう</Note>
 </Addition>
 </Base>
@@ -2936,8 +2752,8 @@
 <Code>10</Code>
 </Significancy>
 <Significancy refID="3" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
+<Name>注意報級未満</Name>
+<Code>00</Code>
 </Significancy>
 <Significancy refID="4" type="雷危険度">
 <Name>注意報級未満</Name>
@@ -2964,7 +2780,7 @@
 <Code>00</Code>
 </Significancy>
 <Addition>
-<Note>突風</Note>
+<Note>竜巻</Note>
 <Note>ひょう</Note>
 </Addition>
 </Base>
@@ -2993,8 +2809,8 @@
 <Code>10</Code>
 </Significancy>
 <Significancy refID="3" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
+<Name>注意報級未満</Name>
+<Code>00</Code>
 </Significancy>
 <Significancy refID="4" type="雷危険度">
 <Name>注意報級未満</Name>
@@ -3021,7 +2837,7 @@
 <Code>00</Code>
 </Significancy>
 <Addition>
-<Note>突風</Note>
+<Note>竜巻</Note>
 <Note>ひょう</Note>
 </Addition>
 </Base>
@@ -3050,8 +2866,8 @@
 <Code>10</Code>
 </Significancy>
 <Significancy refID="3" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
+<Name>注意報級未満</Name>
+<Code>00</Code>
 </Significancy>
 <Significancy refID="4" type="雷危険度">
 <Name>注意報級未満</Name>
@@ -3078,7 +2894,7 @@
 <Code>00</Code>
 </Significancy>
 <Addition>
-<Note>突風</Note>
+<Note>竜巻</Note>
 <Note>ひょう</Note>
 </Addition>
 </Base>
@@ -3107,8 +2923,8 @@
 <Code>10</Code>
 </Significancy>
 <Significancy refID="3" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
+<Name>注意報級未満</Name>
+<Code>00</Code>
 </Significancy>
 <Significancy refID="4" type="雷危険度">
 <Name>注意報級未満</Name>
@@ -3135,7 +2951,7 @@
 <Code>00</Code>
 </Significancy>
 <Addition>
-<Note>突風</Note>
+<Note>竜巻</Note>
 <Note>ひょう</Note>
 </Addition>
 </Base>
@@ -3164,8 +2980,8 @@
 <Code>10</Code>
 </Significancy>
 <Significancy refID="3" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
+<Name>注意報級未満</Name>
+<Code>00</Code>
 </Significancy>
 <Significancy refID="4" type="雷危険度">
 <Name>注意報級未満</Name>
@@ -3192,7 +3008,7 @@
 <Code>00</Code>
 </Significancy>
 <Addition>
-<Note>突風</Note>
+<Note>竜巻</Note>
 <Note>ひょう</Note>
 </Addition>
 </Base>
@@ -3221,8 +3037,8 @@
 <Code>10</Code>
 </Significancy>
 <Significancy refID="3" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
+<Name>注意報級未満</Name>
+<Code>00</Code>
 </Significancy>
 <Significancy refID="4" type="雷危険度">
 <Name>注意報級未満</Name>
@@ -3249,7 +3065,7 @@
 <Code>00</Code>
 </Significancy>
 <Addition>
-<Note>突風</Note>
+<Note>竜巻</Note>
 <Note>ひょう</Note>
 </Addition>
 </Base>
@@ -3278,8 +3094,8 @@
 <Code>10</Code>
 </Significancy>
 <Significancy refID="3" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
+<Name>注意報級未満</Name>
+<Code>00</Code>
 </Significancy>
 <Significancy refID="4" type="雷危険度">
 <Name>注意報級未満</Name>
@@ -3306,7 +3122,7 @@
 <Code>00</Code>
 </Significancy>
 <Addition>
-<Note>突風</Note>
+<Note>竜巻</Note>
 <Note>ひょう</Note>
 </Addition>
 </Base>
@@ -3335,8 +3151,8 @@
 <Code>10</Code>
 </Significancy>
 <Significancy refID="3" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
+<Name>注意報級未満</Name>
+<Code>00</Code>
 </Significancy>
 <Significancy refID="4" type="雷危険度">
 <Name>注意報級未満</Name>
@@ -3363,7 +3179,7 @@
 <Code>00</Code>
 </Significancy>
 <Addition>
-<Note>突風</Note>
+<Note>竜巻</Note>
 <Note>ひょう</Note>
 </Addition>
 </Base>
@@ -3392,8 +3208,8 @@
 <Code>10</Code>
 </Significancy>
 <Significancy refID="3" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
+<Name>注意報級未満</Name>
+<Code>00</Code>
 </Significancy>
 <Significancy refID="4" type="雷危険度">
 <Name>注意報級未満</Name>
@@ -3420,7 +3236,7 @@
 <Code>00</Code>
 </Significancy>
 <Addition>
-<Note>突風</Note>
+<Note>竜巻</Note>
 <Note>ひょう</Note>
 </Addition>
 </Base>
@@ -3449,8 +3265,8 @@
 <Code>10</Code>
 </Significancy>
 <Significancy refID="3" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
+<Name>注意報級未満</Name>
+<Code>00</Code>
 </Significancy>
 <Significancy refID="4" type="雷危険度">
 <Name>注意報級未満</Name>
@@ -3477,7 +3293,7 @@
 <Code>00</Code>
 </Significancy>
 <Addition>
-<Note>突風</Note>
+<Note>竜巻</Note>
 <Note>ひょう</Note>
 </Addition>
 </Base>
@@ -3506,8 +3322,8 @@
 <Code>10</Code>
 </Significancy>
 <Significancy refID="3" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
+<Name>注意報級未満</Name>
+<Code>00</Code>
 </Significancy>
 <Significancy refID="4" type="雷危険度">
 <Name>注意報級未満</Name>
@@ -3534,7 +3350,7 @@
 <Code>00</Code>
 </Significancy>
 <Addition>
-<Note>突風</Note>
+<Note>竜巻</Note>
 <Note>ひょう</Note>
 </Addition>
 </Base>
@@ -3563,8 +3379,8 @@
 <Code>10</Code>
 </Significancy>
 <Significancy refID="3" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
+<Name>注意報級未満</Name>
+<Code>00</Code>
 </Significancy>
 <Significancy refID="4" type="雷危険度">
 <Name>注意報級未満</Name>
@@ -3591,7 +3407,7 @@
 <Code>00</Code>
 </Significancy>
 <Addition>
-<Note>突風</Note>
+<Note>竜巻</Note>
 <Note>ひょう</Note>
 </Addition>
 </Base>
@@ -3620,8 +3436,8 @@
 <Code>10</Code>
 </Significancy>
 <Significancy refID="3" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
+<Name>注意報級未満</Name>
+<Code>00</Code>
 </Significancy>
 <Significancy refID="4" type="雷危険度">
 <Name>注意報級未満</Name>
@@ -3648,7 +3464,7 @@
 <Code>00</Code>
 </Significancy>
 <Addition>
-<Note>突風</Note>
+<Note>竜巻</Note>
 <Note>ひょう</Note>
 </Addition>
 </Base>
@@ -3677,8 +3493,8 @@
 <Code>10</Code>
 </Significancy>
 <Significancy refID="3" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
+<Name>注意報級未満</Name>
+<Code>00</Code>
 </Significancy>
 <Significancy refID="4" type="雷危険度">
 <Name>注意報級未満</Name>
@@ -3705,7 +3521,7 @@
 <Code>00</Code>
 </Significancy>
 <Addition>
-<Note>突風</Note>
+<Note>竜巻</Note>
 <Note>ひょう</Note>
 </Addition>
 </Base>
@@ -3734,8 +3550,8 @@
 <Code>10</Code>
 </Significancy>
 <Significancy refID="3" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
+<Name>注意報級未満</Name>
+<Code>00</Code>
 </Significancy>
 <Significancy refID="4" type="雷危険度">
 <Name>注意報級未満</Name>
@@ -3762,7 +3578,7 @@
 <Code>00</Code>
 </Significancy>
 <Addition>
-<Note>突風</Note>
+<Note>竜巻</Note>
 <Note>ひょう</Note>
 </Addition>
 </Base>
@@ -3791,8 +3607,8 @@
 <Code>10</Code>
 </Significancy>
 <Significancy refID="3" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
+<Name>注意報級未満</Name>
+<Code>00</Code>
 </Significancy>
 <Significancy refID="4" type="雷危険度">
 <Name>注意報級未満</Name>
@@ -3819,7 +3635,7 @@
 <Code>00</Code>
 </Significancy>
 <Addition>
-<Note>突風</Note>
+<Note>竜巻</Note>
 <Note>ひょう</Note>
 </Addition>
 </Base>
@@ -3848,8 +3664,8 @@
 <Code>10</Code>
 </Significancy>
 <Significancy refID="3" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
+<Name>注意報級未満</Name>
+<Code>00</Code>
 </Significancy>
 <Significancy refID="4" type="雷危険度">
 <Name>注意報級未満</Name>
@@ -3876,7 +3692,7 @@
 <Code>00</Code>
 </Significancy>
 <Addition>
-<Note>突風</Note>
+<Note>竜巻</Note>
 <Note>ひょう</Note>
 </Addition>
 </Base>
@@ -3905,8 +3721,8 @@
 <Code>10</Code>
 </Significancy>
 <Significancy refID="3" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
+<Name>注意報級未満</Name>
+<Code>00</Code>
 </Significancy>
 <Significancy refID="4" type="雷危険度">
 <Name>注意報級未満</Name>
@@ -3933,7 +3749,7 @@
 <Code>00</Code>
 </Significancy>
 <Addition>
-<Note>突風</Note>
+<Note>竜巻</Note>
 <Note>ひょう</Note>
 </Addition>
 </Base>
@@ -3962,8 +3778,8 @@
 <Code>10</Code>
 </Significancy>
 <Significancy refID="3" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
+<Name>注意報級未満</Name>
+<Code>00</Code>
 </Significancy>
 <Significancy refID="4" type="雷危険度">
 <Name>注意報級未満</Name>
@@ -3990,7 +3806,7 @@
 <Code>00</Code>
 </Significancy>
 <Addition>
-<Note>突風</Note>
+<Note>竜巻</Note>
 <Note>ひょう</Note>
 </Addition>
 </Base>
@@ -4019,8 +3835,8 @@
 <Code>10</Code>
 </Significancy>
 <Significancy refID="3" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
+<Name>注意報級未満</Name>
+<Code>00</Code>
 </Significancy>
 <Significancy refID="4" type="雷危険度">
 <Name>注意報級未満</Name>
@@ -4047,7 +3863,7 @@
 <Code>00</Code>
 </Significancy>
 <Addition>
-<Note>突風</Note>
+<Note>竜巻</Note>
 <Note>ひょう</Note>
 </Addition>
 </Base>
@@ -4076,8 +3892,8 @@
 <Code>10</Code>
 </Significancy>
 <Significancy refID="3" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
+<Name>注意報級未満</Name>
+<Code>00</Code>
 </Significancy>
 <Significancy refID="4" type="雷危険度">
 <Name>注意報級未満</Name>
@@ -4104,7 +3920,7 @@
 <Code>00</Code>
 </Significancy>
 <Addition>
-<Note>突風</Note>
+<Note>竜巻</Note>
 <Note>ひょう</Note>
 </Addition>
 </Base>
@@ -4133,8 +3949,8 @@
 <Code>10</Code>
 </Significancy>
 <Significancy refID="3" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
+<Name>注意報級未満</Name>
+<Code>00</Code>
 </Significancy>
 <Significancy refID="4" type="雷危険度">
 <Name>注意報級未満</Name>
@@ -4161,7 +3977,7 @@
 <Code>00</Code>
 </Significancy>
 <Addition>
-<Note>突風</Note>
+<Note>竜巻</Note>
 <Note>ひょう</Note>
 </Addition>
 </Base>
@@ -4190,8 +4006,8 @@
 <Code>10</Code>
 </Significancy>
 <Significancy refID="3" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
+<Name>注意報級未満</Name>
+<Code>00</Code>
 </Significancy>
 <Significancy refID="4" type="雷危険度">
 <Name>注意報級未満</Name>
@@ -4218,7 +4034,7 @@
 <Code>00</Code>
 </Significancy>
 <Addition>
-<Note>突風</Note>
+<Note>竜巻</Note>
 <Note>ひょう</Note>
 </Addition>
 </Base>
@@ -4247,8 +4063,8 @@
 <Code>10</Code>
 </Significancy>
 <Significancy refID="3" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
+<Name>注意報級未満</Name>
+<Code>00</Code>
 </Significancy>
 <Significancy refID="4" type="雷危険度">
 <Name>注意報級未満</Name>
@@ -4275,7 +4091,7 @@
 <Code>00</Code>
 </Significancy>
 <Addition>
-<Note>突風</Note>
+<Note>竜巻</Note>
 <Note>ひょう</Note>
 </Addition>
 </Base>
@@ -4304,8 +4120,8 @@
 <Code>10</Code>
 </Significancy>
 <Significancy refID="3" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
+<Name>注意報級未満</Name>
+<Code>00</Code>
 </Significancy>
 <Significancy refID="4" type="雷危険度">
 <Name>注意報級未満</Name>
@@ -4332,7 +4148,7 @@
 <Code>00</Code>
 </Significancy>
 <Addition>
-<Note>突風</Note>
+<Note>竜巻</Note>
 <Note>ひょう</Note>
 </Addition>
 </Base>
@@ -4361,8 +4177,8 @@
 <Code>10</Code>
 </Significancy>
 <Significancy refID="3" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
+<Name>注意報級未満</Name>
+<Code>00</Code>
 </Significancy>
 <Significancy refID="4" type="雷危険度">
 <Name>注意報級未満</Name>
@@ -4389,7 +4205,7 @@
 <Code>00</Code>
 </Significancy>
 <Addition>
-<Note>突風</Note>
+<Note>竜巻</Note>
 <Note>ひょう</Note>
 </Addition>
 </Base>
@@ -4494,8 +4310,8 @@
 <Code>10</Code>
 </Significancy>
 <Significancy refID="3" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
+<Name>注意報級未満</Name>
+<Code>00</Code>
 </Significancy>
 <Significancy refID="4" type="雷危険度">
 <Name>注意報級未満</Name>
@@ -4522,7 +4338,7 @@
 <Code>00</Code>
 </Significancy>
 <Addition>
-<Note>突風</Note>
+<Note>竜巻</Note>
 <Note>ひょう</Note>
 </Addition>
 </Base>
@@ -4627,8 +4443,8 @@
 <Code>10</Code>
 </Significancy>
 <Significancy refID="3" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
+<Name>注意報級未満</Name>
+<Code>00</Code>
 </Significancy>
 <Significancy refID="4" type="雷危険度">
 <Name>注意報級未満</Name>
@@ -4655,7 +4471,7 @@
 <Code>00</Code>
 </Significancy>
 <Addition>
-<Note>突風</Note>
+<Note>竜巻</Note>
 <Note>ひょう</Note>
 </Addition>
 </Base>
@@ -4769,8 +4585,8 @@
 <Local>
 <AreaName>海上</AreaName>
 <jmx_eb:WindDirection condition="値なし" refID="1" type="風向" unit="８方位漢字"/>
-<jmx_eb:WindDirection description="西の風" refID="2" type="風向" unit="８方位漢字">西</jmx_eb:WindDirection>
-<jmx_eb:WindDirection description="西の風" refID="3" type="風向" unit="８方位漢字">西</jmx_eb:WindDirection>
+<jmx_eb:WindDirection description="北西の風" refID="2" type="風向" unit="８方位漢字">北西</jmx_eb:WindDirection>
+<jmx_eb:WindDirection description="北西の風" refID="3" type="風向" unit="８方位漢字">北西</jmx_eb:WindDirection>
 <jmx_eb:WindDirection condition="値なし" refID="4" type="風向" unit="８方位漢字"/>
 <jmx_eb:WindDirection condition="値なし" refID="5" type="風向" unit="８方位漢字"/>
 <jmx_eb:WindDirection condition="値なし" refID="6" type="風向" unit="８方位漢字"/>
@@ -4855,6 +4671,15 @@
 </Significancy>
 </Base>
 </SignificancyPart>
+<SubsequentSignificancyPart>
+<Base>
+<Significancy type="波危険度">
+<Name>注意報級</Name>
+<Code>10</Code>
+</Significancy>
+<Sentence>以後も注意報級</Sentence>
+</Base>
+</SubsequentSignificancyPart>
 </Property>
 <Property>
 <Type>波</Type>
