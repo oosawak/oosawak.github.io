@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>hako@linux ― スマホにも Mac にも立つ、Linux の箱</title>
+<meta name="description" content="hako@linux は、スマホや Mac の中に立つ Linux の「箱」です。土台（ディストリビューション）を切り替えられ、SSH サーバーは Rust 製。Android 版 hako@linux.android と Mac 版 hako@linux.mac の両方を1ページで紹介します。">
+<style>
+  :root{
+    --cream:#FAF6EE; --paper:#FFFDF8; --ink:#2B2B28; --muted:#6E6A5E;
+    --olive:#5F6B3A; --olive-soft:#EDF0E2; --terra:#C4663B; --line:#E3DCCB;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--cream);color:var(--ink);
+    font-family:"Hiragino Kaku Gothic ProN","Hiragino Sans","Noto Sans JP",system-ui,sans-serif;
+    line-height:1.85;font-size:16px}
+  .wrap{max-width:960px;margin:0 auto;padding:0 20px}
+  .langbar{display:flex;justify-content:flex-end;padding:14px 0 0;font-size:13.5px}
+  .langbar a{color:var(--olive);font-weight:700;text-decoration:none;border:1.5px solid var(--olive);border-radius:999px;padding:4px 16px;background:var(--paper)}
+  header{padding:48px 0 8px;text-align:center}
+  .badge{display:inline-block;background:var(--olive);color:#fff;font-size:13px;
+    padding:2px 14px;border-radius:999px;letter-spacing:.08em}
+  h1{font-size:38px;line-height:1.4;margin:20px 0 6px;font-weight:800}
+  h1 .sub{display:block;font-size:17px;font-weight:600;color:var(--olive);margin-top:10px;letter-spacing:.06em}
+  .lead{color:var(--ink);max-width:680px;margin:16px auto 0;font-size:17px}
+  .lead b{color:var(--terra)}
+  section{padding:40px 0 6px}
+  h2{font-size:24px;margin:0 0 6px;padding-left:12px;border-left:5px solid var(--terra)}
+  .sec-lead{color:var(--muted);margin:4px 0 18px}
+  .cards{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+  .card{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:18px 20px}
+  .card h3{margin:0 0 6px;font-size:17px;color:var(--olive)}
+  .card p{margin:0;font-size:15px}
+  .video{margin:22px auto 0;max-width:760px}
+  .video .frame{position:relative;padding-top:56.25%;border-radius:14px;overflow:hidden;border:1px solid var(--line);background:var(--paper)}
+  .video iframe{position:absolute;inset:0;width:100%;height:100%;border:0;display:block}
+  .video figcaption{font-size:13px;color:var(--muted);padding:8px 4px 2px;text-align:left}
+  .cta{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin:24px 0 6px}
+  .cta a{display:inline-block;padding:11px 26px;border-radius:10px;text-decoration:none;font-weight:700}
+  .cta .primary{background:var(--terra);color:#fff}
+  .cta .ghost{background:var(--paper);color:var(--olive);border:1.5px solid var(--olive)}
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:6px 0 8px}
+  .stat{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:16px 10px;text-align:center}
+  .stat .num{font-size:26px;font-weight:800;color:var(--olive)}
+  .stat .num small{font-size:14px;font-weight:700}
+  .stat .cap{font-size:12.5px;color:var(--muted);margin-top:2px}
+  .tech{background:var(--olive-soft);border-radius:12px;padding:20px 24px}
+  .tech p{margin:6px 0;font-size:15px}
+  .tech b{color:var(--olive)}
+  footer{margin:52px 0 0;border-top:1px solid var(--line);padding:22px 0 40px;
+    color:var(--muted);font-size:13.5px;text-align:center}
+  footer a{color:var(--olive)}
+  @media (max-width:720px){
+    h1{font-size:28px}
+    .stats{grid-template-columns:repeat(2,1fr)}
+    .cards{grid-template-columns:1fr}
+  }
+</style>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "cdf4ee53507948e4a412f503875833cd"}'></script>
+</head>
+<body>
+<div class="wrap">
+
+<div class="langbar"><a href="en.html">English</a></div>
+
+<header>
+  <span class="badge">Lyre3 Games</span>
+  <h1>スマホにも Mac にも立つ<br>Linux の箱<span class="sub">hako@linux ― hako＠linux.android / hako＠linux.mac</span></h1>
+  <p class="lead">hako@linux は、手元の機械の中に立つ Linux の「箱」です。土台（ディストリビューション）を切り替えて使え、操作は SSH から。Android 版と Mac 版があり、考え方は同じです。</p>
+</header>
+
+<section>
+  <h2>箱とは何か</h2>
+  <p class="sec-lead">1つの環境に全部を入れるのではなく、土台を取り替える、という考え方です。</p>
+  <div class="cards">
+    <div class="card"><h3>土台を切り替える</h3><p>土台ごとにパッケージ管理が独立しています。切り替えは一瞬で、作業中のセッションは切れません。</p></div>
+    <div class="card"><h3>SSH は Rust 製</h3><p>SSH サーバーは箱の上の層に常駐します。土台を切り替えても、つながったまま使えます。</p></div>
+    <div class="card"><h3>壊れたら戻す</h3><p>小さな土台を複製して試し、壊れたら戻す。使い捨てできる Linux 環境です。</p></div>
+    <div class="card"><h3>人にも AI にも</h3><p>ターミナルとブラウザとファイルをそのまま渡せる作業場として、AI エージェントの仕事場にもなります。</p></div>
+  </div>
+</section>
+
+<section>
+  <h2>Android 版 ― hako＠linux.android</h2>
+  <p class="sec-lead">引き出しの中の古いスマホが、サーバーになります。</p>
+  <div class="stats">
+    <div class="stat"><div class="num">879<small>ms</small></div><div class="cap">起動（Pixel 3a 実測）</div></div>
+    <div class="stat"><div class="num">37.9<small>MiB</small></div><div class="cap">待機メモリ（実測）</div></div>
+    <div class="stat"><div class="num">5</div><div class="cap">切り替えられる土台</div></div>
+    <div class="stat"><div class="num">15.6<small>h</small></div><div class="cap">画面オフ GPS 記録（Pixel 4 実測）</div></div>
+  </div>
+  <figure class="video">
+    <div class="frame"><iframe src="https://www.youtube-nocookie.com/embed/o_mpWKFgxCg" title="hako@linux.android 紹介動画" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>
+    <figcaption>紹介動画（52秒）。</figcaption>
+  </figure>
+  <div class="tech">
+    <p><b>土台は5つ</b> ― Bionic（ネイティブ）、Alpine 3.24、Debian 12、Ubuntu 24.04、Amazon Linux 2023。</p>
+    <p><b>センサーブリッジ</b> ― 気圧、明るさ、電池、位置を箱の中から読めます。GPS は Store &amp; Forward で記録し、画面オフのまま長時間動きます。</p>
+    <p><b>状態</b> ― Google Play でクローズドテスト中です。</p>
+  </div>
+  <div class="cta">
+    <a class="primary" href="https://oosawak.github.io/materials/hako-at-linux/">Android 版のページへ</a>
+    <a class="ghost" href="https://play.google.com/store/apps/details?id=com.lyre3.hako.linux.android">Google Play</a>
+  </div>
+</section>
+
+<section>
+  <h2>Mac 版 ― hako＠linux.mac</h2>
+  <p class="sec-lead">Mac の中に、約1秒で立つ Linux の箱。</p>
+  <div class="stats">
+    <div class="stat"><div class="num">0.5<small>秒</small></div><div class="cap">起動（中央値・実測）</div></div>
+    <div class="stat"><div class="num">1080p</div><div class="cap">Wayland デスクトップ表示</div></div>
+    <div class="stat"><div class="num">約29<small>fps</small></div><div class="cap">画面描画（実測）</div></div>
+    <div class="stat"><div class="num">約1<small>秒</small></div><div class="cap">Forgejo / code-server 応答</div></div>
+  </div>
+  <figure class="video">
+    <div class="frame"><iframe src="https://www.youtube-nocookie.com/embed/0UZ9z6JfuPM" title="hako@linux.mac 紹介動画" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>
+    <figcaption>紹介動画（約105秒）。起動からデスクトップまでを実時間で収録しています。</figcaption>
+  </figure>
+  <div class="tech">
+    <p><b>直接表示</b> ― 仮想 GPU の画面をそのまま Mac のウィンドウに出します。VNC は使っていません。</p>
+    <p><b>日本語入力とクリップボード</b> ― Fcitx5 と Mozc で日本語入力ができ、Mac と双方向にコピーできます。</p>
+    <p><b>状態</b> ― 開発中（基盤初版 v0.1）。作った本人は日常の YouTube プレイヤーとして使っています。</p>
+  </div>
+  <div class="cta">
+    <a class="primary" href="https://oosawak.github.io/materials/hako-at-linux-mac/">Mac 版のページへ</a>
+    <a class="ghost" href="https://youtu.be/0UZ9z6JfuPM">紹介動画を見る（YouTube）</a>
+  </div>
+</section>
+
+<section>
+  <h2>コミュニティ</h2>
+  <div class="tech">
+    <p>技術の公開と近況は Reddit の <a href="https://www.reddit.com/r/hakolinux/">r/hakolinux</a> に集めています。</p>
+    <p>記事は <a href="https://oosawak.github.io/tech/#/post/hako-at-linux">Tech ブログ</a> にあります。</p>
+  </div>
+</section>
+
+<footer>
+  hako@linux by Lyre3 Games<br>
+  <a href="https://oosawak.github.io/materials/hako-at-linux/">Android 版</a> ／ <a href="https://oosawak.github.io/materials/hako-at-linux-mac/">Mac 版</a> ／ <a href="https://www.reddit.com/r/hakolinux/">r/hakolinux</a>
+</footer>
+
+</div>
+</body>
+</html>
