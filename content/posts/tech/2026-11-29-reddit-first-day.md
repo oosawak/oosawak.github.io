@@ -10,9 +10,9 @@ cover_alt: 'たくさんの小さな掲示板が並び、1つだけ立ち入り�
 type: 'article'
 ---
 
-hako＠linux という仕組みを作りました。\
+[hako＠linux](https://oosawak.github.io/materials/hako/) という仕組みを作りました。\
 スマホや Mac の中に Linux の箱が立つ仕組みです。\
-[Android 版](https://oosawak.github.io/materials/hako-at-linux/)（hako＠linux.android）と [Mac 版](https://oosawak.github.io/materials/hako-at-linux-mac/)（hako＠linux.mac）があります。\
+Android 版（hako＠linux.android）と Mac 版（hako＠linux.mac）があります。\
 今回、Android 版を Reddit で紹介しようと考えました。\
 日本より海外で広まってほしいと考えていて、紹介する場所に Reddit を選びました。\
 2026年11月28日の1日で、投稿と削除と BAN と自分の板の開設まで全部起きました。\
