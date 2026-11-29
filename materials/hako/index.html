@@ -127,6 +127,12 @@
     .stats{grid-template-columns:repeat(2,1fr)}
     .cards{grid-template-columns:1fr}
   }
+
+  .shots{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:18px 0 6px}
+  .shots figure{margin:0}
+  .shots img{width:100%;display:block;border-radius:12px;border:1px solid var(--line)}
+  .shots figcaption{font-size:12.5px;color:var(--muted);padding:6px 2px 0}
+  @media (max-width:720px){ .shots{grid-template-columns:1fr} }
 </style>
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "cdf4ee53507948e4a412f503875833cd"}'></script>
 </head>
@@ -325,6 +331,23 @@
 
 
 </div>
+
+<section>
+  <h2>Android SDL 表示版 ― hako＠linux.android.sdl（試験中）</h2>
+  <p class="sec-lead">Android 版の箱に SDL2 を入れて、画面が出るようにした実験版です。</p>
+  <div class="shots">
+    <figure><img src="sdl-shot-pyxel-iso.png" alt="SDL 表示版の画面で動く Pyxel のゲーム"><figcaption>Pyxel のゲームが箱の画面で動いています。</figcaption></figure>
+    <figure><img src="sdl-shot-lineboy.png" alt="SDL 表示版の画面で動く LINE BOY"><figcaption>LINE BOY もこのとおり。</figcaption></figure>
+    <figure><img src="sdl-shot-msx.png" alt="SDL 表示版の画面で動く MSX エミュレータ"><figcaption>MSX エミュレータも動いています。</figcaption></figure>
+  </div>
+  <div class="tech">
+    <p><b>SDL2 のネイティブ表示</b> ― X も VNC も使わず、箱の画面へそのまま出します。画面の下にはタッチ操作のボタンも出ます。</p>
+    <p><b>実測</b> ― Pixel 7a で画面表示 60fps、タップの遅延は 14〜19ms、音声も安定して出ています。</p>
+    <p><b>動いているもの</b> ― Pyxel のゲームと MSX エミュレータが動いています。MSX2+ 版 LINE BOY の ROM は、この表示版のためのテスト ROM として作ったものです。Linux の DJ アプリ FJ1 の画面も出ました。</p>
+    <p><b>状態</b> ― 試験中です。箱に画面が付くと、置きっぱなしのサーバーだった箱が、そのまま遊べる機械になります。</p>
+  </div>
+</section>
+
 <footer><p>hako@linux by Lyre3 Games<br>
 <a href="https://oosawak.github.io/materials/hako-at-linux/">Android 版の単独ページ</a> ／ <a href="https://oosawak.github.io/materials/hako-at-linux-mac/">Mac 版の単独ページ</a> ／ <a href="https://www.reddit.com/r/hakolinux/">r/hakolinux</a></p></footer>
 </div>

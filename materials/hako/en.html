@@ -127,6 +127,12 @@
     .stats{grid-template-columns:repeat(2,1fr)}
     .cards{grid-template-columns:1fr}
   }
+
+  .shots{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:18px 0 6px}
+  .shots figure{margin:0}
+  .shots img{width:100%;display:block;border-radius:12px;border:1px solid var(--line)}
+  .shots figcaption{font-size:12.5px;color:var(--muted);padding:6px 2px 0}
+  @media (max-width:720px){ .shots{grid-template-columns:1fr} }
 </style>
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "cdf4ee53507948e4a412f503875833cd"}'></script>
 </head>
@@ -325,6 +331,23 @@
 
 
 </div>
+
+<section>
+  <h2>Android SDL display edition — hako＠linux.android.sdl (in testing)</h2>
+  <p class="sec-lead">An experimental edition that puts SDL2 inside the Android box and gives it a screen.</p>
+  <div class="shots">
+    <figure><img src="sdl-shot-pyxel-iso.png" alt="A Pyxel game running on the SDL display edition"><figcaption>A Pyxel game, running on the box's screen.</figcaption></figure>
+    <figure><img src="sdl-shot-lineboy.png" alt="LINE BOY running on the SDL display edition"><figcaption>LINE BOY, too.</figcaption></figure>
+    <figure><img src="sdl-shot-msx.png" alt="An MSX emulator running on the SDL display edition"><figcaption>And an MSX emulator.</figcaption></figure>
+  </div>
+  <div class="tech">
+    <p><b>Native SDL2 display</b> — No X, no VNC: the box draws straight to its own screen, with touch buttons below the picture.</p>
+    <p><b>Measured</b> — On a Pixel 7a: 60fps display, 14–19ms tap latency, stable audio.</p>
+    <p><b>Already running</b> — Pyxel games and an MSX emulator. The MSX2+ LINE BOY ROM was made as a test ROM for this display edition, and the Linux DJ app FJ1 has appeared on the screen as well.</p>
+    <p><b>Status</b> — In testing. With a screen, the box stops being only a leave-it-running server and becomes a machine you can play on.</p>
+  </div>
+</section>
+
 <footer><p>hako@linux by Lyre3 Games<br>
 <a href="https://oosawak.github.io/materials/hako-at-linux/">Android edition page</a> / <a href="https://oosawak.github.io/materials/hako-at-linux-mac/en.html">Mac edition page</a> / <a href="https://www.reddit.com/r/hakolinux/">r/hakolinux</a></p></footer>
 </div>
