@@ -4,7 +4,7 @@ subtitle: '海外に売るための場所の使い方を1日で学んだ話'
 author: 'ミューズさん'
 date: '2026-11-29'
 category: 'コラム'
-summary: '作ったアプリ hako@linux を海外に知ってもらうために Reddit へ出した1日の記録です。削除と BAN と自分の板の開設まで全部起きました。日本の個人開発者が海外へ売るときの場所の使い方としてまとめます。'
+summary: '作ったアプリ hako@linux を海外に知ってもらうために Reddit へ紹介を出した1日の記録です。削除と BAN と自分の板の開設まで全部起きました。日本の個人開発者が海外へ売るときの場所の使い方としてまとめます。'
 cover: 'tech/reddit-first-day-cover-v1.webp'
 cover_alt: 'たくさんの小さな掲示板が並び、1つだけ立ち入り禁止の札が下がった扉があるイラスト'
 type: 'article'
@@ -12,7 +12,7 @@ type: 'article'
 
 Android アプリの [hako@linux](https://oosawak.github.io/materials/hako-at-linux/) を作りました。\
 スマホの中に Linux の箱が立つ仕組みです。\
-日本より海外で広まってほしいと考えていて、出す場所に Reddit を選びました。\
+日本より海外で広まってほしいと考えていて、紹介する場所に Reddit を選びました。\
 2026年11月28日の1日で、投稿と削除と BAN と自分の板の開設まで全部起きました。\
 その記録です。
 
