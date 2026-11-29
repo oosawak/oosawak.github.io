@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-11-28T20:57:03+09:00",
+  "generatedAt": "2026-11-29T12:57:29+09:00",
   "places": {
     "仙台": {
       "query": "仙台",
-      "fetchedAt": "2026-11-28T20:57:03+09:00",
+      "fetchedAt": "2026-11-29T12:57:29+09:00",
       "posts": [
         {
           "username": "trafficlip",
@@ -415,7 +415,7 @@
     },
     "松島": {
       "query": "松島",
-      "fetchedAt": "2026-11-28T20:57:03+09:00",
+      "fetchedAt": "2026-11-29T12:57:29+09:00",
       "posts": [
         {
           "username": "hanapyon.87",
@@ -437,7 +437,7 @@
     },
     "山形": {
       "query": "山形",
-      "fetchedAt": "2026-11-28T20:57:03+09:00",
+      "fetchedAt": "2026-11-29T12:57:29+09:00",
       "posts": [
         {
           "username": "trafficlip",
@@ -1254,7 +1254,7 @@
     },
     "東根": {
       "query": "東根",
-      "fetchedAt": "2026-11-28T20:57:03+09:00",
+      "fetchedAt": "2026-11-29T12:57:29+09:00",
       "posts": [
         {
           "username": "hiroshi0700",
@@ -1291,7 +1291,7 @@
     },
     "米沢": {
       "query": "米沢",
-      "fetchedAt": "2026-11-28T20:57:03+09:00",
+      "fetchedAt": "2026-11-29T12:57:29+09:00",
       "posts": [
         {
           "username": "da0510n",
@@ -1433,8 +1433,23 @@
     },
     "福島": {
       "query": "福島",
-      "fetchedAt": "2026-11-28T20:57:03+09:00",
+      "fetchedAt": "2026-11-29T12:57:29+09:00",
       "posts": [
+        {
+          "username": "mypl.aizu",
+          "url": "https://www.threads.com/@mypl.aizu/post/DgT2ccvj5uS",
+          "text": "【会津の交通情報】11/29 12時頃 磐越道の磐梯熱海IC〜磐梯河東ICで、路面凍結のため冬用タイヤ規制の情報が出ています（9:20〜）。 朝の霧による50km/h規制（磐梯河東IC〜猪苗代磐梯高原IC）は、現在の交通情報に載っていません。 お出かけの方は、冬用タイヤの装着と最新情報の確認をお願いします。 会津のことなら「まいぷれ会津」 フォローといいねをお願いします🤲",
+          "likeCount": 4,
+          "takenAt": "2026-11-29T12:20:00+09:00",
+          "hasImage": false,
+          "imageCount": 0,
+          "promo": false,
+          "scene": true,
+          "liked": false,
+          "watched": true,
+          "community": "#宮城県道路情報",
+          "spot": "猪苗代"
+        },
         {
           "username": "tc_highway",
           "url": "https://www.threads.com/@tc_highway/post/DgNLZpmk8rR",
