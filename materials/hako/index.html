@@ -353,7 +353,7 @@
     <p><b>動いているもの</b> ― Pyxel のゲームと MSX エミュレータが動いています。MSX2+ 版 LINE BOY の ROM は、この表示版のためのテスト ROM として作ったものです。</p>
     <p><b>状態</b> ― 試験中です。箱に画面が付くと、置きっぱなしのサーバーだった箱が、そのまま遊べる機械になります。</p>
     <p><b>OpenGL も動きました</b> ― OSMesa で OpenGL の 3D アプリが表示版の画面で動いています。ソフトウェア描画で、箱の中だけで 3D が完結します。</p>
-    <p><b>次の一手</b> ― Mali GPU への転送です。スマホの GPU をそのまま描画に使えるようにして、3D をハードウェアの速さにします。</p>
+    <p><b>Mali GPU で描画できました</b> ― 3D の描画をスマホの Mali GPU へ渡しました。ソフトウェア描画だった OSMesa から、ハードウェアの描画になっています。詳しくは <a href="posts.html">Posts</a> の続報へ。</p>
 <div class="vids">
   <figure><video src="sdl-video-before-gl.mp4" controls playsinline preload="metadata"></video><figcaption>OpenGL を入れる前。Pyxel のゲームが箱の画面で頂上まで遊べます。</figcaption></figure>
   <figure><video src="sdl-video-opengl.mp4" controls playsinline preload="metadata"></video><figcaption>OpenGL（OSMesa）版。同じゲームが 3D で描画されています。</figcaption></figure>
