@@ -169,4 +169,5 @@ Reddit は入口として使い、本文は自分の場所に残す形が、私�
 その調べものは[別の記事](https://oosawak.github.io/tech/#/post/tech/activitypub-exchange)に書いてあります。\
 最終的には、アカウントを削除しました。\
 あしからず。\
-いい勉強になりました。
+いい勉強になりました。\
+これからは、X で知らせて、本文は [GitHub Discussions](https://github.com/oosawak/Lyre3_Games/discussions) に置く形でやっていきます。
