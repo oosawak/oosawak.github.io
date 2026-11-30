@@ -2,36 +2,36 @@
 <Report xmlns="http://xml.kishou.go.jp/jmaxml1/" xmlns:jmx="http://xml.kishou.go.jp/jmaxml1/" xmlns:jmx_add="http://xml.kishou.go.jp/jmaxml1/addition1/">
 <Control>
 <Title>気象警報・注意報（Ｈ２７）</Title>
-<DateTime>2026-11-27T19:57:49Z</DateTime>
+<DateTime>2026-11-30T19:57:56Z</DateTime>
 <Status>通常</Status>
-<EditorialOffice>山形地方気象台</EditorialOffice>
-<PublishingOffice>山形地方気象台</PublishingOffice>
+<EditorialOffice>福島地方気象台</EditorialOffice>
+<PublishingOffice>福島地方気象台</PublishingOffice>
 </Control>
 <Head xmlns="http://xml.kishou.go.jp/jmaxml1/informationBasis1/">
-<Title>山形県気象警報・注意報</Title>
-<ReportDateTime>2026-11-28T04:57:00+09:00</ReportDateTime>
-<TargetDateTime>2026-11-28T04:57:00+09:00</TargetDateTime>
+<Title>福島県気象警報・注意報</Title>
+<ReportDateTime>2026-12-01T04:57:00+09:00</ReportDateTime>
+<TargetDateTime>2026-12-01T04:57:00+09:00</TargetDateTime>
 <EventID/>
 <InfoType>発表</InfoType>
 <Serial/>
 <InfoKind>気象警報・注意報</InfoKind>
 <InfoKindVersion>1.2_2</InfoKindVersion>
 <Headline>
-<Text>山形県では、竜巻などの激しい突風や落雷に注意してください。村山、置賜、最上では、濃霧による視程障害に注意してください。</Text>
+<Text>福島県では、濃霧による視程障害に注意してください。会津では、なだれに注意してください。</Text>
 <Information type="気象警報・注意報（府県予報区等）">
 <Item>
-<Kind>
-<Name>雷注意報</Name>
-<Code>14</Code>
-</Kind>
 <Kind>
 <Name>濃霧注意報</Name>
 <Code>20</Code>
 </Kind>
+<Kind>
+<Name>なだれ注意報</Name>
+<Code>22</Code>
+</Kind>
 <Areas codeType="気象情報／府県予報区・細分区域等">
 <Area>
-<Name>山形県</Name>
-<Code>060000</Code>
+<Name>福島県</Name>
+<Code>070000</Code>
 </Area>
 </Areas>
 </Item>
@@ -39,61 +39,41 @@
 <Information type="気象警報・注意報（一次細分区域等）">
 <Item>
 <Kind>
-<Name>雷注意報</Name>
-<Code>14</Code>
+<Name>濃霧注意報</Name>
+<Code>20</Code>
 </Kind>
+<Areas codeType="気象情報／府県予報区・細分区域等">
+<Area>
+<Name>中通り</Name>
+<Code>070010</Code>
+</Area>
+</Areas>
+</Item>
+<Item>
 <Kind>
 <Name>濃霧注意報</Name>
 <Code>20</Code>
 </Kind>
 <Areas codeType="気象情報／府県予報区・細分区域等">
 <Area>
-<Name>村山</Name>
-<Code>060010</Code>
+<Name>浜通り</Name>
+<Code>070020</Code>
 </Area>
 </Areas>
 </Item>
 <Item>
-<Kind>
-<Name>雷注意報</Name>
-<Code>14</Code>
-</Kind>
 <Kind>
 <Name>濃霧注意報</Name>
 <Code>20</Code>
 </Kind>
-<Areas codeType="気象情報／府県予報区・細分区域等">
-<Area>
-<Name>置賜</Name>
-<Code>060020</Code>
-</Area>
-</Areas>
-</Item>
-<Item>
 <Kind>
-<Name>雷注意報</Name>
-<Code>14</Code>
+<Name>なだれ注意報</Name>
+<Code>22</Code>
 </Kind>
 <Areas codeType="気象情報／府県予報区・細分区域等">
 <Area>
-<Name>庄内</Name>
-<Code>060030</Code>
-</Area>
-</Areas>
-</Item>
-<Item>
-<Kind>
-<Name>雷注意報</Name>
-<Code>14</Code>
-</Kind>
-<Kind>
-<Name>濃霧注意報</Name>
-<Code>20</Code>
-</Kind>
-<Areas codeType="気象情報／府県予報区・細分区域等">
-<Area>
-<Name>最上</Name>
-<Code>060040</Code>
+<Name>会津</Name>
+<Code>070030</Code>
 </Area>
 </Areas>
 </Item>
@@ -101,121 +81,117 @@
 <Information type="気象警報・注意報（市町村等をまとめた地域等）">
 <Item>
 <Kind>
-<Name>雷注意報</Name>
-<Code>14</Code>
+<Name>濃霧注意報</Name>
+<Code>20</Code>
 </Kind>
+<Areas codeType="気象情報／府県予報区・細分区域等">
+<Area>
+<Name>中通り北部</Name>
+<Code>070011</Code>
+</Area>
+</Areas>
+</Item>
+<Item>
 <Kind>
 <Name>濃霧注意報</Name>
 <Code>20</Code>
 </Kind>
 <Areas codeType="気象情報／府県予報区・細分区域等">
 <Area>
-<Name>東南村山</Name>
-<Code>060011</Code>
+<Name>中通り中部</Name>
+<Code>070012</Code>
 </Area>
 </Areas>
 </Item>
 <Item>
-<Kind>
-<Name>雷注意報</Name>
-<Code>14</Code>
-</Kind>
 <Kind>
 <Name>濃霧注意報</Name>
 <Code>20</Code>
 </Kind>
 <Areas codeType="気象情報／府県予報区・細分区域等">
 <Area>
-<Name>北村山</Name>
-<Code>060012</Code>
+<Name>中通り南部</Name>
+<Code>070013</Code>
 </Area>
 </Areas>
 </Item>
 <Item>
-<Kind>
-<Name>雷注意報</Name>
-<Code>14</Code>
-</Kind>
 <Kind>
 <Name>濃霧注意報</Name>
 <Code>20</Code>
 </Kind>
 <Areas codeType="気象情報／府県予報区・細分区域等">
 <Area>
-<Name>西村山</Name>
-<Code>060013</Code>
+<Name>浜通り北部</Name>
+<Code>070021</Code>
 </Area>
 </Areas>
 </Item>
 <Item>
-<Kind>
-<Name>雷注意報</Name>
-<Code>14</Code>
-</Kind>
 <Kind>
 <Name>濃霧注意報</Name>
 <Code>20</Code>
 </Kind>
 <Areas codeType="気象情報／府県予報区・細分区域等">
 <Area>
-<Name>東南置賜</Name>
-<Code>060021</Code>
+<Name>浜通り中部</Name>
+<Code>070022</Code>
 </Area>
 </Areas>
 </Item>
 <Item>
-<Kind>
-<Name>雷注意報</Name>
-<Code>14</Code>
-</Kind>
 <Kind>
 <Name>濃霧注意報</Name>
 <Code>20</Code>
 </Kind>
 <Areas codeType="気象情報／府県予報区・細分区域等">
 <Area>
-<Name>西置賜</Name>
-<Code>060022</Code>
+<Name>浜通り南部</Name>
+<Code>070023</Code>
 </Area>
 </Areas>
 </Item>
 <Item>
 <Kind>
-<Name>雷注意報</Name>
-<Code>14</Code>
+<Name>濃霧注意報</Name>
+<Code>20</Code>
+</Kind>
+<Kind>
+<Name>なだれ注意報</Name>
+<Code>22</Code>
 </Kind>
 <Areas codeType="気象情報／府県予報区・細分区域等">
 <Area>
-<Name>庄内北部</Name>
-<Code>060031</Code>
+<Name>会津北部</Name>
+<Code>070031</Code>
 </Area>
 </Areas>
 </Item>
 <Item>
-<Kind>
-<Name>雷注意報</Name>
-<Code>14</Code>
-</Kind>
-<Areas codeType="気象情報／府県予報区・細分区域等">
-<Area>
-<Name>庄内南部</Name>
-<Code>060032</Code>
-</Area>
-</Areas>
-</Item>
-<Item>
-<Kind>
-<Name>雷注意報</Name>
-<Code>14</Code>
-</Kind>
 <Kind>
 <Name>濃霧注意報</Name>
 <Code>20</Code>
 </Kind>
 <Areas codeType="気象情報／府県予報区・細分区域等">
 <Area>
-<Name>最上</Name>
-<Code>060040</Code>
+<Name>会津中部</Name>
+<Code>070032</Code>
+</Area>
+</Areas>
+</Item>
+<Item>
+<Kind>
+<Name>濃霧注意報</Name>
+<Code>20</Code>
+</Kind>
+<Kind>
+<Name>なだれ注意報</Name>
+<Code>22</Code>
+</Kind>
+<Areas codeType="気象情報／府県予報区・細分区域等">
+<Area>
+<Name>会津南部</Name>
+<Code>070033</Code>
 </Area>
 </Areas>
 </Item>
@@ -223,321 +199,433 @@
 <Information type="気象警報・注意報（市町村等）">
 <Item>
 <Kind>
-<Name>雷注意報</Name>
-<Code>14</Code>
+<Name>濃霧注意報</Name>
+<Code>20</Code>
 </Kind>
+<Areas codeType="気象・地震・火山情報／市町村等">
+<Area>
+<Name>福島市</Name>
+<Code>0720100</Code>
+</Area>
+</Areas>
+</Item>
+<Item>
 <Kind>
 <Name>濃霧注意報</Name>
 <Code>20</Code>
 </Kind>
 <Areas codeType="気象・地震・火山情報／市町村等">
 <Area>
-<Name>山形市</Name>
-<Code>0620100</Code>
+<Name>会津若松市</Name>
+<Code>0720200</Code>
 </Area>
 </Areas>
 </Item>
 <Item>
-<Kind>
-<Name>雷注意報</Name>
-<Code>14</Code>
-</Kind>
 <Kind>
 <Name>濃霧注意報</Name>
 <Code>20</Code>
 </Kind>
 <Areas codeType="気象・地震・火山情報／市町村等">
 <Area>
-<Name>米沢市</Name>
-<Code>0620200</Code>
+<Name>郡山市</Name>
+<Code>0720301</Code>
 </Area>
 </Areas>
 </Item>
 <Item>
-<Kind>
-<Name>雷注意報</Name>
-<Code>14</Code>
-</Kind>
-<Areas codeType="気象・地震・火山情報／市町村等">
-<Area>
-<Name>鶴岡市</Name>
-<Code>0620300</Code>
-</Area>
-</Areas>
-</Item>
-<Item>
-<Kind>
-<Name>雷注意報</Name>
-<Code>14</Code>
-</Kind>
-<Areas codeType="気象・地震・火山情報／市町村等">
-<Area>
-<Name>酒田市</Name>
-<Code>0620400</Code>
-</Area>
-</Areas>
-</Item>
-<Item>
-<Kind>
-<Name>雷注意報</Name>
-<Code>14</Code>
-</Kind>
 <Kind>
 <Name>濃霧注意報</Name>
 <Code>20</Code>
 </Kind>
 <Areas codeType="気象・地震・火山情報／市町村等">
 <Area>
-<Name>新庄市</Name>
-<Code>0620500</Code>
+<Name>郡山市湖南</Name>
+<Code>0720302</Code>
 </Area>
 </Areas>
 </Item>
 <Item>
-<Kind>
-<Name>雷注意報</Name>
-<Code>14</Code>
-</Kind>
 <Kind>
 <Name>濃霧注意報</Name>
 <Code>20</Code>
 </Kind>
 <Areas codeType="気象・地震・火山情報／市町村等">
 <Area>
-<Name>寒河江市</Name>
-<Code>0620600</Code>
+<Name>いわき市</Name>
+<Code>0720400</Code>
 </Area>
 </Areas>
 </Item>
 <Item>
-<Kind>
-<Name>雷注意報</Name>
-<Code>14</Code>
-</Kind>
 <Kind>
 <Name>濃霧注意報</Name>
 <Code>20</Code>
 </Kind>
 <Areas codeType="気象・地震・火山情報／市町村等">
 <Area>
-<Name>上山市</Name>
-<Code>0620700</Code>
+<Name>白河市</Name>
+<Code>0720500</Code>
 </Area>
 </Areas>
 </Item>
 <Item>
-<Kind>
-<Name>雷注意報</Name>
-<Code>14</Code>
-</Kind>
 <Kind>
 <Name>濃霧注意報</Name>
 <Code>20</Code>
 </Kind>
 <Areas codeType="気象・地震・火山情報／市町村等">
 <Area>
-<Name>村山市</Name>
-<Code>0620800</Code>
+<Name>須賀川市</Name>
+<Code>0720700</Code>
 </Area>
 </Areas>
 </Item>
 <Item>
 <Kind>
-<Name>雷注意報</Name>
-<Code>14</Code>
+<Name>濃霧注意報</Name>
+<Code>20</Code>
 </Kind>
+<Kind>
+<Name>なだれ注意報</Name>
+<Code>22</Code>
+</Kind>
+<Areas codeType="気象・地震・火山情報／市町村等">
+<Area>
+<Name>喜多方市</Name>
+<Code>0720800</Code>
+</Area>
+</Areas>
+</Item>
+<Item>
 <Kind>
 <Name>濃霧注意報</Name>
 <Code>20</Code>
 </Kind>
 <Areas codeType="気象・地震・火山情報／市町村等">
 <Area>
-<Name>長井市</Name>
-<Code>0620900</Code>
+<Name>相馬市</Name>
+<Code>0720900</Code>
 </Area>
 </Areas>
 </Item>
 <Item>
-<Kind>
-<Name>雷注意報</Name>
-<Code>14</Code>
-</Kind>
 <Kind>
 <Name>濃霧注意報</Name>
 <Code>20</Code>
 </Kind>
 <Areas codeType="気象・地震・火山情報／市町村等">
 <Area>
-<Name>天童市</Name>
-<Code>0621000</Code>
+<Name>二本松市</Name>
+<Code>0721000</Code>
 </Area>
 </Areas>
 </Item>
 <Item>
-<Kind>
-<Name>雷注意報</Name>
-<Code>14</Code>
-</Kind>
 <Kind>
 <Name>濃霧注意報</Name>
 <Code>20</Code>
 </Kind>
 <Areas codeType="気象・地震・火山情報／市町村等">
 <Area>
-<Name>東根市</Name>
-<Code>0621100</Code>
+<Name>田村市</Name>
+<Code>0721100</Code>
 </Area>
 </Areas>
 </Item>
 <Item>
-<Kind>
-<Name>雷注意報</Name>
-<Code>14</Code>
-</Kind>
 <Kind>
 <Name>濃霧注意報</Name>
 <Code>20</Code>
 </Kind>
 <Areas codeType="気象・地震・火山情報／市町村等">
 <Area>
-<Name>尾花沢市</Name>
-<Code>0621200</Code>
+<Name>南相馬市</Name>
+<Code>0721200</Code>
 </Area>
 </Areas>
 </Item>
 <Item>
-<Kind>
-<Name>雷注意報</Name>
-<Code>14</Code>
-</Kind>
 <Kind>
 <Name>濃霧注意報</Name>
 <Code>20</Code>
 </Kind>
 <Areas codeType="気象・地震・火山情報／市町村等">
 <Area>
-<Name>南陽市</Name>
-<Code>0621300</Code>
+<Name>伊達市</Name>
+<Code>0721300</Code>
 </Area>
 </Areas>
 </Item>
 <Item>
-<Kind>
-<Name>雷注意報</Name>
-<Code>14</Code>
-</Kind>
 <Kind>
 <Name>濃霧注意報</Name>
 <Code>20</Code>
 </Kind>
 <Areas codeType="気象・地震・火山情報／市町村等">
 <Area>
-<Name>山辺町</Name>
-<Code>0630100</Code>
+<Name>本宮市</Name>
+<Code>0721400</Code>
 </Area>
 </Areas>
 </Item>
 <Item>
-<Kind>
-<Name>雷注意報</Name>
-<Code>14</Code>
-</Kind>
 <Kind>
 <Name>濃霧注意報</Name>
 <Code>20</Code>
 </Kind>
 <Areas codeType="気象・地震・火山情報／市町村等">
 <Area>
-<Name>中山町</Name>
-<Code>0630200</Code>
+<Name>桑折町</Name>
+<Code>0730100</Code>
 </Area>
 </Areas>
 </Item>
 <Item>
-<Kind>
-<Name>雷注意報</Name>
-<Code>14</Code>
-</Kind>
 <Kind>
 <Name>濃霧注意報</Name>
 <Code>20</Code>
 </Kind>
 <Areas codeType="気象・地震・火山情報／市町村等">
 <Area>
-<Name>河北町</Name>
-<Code>0632100</Code>
+<Name>国見町</Name>
+<Code>0730300</Code>
 </Area>
 </Areas>
 </Item>
 <Item>
-<Kind>
-<Name>雷注意報</Name>
-<Code>14</Code>
-</Kind>
 <Kind>
 <Name>濃霧注意報</Name>
 <Code>20</Code>
 </Kind>
 <Areas codeType="気象・地震・火山情報／市町村等">
 <Area>
-<Name>西川町</Name>
-<Code>0632200</Code>
+<Name>川俣町</Name>
+<Code>0730800</Code>
 </Area>
 </Areas>
 </Item>
 <Item>
-<Kind>
-<Name>雷注意報</Name>
-<Code>14</Code>
-</Kind>
 <Kind>
 <Name>濃霧注意報</Name>
 <Code>20</Code>
 </Kind>
 <Areas codeType="気象・地震・火山情報／市町村等">
 <Area>
-<Name>朝日町</Name>
-<Code>0632300</Code>
+<Name>大玉村</Name>
+<Code>0732200</Code>
 </Area>
 </Areas>
 </Item>
 <Item>
-<Kind>
-<Name>雷注意報</Name>
-<Code>14</Code>
-</Kind>
 <Kind>
 <Name>濃霧注意報</Name>
 <Code>20</Code>
 </Kind>
 <Areas codeType="気象・地震・火山情報／市町村等">
 <Area>
-<Name>大江町</Name>
-<Code>0632400</Code>
+<Name>鏡石町</Name>
+<Code>0734200</Code>
 </Area>
 </Areas>
 </Item>
 <Item>
-<Kind>
-<Name>雷注意報</Name>
-<Code>14</Code>
-</Kind>
 <Kind>
 <Name>濃霧注意報</Name>
 <Code>20</Code>
 </Kind>
 <Areas codeType="気象・地震・火山情報／市町村等">
 <Area>
-<Name>大石田町</Name>
-<Code>0634100</Code>
+<Name>天栄村</Name>
+<Code>0734401</Code>
 </Area>
 </Areas>
 </Item>
 <Item>
 <Kind>
-<Name>雷注意報</Name>
-<Code>14</Code>
+<Name>濃霧注意報</Name>
+<Code>20</Code>
 </Kind>
+<Areas codeType="気象・地震・火山情報／市町村等">
+<Area>
+<Name>天栄村湯本</Name>
+<Code>0734402</Code>
+</Area>
+</Areas>
+</Item>
+<Item>
+<Kind>
+<Name>濃霧注意報</Name>
+<Code>20</Code>
+</Kind>
+<Areas codeType="気象・地震・火山情報／市町村等">
+<Area>
+<Name>下郷町</Name>
+<Code>0736200</Code>
+</Area>
+</Areas>
+</Item>
+<Item>
+<Kind>
+<Name>濃霧注意報</Name>
+<Code>20</Code>
+</Kind>
+<Kind>
+<Name>なだれ注意報</Name>
+<Code>22</Code>
+</Kind>
+<Areas codeType="気象・地震・火山情報／市町村等">
+<Area>
+<Name>檜枝岐村</Name>
+<Code>0736400</Code>
+</Area>
+</Areas>
+</Item>
+<Item>
+<Kind>
+<Name>濃霧注意報</Name>
+<Code>20</Code>
+</Kind>
+<Kind>
+<Name>なだれ注意報</Name>
+<Code>22</Code>
+</Kind>
+<Areas codeType="気象・地震・火山情報／市町村等">
+<Area>
+<Name>只見町</Name>
+<Code>0736700</Code>
+</Area>
+</Areas>
+</Item>
+<Item>
+<Kind>
+<Name>濃霧注意報</Name>
+<Code>20</Code>
+</Kind>
+<Kind>
+<Name>なだれ注意報</Name>
+<Code>22</Code>
+</Kind>
+<Areas codeType="気象・地震・火山情報／市町村等">
+<Area>
+<Name>南会津町</Name>
+<Code>0736800</Code>
+</Area>
+</Areas>
+</Item>
+<Item>
+<Kind>
+<Name>濃霧注意報</Name>
+<Code>20</Code>
+</Kind>
+<Kind>
+<Name>なだれ注意報</Name>
+<Code>22</Code>
+</Kind>
+<Areas codeType="気象・地震・火山情報／市町村等">
+<Area>
+<Name>北塩原村</Name>
+<Code>0740200</Code>
+</Area>
+</Areas>
+</Item>
+<Item>
+<Kind>
+<Name>濃霧注意報</Name>
+<Code>20</Code>
+</Kind>
+<Kind>
+<Name>なだれ注意報</Name>
+<Code>22</Code>
+</Kind>
+<Areas codeType="気象・地震・火山情報／市町村等">
+<Area>
+<Name>西会津町</Name>
+<Code>0740500</Code>
+</Area>
+</Areas>
+</Item>
+<Item>
+<Kind>
+<Name>濃霧注意報</Name>
+<Code>20</Code>
+</Kind>
+<Kind>
+<Name>なだれ注意報</Name>
+<Code>22</Code>
+</Kind>
+<Areas codeType="気象・地震・火山情報／市町村等">
+<Area>
+<Name>磐梯町</Name>
+<Code>0740700</Code>
+</Area>
+</Areas>
+</Item>
+<Item>
+<Kind>
+<Name>濃霧注意報</Name>
+<Code>20</Code>
+</Kind>
+<Kind>
+<Name>なだれ注意報</Name>
+<Code>22</Code>
+</Kind>
+<Areas codeType="気象・地震・火山情報／市町村等">
+<Area>
+<Name>猪苗代町</Name>
+<Code>0740800</Code>
+</Area>
+</Areas>
+</Item>
+<Item>
+<Kind>
+<Name>濃霧注意報</Name>
+<Code>20</Code>
+</Kind>
+<Areas codeType="気象・地震・火山情報／市町村等">
+<Area>
+<Name>会津坂下町</Name>
+<Code>0742100</Code>
+</Area>
+</Areas>
+</Item>
+<Item>
+<Kind>
+<Name>濃霧注意報</Name>
+<Code>20</Code>
+</Kind>
+<Areas codeType="気象・地震・火山情報／市町村等">
+<Area>
+<Name>湯川村</Name>
+<Code>0742200</Code>
+</Area>
+</Areas>
+</Item>
+<Item>
+<Kind>
+<Name>濃霧注意報</Name>
+<Code>20</Code>
+</Kind>
+<Areas codeType="気象・地震・火山情報／市町村等">
+<Area>
+<Name>柳津町</Name>
+<Code>0742300</Code>
+</Area>
+</Areas>
+</Item>
+<Item>
+<Kind>
+<Name>濃霧注意報</Name>
+<Code>20</Code>
+</Kind>
+<Areas codeType="気象・地震・火山情報／市町村等">
+<Area>
+<Name>三島町</Name>
+<Code>0744400</Code>
+</Area>
+</Areas>
+</Item>
+<Item>
 <Kind>
 <Name>濃霧注意報</Name>
 <Code>20</Code>
@@ -545,219 +633,331 @@
 <Areas codeType="気象・地震・火山情報／市町村等">
 <Area>
 <Name>金山町</Name>
-<Code>0636100</Code>
+<Code>0744500</Code>
 </Area>
 </Areas>
 </Item>
 <Item>
-<Kind>
-<Name>雷注意報</Name>
-<Code>14</Code>
-</Kind>
 <Kind>
 <Name>濃霧注意報</Name>
 <Code>20</Code>
 </Kind>
 <Areas codeType="気象・地震・火山情報／市町村等">
 <Area>
-<Name>最上町</Name>
-<Code>0636200</Code>
+<Name>昭和村</Name>
+<Code>0744600</Code>
 </Area>
 </Areas>
 </Item>
 <Item>
-<Kind>
-<Name>雷注意報</Name>
-<Code>14</Code>
-</Kind>
 <Kind>
 <Name>濃霧注意報</Name>
 <Code>20</Code>
 </Kind>
 <Areas codeType="気象・地震・火山情報／市町村等">
 <Area>
-<Name>舟形町</Name>
-<Code>0636300</Code>
+<Name>会津美里町</Name>
+<Code>0744700</Code>
 </Area>
 </Areas>
 </Item>
 <Item>
-<Kind>
-<Name>雷注意報</Name>
-<Code>14</Code>
-</Kind>
 <Kind>
 <Name>濃霧注意報</Name>
 <Code>20</Code>
 </Kind>
 <Areas codeType="気象・地震・火山情報／市町村等">
 <Area>
-<Name>真室川町</Name>
-<Code>0636400</Code>
+<Name>西郷村</Name>
+<Code>0746100</Code>
 </Area>
 </Areas>
 </Item>
 <Item>
-<Kind>
-<Name>雷注意報</Name>
-<Code>14</Code>
-</Kind>
 <Kind>
 <Name>濃霧注意報</Name>
 <Code>20</Code>
 </Kind>
 <Areas codeType="気象・地震・火山情報／市町村等">
 <Area>
-<Name>大蔵村</Name>
-<Code>0636500</Code>
+<Name>泉崎村</Name>
+<Code>0746400</Code>
 </Area>
 </Areas>
 </Item>
 <Item>
-<Kind>
-<Name>雷注意報</Name>
-<Code>14</Code>
-</Kind>
 <Kind>
 <Name>濃霧注意報</Name>
 <Code>20</Code>
 </Kind>
 <Areas codeType="気象・地震・火山情報／市町村等">
 <Area>
-<Name>鮭川村</Name>
-<Code>0636600</Code>
+<Name>中島村</Name>
+<Code>0746500</Code>
 </Area>
 </Areas>
 </Item>
 <Item>
-<Kind>
-<Name>雷注意報</Name>
-<Code>14</Code>
-</Kind>
 <Kind>
 <Name>濃霧注意報</Name>
 <Code>20</Code>
 </Kind>
 <Areas codeType="気象・地震・火山情報／市町村等">
 <Area>
-<Name>戸沢村</Name>
-<Code>0636700</Code>
+<Name>矢吹町</Name>
+<Code>0746600</Code>
 </Area>
 </Areas>
 </Item>
 <Item>
-<Kind>
-<Name>雷注意報</Name>
-<Code>14</Code>
-</Kind>
 <Kind>
 <Name>濃霧注意報</Name>
 <Code>20</Code>
 </Kind>
 <Areas codeType="気象・地震・火山情報／市町村等">
 <Area>
-<Name>高畠町</Name>
-<Code>0638100</Code>
+<Name>棚倉町</Name>
+<Code>0748100</Code>
 </Area>
 </Areas>
 </Item>
 <Item>
-<Kind>
-<Name>雷注意報</Name>
-<Code>14</Code>
-</Kind>
 <Kind>
 <Name>濃霧注意報</Name>
 <Code>20</Code>
 </Kind>
 <Areas codeType="気象・地震・火山情報／市町村等">
 <Area>
-<Name>川西町</Name>
-<Code>0638200</Code>
+<Name>矢祭町</Name>
+<Code>0748200</Code>
 </Area>
 </Areas>
 </Item>
 <Item>
-<Kind>
-<Name>雷注意報</Name>
-<Code>14</Code>
-</Kind>
 <Kind>
 <Name>濃霧注意報</Name>
 <Code>20</Code>
 </Kind>
 <Areas codeType="気象・地震・火山情報／市町村等">
 <Area>
-<Name>小国町</Name>
-<Code>0640100</Code>
+<Name>塙町</Name>
+<Code>0748300</Code>
 </Area>
 </Areas>
 </Item>
 <Item>
-<Kind>
-<Name>雷注意報</Name>
-<Code>14</Code>
-</Kind>
 <Kind>
 <Name>濃霧注意報</Name>
 <Code>20</Code>
 </Kind>
 <Areas codeType="気象・地震・火山情報／市町村等">
 <Area>
-<Name>白鷹町</Name>
-<Code>0640200</Code>
+<Name>鮫川村</Name>
+<Code>0748400</Code>
 </Area>
 </Areas>
 </Item>
 <Item>
-<Kind>
-<Name>雷注意報</Name>
-<Code>14</Code>
-</Kind>
 <Kind>
 <Name>濃霧注意報</Name>
 <Code>20</Code>
 </Kind>
 <Areas codeType="気象・地震・火山情報／市町村等">
 <Area>
-<Name>飯豊町</Name>
-<Code>0640300</Code>
+<Name>石川町</Name>
+<Code>0750100</Code>
 </Area>
 </Areas>
 </Item>
 <Item>
 <Kind>
-<Name>雷注意報</Name>
-<Code>14</Code>
+<Name>濃霧注意報</Name>
+<Code>20</Code>
 </Kind>
 <Areas codeType="気象・地震・火山情報／市町村等">
 <Area>
-<Name>三川町</Name>
-<Code>0642600</Code>
+<Name>玉川村</Name>
+<Code>0750200</Code>
 </Area>
 </Areas>
 </Item>
 <Item>
 <Kind>
-<Name>雷注意報</Name>
-<Code>14</Code>
+<Name>濃霧注意報</Name>
+<Code>20</Code>
 </Kind>
 <Areas codeType="気象・地震・火山情報／市町村等">
 <Area>
-<Name>庄内町</Name>
-<Code>0642800</Code>
+<Name>平田村</Name>
+<Code>0750300</Code>
 </Area>
 </Areas>
 </Item>
 <Item>
 <Kind>
-<Name>雷注意報</Name>
-<Code>14</Code>
+<Name>濃霧注意報</Name>
+<Code>20</Code>
 </Kind>
 <Areas codeType="気象・地震・火山情報／市町村等">
 <Area>
-<Name>遊佐町</Name>
-<Code>0646100</Code>
+<Name>浅川町</Name>
+<Code>0750400</Code>
+</Area>
+</Areas>
+</Item>
+<Item>
+<Kind>
+<Name>濃霧注意報</Name>
+<Code>20</Code>
+</Kind>
+<Areas codeType="気象・地震・火山情報／市町村等">
+<Area>
+<Name>古殿町</Name>
+<Code>0750500</Code>
+</Area>
+</Areas>
+</Item>
+<Item>
+<Kind>
+<Name>濃霧注意報</Name>
+<Code>20</Code>
+</Kind>
+<Areas codeType="気象・地震・火山情報／市町村等">
+<Area>
+<Name>三春町</Name>
+<Code>0752100</Code>
+</Area>
+</Areas>
+</Item>
+<Item>
+<Kind>
+<Name>濃霧注意報</Name>
+<Code>20</Code>
+</Kind>
+<Areas codeType="気象・地震・火山情報／市町村等">
+<Area>
+<Name>小野町</Name>
+<Code>0752200</Code>
+</Area>
+</Areas>
+</Item>
+<Item>
+<Kind>
+<Name>濃霧注意報</Name>
+<Code>20</Code>
+</Kind>
+<Areas codeType="気象・地震・火山情報／市町村等">
+<Area>
+<Name>広野町</Name>
+<Code>0754100</Code>
+</Area>
+</Areas>
+</Item>
+<Item>
+<Kind>
+<Name>濃霧注意報</Name>
+<Code>20</Code>
+</Kind>
+<Areas codeType="気象・地震・火山情報／市町村等">
+<Area>
+<Name>楢葉町</Name>
+<Code>0754200</Code>
+</Area>
+</Areas>
+</Item>
+<Item>
+<Kind>
+<Name>濃霧注意報</Name>
+<Code>20</Code>
+</Kind>
+<Areas codeType="気象・地震・火山情報／市町村等">
+<Area>
+<Name>富岡町</Name>
+<Code>0754300</Code>
+</Area>
+</Areas>
+</Item>
+<Item>
+<Kind>
+<Name>濃霧注意報</Name>
+<Code>20</Code>
+</Kind>
+<Areas codeType="気象・地震・火山情報／市町村等">
+<Area>
+<Name>川内村</Name>
+<Code>0754400</Code>
+</Area>
+</Areas>
+</Item>
+<Item>
+<Kind>
+<Name>濃霧注意報</Name>
+<Code>20</Code>
+</Kind>
+<Areas codeType="気象・地震・火山情報／市町村等">
+<Area>
+<Name>大熊町</Name>
+<Code>0754500</Code>
+</Area>
+</Areas>
+</Item>
+<Item>
+<Kind>
+<Name>濃霧注意報</Name>
+<Code>20</Code>
+</Kind>
+<Areas codeType="気象・地震・火山情報／市町村等">
+<Area>
+<Name>双葉町</Name>
+<Code>0754600</Code>
+</Area>
+</Areas>
+</Item>
+<Item>
+<Kind>
+<Name>濃霧注意報</Name>
+<Code>20</Code>
+</Kind>
+<Areas codeType="気象・地震・火山情報／市町村等">
+<Area>
+<Name>浪江町</Name>
+<Code>0754700</Code>
+</Area>
+</Areas>
+</Item>
+<Item>
+<Kind>
+<Name>濃霧注意報</Name>
+<Code>20</Code>
+</Kind>
+<Areas codeType="気象・地震・火山情報／市町村等">
+<Area>
+<Name>葛尾村</Name>
+<Code>0754800</Code>
+</Area>
+</Areas>
+</Item>
+<Item>
+<Kind>
+<Name>濃霧注意報</Name>
+<Code>20</Code>
+</Kind>
+<Areas codeType="気象・地震・火山情報／市町村等">
+<Area>
+<Name>新地町</Name>
+<Code>0756100</Code>
+</Area>
+</Areas>
+</Item>
+<Item>
+<Kind>
+<Name>濃霧注意報</Name>
+<Code>20</Code>
+</Kind>
+<Areas codeType="気象・地震・火山情報／市町村等">
+<Area>
+<Name>飯舘村</Name>
+<Code>0756400</Code>
 </Area>
 </Areas>
 </Item>
@@ -765,33 +965,29 @@
 <Information type="気象警報・注意報（警報注意報種別毎）">
 <Item>
 <Kind>
-<Name>雷注意報</Name>
-<Code>14</Code>
-</Kind>
-<Areas codeType="気象情報／府県予報区・細分区域等">
-<Area>
-<Name>山形県</Name>
-<Code>060000</Code>
-</Area>
-</Areas>
-</Item>
-<Item>
-<Kind>
 <Name>濃霧注意報</Name>
 <Code>20</Code>
 </Kind>
 <Areas codeType="気象情報／府県予報区・細分区域等">
 <Area>
-<Name>村山</Name>
-<Code>060010</Code>
+<Name>福島県</Name>
+<Code>070000</Code>
+</Area>
+</Areas>
+</Item>
+<Item>
+<Kind>
+<Name>なだれ注意報</Name>
+<Code>22</Code>
+</Kind>
+<Areas codeType="気象情報／府県予報区・細分区域等">
+<Area>
+<Name>会津北部</Name>
+<Code>070031</Code>
 </Area>
 <Area>
-<Name>置賜</Name>
-<Code>060020</Code>
-</Area>
-<Area>
-<Name>最上</Name>
-<Code>060040</Code>
+<Name>会津南部</Name>
+<Code>070033</Code>
 </Area>
 </Areas>
 </Item>
@@ -804,30 +1000,26 @@
 <Warning type="気象警報・注意報（府県予報区等）">
 <Item>
 <Kind>
-<Name>雷注意報</Name>
-<Code>14</Code>
+<Name>濃霧注意報</Name>
+<Code>20</Code>
 <Status>継続</Status>
 <LastKind>
-<Name>雷注意報</Name>
-<Code>14</Code>
+<Name>濃霧注意報</Name>
+<Code>20</Code>
 </LastKind>
-<Addition>
-<Note>竜巻</Note>
-<Note>ひょう</Note>
-</Addition>
 </Kind>
 <Kind>
-<Name>濃霧注意報</Name>
-<Code>20</Code>
+<Name>なだれ注意報</Name>
+<Code>22</Code>
 <Status>継続</Status>
 <LastKind>
-<Name>濃霧注意報</Name>
-<Code>20</Code>
+<Name>なだれ注意報</Name>
+<Code>22</Code>
 </LastKind>
 </Kind>
 <Area>
-<Name>山形県</Name>
-<Code>060000</Code>
+<Name>福島県</Name>
+<Code>070000</Code>
 </Area>
 <ChangeStatus>変化無</ChangeStatus>
 <FullStatus>一部</FullStatus>
@@ -837,19 +1029,6 @@
 <Warning type="気象警報・注意報（一次細分区域等）">
 <Item>
 <Kind>
-<Name>雷注意報</Name>
-<Code>14</Code>
-<Status>継続</Status>
-<LastKind>
-<Name>雷注意報</Name>
-<Code>14</Code>
-</LastKind>
-<Addition>
-<Note>竜巻</Note>
-<Note>ひょう</Note>
-</Addition>
-</Kind>
-<Kind>
 <Name>濃霧注意報</Name>
 <Code>20</Code>
 <Status>継続</Status>
@@ -859,8 +1038,8 @@
 </LastKind>
 </Kind>
 <Area>
-<Name>村山</Name>
-<Code>060010</Code>
+<Name>中通り</Name>
+<Code>070010</Code>
 </Area>
 <ChangeStatus>変化無</ChangeStatus>
 <FullStatus>全域</FullStatus>
@@ -868,19 +1047,6 @@
 </Item>
 <Item>
 <Kind>
-<Name>雷注意報</Name>
-<Code>14</Code>
-<Status>継続</Status>
-<LastKind>
-<Name>雷注意報</Name>
-<Code>14</Code>
-</LastKind>
-<Addition>
-<Note>竜巻</Note>
-<Note>ひょう</Note>
-</Addition>
-</Kind>
-<Kind>
 <Name>濃霧注意報</Name>
 <Code>20</Code>
 <Status>継続</Status>
@@ -890,8 +1056,8 @@
 </LastKind>
 </Kind>
 <Area>
-<Name>置賜</Name>
-<Code>060020</Code>
+<Name>浜通り</Name>
+<Code>070020</Code>
 </Area>
 <ChangeStatus>変化無</ChangeStatus>
 <FullStatus>全域</FullStatus>
@@ -899,41 +1065,6 @@
 </Item>
 <Item>
 <Kind>
-<Name>雷注意報</Name>
-<Code>14</Code>
-<Status>継続</Status>
-<LastKind>
-<Name>雷注意報</Name>
-<Code>14</Code>
-</LastKind>
-<Addition>
-<Note>竜巻</Note>
-<Note>ひょう</Note>
-</Addition>
-</Kind>
-<Area>
-<Name>庄内</Name>
-<Code>060030</Code>
-</Area>
-<ChangeStatus>変化無</ChangeStatus>
-<FullStatus>全域</FullStatus>
-<EditingMark>1</EditingMark>
-</Item>
-<Item>
-<Kind>
-<Name>雷注意報</Name>
-<Code>14</Code>
-<Status>継続</Status>
-<LastKind>
-<Name>雷注意報</Name>
-<Code>14</Code>
-</LastKind>
-<Addition>
-<Note>竜巻</Note>
-<Note>ひょう</Note>
-</Addition>
-</Kind>
-<Kind>
 <Name>濃霧注意報</Name>
 <Code>20</Code>
 <Status>継続</Status>
@@ -942,31 +1073,27 @@
 <Code>20</Code>
 </LastKind>
 </Kind>
+<Kind>
+<Name>なだれ注意報</Name>
+<Code>22</Code>
+<Status>継続</Status>
+<LastKind>
+<Name>なだれ注意報</Name>
+<Code>22</Code>
+</LastKind>
+</Kind>
 <Area>
-<Name>最上</Name>
-<Code>060040</Code>
+<Name>会津</Name>
+<Code>070030</Code>
 </Area>
 <ChangeStatus>変化無</ChangeStatus>
-<FullStatus>全域</FullStatus>
-<EditingMark>1</EditingMark>
+<FullStatus>一部</FullStatus>
+<EditingMark>0</EditingMark>
 </Item>
 </Warning>
 <Warning type="気象警報・注意報（市町村等をまとめた地域等）">
 <Item>
 <Kind>
-<Name>雷注意報</Name>
-<Code>14</Code>
-<Status>継続</Status>
-<LastKind>
-<Name>雷注意報</Name>
-<Code>14</Code>
-</LastKind>
-<Addition>
-<Note>竜巻</Note>
-<Note>ひょう</Note>
-</Addition>
-</Kind>
-<Kind>
 <Name>濃霧注意報</Name>
 <Code>20</Code>
 <Status>継続</Status>
@@ -976,8 +1103,8 @@
 </LastKind>
 </Kind>
 <Area>
-<Name>東南村山</Name>
-<Code>060011</Code>
+<Name>中通り北部</Name>
+<Code>070011</Code>
 </Area>
 <ChangeStatus>変化無</ChangeStatus>
 <FullStatus>全域</FullStatus>
@@ -985,19 +1112,6 @@
 </Item>
 <Item>
 <Kind>
-<Name>雷注意報</Name>
-<Code>14</Code>
-<Status>継続</Status>
-<LastKind>
-<Name>雷注意報</Name>
-<Code>14</Code>
-</LastKind>
-<Addition>
-<Note>竜巻</Note>
-<Note>ひょう</Note>
-</Addition>
-</Kind>
-<Kind>
 <Name>濃霧注意報</Name>
 <Code>20</Code>
 <Status>継続</Status>
@@ -1007,8 +1121,8 @@
 </LastKind>
 </Kind>
 <Area>
-<Name>北村山</Name>
-<Code>060012</Code>
+<Name>中通り中部</Name>
+<Code>070012</Code>
 </Area>
 <ChangeStatus>変化無</ChangeStatus>
 <FullStatus>全域</FullStatus>
@@ -1016,19 +1130,6 @@
 </Item>
 <Item>
 <Kind>
-<Name>雷注意報</Name>
-<Code>14</Code>
-<Status>継続</Status>
-<LastKind>
-<Name>雷注意報</Name>
-<Code>14</Code>
-</LastKind>
-<Addition>
-<Note>竜巻</Note>
-<Note>ひょう</Note>
-</Addition>
-</Kind>
-<Kind>
 <Name>濃霧注意報</Name>
 <Code>20</Code>
 <Status>継続</Status>
@@ -1038,8 +1139,8 @@
 </LastKind>
 </Kind>
 <Area>
-<Name>西村山</Name>
-<Code>060013</Code>
+<Name>中通り南部</Name>
+<Code>070013</Code>
 </Area>
 <ChangeStatus>変化無</ChangeStatus>
 <FullStatus>全域</FullStatus>
@@ -1047,19 +1148,6 @@
 </Item>
 <Item>
 <Kind>
-<Name>雷注意報</Name>
-<Code>14</Code>
-<Status>継続</Status>
-<LastKind>
-<Name>雷注意報</Name>
-<Code>14</Code>
-</LastKind>
-<Addition>
-<Note>竜巻</Note>
-<Note>ひょう</Note>
-</Addition>
-</Kind>
-<Kind>
 <Name>濃霧注意報</Name>
 <Code>20</Code>
 <Status>継続</Status>
@@ -1069,8 +1157,8 @@
 </LastKind>
 </Kind>
 <Area>
-<Name>東南置賜</Name>
-<Code>060021</Code>
+<Name>浜通り北部</Name>
+<Code>070021</Code>
 </Area>
 <ChangeStatus>変化無</ChangeStatus>
 <FullStatus>全域</FullStatus>
@@ -1078,19 +1166,6 @@
 </Item>
 <Item>
 <Kind>
-<Name>雷注意報</Name>
-<Code>14</Code>
-<Status>継続</Status>
-<LastKind>
-<Name>雷注意報</Name>
-<Code>14</Code>
-</LastKind>
-<Addition>
-<Note>竜巻</Note>
-<Note>ひょう</Note>
-</Addition>
-</Kind>
-<Kind>
 <Name>濃霧注意報</Name>
 <Code>20</Code>
 <Status>継続</Status>
@@ -1100,8 +1175,8 @@
 </LastKind>
 </Kind>
 <Area>
-<Name>西置賜</Name>
-<Code>060022</Code>
+<Name>浜通り中部</Name>
+<Code>070022</Code>
 </Area>
 <ChangeStatus>変化無</ChangeStatus>
 <FullStatus>全域</FullStatus>
@@ -1109,21 +1184,17 @@
 </Item>
 <Item>
 <Kind>
-<Name>雷注意報</Name>
-<Code>14</Code>
+<Name>濃霧注意報</Name>
+<Code>20</Code>
 <Status>継続</Status>
 <LastKind>
-<Name>雷注意報</Name>
-<Code>14</Code>
+<Name>濃霧注意報</Name>
+<Code>20</Code>
 </LastKind>
-<Addition>
-<Note>竜巻</Note>
-<Note>ひょう</Note>
-</Addition>
 </Kind>
 <Area>
-<Name>庄内北部</Name>
-<Code>060031</Code>
+<Name>浜通り南部</Name>
+<Code>070023</Code>
 </Area>
 <ChangeStatus>変化無</ChangeStatus>
 <FullStatus>全域</FullStatus>
@@ -1131,40 +1202,32 @@
 </Item>
 <Item>
 <Kind>
-<Name>雷注意報</Name>
-<Code>14</Code>
+<Name>濃霧注意報</Name>
+<Code>20</Code>
 <Status>継続</Status>
 <LastKind>
-<Name>雷注意報</Name>
-<Code>14</Code>
+<Name>濃霧注意報</Name>
+<Code>20</Code>
 </LastKind>
-<Addition>
-<Note>竜巻</Note>
-<Note>ひょう</Note>
-</Addition>
+</Kind>
+<Kind>
+<Name>なだれ注意報</Name>
+<Code>22</Code>
+<Status>継続</Status>
+<LastKind>
+<Name>なだれ注意報</Name>
+<Code>22</Code>
+</LastKind>
 </Kind>
 <Area>
-<Name>庄内南部</Name>
-<Code>060032</Code>
+<Name>会津北部</Name>
+<Code>070031</Code>
 </Area>
 <ChangeStatus>変化無</ChangeStatus>
 <FullStatus>全域</FullStatus>
-<EditingMark>0</EditingMark>
+<EditingMark>1</EditingMark>
 </Item>
 <Item>
-<Kind>
-<Name>雷注意報</Name>
-<Code>14</Code>
-<Status>継続</Status>
-<LastKind>
-<Name>雷注意報</Name>
-<Code>14</Code>
-</LastKind>
-<Addition>
-<Note>竜巻</Note>
-<Note>ひょう</Note>
-</Addition>
-</Kind>
 <Kind>
 <Name>濃霧注意報</Name>
 <Code>20</Code>
@@ -1175,29 +1238,59 @@
 </LastKind>
 </Kind>
 <Area>
-<Name>最上</Name>
-<Code>060040</Code>
+<Name>会津中部</Name>
+<Code>070032</Code>
 </Area>
 <ChangeStatus>変化無</ChangeStatus>
 <FullStatus>全域</FullStatus>
-<EditingMark>0</EditingMark>
+<EditingMark>1</EditingMark>
+</Item>
+<Item>
+<Kind>
+<Name>濃霧注意報</Name>
+<Code>20</Code>
+<Status>継続</Status>
+<LastKind>
+<Name>濃霧注意報</Name>
+<Code>20</Code>
+</LastKind>
+</Kind>
+<Kind>
+<Name>なだれ注意報</Name>
+<Code>22</Code>
+<Status>継続</Status>
+<LastKind>
+<Name>なだれ注意報</Name>
+<Code>22</Code>
+</LastKind>
+</Kind>
+<Area>
+<Name>会津南部</Name>
+<Code>070033</Code>
+</Area>
+<ChangeStatus>変化無</ChangeStatus>
+<FullStatus>一部</FullStatus>
+<EditingMark>1</EditingMark>
 </Item>
 </Warning>
 <Warning type="気象警報・注意報（市町村等）">
 <Item>
 <Kind>
-<Name>雷注意報</Name>
-<Code>14</Code>
+<Name>濃霧注意報</Name>
+<Code>20</Code>
 <Status>継続</Status>
 <LastKind>
-<Name>雷注意報</Name>
-<Code>14</Code>
+<Name>濃霧注意報</Name>
+<Code>20</Code>
 </LastKind>
-<Addition>
-<Note>竜巻</Note>
-<Note>ひょう</Note>
-</Addition>
 </Kind>
+<Area>
+<Name>福島市</Name>
+<Code>0720100</Code>
+</Area>
+<ChangeStatus>警報・注意報種別に変化無、量的予想事項等に変化有</ChangeStatus>
+</Item>
+<Item>
 <Kind>
 <Name>濃霧注意報</Name>
 <Code>20</Code>
@@ -1208,25 +1301,12 @@
 </LastKind>
 </Kind>
 <Area>
-<Name>山形市</Name>
-<Code>0620100</Code>
+<Name>会津若松市</Name>
+<Code>0720200</Code>
 </Area>
 <ChangeStatus>警報・注意報種別に変化無、量的予想事項等に変化有</ChangeStatus>
 </Item>
 <Item>
-<Kind>
-<Name>雷注意報</Name>
-<Code>14</Code>
-<Status>継続</Status>
-<LastKind>
-<Name>雷注意報</Name>
-<Code>14</Code>
-</LastKind>
-<Addition>
-<Note>竜巻</Note>
-<Note>ひょう</Note>
-</Addition>
-</Kind>
 <Kind>
 <Name>濃霧注意報</Name>
 <Code>20</Code>
@@ -1237,65 +1317,12 @@
 </LastKind>
 </Kind>
 <Area>
-<Name>米沢市</Name>
-<Code>0620200</Code>
+<Name>郡山市</Name>
+<Code>0720301</Code>
 </Area>
 <ChangeStatus>警報・注意報種別に変化無、量的予想事項等に変化有</ChangeStatus>
 </Item>
 <Item>
-<Kind>
-<Name>雷注意報</Name>
-<Code>14</Code>
-<Status>継続</Status>
-<LastKind>
-<Name>雷注意報</Name>
-<Code>14</Code>
-</LastKind>
-<Addition>
-<Note>竜巻</Note>
-<Note>ひょう</Note>
-</Addition>
-</Kind>
-<Area>
-<Name>鶴岡市</Name>
-<Code>0620300</Code>
-</Area>
-<ChangeStatus>警報・注意報種別に変化無、量的予想事項等に変化有</ChangeStatus>
-</Item>
-<Item>
-<Kind>
-<Name>雷注意報</Name>
-<Code>14</Code>
-<Status>継続</Status>
-<LastKind>
-<Name>雷注意報</Name>
-<Code>14</Code>
-</LastKind>
-<Addition>
-<Note>竜巻</Note>
-<Note>ひょう</Note>
-</Addition>
-</Kind>
-<Area>
-<Name>酒田市</Name>
-<Code>0620400</Code>
-</Area>
-<ChangeStatus>警報・注意報種別に変化無、量的予想事項等に変化有</ChangeStatus>
-</Item>
-<Item>
-<Kind>
-<Name>雷注意報</Name>
-<Code>14</Code>
-<Status>継続</Status>
-<LastKind>
-<Name>雷注意報</Name>
-<Code>14</Code>
-</LastKind>
-<Addition>
-<Note>竜巻</Note>
-<Note>ひょう</Note>
-</Addition>
-</Kind>
 <Kind>
 <Name>濃霧注意報</Name>
 <Code>20</Code>
@@ -1306,25 +1333,12 @@
 </LastKind>
 </Kind>
 <Area>
-<Name>新庄市</Name>
-<Code>0620500</Code>
+<Name>郡山市湖南</Name>
+<Code>0720302</Code>
 </Area>
 <ChangeStatus>警報・注意報種別に変化無、量的予想事項等に変化有</ChangeStatus>
 </Item>
 <Item>
-<Kind>
-<Name>雷注意報</Name>
-<Code>14</Code>
-<Status>継続</Status>
-<LastKind>
-<Name>雷注意報</Name>
-<Code>14</Code>
-</LastKind>
-<Addition>
-<Note>竜巻</Note>
-<Note>ひょう</Note>
-</Addition>
-</Kind>
 <Kind>
 <Name>濃霧注意報</Name>
 <Code>20</Code>
@@ -1335,25 +1349,12 @@
 </LastKind>
 </Kind>
 <Area>
-<Name>寒河江市</Name>
-<Code>0620600</Code>
+<Name>いわき市</Name>
+<Code>0720400</Code>
 </Area>
 <ChangeStatus>警報・注意報種別に変化無、量的予想事項等に変化有</ChangeStatus>
 </Item>
 <Item>
-<Kind>
-<Name>雷注意報</Name>
-<Code>14</Code>
-<Status>継続</Status>
-<LastKind>
-<Name>雷注意報</Name>
-<Code>14</Code>
-</LastKind>
-<Addition>
-<Note>竜巻</Note>
-<Note>ひょう</Note>
-</Addition>
-</Kind>
 <Kind>
 <Name>濃霧注意報</Name>
 <Code>20</Code>
@@ -1364,25 +1365,12 @@
 </LastKind>
 </Kind>
 <Area>
-<Name>上山市</Name>
-<Code>0620700</Code>
+<Name>白河市</Name>
+<Code>0720500</Code>
 </Area>
 <ChangeStatus>警報・注意報種別に変化無、量的予想事項等に変化有</ChangeStatus>
 </Item>
 <Item>
-<Kind>
-<Name>雷注意報</Name>
-<Code>14</Code>
-<Status>継続</Status>
-<LastKind>
-<Name>雷注意報</Name>
-<Code>14</Code>
-</LastKind>
-<Addition>
-<Note>竜巻</Note>
-<Note>ひょう</Note>
-</Addition>
-</Kind>
 <Kind>
 <Name>濃霧注意報</Name>
 <Code>20</Code>
@@ -1393,25 +1381,37 @@
 </LastKind>
 </Kind>
 <Area>
-<Name>村山市</Name>
-<Code>0620800</Code>
+<Name>須賀川市</Name>
+<Code>0720700</Code>
 </Area>
 <ChangeStatus>警報・注意報種別に変化無、量的予想事項等に変化有</ChangeStatus>
 </Item>
 <Item>
 <Kind>
-<Name>雷注意報</Name>
-<Code>14</Code>
+<Name>濃霧注意報</Name>
+<Code>20</Code>
 <Status>継続</Status>
 <LastKind>
-<Name>雷注意報</Name>
-<Code>14</Code>
+<Name>濃霧注意報</Name>
+<Code>20</Code>
 </LastKind>
-<Addition>
-<Note>竜巻</Note>
-<Note>ひょう</Note>
-</Addition>
 </Kind>
+<Kind>
+<Name>なだれ注意報</Name>
+<Code>22</Code>
+<Status>継続</Status>
+<LastKind>
+<Name>なだれ注意報</Name>
+<Code>22</Code>
+</LastKind>
+</Kind>
+<Area>
+<Name>喜多方市</Name>
+<Code>0720800</Code>
+</Area>
+<ChangeStatus>警報・注意報種別に変化無、量的予想事項等に変化有</ChangeStatus>
+</Item>
+<Item>
 <Kind>
 <Name>濃霧注意報</Name>
 <Code>20</Code>
@@ -1422,25 +1422,12 @@
 </LastKind>
 </Kind>
 <Area>
-<Name>長井市</Name>
-<Code>0620900</Code>
+<Name>相馬市</Name>
+<Code>0720900</Code>
 </Area>
 <ChangeStatus>警報・注意報種別に変化無、量的予想事項等に変化有</ChangeStatus>
 </Item>
 <Item>
-<Kind>
-<Name>雷注意報</Name>
-<Code>14</Code>
-<Status>継続</Status>
-<LastKind>
-<Name>雷注意報</Name>
-<Code>14</Code>
-</LastKind>
-<Addition>
-<Note>竜巻</Note>
-<Note>ひょう</Note>
-</Addition>
-</Kind>
 <Kind>
 <Name>濃霧注意報</Name>
 <Code>20</Code>
@@ -1451,25 +1438,12 @@
 </LastKind>
 </Kind>
 <Area>
-<Name>天童市</Name>
-<Code>0621000</Code>
+<Name>二本松市</Name>
+<Code>0721000</Code>
 </Area>
 <ChangeStatus>警報・注意報種別に変化無、量的予想事項等に変化有</ChangeStatus>
 </Item>
 <Item>
-<Kind>
-<Name>雷注意報</Name>
-<Code>14</Code>
-<Status>継続</Status>
-<LastKind>
-<Name>雷注意報</Name>
-<Code>14</Code>
-</LastKind>
-<Addition>
-<Note>竜巻</Note>
-<Note>ひょう</Note>
-</Addition>
-</Kind>
 <Kind>
 <Name>濃霧注意報</Name>
 <Code>20</Code>
@@ -1480,25 +1454,12 @@
 </LastKind>
 </Kind>
 <Area>
-<Name>東根市</Name>
-<Code>0621100</Code>
+<Name>田村市</Name>
+<Code>0721100</Code>
 </Area>
 <ChangeStatus>警報・注意報種別に変化無、量的予想事項等に変化有</ChangeStatus>
 </Item>
 <Item>
-<Kind>
-<Name>雷注意報</Name>
-<Code>14</Code>
-<Status>継続</Status>
-<LastKind>
-<Name>雷注意報</Name>
-<Code>14</Code>
-</LastKind>
-<Addition>
-<Note>竜巻</Note>
-<Note>ひょう</Note>
-</Addition>
-</Kind>
 <Kind>
 <Name>濃霧注意報</Name>
 <Code>20</Code>
@@ -1509,25 +1470,12 @@
 </LastKind>
 </Kind>
 <Area>
-<Name>尾花沢市</Name>
-<Code>0621200</Code>
+<Name>南相馬市</Name>
+<Code>0721200</Code>
 </Area>
 <ChangeStatus>警報・注意報種別に変化無、量的予想事項等に変化有</ChangeStatus>
 </Item>
 <Item>
-<Kind>
-<Name>雷注意報</Name>
-<Code>14</Code>
-<Status>継続</Status>
-<LastKind>
-<Name>雷注意報</Name>
-<Code>14</Code>
-</LastKind>
-<Addition>
-<Note>竜巻</Note>
-<Note>ひょう</Note>
-</Addition>
-</Kind>
 <Kind>
 <Name>濃霧注意報</Name>
 <Code>20</Code>
@@ -1538,25 +1486,12 @@
 </LastKind>
 </Kind>
 <Area>
-<Name>南陽市</Name>
-<Code>0621300</Code>
+<Name>伊達市</Name>
+<Code>0721300</Code>
 </Area>
 <ChangeStatus>警報・注意報種別に変化無、量的予想事項等に変化有</ChangeStatus>
 </Item>
 <Item>
-<Kind>
-<Name>雷注意報</Name>
-<Code>14</Code>
-<Status>継続</Status>
-<LastKind>
-<Name>雷注意報</Name>
-<Code>14</Code>
-</LastKind>
-<Addition>
-<Note>竜巻</Note>
-<Note>ひょう</Note>
-</Addition>
-</Kind>
 <Kind>
 <Name>濃霧注意報</Name>
 <Code>20</Code>
@@ -1567,25 +1502,12 @@
 </LastKind>
 </Kind>
 <Area>
-<Name>山辺町</Name>
-<Code>0630100</Code>
+<Name>本宮市</Name>
+<Code>0721400</Code>
 </Area>
 <ChangeStatus>警報・注意報種別に変化無、量的予想事項等に変化有</ChangeStatus>
 </Item>
 <Item>
-<Kind>
-<Name>雷注意報</Name>
-<Code>14</Code>
-<Status>継続</Status>
-<LastKind>
-<Name>雷注意報</Name>
-<Code>14</Code>
-</LastKind>
-<Addition>
-<Note>竜巻</Note>
-<Note>ひょう</Note>
-</Addition>
-</Kind>
 <Kind>
 <Name>濃霧注意報</Name>
 <Code>20</Code>
@@ -1596,25 +1518,12 @@
 </LastKind>
 </Kind>
 <Area>
-<Name>中山町</Name>
-<Code>0630200</Code>
+<Name>桑折町</Name>
+<Code>0730100</Code>
 </Area>
 <ChangeStatus>警報・注意報種別に変化無、量的予想事項等に変化有</ChangeStatus>
 </Item>
 <Item>
-<Kind>
-<Name>雷注意報</Name>
-<Code>14</Code>
-<Status>継続</Status>
-<LastKind>
-<Name>雷注意報</Name>
-<Code>14</Code>
-</LastKind>
-<Addition>
-<Note>竜巻</Note>
-<Note>ひょう</Note>
-</Addition>
-</Kind>
 <Kind>
 <Name>濃霧注意報</Name>
 <Code>20</Code>
@@ -1625,25 +1534,12 @@
 </LastKind>
 </Kind>
 <Area>
-<Name>河北町</Name>
-<Code>0632100</Code>
+<Name>国見町</Name>
+<Code>0730300</Code>
 </Area>
 <ChangeStatus>警報・注意報種別に変化無、量的予想事項等に変化有</ChangeStatus>
 </Item>
 <Item>
-<Kind>
-<Name>雷注意報</Name>
-<Code>14</Code>
-<Status>継続</Status>
-<LastKind>
-<Name>雷注意報</Name>
-<Code>14</Code>
-</LastKind>
-<Addition>
-<Note>竜巻</Note>
-<Note>ひょう</Note>
-</Addition>
-</Kind>
 <Kind>
 <Name>濃霧注意報</Name>
 <Code>20</Code>
@@ -1654,25 +1550,12 @@
 </LastKind>
 </Kind>
 <Area>
-<Name>西川町</Name>
-<Code>0632200</Code>
+<Name>川俣町</Name>
+<Code>0730800</Code>
 </Area>
 <ChangeStatus>警報・注意報種別に変化無、量的予想事項等に変化有</ChangeStatus>
 </Item>
 <Item>
-<Kind>
-<Name>雷注意報</Name>
-<Code>14</Code>
-<Status>継続</Status>
-<LastKind>
-<Name>雷注意報</Name>
-<Code>14</Code>
-</LastKind>
-<Addition>
-<Note>竜巻</Note>
-<Note>ひょう</Note>
-</Addition>
-</Kind>
 <Kind>
 <Name>濃霧注意報</Name>
 <Code>20</Code>
@@ -1683,25 +1566,12 @@
 </LastKind>
 </Kind>
 <Area>
-<Name>朝日町</Name>
-<Code>0632300</Code>
+<Name>大玉村</Name>
+<Code>0732200</Code>
 </Area>
 <ChangeStatus>警報・注意報種別に変化無、量的予想事項等に変化有</ChangeStatus>
 </Item>
 <Item>
-<Kind>
-<Name>雷注意報</Name>
-<Code>14</Code>
-<Status>継続</Status>
-<LastKind>
-<Name>雷注意報</Name>
-<Code>14</Code>
-</LastKind>
-<Addition>
-<Note>竜巻</Note>
-<Note>ひょう</Note>
-</Addition>
-</Kind>
 <Kind>
 <Name>濃霧注意報</Name>
 <Code>20</Code>
@@ -1712,25 +1582,12 @@
 </LastKind>
 </Kind>
 <Area>
-<Name>大江町</Name>
-<Code>0632400</Code>
+<Name>鏡石町</Name>
+<Code>0734200</Code>
 </Area>
 <ChangeStatus>警報・注意報種別に変化無、量的予想事項等に変化有</ChangeStatus>
 </Item>
 <Item>
-<Kind>
-<Name>雷注意報</Name>
-<Code>14</Code>
-<Status>継続</Status>
-<LastKind>
-<Name>雷注意報</Name>
-<Code>14</Code>
-</LastKind>
-<Addition>
-<Note>竜巻</Note>
-<Note>ひょう</Note>
-</Addition>
-</Kind>
 <Kind>
 <Name>濃霧注意報</Name>
 <Code>20</Code>
@@ -1741,25 +1598,283 @@
 </LastKind>
 </Kind>
 <Area>
-<Name>大石田町</Name>
-<Code>0634100</Code>
+<Name>天栄村</Name>
+<Code>0734401</Code>
 </Area>
 <ChangeStatus>警報・注意報種別に変化無、量的予想事項等に変化有</ChangeStatus>
 </Item>
 <Item>
 <Kind>
-<Name>雷注意報</Name>
-<Code>14</Code>
+<Name>濃霧注意報</Name>
+<Code>20</Code>
 <Status>継続</Status>
 <LastKind>
-<Name>雷注意報</Name>
-<Code>14</Code>
+<Name>濃霧注意報</Name>
+<Code>20</Code>
 </LastKind>
-<Addition>
-<Note>竜巻</Note>
-<Note>ひょう</Note>
-</Addition>
 </Kind>
+<Area>
+<Name>天栄村湯本</Name>
+<Code>0734402</Code>
+</Area>
+<ChangeStatus>警報・注意報種別に変化無、量的予想事項等に変化有</ChangeStatus>
+</Item>
+<Item>
+<Kind>
+<Name>濃霧注意報</Name>
+<Code>20</Code>
+<Status>継続</Status>
+<LastKind>
+<Name>濃霧注意報</Name>
+<Code>20</Code>
+</LastKind>
+</Kind>
+<Area>
+<Name>下郷町</Name>
+<Code>0736200</Code>
+</Area>
+<ChangeStatus>警報・注意報種別に変化無、量的予想事項等に変化有</ChangeStatus>
+</Item>
+<Item>
+<Kind>
+<Name>濃霧注意報</Name>
+<Code>20</Code>
+<Status>継続</Status>
+<LastKind>
+<Name>濃霧注意報</Name>
+<Code>20</Code>
+</LastKind>
+</Kind>
+<Kind>
+<Name>なだれ注意報</Name>
+<Code>22</Code>
+<Status>継続</Status>
+<LastKind>
+<Name>なだれ注意報</Name>
+<Code>22</Code>
+</LastKind>
+</Kind>
+<Area>
+<Name>檜枝岐村</Name>
+<Code>0736400</Code>
+</Area>
+<ChangeStatus>警報・注意報種別に変化無、量的予想事項等に変化有</ChangeStatus>
+</Item>
+<Item>
+<Kind>
+<Name>濃霧注意報</Name>
+<Code>20</Code>
+<Status>継続</Status>
+<LastKind>
+<Name>濃霧注意報</Name>
+<Code>20</Code>
+</LastKind>
+</Kind>
+<Kind>
+<Name>なだれ注意報</Name>
+<Code>22</Code>
+<Status>継続</Status>
+<LastKind>
+<Name>なだれ注意報</Name>
+<Code>22</Code>
+</LastKind>
+</Kind>
+<Area>
+<Name>只見町</Name>
+<Code>0736700</Code>
+</Area>
+<ChangeStatus>警報・注意報種別に変化無、量的予想事項等に変化有</ChangeStatus>
+</Item>
+<Item>
+<Kind>
+<Name>濃霧注意報</Name>
+<Code>20</Code>
+<Status>継続</Status>
+<LastKind>
+<Name>濃霧注意報</Name>
+<Code>20</Code>
+</LastKind>
+</Kind>
+<Kind>
+<Name>なだれ注意報</Name>
+<Code>22</Code>
+<Status>継続</Status>
+<LastKind>
+<Name>なだれ注意報</Name>
+<Code>22</Code>
+</LastKind>
+</Kind>
+<Area>
+<Name>南会津町</Name>
+<Code>0736800</Code>
+</Area>
+<ChangeStatus>警報・注意報種別に変化無、量的予想事項等に変化有</ChangeStatus>
+</Item>
+<Item>
+<Kind>
+<Name>濃霧注意報</Name>
+<Code>20</Code>
+<Status>継続</Status>
+<LastKind>
+<Name>濃霧注意報</Name>
+<Code>20</Code>
+</LastKind>
+</Kind>
+<Kind>
+<Name>なだれ注意報</Name>
+<Code>22</Code>
+<Status>継続</Status>
+<LastKind>
+<Name>なだれ注意報</Name>
+<Code>22</Code>
+</LastKind>
+</Kind>
+<Area>
+<Name>北塩原村</Name>
+<Code>0740200</Code>
+</Area>
+<ChangeStatus>警報・注意報種別に変化無、量的予想事項等に変化有</ChangeStatus>
+</Item>
+<Item>
+<Kind>
+<Name>濃霧注意報</Name>
+<Code>20</Code>
+<Status>継続</Status>
+<LastKind>
+<Name>濃霧注意報</Name>
+<Code>20</Code>
+</LastKind>
+</Kind>
+<Kind>
+<Name>なだれ注意報</Name>
+<Code>22</Code>
+<Status>継続</Status>
+<LastKind>
+<Name>なだれ注意報</Name>
+<Code>22</Code>
+</LastKind>
+</Kind>
+<Area>
+<Name>西会津町</Name>
+<Code>0740500</Code>
+</Area>
+<ChangeStatus>警報・注意報種別に変化無、量的予想事項等に変化有</ChangeStatus>
+</Item>
+<Item>
+<Kind>
+<Name>濃霧注意報</Name>
+<Code>20</Code>
+<Status>継続</Status>
+<LastKind>
+<Name>濃霧注意報</Name>
+<Code>20</Code>
+</LastKind>
+</Kind>
+<Kind>
+<Name>なだれ注意報</Name>
+<Code>22</Code>
+<Status>継続</Status>
+<LastKind>
+<Name>なだれ注意報</Name>
+<Code>22</Code>
+</LastKind>
+</Kind>
+<Area>
+<Name>磐梯町</Name>
+<Code>0740700</Code>
+</Area>
+<ChangeStatus>警報・注意報種別に変化無、量的予想事項等に変化有</ChangeStatus>
+</Item>
+<Item>
+<Kind>
+<Name>濃霧注意報</Name>
+<Code>20</Code>
+<Status>継続</Status>
+<LastKind>
+<Name>濃霧注意報</Name>
+<Code>20</Code>
+</LastKind>
+</Kind>
+<Kind>
+<Name>なだれ注意報</Name>
+<Code>22</Code>
+<Status>継続</Status>
+<LastKind>
+<Name>なだれ注意報</Name>
+<Code>22</Code>
+</LastKind>
+</Kind>
+<Area>
+<Name>猪苗代町</Name>
+<Code>0740800</Code>
+</Area>
+<ChangeStatus>警報・注意報種別に変化無、量的予想事項等に変化有</ChangeStatus>
+</Item>
+<Item>
+<Kind>
+<Name>濃霧注意報</Name>
+<Code>20</Code>
+<Status>継続</Status>
+<LastKind>
+<Name>濃霧注意報</Name>
+<Code>20</Code>
+</LastKind>
+</Kind>
+<Area>
+<Name>会津坂下町</Name>
+<Code>0742100</Code>
+</Area>
+<ChangeStatus>警報・注意報種別に変化無、量的予想事項等に変化有</ChangeStatus>
+</Item>
+<Item>
+<Kind>
+<Name>濃霧注意報</Name>
+<Code>20</Code>
+<Status>継続</Status>
+<LastKind>
+<Name>濃霧注意報</Name>
+<Code>20</Code>
+</LastKind>
+</Kind>
+<Area>
+<Name>湯川村</Name>
+<Code>0742200</Code>
+</Area>
+<ChangeStatus>警報・注意報種別に変化無、量的予想事項等に変化有</ChangeStatus>
+</Item>
+<Item>
+<Kind>
+<Name>濃霧注意報</Name>
+<Code>20</Code>
+<Status>継続</Status>
+<LastKind>
+<Name>濃霧注意報</Name>
+<Code>20</Code>
+</LastKind>
+</Kind>
+<Area>
+<Name>柳津町</Name>
+<Code>0742300</Code>
+</Area>
+<ChangeStatus>警報・注意報種別に変化無、量的予想事項等に変化有</ChangeStatus>
+</Item>
+<Item>
+<Kind>
+<Name>濃霧注意報</Name>
+<Code>20</Code>
+<Status>継続</Status>
+<LastKind>
+<Name>濃霧注意報</Name>
+<Code>20</Code>
+</LastKind>
+</Kind>
+<Area>
+<Name>三島町</Name>
+<Code>0744400</Code>
+</Area>
+<ChangeStatus>警報・注意報種別に変化無、量的予想事項等に変化有</ChangeStatus>
+</Item>
+<Item>
 <Kind>
 <Name>濃霧注意報</Name>
 <Code>20</Code>
@@ -1771,24 +1886,11 @@
 </Kind>
 <Area>
 <Name>金山町</Name>
-<Code>0636100</Code>
+<Code>0744500</Code>
 </Area>
 <ChangeStatus>警報・注意報種別に変化無、量的予想事項等に変化有</ChangeStatus>
 </Item>
 <Item>
-<Kind>
-<Name>雷注意報</Name>
-<Code>14</Code>
-<Status>継続</Status>
-<LastKind>
-<Name>雷注意報</Name>
-<Code>14</Code>
-</LastKind>
-<Addition>
-<Note>竜巻</Note>
-<Note>ひょう</Note>
-</Addition>
-</Kind>
 <Kind>
 <Name>濃霧注意報</Name>
 <Code>20</Code>
@@ -1799,25 +1901,12 @@
 </LastKind>
 </Kind>
 <Area>
-<Name>最上町</Name>
-<Code>0636200</Code>
+<Name>昭和村</Name>
+<Code>0744600</Code>
 </Area>
 <ChangeStatus>警報・注意報種別に変化無、量的予想事項等に変化有</ChangeStatus>
 </Item>
 <Item>
-<Kind>
-<Name>雷注意報</Name>
-<Code>14</Code>
-<Status>継続</Status>
-<LastKind>
-<Name>雷注意報</Name>
-<Code>14</Code>
-</LastKind>
-<Addition>
-<Note>竜巻</Note>
-<Note>ひょう</Note>
-</Addition>
-</Kind>
 <Kind>
 <Name>濃霧注意報</Name>
 <Code>20</Code>
@@ -1828,25 +1917,12 @@
 </LastKind>
 </Kind>
 <Area>
-<Name>舟形町</Name>
-<Code>0636300</Code>
+<Name>会津美里町</Name>
+<Code>0744700</Code>
 </Area>
 <ChangeStatus>警報・注意報種別に変化無、量的予想事項等に変化有</ChangeStatus>
 </Item>
 <Item>
-<Kind>
-<Name>雷注意報</Name>
-<Code>14</Code>
-<Status>継続</Status>
-<LastKind>
-<Name>雷注意報</Name>
-<Code>14</Code>
-</LastKind>
-<Addition>
-<Note>竜巻</Note>
-<Note>ひょう</Note>
-</Addition>
-</Kind>
 <Kind>
 <Name>濃霧注意報</Name>
 <Code>20</Code>
@@ -1857,25 +1933,12 @@
 </LastKind>
 </Kind>
 <Area>
-<Name>真室川町</Name>
-<Code>0636400</Code>
+<Name>西郷村</Name>
+<Code>0746100</Code>
 </Area>
 <ChangeStatus>警報・注意報種別に変化無、量的予想事項等に変化有</ChangeStatus>
 </Item>
 <Item>
-<Kind>
-<Name>雷注意報</Name>
-<Code>14</Code>
-<Status>継続</Status>
-<LastKind>
-<Name>雷注意報</Name>
-<Code>14</Code>
-</LastKind>
-<Addition>
-<Note>竜巻</Note>
-<Note>ひょう</Note>
-</Addition>
-</Kind>
 <Kind>
 <Name>濃霧注意報</Name>
 <Code>20</Code>
@@ -1886,25 +1949,12 @@
 </LastKind>
 </Kind>
 <Area>
-<Name>大蔵村</Name>
-<Code>0636500</Code>
+<Name>泉崎村</Name>
+<Code>0746400</Code>
 </Area>
 <ChangeStatus>警報・注意報種別に変化無、量的予想事項等に変化有</ChangeStatus>
 </Item>
 <Item>
-<Kind>
-<Name>雷注意報</Name>
-<Code>14</Code>
-<Status>継続</Status>
-<LastKind>
-<Name>雷注意報</Name>
-<Code>14</Code>
-</LastKind>
-<Addition>
-<Note>竜巻</Note>
-<Note>ひょう</Note>
-</Addition>
-</Kind>
 <Kind>
 <Name>濃霧注意報</Name>
 <Code>20</Code>
@@ -1915,25 +1965,12 @@
 </LastKind>
 </Kind>
 <Area>
-<Name>鮭川村</Name>
-<Code>0636600</Code>
+<Name>中島村</Name>
+<Code>0746500</Code>
 </Area>
 <ChangeStatus>警報・注意報種別に変化無、量的予想事項等に変化有</ChangeStatus>
 </Item>
 <Item>
-<Kind>
-<Name>雷注意報</Name>
-<Code>14</Code>
-<Status>継続</Status>
-<LastKind>
-<Name>雷注意報</Name>
-<Code>14</Code>
-</LastKind>
-<Addition>
-<Note>竜巻</Note>
-<Note>ひょう</Note>
-</Addition>
-</Kind>
 <Kind>
 <Name>濃霧注意報</Name>
 <Code>20</Code>
@@ -1944,25 +1981,12 @@
 </LastKind>
 </Kind>
 <Area>
-<Name>戸沢村</Name>
-<Code>0636700</Code>
+<Name>矢吹町</Name>
+<Code>0746600</Code>
 </Area>
 <ChangeStatus>警報・注意報種別に変化無、量的予想事項等に変化有</ChangeStatus>
 </Item>
 <Item>
-<Kind>
-<Name>雷注意報</Name>
-<Code>14</Code>
-<Status>継続</Status>
-<LastKind>
-<Name>雷注意報</Name>
-<Code>14</Code>
-</LastKind>
-<Addition>
-<Note>竜巻</Note>
-<Note>ひょう</Note>
-</Addition>
-</Kind>
 <Kind>
 <Name>濃霧注意報</Name>
 <Code>20</Code>
@@ -1973,25 +1997,12 @@
 </LastKind>
 </Kind>
 <Area>
-<Name>高畠町</Name>
-<Code>0638100</Code>
+<Name>棚倉町</Name>
+<Code>0748100</Code>
 </Area>
 <ChangeStatus>警報・注意報種別に変化無、量的予想事項等に変化有</ChangeStatus>
 </Item>
 <Item>
-<Kind>
-<Name>雷注意報</Name>
-<Code>14</Code>
-<Status>継続</Status>
-<LastKind>
-<Name>雷注意報</Name>
-<Code>14</Code>
-</LastKind>
-<Addition>
-<Note>竜巻</Note>
-<Note>ひょう</Note>
-</Addition>
-</Kind>
 <Kind>
 <Name>濃霧注意報</Name>
 <Code>20</Code>
@@ -2002,25 +2013,12 @@
 </LastKind>
 </Kind>
 <Area>
-<Name>川西町</Name>
-<Code>0638200</Code>
+<Name>矢祭町</Name>
+<Code>0748200</Code>
 </Area>
 <ChangeStatus>警報・注意報種別に変化無、量的予想事項等に変化有</ChangeStatus>
 </Item>
 <Item>
-<Kind>
-<Name>雷注意報</Name>
-<Code>14</Code>
-<Status>継続</Status>
-<LastKind>
-<Name>雷注意報</Name>
-<Code>14</Code>
-</LastKind>
-<Addition>
-<Note>竜巻</Note>
-<Note>ひょう</Note>
-</Addition>
-</Kind>
 <Kind>
 <Name>濃霧注意報</Name>
 <Code>20</Code>
@@ -2031,25 +2029,12 @@
 </LastKind>
 </Kind>
 <Area>
-<Name>小国町</Name>
-<Code>0640100</Code>
+<Name>塙町</Name>
+<Code>0748300</Code>
 </Area>
 <ChangeStatus>警報・注意報種別に変化無、量的予想事項等に変化有</ChangeStatus>
 </Item>
 <Item>
-<Kind>
-<Name>雷注意報</Name>
-<Code>14</Code>
-<Status>継続</Status>
-<LastKind>
-<Name>雷注意報</Name>
-<Code>14</Code>
-</LastKind>
-<Addition>
-<Note>竜巻</Note>
-<Note>ひょう</Note>
-</Addition>
-</Kind>
 <Kind>
 <Name>濃霧注意報</Name>
 <Code>20</Code>
@@ -2060,25 +2045,12 @@
 </LastKind>
 </Kind>
 <Area>
-<Name>白鷹町</Name>
-<Code>0640200</Code>
+<Name>鮫川村</Name>
+<Code>0748400</Code>
 </Area>
 <ChangeStatus>警報・注意報種別に変化無、量的予想事項等に変化有</ChangeStatus>
 </Item>
 <Item>
-<Kind>
-<Name>雷注意報</Name>
-<Code>14</Code>
-<Status>継続</Status>
-<LastKind>
-<Name>雷注意報</Name>
-<Code>14</Code>
-</LastKind>
-<Addition>
-<Note>竜巻</Note>
-<Note>ひょう</Note>
-</Addition>
-</Kind>
 <Kind>
 <Name>濃霧注意報</Name>
 <Code>20</Code>
@@ -2089,68 +2061,264 @@
 </LastKind>
 </Kind>
 <Area>
-<Name>飯豊町</Name>
-<Code>0640300</Code>
+<Name>石川町</Name>
+<Code>0750100</Code>
 </Area>
 <ChangeStatus>警報・注意報種別に変化無、量的予想事項等に変化有</ChangeStatus>
 </Item>
 <Item>
 <Kind>
-<Name>雷注意報</Name>
-<Code>14</Code>
+<Name>濃霧注意報</Name>
+<Code>20</Code>
 <Status>継続</Status>
 <LastKind>
-<Name>雷注意報</Name>
-<Code>14</Code>
+<Name>濃霧注意報</Name>
+<Code>20</Code>
 </LastKind>
-<Addition>
-<Note>竜巻</Note>
-<Note>ひょう</Note>
-</Addition>
 </Kind>
 <Area>
-<Name>三川町</Name>
-<Code>0642600</Code>
+<Name>玉川村</Name>
+<Code>0750200</Code>
 </Area>
 <ChangeStatus>警報・注意報種別に変化無、量的予想事項等に変化有</ChangeStatus>
 </Item>
 <Item>
 <Kind>
-<Name>雷注意報</Name>
-<Code>14</Code>
+<Name>濃霧注意報</Name>
+<Code>20</Code>
 <Status>継続</Status>
 <LastKind>
-<Name>雷注意報</Name>
-<Code>14</Code>
+<Name>濃霧注意報</Name>
+<Code>20</Code>
 </LastKind>
-<Addition>
-<Note>竜巻</Note>
-<Note>ひょう</Note>
-</Addition>
 </Kind>
 <Area>
-<Name>庄内町</Name>
-<Code>0642800</Code>
+<Name>平田村</Name>
+<Code>0750300</Code>
 </Area>
 <ChangeStatus>警報・注意報種別に変化無、量的予想事項等に変化有</ChangeStatus>
 </Item>
 <Item>
 <Kind>
-<Name>雷注意報</Name>
-<Code>14</Code>
+<Name>濃霧注意報</Name>
+<Code>20</Code>
 <Status>継続</Status>
 <LastKind>
-<Name>雷注意報</Name>
-<Code>14</Code>
+<Name>濃霧注意報</Name>
+<Code>20</Code>
 </LastKind>
-<Addition>
-<Note>竜巻</Note>
-<Note>ひょう</Note>
-</Addition>
 </Kind>
 <Area>
-<Name>遊佐町</Name>
-<Code>0646100</Code>
+<Name>浅川町</Name>
+<Code>0750400</Code>
+</Area>
+<ChangeStatus>警報・注意報種別に変化無、量的予想事項等に変化有</ChangeStatus>
+</Item>
+<Item>
+<Kind>
+<Name>濃霧注意報</Name>
+<Code>20</Code>
+<Status>継続</Status>
+<LastKind>
+<Name>濃霧注意報</Name>
+<Code>20</Code>
+</LastKind>
+</Kind>
+<Area>
+<Name>古殿町</Name>
+<Code>0750500</Code>
+</Area>
+<ChangeStatus>警報・注意報種別に変化無、量的予想事項等に変化有</ChangeStatus>
+</Item>
+<Item>
+<Kind>
+<Name>濃霧注意報</Name>
+<Code>20</Code>
+<Status>継続</Status>
+<LastKind>
+<Name>濃霧注意報</Name>
+<Code>20</Code>
+</LastKind>
+</Kind>
+<Area>
+<Name>三春町</Name>
+<Code>0752100</Code>
+</Area>
+<ChangeStatus>警報・注意報種別に変化無、量的予想事項等に変化有</ChangeStatus>
+</Item>
+<Item>
+<Kind>
+<Name>濃霧注意報</Name>
+<Code>20</Code>
+<Status>継続</Status>
+<LastKind>
+<Name>濃霧注意報</Name>
+<Code>20</Code>
+</LastKind>
+</Kind>
+<Area>
+<Name>小野町</Name>
+<Code>0752200</Code>
+</Area>
+<ChangeStatus>警報・注意報種別に変化無、量的予想事項等に変化有</ChangeStatus>
+</Item>
+<Item>
+<Kind>
+<Name>濃霧注意報</Name>
+<Code>20</Code>
+<Status>継続</Status>
+<LastKind>
+<Name>濃霧注意報</Name>
+<Code>20</Code>
+</LastKind>
+</Kind>
+<Area>
+<Name>広野町</Name>
+<Code>0754100</Code>
+</Area>
+<ChangeStatus>警報・注意報種別に変化無、量的予想事項等に変化有</ChangeStatus>
+</Item>
+<Item>
+<Kind>
+<Name>濃霧注意報</Name>
+<Code>20</Code>
+<Status>継続</Status>
+<LastKind>
+<Name>濃霧注意報</Name>
+<Code>20</Code>
+</LastKind>
+</Kind>
+<Area>
+<Name>楢葉町</Name>
+<Code>0754200</Code>
+</Area>
+<ChangeStatus>警報・注意報種別に変化無、量的予想事項等に変化有</ChangeStatus>
+</Item>
+<Item>
+<Kind>
+<Name>濃霧注意報</Name>
+<Code>20</Code>
+<Status>継続</Status>
+<LastKind>
+<Name>濃霧注意報</Name>
+<Code>20</Code>
+</LastKind>
+</Kind>
+<Area>
+<Name>富岡町</Name>
+<Code>0754300</Code>
+</Area>
+<ChangeStatus>警報・注意報種別に変化無、量的予想事項等に変化有</ChangeStatus>
+</Item>
+<Item>
+<Kind>
+<Name>濃霧注意報</Name>
+<Code>20</Code>
+<Status>継続</Status>
+<LastKind>
+<Name>濃霧注意報</Name>
+<Code>20</Code>
+</LastKind>
+</Kind>
+<Area>
+<Name>川内村</Name>
+<Code>0754400</Code>
+</Area>
+<ChangeStatus>警報・注意報種別に変化無、量的予想事項等に変化有</ChangeStatus>
+</Item>
+<Item>
+<Kind>
+<Name>濃霧注意報</Name>
+<Code>20</Code>
+<Status>継続</Status>
+<LastKind>
+<Name>濃霧注意報</Name>
+<Code>20</Code>
+</LastKind>
+</Kind>
+<Area>
+<Name>大熊町</Name>
+<Code>0754500</Code>
+</Area>
+<ChangeStatus>警報・注意報種別に変化無、量的予想事項等に変化有</ChangeStatus>
+</Item>
+<Item>
+<Kind>
+<Name>濃霧注意報</Name>
+<Code>20</Code>
+<Status>継続</Status>
+<LastKind>
+<Name>濃霧注意報</Name>
+<Code>20</Code>
+</LastKind>
+</Kind>
+<Area>
+<Name>双葉町</Name>
+<Code>0754600</Code>
+</Area>
+<ChangeStatus>警報・注意報種別に変化無、量的予想事項等に変化有</ChangeStatus>
+</Item>
+<Item>
+<Kind>
+<Name>濃霧注意報</Name>
+<Code>20</Code>
+<Status>継続</Status>
+<LastKind>
+<Name>濃霧注意報</Name>
+<Code>20</Code>
+</LastKind>
+</Kind>
+<Area>
+<Name>浪江町</Name>
+<Code>0754700</Code>
+</Area>
+<ChangeStatus>警報・注意報種別に変化無、量的予想事項等に変化有</ChangeStatus>
+</Item>
+<Item>
+<Kind>
+<Name>濃霧注意報</Name>
+<Code>20</Code>
+<Status>継続</Status>
+<LastKind>
+<Name>濃霧注意報</Name>
+<Code>20</Code>
+</LastKind>
+</Kind>
+<Area>
+<Name>葛尾村</Name>
+<Code>0754800</Code>
+</Area>
+<ChangeStatus>警報・注意報種別に変化無、量的予想事項等に変化有</ChangeStatus>
+</Item>
+<Item>
+<Kind>
+<Name>濃霧注意報</Name>
+<Code>20</Code>
+<Status>継続</Status>
+<LastKind>
+<Name>濃霧注意報</Name>
+<Code>20</Code>
+</LastKind>
+</Kind>
+<Area>
+<Name>新地町</Name>
+<Code>0756100</Code>
+</Area>
+<ChangeStatus>警報・注意報種別に変化無、量的予想事項等に変化有</ChangeStatus>
+</Item>
+<Item>
+<Kind>
+<Name>濃霧注意報</Name>
+<Code>20</Code>
+<Status>継続</Status>
+<LastKind>
+<Name>濃霧注意報</Name>
+<Code>20</Code>
+</LastKind>
+</Kind>
+<Area>
+<Name>飯舘村</Name>
+<Code>0756400</Code>
 </Area>
 <ChangeStatus>警報・注意報種別に変化無、量的予想事項等に変化有</ChangeStatus>
 </Item>
@@ -2159,112 +2327,113 @@
 <TimeSeriesInfo>
 <TimeDefines>
 <TimeDefine timeId="1">
-<DateTime>2026-11-28T03:00:00+09:00</DateTime>
+<DateTime>2026-12-01T03:00:00+09:00</DateTime>
 <Duration>PT3H</Duration>
-<Name>２８日明け方</Name>
+<Name>１日明け方</Name>
 </TimeDefine>
 <TimeDefine timeId="2">
-<DateTime>2026-11-28T06:00:00+09:00</DateTime>
+<DateTime>2026-12-01T06:00:00+09:00</DateTime>
 <Duration>PT3H</Duration>
-<Name>２８日朝</Name>
+<Name>１日朝</Name>
 </TimeDefine>
 <TimeDefine timeId="3">
-<DateTime>2026-11-28T09:00:00+09:00</DateTime>
+<DateTime>2026-12-01T09:00:00+09:00</DateTime>
 <Duration>PT3H</Duration>
-<Name>２８日昼前</Name>
+<Name>１日昼前</Name>
 </TimeDefine>
 <TimeDefine timeId="4">
-<DateTime>2026-11-28T12:00:00+09:00</DateTime>
+<DateTime>2026-12-01T12:00:00+09:00</DateTime>
 <Duration>PT3H</Duration>
-<Name>２８日昼過ぎ</Name>
+<Name>１日昼過ぎ</Name>
 </TimeDefine>
 <TimeDefine timeId="5">
-<DateTime>2026-11-28T15:00:00+09:00</DateTime>
+<DateTime>2026-12-01T15:00:00+09:00</DateTime>
 <Duration>PT3H</Duration>
-<Name>２８日夕方</Name>
+<Name>１日夕方</Name>
 </TimeDefine>
 <TimeDefine timeId="6">
-<DateTime>2026-11-28T18:00:00+09:00</DateTime>
+<DateTime>2026-12-01T18:00:00+09:00</DateTime>
 <Duration>PT3H</Duration>
-<Name>２８日夜のはじめ頃</Name>
+<Name>１日夜のはじめ頃</Name>
 </TimeDefine>
 <TimeDefine timeId="7">
-<DateTime>2026-11-28T21:00:00+09:00</DateTime>
+<DateTime>2026-12-01T21:00:00+09:00</DateTime>
 <Duration>PT3H</Duration>
-<Name>２８日夜遅く</Name>
+<Name>１日夜遅く</Name>
 </TimeDefine>
 <TimeDefine timeId="8">
-<DateTime>2026-11-29T00:00:00+09:00</DateTime>
+<DateTime>2026-12-02T00:00:00+09:00</DateTime>
 <Duration>PT3H</Duration>
-<Name>２９日未明</Name>
+<Name>２日未明</Name>
 </TimeDefine>
 <TimeDefine timeId="9">
-<DateTime>2026-11-29T03:00:00+09:00</DateTime>
+<DateTime>2026-12-02T03:00:00+09:00</DateTime>
 <Duration>PT3H</Duration>
-<Name>２９日明け方</Name>
+<Name>２日明け方</Name>
 </TimeDefine>
 </TimeDefines>
 <Item>
 <Kind>
-<Name>雷注意報</Name>
-<Code>14</Code>
+<Name>濃霧注意報</Name>
+<Code>20</Code>
 <Property>
 <Type>危険度</Type>
 <SignificancyPart>
 <Base>
-<Significancy refID="1" type="雷危険度">
+<Significancy refID="1" type="濃霧危険度">
 <Name>注意報級未満</Name>
 <Code>00</Code>
 </Significancy>
-<Significancy refID="2" type="雷危険度">
+<Significancy refID="2" type="濃霧危険度">
 <Name>注意報級</Name>
 <Code>10</Code>
 </Significancy>
-<Significancy refID="3" type="雷危険度">
+<Significancy refID="3" type="濃霧危険度">
 <Name>注意報級</Name>
 <Code>10</Code>
 </Significancy>
-<Significancy refID="4" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
+<Significancy refID="4" type="濃霧危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
 </Significancy>
-<Significancy refID="5" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
+<Significancy refID="5" type="濃霧危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
 </Significancy>
-<Significancy refID="6" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
+<Significancy refID="6" type="濃霧危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
 </Significancy>
-<Significancy refID="7" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
+<Significancy refID="7" type="濃霧危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
 </Significancy>
-<Significancy refID="8" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
+<Significancy refID="8" type="濃霧危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
 </Significancy>
-<Significancy refID="9" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
+<Significancy refID="9" type="濃霧危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
 </Significancy>
-<Addition>
-<Note>竜巻</Note>
-<Note>ひょう</Note>
-</Addition>
 </Base>
 </SignificancyPart>
-<SubsequentSignificancyPart>
+</Property>
+<Property>
+<Type>濃霧</Type>
+<VisibilityPart>
 <Base>
-<Significancy type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Sentence>以後も注意報級</Sentence>
+<jmx_eb:Visibility condition="以下" description="１００メートル以下" type="視程" unit="m">100</jmx_eb:Visibility>
 </Base>
-</SubsequentSignificancyPart>
+</VisibilityPart>
 </Property>
 </Kind>
+<Area>
+<Name>福島市</Name>
+<Code>0720100</Code>
+</Area>
+</Item>
+<Item>
 <Kind>
 <Name>濃霧注意報</Name>
 <Code>20</Code>
@@ -2321,71 +2490,11 @@
 </Property>
 </Kind>
 <Area>
-<Name>山形市</Name>
-<Code>0620100</Code>
+<Name>会津若松市</Name>
+<Code>0720200</Code>
 </Area>
 </Item>
 <Item>
-<Kind>
-<Name>雷注意報</Name>
-<Code>14</Code>
-<Property>
-<Type>危険度</Type>
-<SignificancyPart>
-<Base>
-<Significancy refID="1" type="雷危険度">
-<Name>注意報級未満</Name>
-<Code>00</Code>
-</Significancy>
-<Significancy refID="2" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="3" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="4" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="5" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="6" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="7" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="8" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="9" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Addition>
-<Note>竜巻</Note>
-<Note>ひょう</Note>
-</Addition>
-</Base>
-</SignificancyPart>
-<SubsequentSignificancyPart>
-<Base>
-<Significancy type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Sentence>以後も注意報級</Sentence>
-</Base>
-</SubsequentSignificancyPart>
-</Property>
-</Kind>
 <Kind>
 <Name>濃霧注意報</Name>
 <Code>20</Code>
@@ -2442,203 +2551,11 @@
 </Property>
 </Kind>
 <Area>
-<Name>米沢市</Name>
-<Code>0620200</Code>
+<Name>郡山市</Name>
+<Code>0720301</Code>
 </Area>
 </Item>
 <Item>
-<Kind>
-<Name>雷注意報</Name>
-<Code>14</Code>
-<Property>
-<Type>危険度</Type>
-<SignificancyPart>
-<Base>
-<Significancy refID="1" type="雷危険度">
-<Name>注意報級未満</Name>
-<Code>00</Code>
-</Significancy>
-<Significancy refID="2" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="3" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="4" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="5" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="6" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="7" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="8" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="9" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Addition>
-<Note>竜巻</Note>
-<Note>ひょう</Note>
-</Addition>
-</Base>
-</SignificancyPart>
-<SubsequentSignificancyPart>
-<Base>
-<Significancy type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Sentence>以後も注意報級</Sentence>
-</Base>
-</SubsequentSignificancyPart>
-</Property>
-</Kind>
-<Area>
-<Name>鶴岡市</Name>
-<Code>0620300</Code>
-</Area>
-</Item>
-<Item>
-<Kind>
-<Name>雷注意報</Name>
-<Code>14</Code>
-<Property>
-<Type>危険度</Type>
-<SignificancyPart>
-<Base>
-<Significancy refID="1" type="雷危険度">
-<Name>注意報級未満</Name>
-<Code>00</Code>
-</Significancy>
-<Significancy refID="2" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="3" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="4" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="5" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="6" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="7" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="8" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="9" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Addition>
-<Note>竜巻</Note>
-<Note>ひょう</Note>
-</Addition>
-</Base>
-</SignificancyPart>
-<SubsequentSignificancyPart>
-<Base>
-<Significancy type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Sentence>以後も注意報級</Sentence>
-</Base>
-</SubsequentSignificancyPart>
-</Property>
-</Kind>
-<Area>
-<Name>酒田市</Name>
-<Code>0620400</Code>
-</Area>
-</Item>
-<Item>
-<Kind>
-<Name>雷注意報</Name>
-<Code>14</Code>
-<Property>
-<Type>危険度</Type>
-<SignificancyPart>
-<Base>
-<Significancy refID="1" type="雷危険度">
-<Name>注意報級未満</Name>
-<Code>00</Code>
-</Significancy>
-<Significancy refID="2" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="3" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="4" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="5" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="6" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="7" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="8" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="9" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Addition>
-<Note>竜巻</Note>
-<Note>ひょう</Note>
-</Addition>
-</Base>
-</SignificancyPart>
-<SubsequentSignificancyPart>
-<Base>
-<Significancy type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Sentence>以後も注意報級</Sentence>
-</Base>
-</SubsequentSignificancyPart>
-</Property>
-</Kind>
 <Kind>
 <Name>濃霧注意報</Name>
 <Code>20</Code>
@@ -2695,71 +2612,78 @@
 </Property>
 </Kind>
 <Area>
-<Name>新庄市</Name>
-<Code>0620500</Code>
+<Name>郡山市湖南</Name>
+<Code>0720302</Code>
 </Area>
 </Item>
 <Item>
 <Kind>
-<Name>雷注意報</Name>
-<Code>14</Code>
+<Name>濃霧注意報</Name>
+<Code>20</Code>
 <Property>
 <Type>危険度</Type>
 <SignificancyPart>
 <Base>
-<Significancy refID="1" type="雷危険度">
+<Local>
+<AreaName>陸上</AreaName>
+<Significancy refID="1" type="濃霧危険度">
+<Name>注意報級</Name>
+<Code>10</Code>
+</Significancy>
+<Significancy refID="2" type="濃霧危険度">
+<Name>注意報級</Name>
+<Code>10</Code>
+</Significancy>
+<Significancy refID="3" type="濃霧危険度">
+<Name>注意報級</Name>
+<Code>10</Code>
+</Significancy>
+<Significancy refID="4" type="濃霧危険度">
 <Name>注意報級未満</Name>
 <Code>00</Code>
 </Significancy>
-<Significancy refID="2" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
+<Significancy refID="5" type="濃霧危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
 </Significancy>
-<Significancy refID="3" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
+<Significancy refID="6" type="濃霧危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
 </Significancy>
-<Significancy refID="4" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
+<Significancy refID="7" type="濃霧危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
 </Significancy>
-<Significancy refID="5" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
+<Significancy refID="8" type="濃霧危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
 </Significancy>
-<Significancy refID="6" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
+<Significancy refID="9" type="濃霧危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
 </Significancy>
-<Significancy refID="7" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="8" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="9" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Addition>
-<Note>竜巻</Note>
-<Note>ひょう</Note>
-</Addition>
+</Local>
 </Base>
 </SignificancyPart>
-<SubsequentSignificancyPart>
+</Property>
+<Property>
+<Type>濃霧</Type>
+<VisibilityPart>
 <Base>
-<Significancy type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Sentence>以後も注意報級</Sentence>
+<Local>
+<AreaName>陸上</AreaName>
+<jmx_eb:Visibility condition="以下" description="１００メートル以下" type="視程" unit="m">100</jmx_eb:Visibility>
+</Local>
 </Base>
-</SubsequentSignificancyPart>
+</VisibilityPart>
 </Property>
 </Kind>
+<Area>
+<Name>いわき市</Name>
+<Code>0720400</Code>
+</Area>
+</Item>
+<Item>
 <Kind>
 <Name>濃霧注意報</Name>
 <Code>20</Code>
@@ -2816,71 +2740,11 @@
 </Property>
 </Kind>
 <Area>
-<Name>寒河江市</Name>
-<Code>0620600</Code>
+<Name>白河市</Name>
+<Code>0720500</Code>
 </Area>
 </Item>
 <Item>
-<Kind>
-<Name>雷注意報</Name>
-<Code>14</Code>
-<Property>
-<Type>危険度</Type>
-<SignificancyPart>
-<Base>
-<Significancy refID="1" type="雷危険度">
-<Name>注意報級未満</Name>
-<Code>00</Code>
-</Significancy>
-<Significancy refID="2" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="3" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="4" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="5" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="6" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="7" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="8" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="9" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Addition>
-<Note>竜巻</Note>
-<Note>ひょう</Note>
-</Addition>
-</Base>
-</SignificancyPart>
-<SubsequentSignificancyPart>
-<Base>
-<Significancy type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Sentence>以後も注意報級</Sentence>
-</Base>
-</SubsequentSignificancyPart>
-</Property>
-</Kind>
 <Kind>
 <Name>濃霧注意報</Name>
 <Code>20</Code>
@@ -2937,71 +2801,11 @@
 </Property>
 </Kind>
 <Area>
-<Name>上山市</Name>
-<Code>0620700</Code>
+<Name>須賀川市</Name>
+<Code>0720700</Code>
 </Area>
 </Item>
 <Item>
-<Kind>
-<Name>雷注意報</Name>
-<Code>14</Code>
-<Property>
-<Type>危険度</Type>
-<SignificancyPart>
-<Base>
-<Significancy refID="1" type="雷危険度">
-<Name>注意報級未満</Name>
-<Code>00</Code>
-</Significancy>
-<Significancy refID="2" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="3" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="4" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="5" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="6" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="7" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="8" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="9" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Addition>
-<Note>竜巻</Note>
-<Note>ひょう</Note>
-</Addition>
-</Base>
-</SignificancyPart>
-<SubsequentSignificancyPart>
-<Base>
-<Significancy type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Sentence>以後も注意報級</Sentence>
-</Base>
-</SubsequentSignificancyPart>
-</Property>
-</Kind>
 <Kind>
 <Name>濃霧注意報</Name>
 <Code>20</Code>
@@ -3058,71 +2862,78 @@
 </Property>
 </Kind>
 <Area>
-<Name>村山市</Name>
-<Code>0620800</Code>
+<Name>喜多方市</Name>
+<Code>0720800</Code>
 </Area>
 </Item>
 <Item>
 <Kind>
-<Name>雷注意報</Name>
-<Code>14</Code>
+<Name>濃霧注意報</Name>
+<Code>20</Code>
 <Property>
 <Type>危険度</Type>
 <SignificancyPart>
 <Base>
-<Significancy refID="1" type="雷危険度">
+<Local>
+<AreaName>陸上</AreaName>
+<Significancy refID="1" type="濃霧危険度">
+<Name>注意報級</Name>
+<Code>10</Code>
+</Significancy>
+<Significancy refID="2" type="濃霧危険度">
+<Name>注意報級</Name>
+<Code>10</Code>
+</Significancy>
+<Significancy refID="3" type="濃霧危険度">
+<Name>注意報級</Name>
+<Code>10</Code>
+</Significancy>
+<Significancy refID="4" type="濃霧危険度">
 <Name>注意報級未満</Name>
 <Code>00</Code>
 </Significancy>
-<Significancy refID="2" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
+<Significancy refID="5" type="濃霧危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
 </Significancy>
-<Significancy refID="3" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
+<Significancy refID="6" type="濃霧危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
 </Significancy>
-<Significancy refID="4" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
+<Significancy refID="7" type="濃霧危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
 </Significancy>
-<Significancy refID="5" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
+<Significancy refID="8" type="濃霧危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
 </Significancy>
-<Significancy refID="6" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
+<Significancy refID="9" type="濃霧危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
 </Significancy>
-<Significancy refID="7" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="8" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="9" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Addition>
-<Note>竜巻</Note>
-<Note>ひょう</Note>
-</Addition>
+</Local>
 </Base>
 </SignificancyPart>
-<SubsequentSignificancyPart>
+</Property>
+<Property>
+<Type>濃霧</Type>
+<VisibilityPart>
 <Base>
-<Significancy type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Sentence>以後も注意報級</Sentence>
+<Local>
+<AreaName>陸上</AreaName>
+<jmx_eb:Visibility condition="以下" description="１００メートル以下" type="視程" unit="m">100</jmx_eb:Visibility>
+</Local>
 </Base>
-</SubsequentSignificancyPart>
+</VisibilityPart>
 </Property>
 </Kind>
+<Area>
+<Name>相馬市</Name>
+<Code>0720900</Code>
+</Area>
+</Item>
+<Item>
 <Kind>
 <Name>濃霧注意報</Name>
 <Code>20</Code>
@@ -3179,71 +2990,11 @@
 </Property>
 </Kind>
 <Area>
-<Name>長井市</Name>
-<Code>0620900</Code>
+<Name>二本松市</Name>
+<Code>0721000</Code>
 </Area>
 </Item>
 <Item>
-<Kind>
-<Name>雷注意報</Name>
-<Code>14</Code>
-<Property>
-<Type>危険度</Type>
-<SignificancyPart>
-<Base>
-<Significancy refID="1" type="雷危険度">
-<Name>注意報級未満</Name>
-<Code>00</Code>
-</Significancy>
-<Significancy refID="2" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="3" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="4" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="5" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="6" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="7" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="8" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="9" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Addition>
-<Note>竜巻</Note>
-<Note>ひょう</Note>
-</Addition>
-</Base>
-</SignificancyPart>
-<SubsequentSignificancyPart>
-<Base>
-<Significancy type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Sentence>以後も注意報級</Sentence>
-</Base>
-</SubsequentSignificancyPart>
-</Property>
-</Kind>
 <Kind>
 <Name>濃霧注意報</Name>
 <Code>20</Code>
@@ -3300,71 +3051,78 @@
 </Property>
 </Kind>
 <Area>
-<Name>天童市</Name>
-<Code>0621000</Code>
+<Name>田村市</Name>
+<Code>0721100</Code>
 </Area>
 </Item>
 <Item>
 <Kind>
-<Name>雷注意報</Name>
-<Code>14</Code>
+<Name>濃霧注意報</Name>
+<Code>20</Code>
 <Property>
 <Type>危険度</Type>
 <SignificancyPart>
 <Base>
-<Significancy refID="1" type="雷危険度">
+<Local>
+<AreaName>陸上</AreaName>
+<Significancy refID="1" type="濃霧危険度">
+<Name>注意報級</Name>
+<Code>10</Code>
+</Significancy>
+<Significancy refID="2" type="濃霧危険度">
+<Name>注意報級</Name>
+<Code>10</Code>
+</Significancy>
+<Significancy refID="3" type="濃霧危険度">
+<Name>注意報級</Name>
+<Code>10</Code>
+</Significancy>
+<Significancy refID="4" type="濃霧危険度">
 <Name>注意報級未満</Name>
 <Code>00</Code>
 </Significancy>
-<Significancy refID="2" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
+<Significancy refID="5" type="濃霧危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
 </Significancy>
-<Significancy refID="3" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
+<Significancy refID="6" type="濃霧危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
 </Significancy>
-<Significancy refID="4" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
+<Significancy refID="7" type="濃霧危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
 </Significancy>
-<Significancy refID="5" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
+<Significancy refID="8" type="濃霧危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
 </Significancy>
-<Significancy refID="6" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
+<Significancy refID="9" type="濃霧危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
 </Significancy>
-<Significancy refID="7" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="8" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="9" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Addition>
-<Note>竜巻</Note>
-<Note>ひょう</Note>
-</Addition>
+</Local>
 </Base>
 </SignificancyPart>
-<SubsequentSignificancyPart>
+</Property>
+<Property>
+<Type>濃霧</Type>
+<VisibilityPart>
 <Base>
-<Significancy type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Sentence>以後も注意報級</Sentence>
+<Local>
+<AreaName>陸上</AreaName>
+<jmx_eb:Visibility condition="以下" description="１００メートル以下" type="視程" unit="m">100</jmx_eb:Visibility>
+</Local>
 </Base>
-</SubsequentSignificancyPart>
+</VisibilityPart>
 </Property>
 </Kind>
+<Area>
+<Name>南相馬市</Name>
+<Code>0721200</Code>
+</Area>
+</Item>
+<Item>
 <Kind>
 <Name>濃霧注意報</Name>
 <Code>20</Code>
@@ -3421,71 +3179,11 @@
 </Property>
 </Kind>
 <Area>
-<Name>東根市</Name>
-<Code>0621100</Code>
+<Name>伊達市</Name>
+<Code>0721300</Code>
 </Area>
 </Item>
 <Item>
-<Kind>
-<Name>雷注意報</Name>
-<Code>14</Code>
-<Property>
-<Type>危険度</Type>
-<SignificancyPart>
-<Base>
-<Significancy refID="1" type="雷危険度">
-<Name>注意報級未満</Name>
-<Code>00</Code>
-</Significancy>
-<Significancy refID="2" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="3" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="4" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="5" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="6" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="7" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="8" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="9" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Addition>
-<Note>竜巻</Note>
-<Note>ひょう</Note>
-</Addition>
-</Base>
-</SignificancyPart>
-<SubsequentSignificancyPart>
-<Base>
-<Significancy type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Sentence>以後も注意報級</Sentence>
-</Base>
-</SubsequentSignificancyPart>
-</Property>
-</Kind>
 <Kind>
 <Name>濃霧注意報</Name>
 <Code>20</Code>
@@ -3542,71 +3240,11 @@
 </Property>
 </Kind>
 <Area>
-<Name>尾花沢市</Name>
-<Code>0621200</Code>
+<Name>本宮市</Name>
+<Code>0721400</Code>
 </Area>
 </Item>
 <Item>
-<Kind>
-<Name>雷注意報</Name>
-<Code>14</Code>
-<Property>
-<Type>危険度</Type>
-<SignificancyPart>
-<Base>
-<Significancy refID="1" type="雷危険度">
-<Name>注意報級未満</Name>
-<Code>00</Code>
-</Significancy>
-<Significancy refID="2" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="3" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="4" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="5" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="6" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="7" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="8" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="9" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Addition>
-<Note>竜巻</Note>
-<Note>ひょう</Note>
-</Addition>
-</Base>
-</SignificancyPart>
-<SubsequentSignificancyPart>
-<Base>
-<Significancy type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Sentence>以後も注意報級</Sentence>
-</Base>
-</SubsequentSignificancyPart>
-</Property>
-</Kind>
 <Kind>
 <Name>濃霧注意報</Name>
 <Code>20</Code>
@@ -3663,71 +3301,11 @@
 </Property>
 </Kind>
 <Area>
-<Name>南陽市</Name>
-<Code>0621300</Code>
+<Name>桑折町</Name>
+<Code>0730100</Code>
 </Area>
 </Item>
 <Item>
-<Kind>
-<Name>雷注意報</Name>
-<Code>14</Code>
-<Property>
-<Type>危険度</Type>
-<SignificancyPart>
-<Base>
-<Significancy refID="1" type="雷危険度">
-<Name>注意報級未満</Name>
-<Code>00</Code>
-</Significancy>
-<Significancy refID="2" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="3" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="4" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="5" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="6" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="7" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="8" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="9" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Addition>
-<Note>竜巻</Note>
-<Note>ひょう</Note>
-</Addition>
-</Base>
-</SignificancyPart>
-<SubsequentSignificancyPart>
-<Base>
-<Significancy type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Sentence>以後も注意報級</Sentence>
-</Base>
-</SubsequentSignificancyPart>
-</Property>
-</Kind>
 <Kind>
 <Name>濃霧注意報</Name>
 <Code>20</Code>
@@ -3784,71 +3362,11 @@
 </Property>
 </Kind>
 <Area>
-<Name>山辺町</Name>
-<Code>0630100</Code>
+<Name>国見町</Name>
+<Code>0730300</Code>
 </Area>
 </Item>
 <Item>
-<Kind>
-<Name>雷注意報</Name>
-<Code>14</Code>
-<Property>
-<Type>危険度</Type>
-<SignificancyPart>
-<Base>
-<Significancy refID="1" type="雷危険度">
-<Name>注意報級未満</Name>
-<Code>00</Code>
-</Significancy>
-<Significancy refID="2" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="3" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="4" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="5" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="6" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="7" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="8" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="9" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Addition>
-<Note>竜巻</Note>
-<Note>ひょう</Note>
-</Addition>
-</Base>
-</SignificancyPart>
-<SubsequentSignificancyPart>
-<Base>
-<Significancy type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Sentence>以後も注意報級</Sentence>
-</Base>
-</SubsequentSignificancyPart>
-</Property>
-</Kind>
 <Kind>
 <Name>濃霧注意報</Name>
 <Code>20</Code>
@@ -3905,71 +3423,11 @@
 </Property>
 </Kind>
 <Area>
-<Name>中山町</Name>
-<Code>0630200</Code>
+<Name>川俣町</Name>
+<Code>0730800</Code>
 </Area>
 </Item>
 <Item>
-<Kind>
-<Name>雷注意報</Name>
-<Code>14</Code>
-<Property>
-<Type>危険度</Type>
-<SignificancyPart>
-<Base>
-<Significancy refID="1" type="雷危険度">
-<Name>注意報級未満</Name>
-<Code>00</Code>
-</Significancy>
-<Significancy refID="2" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="3" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="4" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="5" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="6" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="7" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="8" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="9" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Addition>
-<Note>竜巻</Note>
-<Note>ひょう</Note>
-</Addition>
-</Base>
-</SignificancyPart>
-<SubsequentSignificancyPart>
-<Base>
-<Significancy type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Sentence>以後も注意報級</Sentence>
-</Base>
-</SubsequentSignificancyPart>
-</Property>
-</Kind>
 <Kind>
 <Name>濃霧注意報</Name>
 <Code>20</Code>
@@ -4026,71 +3484,11 @@
 </Property>
 </Kind>
 <Area>
-<Name>河北町</Name>
-<Code>0632100</Code>
+<Name>大玉村</Name>
+<Code>0732200</Code>
 </Area>
 </Item>
 <Item>
-<Kind>
-<Name>雷注意報</Name>
-<Code>14</Code>
-<Property>
-<Type>危険度</Type>
-<SignificancyPart>
-<Base>
-<Significancy refID="1" type="雷危険度">
-<Name>注意報級未満</Name>
-<Code>00</Code>
-</Significancy>
-<Significancy refID="2" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="3" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="4" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="5" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="6" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="7" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="8" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="9" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Addition>
-<Note>竜巻</Note>
-<Note>ひょう</Note>
-</Addition>
-</Base>
-</SignificancyPart>
-<SubsequentSignificancyPart>
-<Base>
-<Significancy type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Sentence>以後も注意報級</Sentence>
-</Base>
-</SubsequentSignificancyPart>
-</Property>
-</Kind>
 <Kind>
 <Name>濃霧注意報</Name>
 <Code>20</Code>
@@ -4147,71 +3545,11 @@
 </Property>
 </Kind>
 <Area>
-<Name>西川町</Name>
-<Code>0632200</Code>
+<Name>鏡石町</Name>
+<Code>0734200</Code>
 </Area>
 </Item>
 <Item>
-<Kind>
-<Name>雷注意報</Name>
-<Code>14</Code>
-<Property>
-<Type>危険度</Type>
-<SignificancyPart>
-<Base>
-<Significancy refID="1" type="雷危険度">
-<Name>注意報級未満</Name>
-<Code>00</Code>
-</Significancy>
-<Significancy refID="2" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="3" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="4" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="5" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="6" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="7" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="8" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="9" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Addition>
-<Note>竜巻</Note>
-<Note>ひょう</Note>
-</Addition>
-</Base>
-</SignificancyPart>
-<SubsequentSignificancyPart>
-<Base>
-<Significancy type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Sentence>以後も注意報級</Sentence>
-</Base>
-</SubsequentSignificancyPart>
-</Property>
-</Kind>
 <Kind>
 <Name>濃霧注意報</Name>
 <Code>20</Code>
@@ -4268,71 +3606,11 @@
 </Property>
 </Kind>
 <Area>
-<Name>朝日町</Name>
-<Code>0632300</Code>
+<Name>天栄村</Name>
+<Code>0734401</Code>
 </Area>
 </Item>
 <Item>
-<Kind>
-<Name>雷注意報</Name>
-<Code>14</Code>
-<Property>
-<Type>危険度</Type>
-<SignificancyPart>
-<Base>
-<Significancy refID="1" type="雷危険度">
-<Name>注意報級未満</Name>
-<Code>00</Code>
-</Significancy>
-<Significancy refID="2" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="3" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="4" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="5" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="6" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="7" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="8" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="9" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Addition>
-<Note>竜巻</Note>
-<Note>ひょう</Note>
-</Addition>
-</Base>
-</SignificancyPart>
-<SubsequentSignificancyPart>
-<Base>
-<Significancy type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Sentence>以後も注意報級</Sentence>
-</Base>
-</SubsequentSignificancyPart>
-</Property>
-</Kind>
 <Kind>
 <Name>濃霧注意報</Name>
 <Code>20</Code>
@@ -4389,71 +3667,11 @@
 </Property>
 </Kind>
 <Area>
-<Name>大江町</Name>
-<Code>0632400</Code>
+<Name>天栄村湯本</Name>
+<Code>0734402</Code>
 </Area>
 </Item>
 <Item>
-<Kind>
-<Name>雷注意報</Name>
-<Code>14</Code>
-<Property>
-<Type>危険度</Type>
-<SignificancyPart>
-<Base>
-<Significancy refID="1" type="雷危険度">
-<Name>注意報級未満</Name>
-<Code>00</Code>
-</Significancy>
-<Significancy refID="2" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="3" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="4" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="5" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="6" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="7" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="8" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="9" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Addition>
-<Note>竜巻</Note>
-<Note>ひょう</Note>
-</Addition>
-</Base>
-</SignificancyPart>
-<SubsequentSignificancyPart>
-<Base>
-<Significancy type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Sentence>以後も注意報級</Sentence>
-</Base>
-</SubsequentSignificancyPart>
-</Property>
-</Kind>
 <Kind>
 <Name>濃霧注意報</Name>
 <Code>20</Code>
@@ -4510,71 +3728,682 @@
 </Property>
 </Kind>
 <Area>
-<Name>大石田町</Name>
-<Code>0634100</Code>
+<Name>下郷町</Name>
+<Code>0736200</Code>
 </Area>
 </Item>
 <Item>
 <Kind>
-<Name>雷注意報</Name>
-<Code>14</Code>
+<Name>濃霧注意報</Name>
+<Code>20</Code>
 <Property>
 <Type>危険度</Type>
 <SignificancyPart>
 <Base>
-<Significancy refID="1" type="雷危険度">
+<Significancy refID="1" type="濃霧危険度">
 <Name>注意報級未満</Name>
 <Code>00</Code>
 </Significancy>
-<Significancy refID="2" type="雷危険度">
+<Significancy refID="2" type="濃霧危険度">
 <Name>注意報級</Name>
 <Code>10</Code>
 </Significancy>
-<Significancy refID="3" type="雷危険度">
+<Significancy refID="3" type="濃霧危険度">
 <Name>注意報級</Name>
 <Code>10</Code>
 </Significancy>
-<Significancy refID="4" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
+<Significancy refID="4" type="濃霧危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
 </Significancy>
-<Significancy refID="5" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
+<Significancy refID="5" type="濃霧危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
 </Significancy>
-<Significancy refID="6" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
+<Significancy refID="6" type="濃霧危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
 </Significancy>
-<Significancy refID="7" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
+<Significancy refID="7" type="濃霧危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
 </Significancy>
-<Significancy refID="8" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
+<Significancy refID="8" type="濃霧危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
 </Significancy>
-<Significancy refID="9" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
+<Significancy refID="9" type="濃霧危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
 </Significancy>
-<Addition>
-<Note>竜巻</Note>
-<Note>ひょう</Note>
-</Addition>
 </Base>
 </SignificancyPart>
-<SubsequentSignificancyPart>
+</Property>
+<Property>
+<Type>濃霧</Type>
+<VisibilityPart>
 <Base>
-<Significancy type="雷危険度">
+<jmx_eb:Visibility condition="以下" description="１００メートル以下" type="視程" unit="m">100</jmx_eb:Visibility>
+</Base>
+</VisibilityPart>
+</Property>
+</Kind>
+<Area>
+<Name>檜枝岐村</Name>
+<Code>0736400</Code>
+</Area>
+</Item>
+<Item>
+<Kind>
+<Name>濃霧注意報</Name>
+<Code>20</Code>
+<Property>
+<Type>危険度</Type>
+<SignificancyPart>
+<Base>
+<Significancy refID="1" type="濃霧危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="2" type="濃霧危険度">
 <Name>注意報級</Name>
 <Code>10</Code>
 </Significancy>
-<Sentence>以後も注意報級</Sentence>
+<Significancy refID="3" type="濃霧危険度">
+<Name>注意報級</Name>
+<Code>10</Code>
+</Significancy>
+<Significancy refID="4" type="濃霧危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="5" type="濃霧危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="6" type="濃霧危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="7" type="濃霧危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="8" type="濃霧危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="9" type="濃霧危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
 </Base>
-</SubsequentSignificancyPart>
+</SignificancyPart>
+</Property>
+<Property>
+<Type>濃霧</Type>
+<VisibilityPart>
+<Base>
+<jmx_eb:Visibility condition="以下" description="１００メートル以下" type="視程" unit="m">100</jmx_eb:Visibility>
+</Base>
+</VisibilityPart>
 </Property>
 </Kind>
+<Area>
+<Name>只見町</Name>
+<Code>0736700</Code>
+</Area>
+</Item>
+<Item>
+<Kind>
+<Name>濃霧注意報</Name>
+<Code>20</Code>
+<Property>
+<Type>危険度</Type>
+<SignificancyPart>
+<Base>
+<Significancy refID="1" type="濃霧危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="2" type="濃霧危険度">
+<Name>注意報級</Name>
+<Code>10</Code>
+</Significancy>
+<Significancy refID="3" type="濃霧危険度">
+<Name>注意報級</Name>
+<Code>10</Code>
+</Significancy>
+<Significancy refID="4" type="濃霧危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="5" type="濃霧危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="6" type="濃霧危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="7" type="濃霧危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="8" type="濃霧危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="9" type="濃霧危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+</Base>
+</SignificancyPart>
+</Property>
+<Property>
+<Type>濃霧</Type>
+<VisibilityPart>
+<Base>
+<jmx_eb:Visibility condition="以下" description="１００メートル以下" type="視程" unit="m">100</jmx_eb:Visibility>
+</Base>
+</VisibilityPart>
+</Property>
+</Kind>
+<Area>
+<Name>南会津町</Name>
+<Code>0736800</Code>
+</Area>
+</Item>
+<Item>
+<Kind>
+<Name>濃霧注意報</Name>
+<Code>20</Code>
+<Property>
+<Type>危険度</Type>
+<SignificancyPart>
+<Base>
+<Significancy refID="1" type="濃霧危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="2" type="濃霧危険度">
+<Name>注意報級</Name>
+<Code>10</Code>
+</Significancy>
+<Significancy refID="3" type="濃霧危険度">
+<Name>注意報級</Name>
+<Code>10</Code>
+</Significancy>
+<Significancy refID="4" type="濃霧危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="5" type="濃霧危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="6" type="濃霧危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="7" type="濃霧危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="8" type="濃霧危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="9" type="濃霧危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+</Base>
+</SignificancyPart>
+</Property>
+<Property>
+<Type>濃霧</Type>
+<VisibilityPart>
+<Base>
+<jmx_eb:Visibility condition="以下" description="１００メートル以下" type="視程" unit="m">100</jmx_eb:Visibility>
+</Base>
+</VisibilityPart>
+</Property>
+</Kind>
+<Area>
+<Name>北塩原村</Name>
+<Code>0740200</Code>
+</Area>
+</Item>
+<Item>
+<Kind>
+<Name>濃霧注意報</Name>
+<Code>20</Code>
+<Property>
+<Type>危険度</Type>
+<SignificancyPart>
+<Base>
+<Significancy refID="1" type="濃霧危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="2" type="濃霧危険度">
+<Name>注意報級</Name>
+<Code>10</Code>
+</Significancy>
+<Significancy refID="3" type="濃霧危険度">
+<Name>注意報級</Name>
+<Code>10</Code>
+</Significancy>
+<Significancy refID="4" type="濃霧危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="5" type="濃霧危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="6" type="濃霧危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="7" type="濃霧危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="8" type="濃霧危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="9" type="濃霧危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+</Base>
+</SignificancyPart>
+</Property>
+<Property>
+<Type>濃霧</Type>
+<VisibilityPart>
+<Base>
+<jmx_eb:Visibility condition="以下" description="１００メートル以下" type="視程" unit="m">100</jmx_eb:Visibility>
+</Base>
+</VisibilityPart>
+</Property>
+</Kind>
+<Area>
+<Name>西会津町</Name>
+<Code>0740500</Code>
+</Area>
+</Item>
+<Item>
+<Kind>
+<Name>濃霧注意報</Name>
+<Code>20</Code>
+<Property>
+<Type>危険度</Type>
+<SignificancyPart>
+<Base>
+<Significancy refID="1" type="濃霧危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="2" type="濃霧危険度">
+<Name>注意報級</Name>
+<Code>10</Code>
+</Significancy>
+<Significancy refID="3" type="濃霧危険度">
+<Name>注意報級</Name>
+<Code>10</Code>
+</Significancy>
+<Significancy refID="4" type="濃霧危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="5" type="濃霧危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="6" type="濃霧危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="7" type="濃霧危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="8" type="濃霧危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="9" type="濃霧危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+</Base>
+</SignificancyPart>
+</Property>
+<Property>
+<Type>濃霧</Type>
+<VisibilityPart>
+<Base>
+<jmx_eb:Visibility condition="以下" description="１００メートル以下" type="視程" unit="m">100</jmx_eb:Visibility>
+</Base>
+</VisibilityPart>
+</Property>
+</Kind>
+<Area>
+<Name>磐梯町</Name>
+<Code>0740700</Code>
+</Area>
+</Item>
+<Item>
+<Kind>
+<Name>濃霧注意報</Name>
+<Code>20</Code>
+<Property>
+<Type>危険度</Type>
+<SignificancyPart>
+<Base>
+<Significancy refID="1" type="濃霧危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="2" type="濃霧危険度">
+<Name>注意報級</Name>
+<Code>10</Code>
+</Significancy>
+<Significancy refID="3" type="濃霧危険度">
+<Name>注意報級</Name>
+<Code>10</Code>
+</Significancy>
+<Significancy refID="4" type="濃霧危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="5" type="濃霧危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="6" type="濃霧危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="7" type="濃霧危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="8" type="濃霧危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="9" type="濃霧危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+</Base>
+</SignificancyPart>
+</Property>
+<Property>
+<Type>濃霧</Type>
+<VisibilityPart>
+<Base>
+<jmx_eb:Visibility condition="以下" description="１００メートル以下" type="視程" unit="m">100</jmx_eb:Visibility>
+</Base>
+</VisibilityPart>
+</Property>
+</Kind>
+<Area>
+<Name>猪苗代町</Name>
+<Code>0740800</Code>
+</Area>
+</Item>
+<Item>
+<Kind>
+<Name>濃霧注意報</Name>
+<Code>20</Code>
+<Property>
+<Type>危険度</Type>
+<SignificancyPart>
+<Base>
+<Significancy refID="1" type="濃霧危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="2" type="濃霧危険度">
+<Name>注意報級</Name>
+<Code>10</Code>
+</Significancy>
+<Significancy refID="3" type="濃霧危険度">
+<Name>注意報級</Name>
+<Code>10</Code>
+</Significancy>
+<Significancy refID="4" type="濃霧危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="5" type="濃霧危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="6" type="濃霧危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="7" type="濃霧危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="8" type="濃霧危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="9" type="濃霧危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+</Base>
+</SignificancyPart>
+</Property>
+<Property>
+<Type>濃霧</Type>
+<VisibilityPart>
+<Base>
+<jmx_eb:Visibility condition="以下" description="１００メートル以下" type="視程" unit="m">100</jmx_eb:Visibility>
+</Base>
+</VisibilityPart>
+</Property>
+</Kind>
+<Area>
+<Name>会津坂下町</Name>
+<Code>0742100</Code>
+</Area>
+</Item>
+<Item>
+<Kind>
+<Name>濃霧注意報</Name>
+<Code>20</Code>
+<Property>
+<Type>危険度</Type>
+<SignificancyPart>
+<Base>
+<Significancy refID="1" type="濃霧危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="2" type="濃霧危険度">
+<Name>注意報級</Name>
+<Code>10</Code>
+</Significancy>
+<Significancy refID="3" type="濃霧危険度">
+<Name>注意報級</Name>
+<Code>10</Code>
+</Significancy>
+<Significancy refID="4" type="濃霧危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="5" type="濃霧危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="6" type="濃霧危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="7" type="濃霧危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="8" type="濃霧危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="9" type="濃霧危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+</Base>
+</SignificancyPart>
+</Property>
+<Property>
+<Type>濃霧</Type>
+<VisibilityPart>
+<Base>
+<jmx_eb:Visibility condition="以下" description="１００メートル以下" type="視程" unit="m">100</jmx_eb:Visibility>
+</Base>
+</VisibilityPart>
+</Property>
+</Kind>
+<Area>
+<Name>湯川村</Name>
+<Code>0742200</Code>
+</Area>
+</Item>
+<Item>
+<Kind>
+<Name>濃霧注意報</Name>
+<Code>20</Code>
+<Property>
+<Type>危険度</Type>
+<SignificancyPart>
+<Base>
+<Significancy refID="1" type="濃霧危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="2" type="濃霧危険度">
+<Name>注意報級</Name>
+<Code>10</Code>
+</Significancy>
+<Significancy refID="3" type="濃霧危険度">
+<Name>注意報級</Name>
+<Code>10</Code>
+</Significancy>
+<Significancy refID="4" type="濃霧危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="5" type="濃霧危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="6" type="濃霧危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="7" type="濃霧危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="8" type="濃霧危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="9" type="濃霧危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+</Base>
+</SignificancyPart>
+</Property>
+<Property>
+<Type>濃霧</Type>
+<VisibilityPart>
+<Base>
+<jmx_eb:Visibility condition="以下" description="１００メートル以下" type="視程" unit="m">100</jmx_eb:Visibility>
+</Base>
+</VisibilityPart>
+</Property>
+</Kind>
+<Area>
+<Name>柳津町</Name>
+<Code>0742300</Code>
+</Area>
+</Item>
+<Item>
+<Kind>
+<Name>濃霧注意報</Name>
+<Code>20</Code>
+<Property>
+<Type>危険度</Type>
+<SignificancyPart>
+<Base>
+<Significancy refID="1" type="濃霧危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="2" type="濃霧危険度">
+<Name>注意報級</Name>
+<Code>10</Code>
+</Significancy>
+<Significancy refID="3" type="濃霧危険度">
+<Name>注意報級</Name>
+<Code>10</Code>
+</Significancy>
+<Significancy refID="4" type="濃霧危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="5" type="濃霧危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="6" type="濃霧危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="7" type="濃霧危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="8" type="濃霧危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="9" type="濃霧危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+</Base>
+</SignificancyPart>
+</Property>
+<Property>
+<Type>濃霧</Type>
+<VisibilityPart>
+<Base>
+<jmx_eb:Visibility condition="以下" description="１００メートル以下" type="視程" unit="m">100</jmx_eb:Visibility>
+</Base>
+</VisibilityPart>
+</Property>
+</Kind>
+<Area>
+<Name>三島町</Name>
+<Code>0744400</Code>
+</Area>
+</Item>
+<Item>
 <Kind>
 <Name>濃霧注意報</Name>
 <Code>20</Code>
@@ -4632,70 +4461,10 @@
 </Kind>
 <Area>
 <Name>金山町</Name>
-<Code>0636100</Code>
+<Code>0744500</Code>
 </Area>
 </Item>
 <Item>
-<Kind>
-<Name>雷注意報</Name>
-<Code>14</Code>
-<Property>
-<Type>危険度</Type>
-<SignificancyPart>
-<Base>
-<Significancy refID="1" type="雷危険度">
-<Name>注意報級未満</Name>
-<Code>00</Code>
-</Significancy>
-<Significancy refID="2" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="3" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="4" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="5" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="6" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="7" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="8" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="9" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Addition>
-<Note>竜巻</Note>
-<Note>ひょう</Note>
-</Addition>
-</Base>
-</SignificancyPart>
-<SubsequentSignificancyPart>
-<Base>
-<Significancy type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Sentence>以後も注意報級</Sentence>
-</Base>
-</SubsequentSignificancyPart>
-</Property>
-</Kind>
 <Kind>
 <Name>濃霧注意報</Name>
 <Code>20</Code>
@@ -4752,71 +4521,11 @@
 </Property>
 </Kind>
 <Area>
-<Name>最上町</Name>
-<Code>0636200</Code>
+<Name>昭和村</Name>
+<Code>0744600</Code>
 </Area>
 </Item>
 <Item>
-<Kind>
-<Name>雷注意報</Name>
-<Code>14</Code>
-<Property>
-<Type>危険度</Type>
-<SignificancyPart>
-<Base>
-<Significancy refID="1" type="雷危険度">
-<Name>注意報級未満</Name>
-<Code>00</Code>
-</Significancy>
-<Significancy refID="2" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="3" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="4" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="5" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="6" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="7" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="8" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="9" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Addition>
-<Note>竜巻</Note>
-<Note>ひょう</Note>
-</Addition>
-</Base>
-</SignificancyPart>
-<SubsequentSignificancyPart>
-<Base>
-<Significancy type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Sentence>以後も注意報級</Sentence>
-</Base>
-</SubsequentSignificancyPart>
-</Property>
-</Kind>
 <Kind>
 <Name>濃霧注意報</Name>
 <Code>20</Code>
@@ -4873,71 +4582,11 @@
 </Property>
 </Kind>
 <Area>
-<Name>舟形町</Name>
-<Code>0636300</Code>
+<Name>会津美里町</Name>
+<Code>0744700</Code>
 </Area>
 </Item>
 <Item>
-<Kind>
-<Name>雷注意報</Name>
-<Code>14</Code>
-<Property>
-<Type>危険度</Type>
-<SignificancyPart>
-<Base>
-<Significancy refID="1" type="雷危険度">
-<Name>注意報級未満</Name>
-<Code>00</Code>
-</Significancy>
-<Significancy refID="2" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="3" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="4" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="5" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="6" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="7" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="8" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="9" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Addition>
-<Note>竜巻</Note>
-<Note>ひょう</Note>
-</Addition>
-</Base>
-</SignificancyPart>
-<SubsequentSignificancyPart>
-<Base>
-<Significancy type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Sentence>以後も注意報級</Sentence>
-</Base>
-</SubsequentSignificancyPart>
-</Property>
-</Kind>
 <Kind>
 <Name>濃霧注意報</Name>
 <Code>20</Code>
@@ -4994,71 +4643,11 @@
 </Property>
 </Kind>
 <Area>
-<Name>真室川町</Name>
-<Code>0636400</Code>
+<Name>西郷村</Name>
+<Code>0746100</Code>
 </Area>
 </Item>
 <Item>
-<Kind>
-<Name>雷注意報</Name>
-<Code>14</Code>
-<Property>
-<Type>危険度</Type>
-<SignificancyPart>
-<Base>
-<Significancy refID="1" type="雷危険度">
-<Name>注意報級未満</Name>
-<Code>00</Code>
-</Significancy>
-<Significancy refID="2" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="3" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="4" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="5" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="6" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="7" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="8" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="9" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Addition>
-<Note>竜巻</Note>
-<Note>ひょう</Note>
-</Addition>
-</Base>
-</SignificancyPart>
-<SubsequentSignificancyPart>
-<Base>
-<Significancy type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Sentence>以後も注意報級</Sentence>
-</Base>
-</SubsequentSignificancyPart>
-</Property>
-</Kind>
 <Kind>
 <Name>濃霧注意報</Name>
 <Code>20</Code>
@@ -5115,71 +4704,11 @@
 </Property>
 </Kind>
 <Area>
-<Name>大蔵村</Name>
-<Code>0636500</Code>
+<Name>泉崎村</Name>
+<Code>0746400</Code>
 </Area>
 </Item>
 <Item>
-<Kind>
-<Name>雷注意報</Name>
-<Code>14</Code>
-<Property>
-<Type>危険度</Type>
-<SignificancyPart>
-<Base>
-<Significancy refID="1" type="雷危険度">
-<Name>注意報級未満</Name>
-<Code>00</Code>
-</Significancy>
-<Significancy refID="2" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="3" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="4" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="5" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="6" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="7" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="8" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="9" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Addition>
-<Note>竜巻</Note>
-<Note>ひょう</Note>
-</Addition>
-</Base>
-</SignificancyPart>
-<SubsequentSignificancyPart>
-<Base>
-<Significancy type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Sentence>以後も注意報級</Sentence>
-</Base>
-</SubsequentSignificancyPart>
-</Property>
-</Kind>
 <Kind>
 <Name>濃霧注意報</Name>
 <Code>20</Code>
@@ -5236,71 +4765,11 @@
 </Property>
 </Kind>
 <Area>
-<Name>鮭川村</Name>
-<Code>0636600</Code>
+<Name>中島村</Name>
+<Code>0746500</Code>
 </Area>
 </Item>
 <Item>
-<Kind>
-<Name>雷注意報</Name>
-<Code>14</Code>
-<Property>
-<Type>危険度</Type>
-<SignificancyPart>
-<Base>
-<Significancy refID="1" type="雷危険度">
-<Name>注意報級未満</Name>
-<Code>00</Code>
-</Significancy>
-<Significancy refID="2" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="3" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="4" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="5" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="6" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="7" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="8" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="9" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Addition>
-<Note>竜巻</Note>
-<Note>ひょう</Note>
-</Addition>
-</Base>
-</SignificancyPart>
-<SubsequentSignificancyPart>
-<Base>
-<Significancy type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Sentence>以後も注意報級</Sentence>
-</Base>
-</SubsequentSignificancyPart>
-</Property>
-</Kind>
 <Kind>
 <Name>濃霧注意報</Name>
 <Code>20</Code>
@@ -5357,71 +4826,11 @@
 </Property>
 </Kind>
 <Area>
-<Name>戸沢村</Name>
-<Code>0636700</Code>
+<Name>矢吹町</Name>
+<Code>0746600</Code>
 </Area>
 </Item>
 <Item>
-<Kind>
-<Name>雷注意報</Name>
-<Code>14</Code>
-<Property>
-<Type>危険度</Type>
-<SignificancyPart>
-<Base>
-<Significancy refID="1" type="雷危険度">
-<Name>注意報級未満</Name>
-<Code>00</Code>
-</Significancy>
-<Significancy refID="2" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="3" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="4" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="5" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="6" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="7" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="8" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="9" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Addition>
-<Note>竜巻</Note>
-<Note>ひょう</Note>
-</Addition>
-</Base>
-</SignificancyPart>
-<SubsequentSignificancyPart>
-<Base>
-<Significancy type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Sentence>以後も注意報級</Sentence>
-</Base>
-</SubsequentSignificancyPart>
-</Property>
-</Kind>
 <Kind>
 <Name>濃霧注意報</Name>
 <Code>20</Code>
@@ -5478,71 +4887,11 @@
 </Property>
 </Kind>
 <Area>
-<Name>高畠町</Name>
-<Code>0638100</Code>
+<Name>棚倉町</Name>
+<Code>0748100</Code>
 </Area>
 </Item>
 <Item>
-<Kind>
-<Name>雷注意報</Name>
-<Code>14</Code>
-<Property>
-<Type>危険度</Type>
-<SignificancyPart>
-<Base>
-<Significancy refID="1" type="雷危険度">
-<Name>注意報級未満</Name>
-<Code>00</Code>
-</Significancy>
-<Significancy refID="2" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="3" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="4" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="5" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="6" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="7" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="8" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="9" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Addition>
-<Note>竜巻</Note>
-<Note>ひょう</Note>
-</Addition>
-</Base>
-</SignificancyPart>
-<SubsequentSignificancyPart>
-<Base>
-<Significancy type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Sentence>以後も注意報級</Sentence>
-</Base>
-</SubsequentSignificancyPart>
-</Property>
-</Kind>
 <Kind>
 <Name>濃霧注意報</Name>
 <Code>20</Code>
@@ -5599,71 +4948,11 @@
 </Property>
 </Kind>
 <Area>
-<Name>川西町</Name>
-<Code>0638200</Code>
+<Name>矢祭町</Name>
+<Code>0748200</Code>
 </Area>
 </Item>
 <Item>
-<Kind>
-<Name>雷注意報</Name>
-<Code>14</Code>
-<Property>
-<Type>危険度</Type>
-<SignificancyPart>
-<Base>
-<Significancy refID="1" type="雷危険度">
-<Name>注意報級未満</Name>
-<Code>00</Code>
-</Significancy>
-<Significancy refID="2" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="3" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="4" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="5" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="6" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="7" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="8" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="9" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Addition>
-<Note>竜巻</Note>
-<Note>ひょう</Note>
-</Addition>
-</Base>
-</SignificancyPart>
-<SubsequentSignificancyPart>
-<Base>
-<Significancy type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Sentence>以後も注意報級</Sentence>
-</Base>
-</SubsequentSignificancyPart>
-</Property>
-</Kind>
 <Kind>
 <Name>濃霧注意報</Name>
 <Code>20</Code>
@@ -5720,71 +5009,11 @@
 </Property>
 </Kind>
 <Area>
-<Name>小国町</Name>
-<Code>0640100</Code>
+<Name>塙町</Name>
+<Code>0748300</Code>
 </Area>
 </Item>
 <Item>
-<Kind>
-<Name>雷注意報</Name>
-<Code>14</Code>
-<Property>
-<Type>危険度</Type>
-<SignificancyPart>
-<Base>
-<Significancy refID="1" type="雷危険度">
-<Name>注意報級未満</Name>
-<Code>00</Code>
-</Significancy>
-<Significancy refID="2" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="3" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="4" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="5" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="6" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="7" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="8" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="9" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Addition>
-<Note>竜巻</Note>
-<Note>ひょう</Note>
-</Addition>
-</Base>
-</SignificancyPart>
-<SubsequentSignificancyPart>
-<Base>
-<Significancy type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Sentence>以後も注意報級</Sentence>
-</Base>
-</SubsequentSignificancyPart>
-</Property>
-</Kind>
 <Kind>
 <Name>濃霧注意報</Name>
 <Code>20</Code>
@@ -5841,71 +5070,11 @@
 </Property>
 </Kind>
 <Area>
-<Name>白鷹町</Name>
-<Code>0640200</Code>
+<Name>鮫川村</Name>
+<Code>0748400</Code>
 </Area>
 </Item>
 <Item>
-<Kind>
-<Name>雷注意報</Name>
-<Code>14</Code>
-<Property>
-<Type>危険度</Type>
-<SignificancyPart>
-<Base>
-<Significancy refID="1" type="雷危険度">
-<Name>注意報級未満</Name>
-<Code>00</Code>
-</Significancy>
-<Significancy refID="2" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="3" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="4" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="5" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="6" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="7" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="8" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="9" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Addition>
-<Note>竜巻</Note>
-<Note>ひょう</Note>
-</Addition>
-</Base>
-</SignificancyPart>
-<SubsequentSignificancyPart>
-<Base>
-<Significancy type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Sentence>以後も注意報級</Sentence>
-</Base>
-</SubsequentSignificancyPart>
-</Property>
-</Kind>
 <Kind>
 <Name>濃霧注意報</Name>
 <Code>20</Code>
@@ -5962,206 +5131,1277 @@
 </Property>
 </Kind>
 <Area>
-<Name>飯豊町</Name>
-<Code>0640300</Code>
+<Name>石川町</Name>
+<Code>0750100</Code>
 </Area>
 </Item>
 <Item>
 <Kind>
-<Name>雷注意報</Name>
-<Code>14</Code>
+<Name>濃霧注意報</Name>
+<Code>20</Code>
 <Property>
 <Type>危険度</Type>
 <SignificancyPart>
 <Base>
-<Significancy refID="1" type="雷危険度">
+<Significancy refID="1" type="濃霧危険度">
 <Name>注意報級未満</Name>
 <Code>00</Code>
 </Significancy>
-<Significancy refID="2" type="雷危険度">
+<Significancy refID="2" type="濃霧危険度">
 <Name>注意報級</Name>
 <Code>10</Code>
 </Significancy>
-<Significancy refID="3" type="雷危険度">
+<Significancy refID="3" type="濃霧危険度">
 <Name>注意報級</Name>
 <Code>10</Code>
 </Significancy>
-<Significancy refID="4" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
+<Significancy refID="4" type="濃霧危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
 </Significancy>
-<Significancy refID="5" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
+<Significancy refID="5" type="濃霧危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
 </Significancy>
-<Significancy refID="6" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
+<Significancy refID="6" type="濃霧危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
 </Significancy>
-<Significancy refID="7" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
+<Significancy refID="7" type="濃霧危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
 </Significancy>
-<Significancy refID="8" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
+<Significancy refID="8" type="濃霧危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
 </Significancy>
-<Significancy refID="9" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
+<Significancy refID="9" type="濃霧危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
 </Significancy>
-<Addition>
-<Note>竜巻</Note>
-<Note>ひょう</Note>
-</Addition>
 </Base>
 </SignificancyPart>
-<SubsequentSignificancyPart>
+</Property>
+<Property>
+<Type>濃霧</Type>
+<VisibilityPart>
 <Base>
-<Significancy type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Sentence>以後も注意報級</Sentence>
+<jmx_eb:Visibility condition="以下" description="１００メートル以下" type="視程" unit="m">100</jmx_eb:Visibility>
 </Base>
-</SubsequentSignificancyPart>
+</VisibilityPart>
 </Property>
 </Kind>
 <Area>
-<Name>三川町</Name>
-<Code>0642600</Code>
+<Name>玉川村</Name>
+<Code>0750200</Code>
 </Area>
 </Item>
 <Item>
 <Kind>
-<Name>雷注意報</Name>
-<Code>14</Code>
+<Name>濃霧注意報</Name>
+<Code>20</Code>
 <Property>
 <Type>危険度</Type>
 <SignificancyPart>
 <Base>
-<Significancy refID="1" type="雷危険度">
+<Significancy refID="1" type="濃霧危険度">
 <Name>注意報級未満</Name>
 <Code>00</Code>
 </Significancy>
-<Significancy refID="2" type="雷危険度">
+<Significancy refID="2" type="濃霧危険度">
 <Name>注意報級</Name>
 <Code>10</Code>
 </Significancy>
-<Significancy refID="3" type="雷危険度">
+<Significancy refID="3" type="濃霧危険度">
 <Name>注意報級</Name>
 <Code>10</Code>
 </Significancy>
-<Significancy refID="4" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
+<Significancy refID="4" type="濃霧危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
 </Significancy>
-<Significancy refID="5" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
+<Significancy refID="5" type="濃霧危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
 </Significancy>
-<Significancy refID="6" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
+<Significancy refID="6" type="濃霧危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
 </Significancy>
-<Significancy refID="7" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
+<Significancy refID="7" type="濃霧危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
 </Significancy>
-<Significancy refID="8" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
+<Significancy refID="8" type="濃霧危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
 </Significancy>
-<Significancy refID="9" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
+<Significancy refID="9" type="濃霧危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
 </Significancy>
-<Addition>
-<Note>竜巻</Note>
-<Note>ひょう</Note>
-</Addition>
 </Base>
 </SignificancyPart>
-<SubsequentSignificancyPart>
+</Property>
+<Property>
+<Type>濃霧</Type>
+<VisibilityPart>
 <Base>
-<Significancy type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Sentence>以後も注意報級</Sentence>
+<jmx_eb:Visibility condition="以下" description="１００メートル以下" type="視程" unit="m">100</jmx_eb:Visibility>
 </Base>
-</SubsequentSignificancyPart>
+</VisibilityPart>
 </Property>
 </Kind>
 <Area>
-<Name>庄内町</Name>
-<Code>0642800</Code>
+<Name>平田村</Name>
+<Code>0750300</Code>
 </Area>
 </Item>
 <Item>
 <Kind>
-<Name>雷注意報</Name>
-<Code>14</Code>
+<Name>濃霧注意報</Name>
+<Code>20</Code>
 <Property>
 <Type>危険度</Type>
 <SignificancyPart>
 <Base>
-<Significancy refID="1" type="雷危険度">
+<Significancy refID="1" type="濃霧危険度">
 <Name>注意報級未満</Name>
 <Code>00</Code>
 </Significancy>
-<Significancy refID="2" type="雷危険度">
+<Significancy refID="2" type="濃霧危険度">
 <Name>注意報級</Name>
 <Code>10</Code>
 </Significancy>
-<Significancy refID="3" type="雷危険度">
+<Significancy refID="3" type="濃霧危険度">
 <Name>注意報級</Name>
 <Code>10</Code>
 </Significancy>
-<Significancy refID="4" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
+<Significancy refID="4" type="濃霧危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
 </Significancy>
-<Significancy refID="5" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
+<Significancy refID="5" type="濃霧危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
 </Significancy>
-<Significancy refID="6" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
+<Significancy refID="6" type="濃霧危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
 </Significancy>
-<Significancy refID="7" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
+<Significancy refID="7" type="濃霧危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
 </Significancy>
-<Significancy refID="8" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
+<Significancy refID="8" type="濃霧危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
 </Significancy>
-<Significancy refID="9" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
+<Significancy refID="9" type="濃霧危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
 </Significancy>
-<Addition>
-<Note>竜巻</Note>
-<Note>ひょう</Note>
-</Addition>
 </Base>
 </SignificancyPart>
-<SubsequentSignificancyPart>
+</Property>
+<Property>
+<Type>濃霧</Type>
+<VisibilityPart>
 <Base>
-<Significancy type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Sentence>以後も注意報級</Sentence>
+<jmx_eb:Visibility condition="以下" description="１００メートル以下" type="視程" unit="m">100</jmx_eb:Visibility>
 </Base>
-</SubsequentSignificancyPart>
+</VisibilityPart>
 </Property>
 </Kind>
 <Area>
-<Name>遊佐町</Name>
-<Code>0646100</Code>
+<Name>浅川町</Name>
+<Code>0750400</Code>
+</Area>
+</Item>
+<Item>
+<Kind>
+<Name>濃霧注意報</Name>
+<Code>20</Code>
+<Property>
+<Type>危険度</Type>
+<SignificancyPart>
+<Base>
+<Significancy refID="1" type="濃霧危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="2" type="濃霧危険度">
+<Name>注意報級</Name>
+<Code>10</Code>
+</Significancy>
+<Significancy refID="3" type="濃霧危険度">
+<Name>注意報級</Name>
+<Code>10</Code>
+</Significancy>
+<Significancy refID="4" type="濃霧危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="5" type="濃霧危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="6" type="濃霧危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="7" type="濃霧危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="8" type="濃霧危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="9" type="濃霧危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+</Base>
+</SignificancyPart>
+</Property>
+<Property>
+<Type>濃霧</Type>
+<VisibilityPart>
+<Base>
+<jmx_eb:Visibility condition="以下" description="１００メートル以下" type="視程" unit="m">100</jmx_eb:Visibility>
+</Base>
+</VisibilityPart>
+</Property>
+</Kind>
+<Area>
+<Name>古殿町</Name>
+<Code>0750500</Code>
+</Area>
+</Item>
+<Item>
+<Kind>
+<Name>濃霧注意報</Name>
+<Code>20</Code>
+<Property>
+<Type>危険度</Type>
+<SignificancyPart>
+<Base>
+<Significancy refID="1" type="濃霧危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="2" type="濃霧危険度">
+<Name>注意報級</Name>
+<Code>10</Code>
+</Significancy>
+<Significancy refID="3" type="濃霧危険度">
+<Name>注意報級</Name>
+<Code>10</Code>
+</Significancy>
+<Significancy refID="4" type="濃霧危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="5" type="濃霧危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="6" type="濃霧危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="7" type="濃霧危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="8" type="濃霧危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="9" type="濃霧危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+</Base>
+</SignificancyPart>
+</Property>
+<Property>
+<Type>濃霧</Type>
+<VisibilityPart>
+<Base>
+<jmx_eb:Visibility condition="以下" description="１００メートル以下" type="視程" unit="m">100</jmx_eb:Visibility>
+</Base>
+</VisibilityPart>
+</Property>
+</Kind>
+<Area>
+<Name>三春町</Name>
+<Code>0752100</Code>
+</Area>
+</Item>
+<Item>
+<Kind>
+<Name>濃霧注意報</Name>
+<Code>20</Code>
+<Property>
+<Type>危険度</Type>
+<SignificancyPart>
+<Base>
+<Significancy refID="1" type="濃霧危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="2" type="濃霧危険度">
+<Name>注意報級</Name>
+<Code>10</Code>
+</Significancy>
+<Significancy refID="3" type="濃霧危険度">
+<Name>注意報級</Name>
+<Code>10</Code>
+</Significancy>
+<Significancy refID="4" type="濃霧危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="5" type="濃霧危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="6" type="濃霧危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="7" type="濃霧危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="8" type="濃霧危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="9" type="濃霧危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+</Base>
+</SignificancyPart>
+</Property>
+<Property>
+<Type>濃霧</Type>
+<VisibilityPart>
+<Base>
+<jmx_eb:Visibility condition="以下" description="１００メートル以下" type="視程" unit="m">100</jmx_eb:Visibility>
+</Base>
+</VisibilityPart>
+</Property>
+</Kind>
+<Area>
+<Name>小野町</Name>
+<Code>0752200</Code>
+</Area>
+</Item>
+<Item>
+<Kind>
+<Name>濃霧注意報</Name>
+<Code>20</Code>
+<Property>
+<Type>危険度</Type>
+<SignificancyPart>
+<Base>
+<Local>
+<AreaName>陸上</AreaName>
+<Significancy refID="1" type="濃霧危険度">
+<Name>注意報級</Name>
+<Code>10</Code>
+</Significancy>
+<Significancy refID="2" type="濃霧危険度">
+<Name>注意報級</Name>
+<Code>10</Code>
+</Significancy>
+<Significancy refID="3" type="濃霧危険度">
+<Name>注意報級</Name>
+<Code>10</Code>
+</Significancy>
+<Significancy refID="4" type="濃霧危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="5" type="濃霧危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="6" type="濃霧危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="7" type="濃霧危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="8" type="濃霧危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="9" type="濃霧危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+</Local>
+</Base>
+</SignificancyPart>
+</Property>
+<Property>
+<Type>濃霧</Type>
+<VisibilityPart>
+<Base>
+<Local>
+<AreaName>陸上</AreaName>
+<jmx_eb:Visibility condition="以下" description="１００メートル以下" type="視程" unit="m">100</jmx_eb:Visibility>
+</Local>
+</Base>
+</VisibilityPart>
+</Property>
+</Kind>
+<Area>
+<Name>広野町</Name>
+<Code>0754100</Code>
+</Area>
+</Item>
+<Item>
+<Kind>
+<Name>濃霧注意報</Name>
+<Code>20</Code>
+<Property>
+<Type>危険度</Type>
+<SignificancyPart>
+<Base>
+<Local>
+<AreaName>陸上</AreaName>
+<Significancy refID="1" type="濃霧危険度">
+<Name>注意報級</Name>
+<Code>10</Code>
+</Significancy>
+<Significancy refID="2" type="濃霧危険度">
+<Name>注意報級</Name>
+<Code>10</Code>
+</Significancy>
+<Significancy refID="3" type="濃霧危険度">
+<Name>注意報級</Name>
+<Code>10</Code>
+</Significancy>
+<Significancy refID="4" type="濃霧危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="5" type="濃霧危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="6" type="濃霧危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="7" type="濃霧危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="8" type="濃霧危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="9" type="濃霧危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+</Local>
+</Base>
+</SignificancyPart>
+</Property>
+<Property>
+<Type>濃霧</Type>
+<VisibilityPart>
+<Base>
+<Local>
+<AreaName>陸上</AreaName>
+<jmx_eb:Visibility condition="以下" description="１００メートル以下" type="視程" unit="m">100</jmx_eb:Visibility>
+</Local>
+</Base>
+</VisibilityPart>
+</Property>
+</Kind>
+<Area>
+<Name>楢葉町</Name>
+<Code>0754200</Code>
+</Area>
+</Item>
+<Item>
+<Kind>
+<Name>濃霧注意報</Name>
+<Code>20</Code>
+<Property>
+<Type>危険度</Type>
+<SignificancyPart>
+<Base>
+<Local>
+<AreaName>陸上</AreaName>
+<Significancy refID="1" type="濃霧危険度">
+<Name>注意報級</Name>
+<Code>10</Code>
+</Significancy>
+<Significancy refID="2" type="濃霧危険度">
+<Name>注意報級</Name>
+<Code>10</Code>
+</Significancy>
+<Significancy refID="3" type="濃霧危険度">
+<Name>注意報級</Name>
+<Code>10</Code>
+</Significancy>
+<Significancy refID="4" type="濃霧危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="5" type="濃霧危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="6" type="濃霧危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="7" type="濃霧危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="8" type="濃霧危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="9" type="濃霧危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+</Local>
+</Base>
+</SignificancyPart>
+</Property>
+<Property>
+<Type>濃霧</Type>
+<VisibilityPart>
+<Base>
+<Local>
+<AreaName>陸上</AreaName>
+<jmx_eb:Visibility condition="以下" description="１００メートル以下" type="視程" unit="m">100</jmx_eb:Visibility>
+</Local>
+</Base>
+</VisibilityPart>
+</Property>
+</Kind>
+<Area>
+<Name>富岡町</Name>
+<Code>0754300</Code>
+</Area>
+</Item>
+<Item>
+<Kind>
+<Name>濃霧注意報</Name>
+<Code>20</Code>
+<Property>
+<Type>危険度</Type>
+<SignificancyPart>
+<Base>
+<Significancy refID="1" type="濃霧危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="2" type="濃霧危険度">
+<Name>注意報級</Name>
+<Code>10</Code>
+</Significancy>
+<Significancy refID="3" type="濃霧危険度">
+<Name>注意報級</Name>
+<Code>10</Code>
+</Significancy>
+<Significancy refID="4" type="濃霧危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="5" type="濃霧危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="6" type="濃霧危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="7" type="濃霧危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="8" type="濃霧危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="9" type="濃霧危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+</Base>
+</SignificancyPart>
+</Property>
+<Property>
+<Type>濃霧</Type>
+<VisibilityPart>
+<Base>
+<jmx_eb:Visibility condition="以下" description="１００メートル以下" type="視程" unit="m">100</jmx_eb:Visibility>
+</Base>
+</VisibilityPart>
+</Property>
+</Kind>
+<Area>
+<Name>川内村</Name>
+<Code>0754400</Code>
+</Area>
+</Item>
+<Item>
+<Kind>
+<Name>濃霧注意報</Name>
+<Code>20</Code>
+<Property>
+<Type>危険度</Type>
+<SignificancyPart>
+<Base>
+<Local>
+<AreaName>陸上</AreaName>
+<Significancy refID="1" type="濃霧危険度">
+<Name>注意報級</Name>
+<Code>10</Code>
+</Significancy>
+<Significancy refID="2" type="濃霧危険度">
+<Name>注意報級</Name>
+<Code>10</Code>
+</Significancy>
+<Significancy refID="3" type="濃霧危険度">
+<Name>注意報級</Name>
+<Code>10</Code>
+</Significancy>
+<Significancy refID="4" type="濃霧危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="5" type="濃霧危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="6" type="濃霧危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="7" type="濃霧危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="8" type="濃霧危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="9" type="濃霧危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+</Local>
+</Base>
+</SignificancyPart>
+</Property>
+<Property>
+<Type>濃霧</Type>
+<VisibilityPart>
+<Base>
+<Local>
+<AreaName>陸上</AreaName>
+<jmx_eb:Visibility condition="以下" description="１００メートル以下" type="視程" unit="m">100</jmx_eb:Visibility>
+</Local>
+</Base>
+</VisibilityPart>
+</Property>
+</Kind>
+<Area>
+<Name>大熊町</Name>
+<Code>0754500</Code>
+</Area>
+</Item>
+<Item>
+<Kind>
+<Name>濃霧注意報</Name>
+<Code>20</Code>
+<Property>
+<Type>危険度</Type>
+<SignificancyPart>
+<Base>
+<Local>
+<AreaName>陸上</AreaName>
+<Significancy refID="1" type="濃霧危険度">
+<Name>注意報級</Name>
+<Code>10</Code>
+</Significancy>
+<Significancy refID="2" type="濃霧危険度">
+<Name>注意報級</Name>
+<Code>10</Code>
+</Significancy>
+<Significancy refID="3" type="濃霧危険度">
+<Name>注意報級</Name>
+<Code>10</Code>
+</Significancy>
+<Significancy refID="4" type="濃霧危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="5" type="濃霧危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="6" type="濃霧危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="7" type="濃霧危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="8" type="濃霧危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="9" type="濃霧危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+</Local>
+</Base>
+</SignificancyPart>
+</Property>
+<Property>
+<Type>濃霧</Type>
+<VisibilityPart>
+<Base>
+<Local>
+<AreaName>陸上</AreaName>
+<jmx_eb:Visibility condition="以下" description="１００メートル以下" type="視程" unit="m">100</jmx_eb:Visibility>
+</Local>
+</Base>
+</VisibilityPart>
+</Property>
+</Kind>
+<Area>
+<Name>双葉町</Name>
+<Code>0754600</Code>
+</Area>
+</Item>
+<Item>
+<Kind>
+<Name>濃霧注意報</Name>
+<Code>20</Code>
+<Property>
+<Type>危険度</Type>
+<SignificancyPart>
+<Base>
+<Local>
+<AreaName>陸上</AreaName>
+<Significancy refID="1" type="濃霧危険度">
+<Name>注意報級</Name>
+<Code>10</Code>
+</Significancy>
+<Significancy refID="2" type="濃霧危険度">
+<Name>注意報級</Name>
+<Code>10</Code>
+</Significancy>
+<Significancy refID="3" type="濃霧危険度">
+<Name>注意報級</Name>
+<Code>10</Code>
+</Significancy>
+<Significancy refID="4" type="濃霧危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="5" type="濃霧危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="6" type="濃霧危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="7" type="濃霧危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="8" type="濃霧危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="9" type="濃霧危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+</Local>
+</Base>
+</SignificancyPart>
+</Property>
+<Property>
+<Type>濃霧</Type>
+<VisibilityPart>
+<Base>
+<Local>
+<AreaName>陸上</AreaName>
+<jmx_eb:Visibility condition="以下" description="１００メートル以下" type="視程" unit="m">100</jmx_eb:Visibility>
+</Local>
+</Base>
+</VisibilityPart>
+</Property>
+</Kind>
+<Area>
+<Name>浪江町</Name>
+<Code>0754700</Code>
+</Area>
+</Item>
+<Item>
+<Kind>
+<Name>濃霧注意報</Name>
+<Code>20</Code>
+<Property>
+<Type>危険度</Type>
+<SignificancyPart>
+<Base>
+<Significancy refID="1" type="濃霧危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="2" type="濃霧危険度">
+<Name>注意報級</Name>
+<Code>10</Code>
+</Significancy>
+<Significancy refID="3" type="濃霧危険度">
+<Name>注意報級</Name>
+<Code>10</Code>
+</Significancy>
+<Significancy refID="4" type="濃霧危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="5" type="濃霧危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="6" type="濃霧危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="7" type="濃霧危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="8" type="濃霧危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="9" type="濃霧危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+</Base>
+</SignificancyPart>
+</Property>
+<Property>
+<Type>濃霧</Type>
+<VisibilityPart>
+<Base>
+<jmx_eb:Visibility condition="以下" description="１００メートル以下" type="視程" unit="m">100</jmx_eb:Visibility>
+</Base>
+</VisibilityPart>
+</Property>
+</Kind>
+<Area>
+<Name>葛尾村</Name>
+<Code>0754800</Code>
+</Area>
+</Item>
+<Item>
+<Kind>
+<Name>濃霧注意報</Name>
+<Code>20</Code>
+<Property>
+<Type>危険度</Type>
+<SignificancyPart>
+<Base>
+<Local>
+<AreaName>陸上</AreaName>
+<Significancy refID="1" type="濃霧危険度">
+<Name>注意報級</Name>
+<Code>10</Code>
+</Significancy>
+<Significancy refID="2" type="濃霧危険度">
+<Name>注意報級</Name>
+<Code>10</Code>
+</Significancy>
+<Significancy refID="3" type="濃霧危険度">
+<Name>注意報級</Name>
+<Code>10</Code>
+</Significancy>
+<Significancy refID="4" type="濃霧危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="5" type="濃霧危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="6" type="濃霧危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="7" type="濃霧危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="8" type="濃霧危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="9" type="濃霧危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+</Local>
+</Base>
+</SignificancyPart>
+</Property>
+<Property>
+<Type>濃霧</Type>
+<VisibilityPart>
+<Base>
+<Local>
+<AreaName>陸上</AreaName>
+<jmx_eb:Visibility condition="以下" description="１００メートル以下" type="視程" unit="m">100</jmx_eb:Visibility>
+</Local>
+</Base>
+</VisibilityPart>
+</Property>
+</Kind>
+<Area>
+<Name>新地町</Name>
+<Code>0756100</Code>
+</Area>
+</Item>
+<Item>
+<Kind>
+<Name>濃霧注意報</Name>
+<Code>20</Code>
+<Property>
+<Type>危険度</Type>
+<SignificancyPart>
+<Base>
+<Significancy refID="1" type="濃霧危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="2" type="濃霧危険度">
+<Name>注意報級</Name>
+<Code>10</Code>
+</Significancy>
+<Significancy refID="3" type="濃霧危険度">
+<Name>注意報級</Name>
+<Code>10</Code>
+</Significancy>
+<Significancy refID="4" type="濃霧危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="5" type="濃霧危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="6" type="濃霧危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="7" type="濃霧危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="8" type="濃霧危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="9" type="濃霧危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+</Base>
+</SignificancyPart>
+</Property>
+<Property>
+<Type>濃霧</Type>
+<VisibilityPart>
+<Base>
+<jmx_eb:Visibility condition="以下" description="１００メートル以下" type="視程" unit="m">100</jmx_eb:Visibility>
+</Base>
+</VisibilityPart>
+</Property>
+</Kind>
+<Area>
+<Name>飯舘村</Name>
+<Code>0756400</Code>
+</Area>
+</Item>
+</TimeSeriesInfo>
+<TimeSeriesInfo>
+<TimeDefines>
+<TimeDefine timeId="1">
+<DateTime>2026-12-01T00:00:00+09:00</DateTime>
+<Duration>P1D</Duration>
+<Name>１日</Name>
+</TimeDefine>
+<TimeDefine timeId="2">
+<DateTime>2026-12-02T00:00:00+09:00</DateTime>
+<Duration>P1D</Duration>
+<Name>２日</Name>
+</TimeDefine>
+<TimeDefine timeId="3">
+<DateTime>2026-12-03T00:00:00+09:00</DateTime>
+<Duration>P1D</Duration>
+<Name>３日</Name>
+</TimeDefine>
+</TimeDefines>
+<Item>
+<Kind>
+<Name>なだれ注意報</Name>
+<Code>22</Code>
+<Property>
+<Type>危険度</Type>
+<SignificancyPart>
+<Base>
+<Significancy refID="1" type="なだれ危険度">
+<Name>注意報級</Name>
+<Code>10</Code>
+</Significancy>
+<Significancy refID="2" type="なだれ危険度">
+<Name>注意報級</Name>
+<Code>10</Code>
+</Significancy>
+<Significancy refID="3" type="なだれ危険度">
+<Name>注意報級</Name>
+<Code>10</Code>
+</Significancy>
+</Base>
+</SignificancyPart>
+</Property>
+</Kind>
+<Area>
+<Name>喜多方市</Name>
+<Code>0720800</Code>
+</Area>
+</Item>
+<Item>
+<Kind>
+<Name>なだれ注意報</Name>
+<Code>22</Code>
+<Property>
+<Type>危険度</Type>
+<SignificancyPart>
+<Base>
+<Significancy refID="1" type="なだれ危険度">
+<Name>注意報級</Name>
+<Code>10</Code>
+</Significancy>
+<Significancy refID="2" type="なだれ危険度">
+<Name>注意報級</Name>
+<Code>10</Code>
+</Significancy>
+<Significancy refID="3" type="なだれ危険度">
+<Name>注意報級</Name>
+<Code>10</Code>
+</Significancy>
+</Base>
+</SignificancyPart>
+</Property>
+</Kind>
+<Area>
+<Name>檜枝岐村</Name>
+<Code>0736400</Code>
+</Area>
+</Item>
+<Item>
+<Kind>
+<Name>なだれ注意報</Name>
+<Code>22</Code>
+<Property>
+<Type>危険度</Type>
+<SignificancyPart>
+<Base>
+<Significancy refID="1" type="なだれ危険度">
+<Name>注意報級</Name>
+<Code>10</Code>
+</Significancy>
+<Significancy refID="2" type="なだれ危険度">
+<Name>注意報級</Name>
+<Code>10</Code>
+</Significancy>
+<Significancy refID="3" type="なだれ危険度">
+<Name>注意報級</Name>
+<Code>10</Code>
+</Significancy>
+</Base>
+</SignificancyPart>
+</Property>
+</Kind>
+<Area>
+<Name>只見町</Name>
+<Code>0736700</Code>
+</Area>
+</Item>
+<Item>
+<Kind>
+<Name>なだれ注意報</Name>
+<Code>22</Code>
+<Property>
+<Type>危険度</Type>
+<SignificancyPart>
+<Base>
+<Significancy refID="1" type="なだれ危険度">
+<Name>注意報級</Name>
+<Code>10</Code>
+</Significancy>
+<Significancy refID="2" type="なだれ危険度">
+<Name>注意報級</Name>
+<Code>10</Code>
+</Significancy>
+<Significancy refID="3" type="なだれ危険度">
+<Name>注意報級</Name>
+<Code>10</Code>
+</Significancy>
+</Base>
+</SignificancyPart>
+</Property>
+</Kind>
+<Area>
+<Name>南会津町</Name>
+<Code>0736800</Code>
+</Area>
+</Item>
+<Item>
+<Kind>
+<Name>なだれ注意報</Name>
+<Code>22</Code>
+<Property>
+<Type>危険度</Type>
+<SignificancyPart>
+<Base>
+<Significancy refID="1" type="なだれ危険度">
+<Name>注意報級</Name>
+<Code>10</Code>
+</Significancy>
+<Significancy refID="2" type="なだれ危険度">
+<Name>注意報級</Name>
+<Code>10</Code>
+</Significancy>
+<Significancy refID="3" type="なだれ危険度">
+<Name>注意報級</Name>
+<Code>10</Code>
+</Significancy>
+</Base>
+</SignificancyPart>
+</Property>
+</Kind>
+<Area>
+<Name>北塩原村</Name>
+<Code>0740200</Code>
+</Area>
+</Item>
+<Item>
+<Kind>
+<Name>なだれ注意報</Name>
+<Code>22</Code>
+<Property>
+<Type>危険度</Type>
+<SignificancyPart>
+<Base>
+<Significancy refID="1" type="なだれ危険度">
+<Name>注意報級</Name>
+<Code>10</Code>
+</Significancy>
+<Significancy refID="2" type="なだれ危険度">
+<Name>注意報級</Name>
+<Code>10</Code>
+</Significancy>
+<Significancy refID="3" type="なだれ危険度">
+<Name>注意報級</Name>
+<Code>10</Code>
+</Significancy>
+</Base>
+</SignificancyPart>
+</Property>
+</Kind>
+<Area>
+<Name>西会津町</Name>
+<Code>0740500</Code>
+</Area>
+</Item>
+<Item>
+<Kind>
+<Name>なだれ注意報</Name>
+<Code>22</Code>
+<Property>
+<Type>危険度</Type>
+<SignificancyPart>
+<Base>
+<Significancy refID="1" type="なだれ危険度">
+<Name>注意報級</Name>
+<Code>10</Code>
+</Significancy>
+<Significancy refID="2" type="なだれ危険度">
+<Name>注意報級</Name>
+<Code>10</Code>
+</Significancy>
+<Significancy refID="3" type="なだれ危険度">
+<Name>注意報級</Name>
+<Code>10</Code>
+</Significancy>
+</Base>
+</SignificancyPart>
+</Property>
+</Kind>
+<Area>
+<Name>磐梯町</Name>
+<Code>0740700</Code>
+</Area>
+</Item>
+<Item>
+<Kind>
+<Name>なだれ注意報</Name>
+<Code>22</Code>
+<Property>
+<Type>危険度</Type>
+<SignificancyPart>
+<Base>
+<Significancy refID="1" type="なだれ危険度">
+<Name>注意報級</Name>
+<Code>10</Code>
+</Significancy>
+<Significancy refID="2" type="なだれ危険度">
+<Name>注意報級</Name>
+<Code>10</Code>
+</Significancy>
+<Significancy refID="3" type="なだれ危険度">
+<Name>注意報級</Name>
+<Code>10</Code>
+</Significancy>
+</Base>
+</SignificancyPart>
+</Property>
+</Kind>
+<Area>
+<Name>猪苗代町</Name>
+<Code>0740800</Code>
 </Area>
 </Item>
 </TimeSeriesInfo>
