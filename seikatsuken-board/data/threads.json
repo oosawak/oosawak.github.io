@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-01T00:57:56+09:00",
+  "generatedAt": "2026-12-01T06:57:06+09:00",
   "places": {
     "仙台": {
       "query": "仙台",
-      "fetchedAt": "2026-12-01T00:57:56+09:00",
+      "fetchedAt": "2026-12-01T06:57:06+09:00",
       "posts": [
         {
           "username": "trafficlip",
@@ -415,7 +415,7 @@
     },
     "松島": {
       "query": "松島",
-      "fetchedAt": "2026-12-01T00:57:56+09:00",
+      "fetchedAt": "2026-12-01T06:57:06+09:00",
       "posts": [
         {
           "username": "hanapyon.87",
@@ -437,7 +437,7 @@
     },
     "山形": {
       "query": "山形",
-      "fetchedAt": "2026-12-01T00:57:56+09:00",
+      "fetchedAt": "2026-12-01T06:57:06+09:00",
       "posts": [
         {
           "username": "hu709746",
@@ -513,6 +513,21 @@
           "watched": true,
           "community": "#山形県道路情報",
           "spot": "山形"
+        },
+        {
+          "username": "hosotaka043",
+          "url": "https://www.threads.com/@hosotaka043/post/DgT-fItGBHc",
+          "text": "#月山道 #月山第二トンネル #渋滞 現在月山第二トンネル内にて渋滞に巻き込まれて動かない。 恐らく西川町側で事故が発生している様だ。 上下線共に動かない。",
+          "likeCount": 77,
+          "takenAt": "2026-11-29T13:30:00+09:00",
+          "hasImage": true,
+          "imageCount": 1,
+          "promo": false,
+          "scene": true,
+          "liked": false,
+          "watched": true,
+          "community": "#宮城県道路情報",
+          "spot": "月山道"
         },
         {
           "username": "tc_highway",
@@ -1359,7 +1374,7 @@
     },
     "東根": {
       "query": "東根",
-      "fetchedAt": "2026-12-01T00:57:56+09:00",
+      "fetchedAt": "2026-12-01T06:57:06+09:00",
       "posts": [
         {
           "username": "hiroshi0700",
@@ -1396,7 +1411,7 @@
     },
     "米沢": {
       "query": "米沢",
-      "fetchedAt": "2026-12-01T00:57:56+09:00",
+      "fetchedAt": "2026-12-01T06:57:06+09:00",
       "posts": [
         {
           "username": "da0510n",
@@ -1538,7 +1553,7 @@
     },
     "福島": {
       "query": "福島",
-      "fetchedAt": "2026-12-01T00:57:56+09:00",
+      "fetchedAt": "2026-12-01T06:57:06+09:00",
       "posts": [
         {
           "username": "mypl.aizu",
