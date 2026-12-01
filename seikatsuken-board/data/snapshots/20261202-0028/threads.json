@@ -1,10 +1,25 @@
 {
-  "generatedAt": "2026-11-28T20:57:03+09:00",
+  "generatedAt": "2026-12-01T23:57:30+09:00",
   "places": {
     "仙台": {
       "query": "仙台",
-      "fetchedAt": "2026-11-28T20:57:03+09:00",
+      "fetchedAt": "2026-12-01T23:57:30+09:00",
       "posts": [
+        {
+          "username": "c57.180.banetsulineg",
+          "url": "https://www.threads.com/@c57.180.banetsulineg/post/DgXGKOonwZU",
+          "text": "つい最近 JRバス東北 仙台〜新潟weライナー磐越道 会津付近雪で通行止で山形 小国 下関 新発田経由の迂回があったようでかつての再来運用されたみたい。かつてJRバス東北 weライナーは小国経由時代はJRバス東北 小国営業所が担当だったが磐越道全線開通で仙台支店に移管 スーパークルーザーは小国営業所時代の物",
+          "likeCount": 25,
+          "takenAt": "2026-11-30T18:35:00+09:00",
+          "hasImage": true,
+          "imageCount": 1,
+          "promo": false,
+          "scene": true,
+          "liked": false,
+          "watched": true,
+          "community": "#通行止",
+          "spot": "仙台"
+        },
         {
           "username": "trafficlip",
           "url": "https://www.threads.com/@trafficlip/post/DgRIJKjmN2n",
@@ -415,7 +430,7 @@
     },
     "松島": {
       "query": "松島",
-      "fetchedAt": "2026-11-28T20:57:03+09:00",
+      "fetchedAt": "2026-12-01T23:57:30+09:00",
       "posts": [
         {
           "username": "hanapyon.87",
@@ -437,8 +452,113 @@
     },
     "山形": {
       "query": "山形",
-      "fetchedAt": "2026-11-28T20:57:03+09:00",
+      "fetchedAt": "2026-12-01T23:57:30+09:00",
       "posts": [
+        {
+          "username": "hu709746",
+          "url": "https://www.threads.com/@hu709746/post/DgXNGvok1my",
+          "text": "朝の山形県東根市⛄残雪からの 茨城県潮来の🅿️ まだまだ夏タイヤ🚚大丈夫だね❗",
+          "likeCount": 3,
+          "takenAt": "2026-11-30T19:36:00+09:00",
+          "hasImage": false,
+          "imageCount": 0,
+          "promo": false,
+          "scene": true,
+          "liked": false,
+          "watched": true,
+          "community": "#山形県道路情報",
+          "spot": "山形"
+        },
+        {
+          "username": "yy809141",
+          "url": "https://www.threads.com/@yy809141/post/DgUu9e9guFG",
+          "text": "今日の月山道路。 道路の雪は少なめだったけど、 先週通ったときより滑りやすかった。 それでも、ちゃんと除雪されてたので 今日も走りやすかったです。 今日は雪で視界は良くなかったけど、 ホワイトアウトまではなってないので これくらいなら普通に走れますね。 ホワイトアウトになったら 前の車どころか一寸先すら見えないので そうなったらさすがに緊張感増します。。 さて、このドラレコには映ってませんが ここ",
+          "likeCount": 16,
+          "takenAt": "2026-11-29T20:40:00+09:00",
+          "hasImage": true,
+          "imageCount": 1,
+          "promo": false,
+          "scene": true,
+          "liked": false,
+          "watched": true,
+          "community": "#通行止",
+          "spot": "月山道"
+        },
+        {
+          "username": "sayyes147",
+          "url": "https://www.threads.com/@sayyes147/post/DgUI7AIkzvS",
+          "text": "上山市でも 雪が強く降ってきました #山形 #上山市 #雪景色",
+          "likeCount": 23,
+          "takenAt": "2026-11-29T15:02:00+09:00",
+          "hasImage": true,
+          "imageCount": 1,
+          "promo": false,
+          "scene": true,
+          "liked": false,
+          "watched": true,
+          "community": "#山形県道路情報",
+          "spot": "山形"
+        },
+        {
+          "username": "hiiroyui_0328",
+          "url": "https://www.threads.com/@hiiroyui_0328/post/DgUHswHk8lb",
+          "text": "そろそろ国道13号線から南下して ぼちぼち戻るみたい〜 (ᐠ ᐛ )ᐟ(まだ雪みたいのに〜笑) ⁡ #宮城県 #山形県 #ゆき",
+          "likeCount": 0,
+          "takenAt": "2026-11-29T14:51:00+09:00",
+          "hasImage": true,
+          "imageCount": 1,
+          "promo": false,
+          "scene": true,
+          "liked": false,
+          "watched": true,
+          "community": "#宮城県道路情報",
+          "spot": "国道13号"
+        },
+        {
+          "username": "hiiroyui_0328",
+          "url": "https://www.threads.com/@hiiroyui_0328/post/DgUGW-5knIm",
+          "text": "山形県新庄市入りました〜(ᐠ ᐛ )ᐟ 吹雪〜(ᐠ ᐛ )ᐟ ⁡ #宮城県 #山形県 #山形県新庄市 ⁡",
+          "likeCount": 7,
+          "takenAt": "2026-11-29T14:39:00+09:00",
+          "hasImage": true,
+          "imageCount": 1,
+          "promo": false,
+          "scene": true,
+          "liked": false,
+          "watched": true,
+          "community": "#山形県道路情報",
+          "spot": "山形"
+        },
+        {
+          "username": "tc_highway",
+          "url": "https://www.threads.com/@tc_highway/post/DgT8jy1EwhD",
+          "text": "#東北中央道 上山市内で事故復旧緊急工事 一部通行止め #tc_highway #通行止 #山形県道路情報 NEXCO東日本などによると、11月29日12:00過ぎ、山形県上山市の東北中央自動車道で発生した事故の復旧緊急工事のため、13:10から、上下線の南陽高畠IC＝かみのやま温泉IC間で通行止めとなっています。 https://news.jp/i/1499624675867820070",
+          "likeCount": 0,
+          "takenAt": "2026-11-29T13:14:00+09:00",
+          "hasImage": false,
+          "imageCount": 0,
+          "promo": false,
+          "scene": true,
+          "liked": false,
+          "watched": true,
+          "community": "#山形県道路情報",
+          "spot": "山形"
+        },
+        {
+          "username": "tomohisa_takeda",
+          "url": "https://www.threads.com/@tomohisa_takeda/post/DgTdziKkcBs",
+          "text": "月山道路 金曜日は雪が消えていたのに…",
+          "likeCount": 8,
+          "takenAt": "2026-11-29T08:45:00+09:00",
+          "hasImage": true,
+          "imageCount": 1,
+          "promo": false,
+          "scene": true,
+          "liked": false,
+          "watched": true,
+          "community": "#山形県道路情報",
+          "spot": "月山道"
+        },
         {
           "username": "trafficlip",
           "url": "https://www.threads.com/@trafficlip/post/DgR_GulGO08",
@@ -1254,7 +1374,7 @@
     },
     "東根": {
       "query": "東根",
-      "fetchedAt": "2026-11-28T20:57:03+09:00",
+      "fetchedAt": "2026-12-01T23:57:30+09:00",
       "posts": [
         {
           "username": "hiroshi0700",
@@ -1291,7 +1411,7 @@
     },
     "米沢": {
       "query": "米沢",
-      "fetchedAt": "2026-11-28T20:57:03+09:00",
+      "fetchedAt": "2026-12-01T23:57:30+09:00",
       "posts": [
         {
           "username": "da0510n",
@@ -1433,8 +1553,53 @@
     },
     "福島": {
       "query": "福島",
-      "fetchedAt": "2026-11-28T20:57:03+09:00",
+      "fetchedAt": "2026-12-01T23:57:30+09:00",
       "posts": [
+        {
+          "username": "mypl.aizu",
+          "url": "https://www.threads.com/@mypl.aizu/post/DgaH3UJD5Fx",
+          "text": "【会津の交通情報 21:00】 ・新しい大きな事故・渋滞はありません ・磐越西線は強風の遅れが解消し、平常運転に戻りました🚃 ・国道459号（西会津町徳沢〜県境）は通行止め継続中です 今日から年末の交通事故防止運動が始まりました。夜道は早めのライト点灯で安全運転を🚗 ⚠️県内注意喚起 福島市で、警察官を名乗るニセ警察詐欺で約1億8千万円相当の金塊がだまし取られる被害がありました。 警察が金塊の購入",
+          "likeCount": 4,
+          "takenAt": "2026-12-01T22:48:00+09:00",
+          "hasImage": false,
+          "imageCount": 0,
+          "promo": false,
+          "scene": true,
+          "liked": false,
+          "watched": true,
+          "community": "道路交通情報",
+          "spot": "福島"
+        },
+        {
+          "username": "tc_highway",
+          "url": "https://www.threads.com/@tc_highway/post/DgXtnBjkwy2",
+          "text": "#常磐道 山元町内で事故 一部通行止め #tc_highway #通行止 #福島県道路情報 #宮城県道路情報 NEXCO東日本などによると、宮城県山元町の常磐自動車道で事故が発生し、12月1日00:08から、下り線(北行/亘理方面)の新地IC→山元IC間で通行止め、および山元南SICは上り線(南行/新地方面へ)も入口閉鎖となっています。 https://news.jp/i/150015465589",
+          "likeCount": 0,
+          "takenAt": "2026-12-01T00:20:00+09:00",
+          "hasImage": false,
+          "imageCount": 0,
+          "promo": false,
+          "scene": true,
+          "liked": false,
+          "watched": true,
+          "community": "#通行止",
+          "spot": "福島"
+        },
+        {
+          "username": "mypl.aizu",
+          "url": "https://www.threads.com/@mypl.aizu/post/DgT2ccvj5uS",
+          "text": "【会津の交通情報】11/29 12時頃 磐越道の磐梯熱海IC〜磐梯河東ICで、路面凍結のため冬用タイヤ規制の情報が出ています（9:20〜）。 朝の霧による50km/h規制（磐梯河東IC〜猪苗代磐梯高原IC）は、現在の交通情報に載っていません。 お出かけの方は、冬用タイヤの装着と最新情報の確認をお願いします。 会津のことなら「まいぷれ会津」 フォローといいねをお願いします🤲",
+          "likeCount": 4,
+          "takenAt": "2026-11-29T12:20:00+09:00",
+          "hasImage": false,
+          "imageCount": 0,
+          "promo": false,
+          "scene": true,
+          "liked": false,
+          "watched": true,
+          "community": "#宮城県道路情報",
+          "spot": "猪苗代"
+        },
         {
           "username": "tc_highway",
           "url": "https://www.threads.com/@tc_highway/post/DgNLZpmk8rR",
