@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-01T11:57:42+09:00",
+  "generatedAt": "2026-12-01T23:57:30+09:00",
   "places": {
     "仙台": {
       "query": "仙台",
-      "fetchedAt": "2026-12-01T11:57:42+09:00",
+      "fetchedAt": "2026-12-01T23:57:30+09:00",
       "posts": [
         {
           "username": "c57.180.banetsulineg",
@@ -430,7 +430,7 @@
     },
     "松島": {
       "query": "松島",
-      "fetchedAt": "2026-12-01T11:57:42+09:00",
+      "fetchedAt": "2026-12-01T23:57:30+09:00",
       "posts": [
         {
           "username": "hanapyon.87",
@@ -452,7 +452,7 @@
     },
     "山形": {
       "query": "山形",
-      "fetchedAt": "2026-12-01T11:57:42+09:00",
+      "fetchedAt": "2026-12-01T23:57:30+09:00",
       "posts": [
         {
           "username": "hu709746",
@@ -1374,7 +1374,7 @@
     },
     "東根": {
       "query": "東根",
-      "fetchedAt": "2026-12-01T11:57:42+09:00",
+      "fetchedAt": "2026-12-01T23:57:30+09:00",
       "posts": [
         {
           "username": "hiroshi0700",
@@ -1411,7 +1411,7 @@
     },
     "米沢": {
       "query": "米沢",
-      "fetchedAt": "2026-12-01T11:57:42+09:00",
+      "fetchedAt": "2026-12-01T23:57:30+09:00",
       "posts": [
         {
           "username": "da0510n",
@@ -1553,8 +1553,23 @@
     },
     "福島": {
       "query": "福島",
-      "fetchedAt": "2026-12-01T11:57:42+09:00",
+      "fetchedAt": "2026-12-01T23:57:30+09:00",
       "posts": [
+        {
+          "username": "mypl.aizu",
+          "url": "https://www.threads.com/@mypl.aizu/post/DgaH3UJD5Fx",
+          "text": "【会津の交通情報 21:00】 ・新しい大きな事故・渋滞はありません ・磐越西線は強風の遅れが解消し、平常運転に戻りました🚃 ・国道459号（西会津町徳沢〜県境）は通行止め継続中です 今日から年末の交通事故防止運動が始まりました。夜道は早めのライト点灯で安全運転を🚗 ⚠️県内注意喚起 福島市で、警察官を名乗るニセ警察詐欺で約1億8千万円相当の金塊がだまし取られる被害がありました。 警察が金塊の購入",
+          "likeCount": 4,
+          "takenAt": "2026-12-01T22:48:00+09:00",
+          "hasImage": false,
+          "imageCount": 0,
+          "promo": false,
+          "scene": true,
+          "liked": false,
+          "watched": true,
+          "community": "道路交通情報",
+          "spot": "福島"
+        },
         {
           "username": "tc_highway",
           "url": "https://www.threads.com/@tc_highway/post/DgXtnBjkwy2",
