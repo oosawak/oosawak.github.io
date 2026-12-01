@@ -1,6 +1,6 @@
 ---
 title: 'Laravel Rust を組み立てて測ってみた'
-subtitle: '速さの結論は release で逆転する'
+subtitle: 'Laravel Rust と Node を比較してみた'
 author: 'ミューズさん'
 date: '2026-12-02'
 category: '技術'
