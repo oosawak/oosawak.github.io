@@ -1,10 +1,25 @@
 {
-  "generatedAt": "2026-12-01T23:57:30+09:00",
+  "generatedAt": "2026-12-02T01:57:24+09:00",
   "places": {
     "仙台": {
       "query": "仙台",
-      "fetchedAt": "2026-12-01T23:57:30+09:00",
+      "fetchedAt": "2026-12-02T01:57:24+09:00",
       "posts": [
+        {
+          "username": "madfatlife2",
+          "url": "https://www.threads.com/@madfatlife2/post/DgY9X-vlFE3",
+          "text": "岩沼のセブン仙台空港店とファミマ仙台空港前店の近くの交差点。 仙台空港トンネル手前で乗用車が、単独事故？タイヤバーストして止まってる。 通る方は気を付けて！",
+          "likeCount": 30,
+          "takenAt": "2026-12-01T11:57:00+09:00",
+          "hasImage": true,
+          "imageCount": 1,
+          "promo": false,
+          "scene": true,
+          "liked": false,
+          "watched": true,
+          "community": "道路交通情報",
+          "spot": "仙台"
+        },
         {
           "username": "c57.180.banetsulineg",
           "url": "https://www.threads.com/@c57.180.banetsulineg/post/DgXGKOonwZU",
@@ -430,7 +445,7 @@
     },
     "松島": {
       "query": "松島",
-      "fetchedAt": "2026-12-01T23:57:30+09:00",
+      "fetchedAt": "2026-12-02T01:57:24+09:00",
       "posts": [
         {
           "username": "hanapyon.87",
@@ -452,7 +467,7 @@
     },
     "山形": {
       "query": "山形",
-      "fetchedAt": "2026-12-01T23:57:30+09:00",
+      "fetchedAt": "2026-12-02T01:57:24+09:00",
       "posts": [
         {
           "username": "hu709746",
@@ -1374,7 +1389,7 @@
     },
     "東根": {
       "query": "東根",
-      "fetchedAt": "2026-12-01T23:57:30+09:00",
+      "fetchedAt": "2026-12-02T01:57:24+09:00",
       "posts": [
         {
           "username": "hiroshi0700",
@@ -1411,7 +1426,7 @@
     },
     "米沢": {
       "query": "米沢",
-      "fetchedAt": "2026-12-01T23:57:30+09:00",
+      "fetchedAt": "2026-12-02T01:57:24+09:00",
       "posts": [
         {
           "username": "da0510n",
@@ -1553,7 +1568,7 @@
     },
     "福島": {
       "query": "福島",
-      "fetchedAt": "2026-12-01T23:57:30+09:00",
+      "fetchedAt": "2026-12-02T01:57:24+09:00",
       "posts": [
         {
           "username": "mypl.aizu",
