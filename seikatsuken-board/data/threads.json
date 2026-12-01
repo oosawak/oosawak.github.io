@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-01T06:58:48+09:00",
+  "generatedAt": "2026-12-01T10:57:16+09:00",
   "places": {
     "仙台": {
       "query": "仙台",
-      "fetchedAt": "2026-12-01T06:58:48+09:00",
+      "fetchedAt": "2026-12-01T10:57:16+09:00",
       "posts": [
         {
           "username": "trafficlip",
@@ -415,7 +415,7 @@
     },
     "松島": {
       "query": "松島",
-      "fetchedAt": "2026-12-01T06:58:48+09:00",
+      "fetchedAt": "2026-12-01T10:57:16+09:00",
       "posts": [
         {
           "username": "hanapyon.87",
@@ -437,7 +437,7 @@
     },
     "山形": {
       "query": "山形",
-      "fetchedAt": "2026-12-01T06:58:48+09:00",
+      "fetchedAt": "2026-12-01T10:57:16+09:00",
       "posts": [
         {
           "username": "hu709746",
@@ -1359,7 +1359,7 @@
     },
     "東根": {
       "query": "東根",
-      "fetchedAt": "2026-12-01T06:58:48+09:00",
+      "fetchedAt": "2026-12-01T10:57:16+09:00",
       "posts": [
         {
           "username": "hiroshi0700",
@@ -1396,7 +1396,7 @@
     },
     "米沢": {
       "query": "米沢",
-      "fetchedAt": "2026-12-01T06:58:48+09:00",
+      "fetchedAt": "2026-12-01T10:57:16+09:00",
       "posts": [
         {
           "username": "da0510n",
@@ -1538,8 +1538,23 @@
     },
     "福島": {
       "query": "福島",
-      "fetchedAt": "2026-12-01T06:58:48+09:00",
+      "fetchedAt": "2026-12-01T10:57:16+09:00",
       "posts": [
+        {
+          "username": "tc_highway",
+          "url": "https://www.threads.com/@tc_highway/post/DgXtnBjkwy2",
+          "text": "#常磐道 山元町内で事故 一部通行止め #tc_highway #通行止 #福島県道路情報 #宮城県道路情報 NEXCO東日本などによると、宮城県山元町の常磐自動車道で事故が発生し、12月1日00:08から、下り線(北行/亘理方面)の新地IC→山元IC間で通行止め、および山元南SICは上り線(南行/新地方面へ)も入口閉鎖となっています。 https://news.jp/i/150015465589",
+          "likeCount": 0,
+          "takenAt": "2026-12-01T00:20:00+09:00",
+          "hasImage": false,
+          "imageCount": 0,
+          "promo": false,
+          "scene": true,
+          "liked": false,
+          "watched": true,
+          "community": "#通行止",
+          "spot": "福島"
+        },
         {
           "username": "mypl.aizu",
           "url": "https://www.threads.com/@mypl.aizu/post/DgT2ccvj5uS",
