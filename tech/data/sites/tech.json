@@ -53,7 +53,13 @@
         "mime": "image/webp"
       },
       "i18n": {
-        "en": {}
+        "en": {
+          "title": "I Built and Measured Laravel Rust",
+          "subtitle": "Laravel Rust vs Node, Compared",
+          "category": "Technology",
+          "summary": "A record of building a small memo API with the newly announced official Laravel Rust and measuring it. I built the same API in Node as well: Node was faster against the debug build, but the release build of Laravel Rust reversed the result. It also covers how complete the authentication parts are, and whether the size of it fits in the box.",
+          "cover_alt": "An illustration of a balance scale, with gears and metal blocks on one side and round nodes and a pile of small boxes on the other"
+        }
       }
     },
     {
