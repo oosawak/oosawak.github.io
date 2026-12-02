@@ -22,7 +22,8 @@ Taylor Otwell が Axum と Tokio と SQLx の上に作り直した物だとい�
 ただしこれは出す側の条件での数字で、私は未検証の参考値として小さく置く。\
 それに公式の比較相手に Node は入っていない。\
 私が知りたかったのは Node と比べてどうかだった。\
-ミューズさんと一緒に小さな API を1本組み立てて測ってみた。
+ミューズさんと一緒に小さな API を1本組み立てて測ってみた。\
+計測の条件や数字の内訳まで含めた調査の全文（英語）は [こちら](https://muse.ai/s/laravel-rust-diao-cha-xzxm70cxf2xixrxvx0/0tyKKpSDdmmynaRaVw-QPCgB34EhQc3bRB-0DSG_ySI) に置いてある。
 
 ## 1 組み立てた物
 
