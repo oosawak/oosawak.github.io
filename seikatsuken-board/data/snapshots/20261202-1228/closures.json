@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T12:13:53+09:00",
+  "generatedAt": "2026-12-02T12:13:40+09:00",
   "sources": [
     {
       "office": "仙台河川国道事務所",
@@ -53,26 +53,8 @@
       "pref": "山形県",
       "sourceUrl": "https://www.thr.mlit.go.jp/yamagata/road/roadconstruction/",
       "status": "ok",
-      "pageUpdated": "2026-11-26",
+      "pageUpdated": "2026-12-01",
       "items": [
-        {
-          "route": "東北中央自動車道（E13）",
-          "section": "",
-          "type": "上下線夜間通行止め",
-          "period": "11月12日~11月27日",
-          "reason": "道路工事",
-          "title": "【E13】東北中央自動車道(村山名取IC⇔尾花沢北IC)上下線夜間通行止め",
-          "link": "https://www.thr.mlit.go.jp/yamagata/road/roadconstruction/"
-        },
-        {
-          "route": "東北中央自動車道（E13）",
-          "section": "",
-          "type": "夜間通行止め",
-          "period": "11月27日",
-          "reason": "道路工事",
-          "title": "【E13】東北中央自動車道(新庄IC⇔川原子IC)夜間通行止め",
-          "link": "https://www.thr.mlit.go.jp/yamagata/road/roadconstruction/"
-        },
         {
           "route": "東北中央自動車道（E13）",
           "section": "",
@@ -92,6 +74,15 @@
           "link": "https://www.thr.mlit.go.jp/yamagata/road/roadconstruction/"
         },
         {
+          "route": "主寝坂道路（E13）",
+          "section": "",
+          "type": "通行止め",
+          "period": "12月8日~12月9日",
+          "reason": "道路工事",
+          "title": "【E13】主寝坂道路(金山北IC(仮称)~及位IC(仮称))下り線通行止め",
+          "link": "https://www.thr.mlit.go.jp/yamagata/road/roadconstruction/"
+        },
+        {
           "route": "東北中央自動車道（E13）",
           "section": "",
           "type": "上下線夜間通行止め",
@@ -101,12 +92,12 @@
           "link": "https://www.thr.mlit.go.jp/yamagata/road/roadconstruction/"
         },
         {
-          "route": "新庄古口道路【津谷交差点、福宮交差点⇔升形交差点】 上下線夜間通行止め",
+          "route": "新庄古口道路【升形交差点~津谷交差点】 下り線夜間通行止め",
           "section": "",
-          "type": "上下線夜間通行止め",
-          "period": "12月1日",
+          "type": "夜間通行止め",
+          "period": "12月2日~12月3日",
           "reason": "道路工事",
-          "title": "【国道47号】新庄古口道路【津谷交差点、福宮交差点⇔升形交差点】 上下線夜間通行止め",
+          "title": "【国道47号】新庄古口道路【升形交差点~津谷交差点】 下り線夜間通行止め",
           "link": "https://www.thr.mlit.go.jp/yamagata/road/roadconstruction/"
         },
         {
@@ -135,15 +126,6 @@
           "reason": "道路工事",
           "title": "【国道113号】赤湯バイパス 高梨交差点⇔鍋田交差点 上下線夜間通行止め",
           "link": "https://www.thr.mlit.go.jp/yamagata/road/roadconstruction/"
-        },
-        {
-          "route": "",
-          "section": "冬タイヤ装着率93%(11月23日現在)〜既に",
-          "type": "通行止め",
-          "period": "記者発表（11/28に新着確認）",
-          "reason": "",
-          "title": "冬タイヤ装着率93%(11月23日現在)〜既に通行止め発生!至急冬タイヤへの交換を〜",
-          "link": "https://www.thr.mlit.go.jp/bumon/kisya/kisyah/images/109638_1.pdf"
         }
       ],
       "error": "",
