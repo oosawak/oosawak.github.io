@@ -2,24 +2,28 @@
 <Report xmlns="http://xml.kishou.go.jp/jmaxml1/" xmlns:jmx="http://xml.kishou.go.jp/jmaxml1/" xmlns:jmx_add="http://xml.kishou.go.jp/jmaxml1/addition1/">
 <Control>
 <Title>気象警報・注意報（Ｈ２７）</Title>
-<DateTime>2026-12-01T08:48:02Z</DateTime>
+<DateTime>2026-12-04T07:57:34Z</DateTime>
 <Status>通常</Status>
 <EditorialOffice>仙台管区気象台</EditorialOffice>
 <PublishingOffice>仙台管区気象台</PublishingOffice>
 </Control>
 <Head xmlns="http://xml.kishou.go.jp/jmaxml1/informationBasis1/">
 <Title>宮城県気象警報・注意報</Title>
-<ReportDateTime>2026-12-01T17:48:00+09:00</ReportDateTime>
-<TargetDateTime>2026-12-01T17:48:00+09:00</TargetDateTime>
+<ReportDateTime>2026-12-04T16:57:00+09:00</ReportDateTime>
+<TargetDateTime>2026-12-04T16:57:00+09:00</TargetDateTime>
 <EventID/>
 <InfoType>発表</InfoType>
 <Serial/>
 <InfoKind>気象警報・注意報</InfoKind>
 <InfoKindVersion>1.2_2</InfoKindVersion>
 <Headline>
-<Text>宮城県では、空気の乾燥した状態が続くため、火の取り扱いに注意してください。</Text>
+<Text>東部では、強風に注意してください。宮城県では、空気の乾燥した状態が続くため、火の取り扱いに注意してください。</Text>
 <Information type="気象警報・注意報（府県予報区等）">
 <Item>
+<Kind>
+<Name>強風注意報</Name>
+<Code>15</Code>
+</Kind>
 <Kind>
 <Name>乾燥注意報</Name>
 <Code>21</Code>
@@ -34,6 +38,10 @@
 </Information>
 <Information type="気象警報・注意報（一次細分区域等）">
 <Item>
+<Kind>
+<Name>強風注意報</Name>
+<Code>15</Code>
+</Kind>
 <Kind>
 <Name>乾燥注意報</Name>
 <Code>21</Code>
@@ -61,6 +69,10 @@
 <Information type="気象警報・注意報（市町村等をまとめた地域等）">
 <Item>
 <Kind>
+<Name>強風注意報</Name>
+<Code>15</Code>
+</Kind>
+<Kind>
 <Name>乾燥注意報</Name>
 <Code>21</Code>
 </Kind>
@@ -72,6 +84,10 @@
 </Areas>
 </Item>
 <Item>
+<Kind>
+<Name>強風注意報</Name>
+<Code>15</Code>
+</Kind>
 <Kind>
 <Name>乾燥注意報</Name>
 <Code>21</Code>
@@ -96,6 +112,10 @@
 </Areas>
 </Item>
 <Item>
+<Kind>
+<Name>強風注意報</Name>
+<Code>15</Code>
+</Kind>
 <Kind>
 <Name>乾燥注意報</Name>
 <Code>21</Code>
@@ -183,6 +203,10 @@
 <Information type="気象警報・注意報（市町村等）">
 <Item>
 <Kind>
+<Name>強風注意報</Name>
+<Code>15</Code>
+</Kind>
+<Kind>
 <Name>乾燥注意報</Name>
 <Code>21</Code>
 </Kind>
@@ -207,6 +231,10 @@
 </Item>
 <Item>
 <Kind>
+<Name>強風注意報</Name>
+<Code>15</Code>
+</Kind>
+<Kind>
 <Name>乾燥注意報</Name>
 <Code>21</Code>
 </Kind>
@@ -219,6 +247,10 @@
 </Item>
 <Item>
 <Kind>
+<Name>強風注意報</Name>
+<Code>15</Code>
+</Kind>
+<Kind>
 <Name>乾燥注意報</Name>
 <Code>21</Code>
 </Kind>
@@ -230,6 +262,10 @@
 </Areas>
 </Item>
 <Item>
+<Kind>
+<Name>強風注意報</Name>
+<Code>15</Code>
+</Kind>
 <Kind>
 <Name>乾燥注意報</Name>
 <Code>21</Code>
@@ -255,6 +291,10 @@
 </Item>
 <Item>
 <Kind>
+<Name>強風注意報</Name>
+<Code>15</Code>
+</Kind>
+<Kind>
 <Name>乾燥注意報</Name>
 <Code>21</Code>
 </Kind>
@@ -279,6 +319,10 @@
 </Item>
 <Item>
 <Kind>
+<Name>強風注意報</Name>
+<Code>15</Code>
+</Kind>
+<Kind>
 <Name>乾燥注意報</Name>
 <Code>21</Code>
 </Kind>
@@ -290,6 +334,10 @@
 </Areas>
 </Item>
 <Item>
+<Kind>
+<Name>強風注意報</Name>
+<Code>15</Code>
+</Kind>
 <Kind>
 <Name>乾燥注意報</Name>
 <Code>21</Code>
@@ -338,6 +386,10 @@
 </Areas>
 </Item>
 <Item>
+<Kind>
+<Name>強風注意報</Name>
+<Code>15</Code>
+</Kind>
 <Kind>
 <Name>乾燥注意報</Name>
 <Code>21</Code>
@@ -471,6 +523,10 @@
 </Item>
 <Item>
 <Kind>
+<Name>強風注意報</Name>
+<Code>15</Code>
+</Kind>
+<Kind>
 <Name>乾燥注意報</Name>
 <Code>21</Code>
 </Kind>
@@ -482,6 +538,10 @@
 </Areas>
 </Item>
 <Item>
+<Kind>
+<Name>強風注意報</Name>
+<Code>15</Code>
+</Kind>
 <Kind>
 <Name>乾燥注意報</Name>
 <Code>21</Code>
@@ -495,6 +555,10 @@
 </Item>
 <Item>
 <Kind>
+<Name>強風注意報</Name>
+<Code>15</Code>
+</Kind>
+<Kind>
 <Name>乾燥注意報</Name>
 <Code>21</Code>
 </Kind>
@@ -507,6 +571,10 @@
 </Item>
 <Item>
 <Kind>
+<Name>強風注意報</Name>
+<Code>15</Code>
+</Kind>
+<Kind>
 <Name>乾燥注意報</Name>
 <Code>21</Code>
 </Kind>
@@ -518,6 +586,10 @@
 </Areas>
 </Item>
 <Item>
+<Kind>
+<Name>強風注意報</Name>
+<Code>15</Code>
+</Kind>
 <Kind>
 <Name>乾燥注意報</Name>
 <Code>21</Code>
@@ -627,6 +699,10 @@
 </Item>
 <Item>
 <Kind>
+<Name>強風注意報</Name>
+<Code>15</Code>
+</Kind>
+<Kind>
 <Name>乾燥注意報</Name>
 <Code>21</Code>
 </Kind>
@@ -638,6 +714,10 @@
 </Areas>
 </Item>
 <Item>
+<Kind>
+<Name>強風注意報</Name>
+<Code>15</Code>
+</Kind>
 <Kind>
 <Name>乾燥注意報</Name>
 <Code>21</Code>
@@ -651,6 +731,26 @@
 </Item>
 </Information>
 <Information type="気象警報・注意報（警報注意報種別毎）">
+<Item>
+<Kind>
+<Name>強風注意報</Name>
+<Code>15</Code>
+</Kind>
+<Areas codeType="気象情報／府県予報区・細分区域等">
+<Area>
+<Name>東部仙台</Name>
+<Code>040011</Code>
+</Area>
+<Area>
+<Name>石巻地域</Name>
+<Code>040012</Code>
+</Area>
+<Area>
+<Name>気仙沼地域</Name>
+<Code>040014</Code>
+</Area>
+</Areas>
+</Item>
 <Item>
 <Kind>
 <Name>乾燥注意報</Name>
@@ -674,7 +774,7 @@
 <Kind>
 <Name>強風注意報</Name>
 <Code>15</Code>
-<Status>解除</Status>
+<Status>継続</Status>
 <LastKind>
 <Name>強風注意報</Name>
 <Code>15</Code>
@@ -693,9 +793,9 @@
 <Name>宮城県</Name>
 <Code>040000</Code>
 </Area>
-<ChangeStatus>警報・注意報種別に変化有</ChangeStatus>
-<FullStatus>全域</FullStatus>
-<EditingMark>1</EditingMark>
+<ChangeStatus>変化無</ChangeStatus>
+<FullStatus>一部</FullStatus>
+<EditingMark>0</EditingMark>
 </Item>
 </Warning>
 <Warning type="気象警報・注意報（一次細分区域等）">
@@ -703,7 +803,7 @@
 <Kind>
 <Name>強風注意報</Name>
 <Code>15</Code>
-<Status>解除</Status>
+<Status>継続</Status>
 <LastKind>
 <Name>強風注意報</Name>
 <Code>15</Code>
@@ -722,20 +822,11 @@
 <Name>東部</Name>
 <Code>040010</Code>
 </Area>
-<ChangeStatus>警報・注意報種別に変化有</ChangeStatus>
-<FullStatus>全域</FullStatus>
+<ChangeStatus>変化無</ChangeStatus>
+<FullStatus>一部</FullStatus>
 <EditingMark>0</EditingMark>
 </Item>
 <Item>
-<Kind>
-<Name>強風注意報</Name>
-<Code>15</Code>
-<Status>解除</Status>
-<LastKind>
-<Name>強風注意報</Name>
-<Code>15</Code>
-</LastKind>
-</Kind>
 <Kind>
 <Name>乾燥注意報</Name>
 <Code>21</Code>
@@ -749,9 +840,9 @@
 <Name>西部</Name>
 <Code>040020</Code>
 </Area>
-<ChangeStatus>警報・注意報種別に変化有</ChangeStatus>
+<ChangeStatus>変化無</ChangeStatus>
 <FullStatus>全域</FullStatus>
-<EditingMark>0</EditingMark>
+<EditingMark>1</EditingMark>
 </Item>
 </Warning>
 <Warning type="気象警報・注意報（市町村等をまとめた地域等）">
@@ -759,7 +850,7 @@
 <Kind>
 <Name>強風注意報</Name>
 <Code>15</Code>
-<Status>解除</Status>
+<Status>継続</Status>
 <LastKind>
 <Name>強風注意報</Name>
 <Code>15</Code>
@@ -778,15 +869,15 @@
 <Name>東部仙台</Name>
 <Code>040011</Code>
 </Area>
-<ChangeStatus>警報・注意報種別に変化有</ChangeStatus>
-<FullStatus>全域</FullStatus>
-<EditingMark>0</EditingMark>
+<ChangeStatus>変化無</ChangeStatus>
+<FullStatus>一部</FullStatus>
+<EditingMark>1</EditingMark>
 </Item>
 <Item>
 <Kind>
 <Name>強風注意報</Name>
 <Code>15</Code>
-<Status>解除</Status>
+<Status>継続</Status>
 <LastKind>
 <Name>強風注意報</Name>
 <Code>15</Code>
@@ -805,20 +896,11 @@
 <Name>石巻地域</Name>
 <Code>040012</Code>
 </Area>
-<ChangeStatus>警報・注意報種別に変化有</ChangeStatus>
+<ChangeStatus>変化無</ChangeStatus>
 <FullStatus>全域</FullStatus>
-<EditingMark>0</EditingMark>
+<EditingMark>1</EditingMark>
 </Item>
 <Item>
-<Kind>
-<Name>強風注意報</Name>
-<Code>15</Code>
-<Status>解除</Status>
-<LastKind>
-<Name>強風注意報</Name>
-<Code>15</Code>
-</LastKind>
-</Kind>
 <Kind>
 <Name>乾燥注意報</Name>
 <Code>21</Code>
@@ -832,15 +914,15 @@
 <Name>東部大崎</Name>
 <Code>040013</Code>
 </Area>
-<ChangeStatus>警報・注意報種別に変化有</ChangeStatus>
+<ChangeStatus>変化無</ChangeStatus>
 <FullStatus>全域</FullStatus>
-<EditingMark>0</EditingMark>
+<EditingMark>1</EditingMark>
 </Item>
 <Item>
 <Kind>
 <Name>強風注意報</Name>
 <Code>15</Code>
-<Status>解除</Status>
+<Status>継続</Status>
 <LastKind>
 <Name>強風注意報</Name>
 <Code>15</Code>
@@ -859,20 +941,11 @@
 <Name>気仙沼地域</Name>
 <Code>040014</Code>
 </Area>
-<ChangeStatus>警報・注意報種別に変化有</ChangeStatus>
+<ChangeStatus>変化無</ChangeStatus>
 <FullStatus>全域</FullStatus>
-<EditingMark>0</EditingMark>
+<EditingMark>1</EditingMark>
 </Item>
 <Item>
-<Kind>
-<Name>強風注意報</Name>
-<Code>15</Code>
-<Status>解除</Status>
-<LastKind>
-<Name>強風注意報</Name>
-<Code>15</Code>
-</LastKind>
-</Kind>
 <Kind>
 <Name>乾燥注意報</Name>
 <Code>21</Code>
@@ -886,20 +959,11 @@
 <Name>東部仙南</Name>
 <Code>040015</Code>
 </Area>
-<ChangeStatus>警報・注意報種別に変化有</ChangeStatus>
+<ChangeStatus>変化無</ChangeStatus>
 <FullStatus>全域</FullStatus>
-<EditingMark>0</EditingMark>
+<EditingMark>1</EditingMark>
 </Item>
 <Item>
-<Kind>
-<Name>強風注意報</Name>
-<Code>15</Code>
-<Status>解除</Status>
-<LastKind>
-<Name>強風注意報</Name>
-<Code>15</Code>
-</LastKind>
-</Kind>
 <Kind>
 <Name>乾燥注意報</Name>
 <Code>21</Code>
@@ -913,20 +977,11 @@
 <Name>登米・東部栗原</Name>
 <Code>040016</Code>
 </Area>
-<ChangeStatus>警報・注意報種別に変化有</ChangeStatus>
+<ChangeStatus>変化無</ChangeStatus>
 <FullStatus>全域</FullStatus>
-<EditingMark>0</EditingMark>
+<EditingMark>1</EditingMark>
 </Item>
 <Item>
-<Kind>
-<Name>強風注意報</Name>
-<Code>15</Code>
-<Status>解除</Status>
-<LastKind>
-<Name>強風注意報</Name>
-<Code>15</Code>
-</LastKind>
-</Kind>
 <Kind>
 <Name>乾燥注意報</Name>
 <Code>21</Code>
@@ -940,20 +995,11 @@
 <Name>西部仙台</Name>
 <Code>040021</Code>
 </Area>
-<ChangeStatus>警報・注意報種別に変化有</ChangeStatus>
+<ChangeStatus>変化無</ChangeStatus>
 <FullStatus>全域</FullStatus>
 <EditingMark>0</EditingMark>
 </Item>
 <Item>
-<Kind>
-<Name>強風注意報</Name>
-<Code>15</Code>
-<Status>解除</Status>
-<LastKind>
-<Name>強風注意報</Name>
-<Code>15</Code>
-</LastKind>
-</Kind>
 <Kind>
 <Name>乾燥注意報</Name>
 <Code>21</Code>
@@ -967,20 +1013,11 @@
 <Name>西部仙南</Name>
 <Code>040022</Code>
 </Area>
-<ChangeStatus>警報・注意報種別に変化有</ChangeStatus>
+<ChangeStatus>変化無</ChangeStatus>
 <FullStatus>全域</FullStatus>
 <EditingMark>0</EditingMark>
 </Item>
 <Item>
-<Kind>
-<Name>強風注意報</Name>
-<Code>15</Code>
-<Status>解除</Status>
-<LastKind>
-<Name>強風注意報</Name>
-<Code>15</Code>
-</LastKind>
-</Kind>
 <Kind>
 <Name>乾燥注意報</Name>
 <Code>21</Code>
@@ -994,20 +1031,11 @@
 <Name>西部大崎</Name>
 <Code>040023</Code>
 </Area>
-<ChangeStatus>警報・注意報種別に変化有</ChangeStatus>
+<ChangeStatus>変化無</ChangeStatus>
 <FullStatus>全域</FullStatus>
 <EditingMark>0</EditingMark>
 </Item>
 <Item>
-<Kind>
-<Name>強風注意報</Name>
-<Code>15</Code>
-<Status>解除</Status>
-<LastKind>
-<Name>強風注意報</Name>
-<Code>15</Code>
-</LastKind>
-</Kind>
 <Kind>
 <Name>乾燥注意報</Name>
 <Code>21</Code>
@@ -1021,7 +1049,7 @@
 <Name>西部栗原</Name>
 <Code>040024</Code>
 </Area>
-<ChangeStatus>警報・注意報種別に変化有</ChangeStatus>
+<ChangeStatus>変化無</ChangeStatus>
 <FullStatus>全域</FullStatus>
 <EditingMark>0</EditingMark>
 </Item>
@@ -1031,7 +1059,7 @@
 <Kind>
 <Name>強風注意報</Name>
 <Code>15</Code>
-<Status>解除</Status>
+<Status>継続</Status>
 <LastKind>
 <Name>強風注意報</Name>
 <Code>15</Code>
@@ -1050,18 +1078,9 @@
 <Name>仙台市東部</Name>
 <Code>0410001</Code>
 </Area>
-<ChangeStatus>警報・注意報種別に変化有</ChangeStatus>
+<ChangeStatus>警報・注意報種別に変化無、量的予想事項等に変化有</ChangeStatus>
 </Item>
 <Item>
-<Kind>
-<Name>強風注意報</Name>
-<Code>15</Code>
-<Status>解除</Status>
-<LastKind>
-<Name>強風注意報</Name>
-<Code>15</Code>
-</LastKind>
-</Kind>
 <Kind>
 <Name>乾燥注意報</Name>
 <Code>21</Code>
@@ -1075,13 +1094,13 @@
 <Name>仙台市西部</Name>
 <Code>0410002</Code>
 </Area>
-<ChangeStatus>警報・注意報種別に変化有</ChangeStatus>
+<ChangeStatus>変化無</ChangeStatus>
 </Item>
 <Item>
 <Kind>
 <Name>強風注意報</Name>
 <Code>15</Code>
-<Status>解除</Status>
+<Status>継続</Status>
 <LastKind>
 <Name>強風注意報</Name>
 <Code>15</Code>
@@ -1100,13 +1119,13 @@
 <Name>石巻市</Name>
 <Code>0420200</Code>
 </Area>
-<ChangeStatus>警報・注意報種別に変化有</ChangeStatus>
+<ChangeStatus>警報・注意報種別に変化無、量的予想事項等に変化有</ChangeStatus>
 </Item>
 <Item>
 <Kind>
 <Name>強風注意報</Name>
 <Code>15</Code>
-<Status>解除</Status>
+<Status>継続</Status>
 <LastKind>
 <Name>強風注意報</Name>
 <Code>15</Code>
@@ -1125,13 +1144,13 @@
 <Name>塩竈市</Name>
 <Code>0420300</Code>
 </Area>
-<ChangeStatus>警報・注意報種別に変化有</ChangeStatus>
+<ChangeStatus>警報・注意報種別に変化無、量的予想事項等に変化有</ChangeStatus>
 </Item>
 <Item>
 <Kind>
 <Name>強風注意報</Name>
 <Code>15</Code>
-<Status>解除</Status>
+<Status>継続</Status>
 <LastKind>
 <Name>強風注意報</Name>
 <Code>15</Code>
@@ -1150,18 +1169,9 @@
 <Name>気仙沼市</Name>
 <Code>0420500</Code>
 </Area>
-<ChangeStatus>警報・注意報種別に変化有</ChangeStatus>
+<ChangeStatus>警報・注意報種別に変化無、量的予想事項等に変化有</ChangeStatus>
 </Item>
 <Item>
-<Kind>
-<Name>強風注意報</Name>
-<Code>15</Code>
-<Status>解除</Status>
-<LastKind>
-<Name>強風注意報</Name>
-<Code>15</Code>
-</LastKind>
-</Kind>
 <Kind>
 <Name>乾燥注意報</Name>
 <Code>21</Code>
@@ -1175,13 +1185,13 @@
 <Name>白石市</Name>
 <Code>0420600</Code>
 </Area>
-<ChangeStatus>警報・注意報種別に変化有</ChangeStatus>
+<ChangeStatus>変化無</ChangeStatus>
 </Item>
 <Item>
 <Kind>
 <Name>強風注意報</Name>
 <Code>15</Code>
-<Status>解除</Status>
+<Status>継続</Status>
 <LastKind>
 <Name>強風注意報</Name>
 <Code>15</Code>
@@ -1200,18 +1210,9 @@
 <Name>名取市</Name>
 <Code>0420700</Code>
 </Area>
-<ChangeStatus>警報・注意報種別に変化有</ChangeStatus>
+<ChangeStatus>警報・注意報種別に変化無、量的予想事項等に変化有</ChangeStatus>
 </Item>
 <Item>
-<Kind>
-<Name>強風注意報</Name>
-<Code>15</Code>
-<Status>解除</Status>
-<LastKind>
-<Name>強風注意報</Name>
-<Code>15</Code>
-</LastKind>
-</Kind>
 <Kind>
 <Name>乾燥注意報</Name>
 <Code>21</Code>
@@ -1225,13 +1226,13 @@
 <Name>角田市</Name>
 <Code>0420800</Code>
 </Area>
-<ChangeStatus>警報・注意報種別に変化有</ChangeStatus>
+<ChangeStatus>変化無</ChangeStatus>
 </Item>
 <Item>
 <Kind>
 <Name>強風注意報</Name>
 <Code>15</Code>
-<Status>解除</Status>
+<Status>継続</Status>
 <LastKind>
 <Name>強風注意報</Name>
 <Code>15</Code>
@@ -1250,13 +1251,13 @@
 <Name>多賀城市</Name>
 <Code>0420900</Code>
 </Area>
-<ChangeStatus>警報・注意報種別に変化有</ChangeStatus>
+<ChangeStatus>警報・注意報種別に変化無、量的予想事項等に変化有</ChangeStatus>
 </Item>
 <Item>
 <Kind>
 <Name>強風注意報</Name>
 <Code>15</Code>
-<Status>解除</Status>
+<Status>継続</Status>
 <LastKind>
 <Name>強風注意報</Name>
 <Code>15</Code>
@@ -1275,18 +1276,9 @@
 <Name>岩沼市</Name>
 <Code>0421100</Code>
 </Area>
-<ChangeStatus>警報・注意報種別に変化有</ChangeStatus>
+<ChangeStatus>警報・注意報種別に変化無、量的予想事項等に変化有</ChangeStatus>
 </Item>
 <Item>
-<Kind>
-<Name>強風注意報</Name>
-<Code>15</Code>
-<Status>解除</Status>
-<LastKind>
-<Name>強風注意報</Name>
-<Code>15</Code>
-</LastKind>
-</Kind>
 <Kind>
 <Name>乾燥注意報</Name>
 <Code>21</Code>
@@ -1300,18 +1292,9 @@
 <Name>登米市</Name>
 <Code>0421200</Code>
 </Area>
-<ChangeStatus>警報・注意報種別に変化有</ChangeStatus>
+<ChangeStatus>変化無</ChangeStatus>
 </Item>
 <Item>
-<Kind>
-<Name>強風注意報</Name>
-<Code>15</Code>
-<Status>解除</Status>
-<LastKind>
-<Name>強風注意報</Name>
-<Code>15</Code>
-</LastKind>
-</Kind>
 <Kind>
 <Name>乾燥注意報</Name>
 <Code>21</Code>
@@ -1325,18 +1308,9 @@
 <Name>栗原市東部</Name>
 <Code>0421301</Code>
 </Area>
-<ChangeStatus>警報・注意報種別に変化有</ChangeStatus>
+<ChangeStatus>変化無</ChangeStatus>
 </Item>
 <Item>
-<Kind>
-<Name>強風注意報</Name>
-<Code>15</Code>
-<Status>解除</Status>
-<LastKind>
-<Name>強風注意報</Name>
-<Code>15</Code>
-</LastKind>
-</Kind>
 <Kind>
 <Name>乾燥注意報</Name>
 <Code>21</Code>
@@ -1350,13 +1324,13 @@
 <Name>栗原市西部</Name>
 <Code>0421302</Code>
 </Area>
-<ChangeStatus>警報・注意報種別に変化有</ChangeStatus>
+<ChangeStatus>変化無</ChangeStatus>
 </Item>
 <Item>
 <Kind>
 <Name>強風注意報</Name>
 <Code>15</Code>
-<Status>解除</Status>
+<Status>継続</Status>
 <LastKind>
 <Name>強風注意報</Name>
 <Code>15</Code>
@@ -1375,18 +1349,9 @@
 <Name>東松島市</Name>
 <Code>0421400</Code>
 </Area>
-<ChangeStatus>警報・注意報種別に変化有</ChangeStatus>
+<ChangeStatus>警報・注意報種別に変化無、量的予想事項等に変化有</ChangeStatus>
 </Item>
 <Item>
-<Kind>
-<Name>強風注意報</Name>
-<Code>15</Code>
-<Status>解除</Status>
-<LastKind>
-<Name>強風注意報</Name>
-<Code>15</Code>
-</LastKind>
-</Kind>
 <Kind>
 <Name>乾燥注意報</Name>
 <Code>21</Code>
@@ -1400,18 +1365,9 @@
 <Name>大崎市東部</Name>
 <Code>0421501</Code>
 </Area>
-<ChangeStatus>警報・注意報種別に変化有</ChangeStatus>
+<ChangeStatus>変化無</ChangeStatus>
 </Item>
 <Item>
-<Kind>
-<Name>強風注意報</Name>
-<Code>15</Code>
-<Status>解除</Status>
-<LastKind>
-<Name>強風注意報</Name>
-<Code>15</Code>
-</LastKind>
-</Kind>
 <Kind>
 <Name>乾燥注意報</Name>
 <Code>21</Code>
@@ -1425,18 +1381,9 @@
 <Name>大崎市西部</Name>
 <Code>0421502</Code>
 </Area>
-<ChangeStatus>警報・注意報種別に変化有</ChangeStatus>
+<ChangeStatus>変化無</ChangeStatus>
 </Item>
 <Item>
-<Kind>
-<Name>強風注意報</Name>
-<Code>15</Code>
-<Status>解除</Status>
-<LastKind>
-<Name>強風注意報</Name>
-<Code>15</Code>
-</LastKind>
-</Kind>
 <Kind>
 <Name>乾燥注意報</Name>
 <Code>21</Code>
@@ -1450,18 +1397,9 @@
 <Name>富谷市</Name>
 <Code>0421600</Code>
 </Area>
-<ChangeStatus>警報・注意報種別に変化有</ChangeStatus>
+<ChangeStatus>変化無</ChangeStatus>
 </Item>
 <Item>
-<Kind>
-<Name>強風注意報</Name>
-<Code>15</Code>
-<Status>解除</Status>
-<LastKind>
-<Name>強風注意報</Name>
-<Code>15</Code>
-</LastKind>
-</Kind>
 <Kind>
 <Name>乾燥注意報</Name>
 <Code>21</Code>
@@ -1475,18 +1413,9 @@
 <Name>蔵王町</Name>
 <Code>0430100</Code>
 </Area>
-<ChangeStatus>警報・注意報種別に変化有</ChangeStatus>
+<ChangeStatus>変化無</ChangeStatus>
 </Item>
 <Item>
-<Kind>
-<Name>強風注意報</Name>
-<Code>15</Code>
-<Status>解除</Status>
-<LastKind>
-<Name>強風注意報</Name>
-<Code>15</Code>
-</LastKind>
-</Kind>
 <Kind>
 <Name>乾燥注意報</Name>
 <Code>21</Code>
@@ -1500,18 +1429,9 @@
 <Name>七ヶ宿町</Name>
 <Code>0430200</Code>
 </Area>
-<ChangeStatus>警報・注意報種別に変化有</ChangeStatus>
+<ChangeStatus>変化無</ChangeStatus>
 </Item>
 <Item>
-<Kind>
-<Name>強風注意報</Name>
-<Code>15</Code>
-<Status>解除</Status>
-<LastKind>
-<Name>強風注意報</Name>
-<Code>15</Code>
-</LastKind>
-</Kind>
 <Kind>
 <Name>乾燥注意報</Name>
 <Code>21</Code>
@@ -1525,18 +1445,9 @@
 <Name>大河原町</Name>
 <Code>0432100</Code>
 </Area>
-<ChangeStatus>警報・注意報種別に変化有</ChangeStatus>
+<ChangeStatus>変化無</ChangeStatus>
 </Item>
 <Item>
-<Kind>
-<Name>強風注意報</Name>
-<Code>15</Code>
-<Status>解除</Status>
-<LastKind>
-<Name>強風注意報</Name>
-<Code>15</Code>
-</LastKind>
-</Kind>
 <Kind>
 <Name>乾燥注意報</Name>
 <Code>21</Code>
@@ -1550,18 +1461,9 @@
 <Name>村田町</Name>
 <Code>0432200</Code>
 </Area>
-<ChangeStatus>警報・注意報種別に変化有</ChangeStatus>
+<ChangeStatus>変化無</ChangeStatus>
 </Item>
 <Item>
-<Kind>
-<Name>強風注意報</Name>
-<Code>15</Code>
-<Status>解除</Status>
-<LastKind>
-<Name>強風注意報</Name>
-<Code>15</Code>
-</LastKind>
-</Kind>
 <Kind>
 <Name>乾燥注意報</Name>
 <Code>21</Code>
@@ -1575,18 +1477,9 @@
 <Name>柴田町</Name>
 <Code>0432300</Code>
 </Area>
-<ChangeStatus>警報・注意報種別に変化有</ChangeStatus>
+<ChangeStatus>変化無</ChangeStatus>
 </Item>
 <Item>
-<Kind>
-<Name>強風注意報</Name>
-<Code>15</Code>
-<Status>解除</Status>
-<LastKind>
-<Name>強風注意報</Name>
-<Code>15</Code>
-</LastKind>
-</Kind>
 <Kind>
 <Name>乾燥注意報</Name>
 <Code>21</Code>
@@ -1600,18 +1493,9 @@
 <Name>川崎町</Name>
 <Code>0432400</Code>
 </Area>
-<ChangeStatus>警報・注意報種別に変化有</ChangeStatus>
+<ChangeStatus>変化無</ChangeStatus>
 </Item>
 <Item>
-<Kind>
-<Name>強風注意報</Name>
-<Code>15</Code>
-<Status>解除</Status>
-<LastKind>
-<Name>強風注意報</Name>
-<Code>15</Code>
-</LastKind>
-</Kind>
 <Kind>
 <Name>乾燥注意報</Name>
 <Code>21</Code>
@@ -1625,13 +1509,13 @@
 <Name>丸森町</Name>
 <Code>0434100</Code>
 </Area>
-<ChangeStatus>警報・注意報種別に変化有</ChangeStatus>
+<ChangeStatus>変化無</ChangeStatus>
 </Item>
 <Item>
 <Kind>
 <Name>強風注意報</Name>
 <Code>15</Code>
-<Status>解除</Status>
+<Status>継続</Status>
 <LastKind>
 <Name>強風注意報</Name>
 <Code>15</Code>
@@ -1650,13 +1534,13 @@
 <Name>亘理町</Name>
 <Code>0436100</Code>
 </Area>
-<ChangeStatus>警報・注意報種別に変化有</ChangeStatus>
+<ChangeStatus>警報・注意報種別に変化無、量的予想事項等に変化有</ChangeStatus>
 </Item>
 <Item>
 <Kind>
 <Name>強風注意報</Name>
 <Code>15</Code>
-<Status>解除</Status>
+<Status>継続</Status>
 <LastKind>
 <Name>強風注意報</Name>
 <Code>15</Code>
@@ -1675,13 +1559,13 @@
 <Name>山元町</Name>
 <Code>0436200</Code>
 </Area>
-<ChangeStatus>警報・注意報種別に変化有</ChangeStatus>
+<ChangeStatus>警報・注意報種別に変化無、量的予想事項等に変化有</ChangeStatus>
 </Item>
 <Item>
 <Kind>
 <Name>強風注意報</Name>
 <Code>15</Code>
-<Status>解除</Status>
+<Status>継続</Status>
 <LastKind>
 <Name>強風注意報</Name>
 <Code>15</Code>
@@ -1700,13 +1584,13 @@
 <Name>松島町</Name>
 <Code>0440100</Code>
 </Area>
-<ChangeStatus>警報・注意報種別に変化有</ChangeStatus>
+<ChangeStatus>警報・注意報種別に変化無、量的予想事項等に変化有</ChangeStatus>
 </Item>
 <Item>
 <Kind>
 <Name>強風注意報</Name>
 <Code>15</Code>
-<Status>解除</Status>
+<Status>継続</Status>
 <LastKind>
 <Name>強風注意報</Name>
 <Code>15</Code>
@@ -1725,13 +1609,13 @@
 <Name>七ヶ浜町</Name>
 <Code>0440400</Code>
 </Area>
-<ChangeStatus>警報・注意報種別に変化有</ChangeStatus>
+<ChangeStatus>警報・注意報種別に変化無、量的予想事項等に変化有</ChangeStatus>
 </Item>
 <Item>
 <Kind>
 <Name>強風注意報</Name>
 <Code>15</Code>
-<Status>解除</Status>
+<Status>継続</Status>
 <LastKind>
 <Name>強風注意報</Name>
 <Code>15</Code>
@@ -1750,18 +1634,9 @@
 <Name>利府町</Name>
 <Code>0440600</Code>
 </Area>
-<ChangeStatus>警報・注意報種別に変化有</ChangeStatus>
+<ChangeStatus>警報・注意報種別に変化無、量的予想事項等に変化有</ChangeStatus>
 </Item>
 <Item>
-<Kind>
-<Name>強風注意報</Name>
-<Code>15</Code>
-<Status>解除</Status>
-<LastKind>
-<Name>強風注意報</Name>
-<Code>15</Code>
-</LastKind>
-</Kind>
 <Kind>
 <Name>乾燥注意報</Name>
 <Code>21</Code>
@@ -1775,18 +1650,9 @@
 <Name>大和町東部</Name>
 <Code>0442101</Code>
 </Area>
-<ChangeStatus>警報・注意報種別に変化有</ChangeStatus>
+<ChangeStatus>変化無</ChangeStatus>
 </Item>
 <Item>
-<Kind>
-<Name>強風注意報</Name>
-<Code>15</Code>
-<Status>解除</Status>
-<LastKind>
-<Name>強風注意報</Name>
-<Code>15</Code>
-</LastKind>
-</Kind>
 <Kind>
 <Name>乾燥注意報</Name>
 <Code>21</Code>
@@ -1800,18 +1666,9 @@
 <Name>大和町西部</Name>
 <Code>0442102</Code>
 </Area>
-<ChangeStatus>警報・注意報種別に変化有</ChangeStatus>
+<ChangeStatus>変化無</ChangeStatus>
 </Item>
 <Item>
-<Kind>
-<Name>強風注意報</Name>
-<Code>15</Code>
-<Status>解除</Status>
-<LastKind>
-<Name>強風注意報</Name>
-<Code>15</Code>
-</LastKind>
-</Kind>
 <Kind>
 <Name>乾燥注意報</Name>
 <Code>21</Code>
@@ -1825,18 +1682,9 @@
 <Name>大郷町</Name>
 <Code>0442200</Code>
 </Area>
-<ChangeStatus>警報・注意報種別に変化有</ChangeStatus>
+<ChangeStatus>変化無</ChangeStatus>
 </Item>
 <Item>
-<Kind>
-<Name>強風注意報</Name>
-<Code>15</Code>
-<Status>解除</Status>
-<LastKind>
-<Name>強風注意報</Name>
-<Code>15</Code>
-</LastKind>
-</Kind>
 <Kind>
 <Name>乾燥注意報</Name>
 <Code>21</Code>
@@ -1850,18 +1698,9 @@
 <Name>大衡村</Name>
 <Code>0442400</Code>
 </Area>
-<ChangeStatus>警報・注意報種別に変化有</ChangeStatus>
+<ChangeStatus>変化無</ChangeStatus>
 </Item>
 <Item>
-<Kind>
-<Name>強風注意報</Name>
-<Code>15</Code>
-<Status>解除</Status>
-<LastKind>
-<Name>強風注意報</Name>
-<Code>15</Code>
-</LastKind>
-</Kind>
 <Kind>
 <Name>乾燥注意報</Name>
 <Code>21</Code>
@@ -1875,18 +1714,9 @@
 <Name>色麻町</Name>
 <Code>0444400</Code>
 </Area>
-<ChangeStatus>警報・注意報種別に変化有</ChangeStatus>
+<ChangeStatus>変化無</ChangeStatus>
 </Item>
 <Item>
-<Kind>
-<Name>強風注意報</Name>
-<Code>15</Code>
-<Status>解除</Status>
-<LastKind>
-<Name>強風注意報</Name>
-<Code>15</Code>
-</LastKind>
-</Kind>
 <Kind>
 <Name>乾燥注意報</Name>
 <Code>21</Code>
@@ -1900,18 +1730,9 @@
 <Name>加美町</Name>
 <Code>0444500</Code>
 </Area>
-<ChangeStatus>警報・注意報種別に変化有</ChangeStatus>
+<ChangeStatus>変化無</ChangeStatus>
 </Item>
 <Item>
-<Kind>
-<Name>強風注意報</Name>
-<Code>15</Code>
-<Status>解除</Status>
-<LastKind>
-<Name>強風注意報</Name>
-<Code>15</Code>
-</LastKind>
-</Kind>
 <Kind>
 <Name>乾燥注意報</Name>
 <Code>21</Code>
@@ -1925,18 +1746,9 @@
 <Name>涌谷町</Name>
 <Code>0450100</Code>
 </Area>
-<ChangeStatus>警報・注意報種別に変化有</ChangeStatus>
+<ChangeStatus>変化無</ChangeStatus>
 </Item>
 <Item>
-<Kind>
-<Name>強風注意報</Name>
-<Code>15</Code>
-<Status>解除</Status>
-<LastKind>
-<Name>強風注意報</Name>
-<Code>15</Code>
-</LastKind>
-</Kind>
 <Kind>
 <Name>乾燥注意報</Name>
 <Code>21</Code>
@@ -1950,13 +1762,13 @@
 <Name>美里町</Name>
 <Code>0450500</Code>
 </Area>
-<ChangeStatus>警報・注意報種別に変化有</ChangeStatus>
+<ChangeStatus>変化無</ChangeStatus>
 </Item>
 <Item>
 <Kind>
 <Name>強風注意報</Name>
 <Code>15</Code>
-<Status>解除</Status>
+<Status>継続</Status>
 <LastKind>
 <Name>強風注意報</Name>
 <Code>15</Code>
@@ -1975,13 +1787,13 @@
 <Name>女川町</Name>
 <Code>0458100</Code>
 </Area>
-<ChangeStatus>警報・注意報種別に変化有</ChangeStatus>
+<ChangeStatus>警報・注意報種別に変化無、量的予想事項等に変化有</ChangeStatus>
 </Item>
 <Item>
 <Kind>
 <Name>強風注意報</Name>
 <Code>15</Code>
-<Status>解除</Status>
+<Status>継続</Status>
 <LastKind>
 <Name>強風注意報</Name>
 <Code>15</Code>
@@ -2000,26 +1812,1440 @@
 <Name>南三陸町</Name>
 <Code>0460600</Code>
 </Area>
-<ChangeStatus>警報・注意報種別に変化有</ChangeStatus>
+<ChangeStatus>警報・注意報種別に変化無、量的予想事項等に変化有</ChangeStatus>
 </Item>
 </Warning>
 <MeteorologicalInfos type="量的予想時系列（市町村等）">
 <TimeSeriesInfo>
 <TimeDefines>
 <TimeDefine timeId="1">
-<DateTime>2026-12-01T00:00:00+09:00</DateTime>
-<Duration>P1D</Duration>
-<Name>１日</Name>
+<DateTime>2026-12-04T15:00:00+09:00</DateTime>
+<Duration>PT3H</Duration>
+<Name>４日夕方</Name>
 </TimeDefine>
 <TimeDefine timeId="2">
-<DateTime>2026-12-02T00:00:00+09:00</DateTime>
-<Duration>P1D</Duration>
-<Name>２日</Name>
+<DateTime>2026-12-04T18:00:00+09:00</DateTime>
+<Duration>PT3H</Duration>
+<Name>４日夜のはじめ頃</Name>
 </TimeDefine>
 <TimeDefine timeId="3">
-<DateTime>2026-12-03T00:00:00+09:00</DateTime>
+<DateTime>2026-12-04T21:00:00+09:00</DateTime>
+<Duration>PT3H</Duration>
+<Name>４日夜遅く</Name>
+</TimeDefine>
+<TimeDefine timeId="4">
+<DateTime>2026-12-05T00:00:00+09:00</DateTime>
+<Duration>PT3H</Duration>
+<Name>５日未明</Name>
+</TimeDefine>
+<TimeDefine timeId="5">
+<DateTime>2026-12-05T03:00:00+09:00</DateTime>
+<Duration>PT3H</Duration>
+<Name>５日明け方</Name>
+</TimeDefine>
+<TimeDefine timeId="6">
+<DateTime>2026-12-05T06:00:00+09:00</DateTime>
+<Duration>PT3H</Duration>
+<Name>５日朝</Name>
+</TimeDefine>
+<TimeDefine timeId="7">
+<DateTime>2026-12-05T09:00:00+09:00</DateTime>
+<Duration>PT3H</Duration>
+<Name>５日昼前</Name>
+</TimeDefine>
+<TimeDefine timeId="8">
+<DateTime>2026-12-05T12:00:00+09:00</DateTime>
+<Duration>PT3H</Duration>
+<Name>５日昼過ぎ</Name>
+</TimeDefine>
+<TimeDefine timeId="9">
+<DateTime>2026-12-05T15:00:00+09:00</DateTime>
+<Duration>PT3H</Duration>
+<Name>５日夕方</Name>
+</TimeDefine>
+</TimeDefines>
+<Item>
+<Kind>
+<Name>強風注意報</Name>
+<Code>15</Code>
+<Property>
+<Type>危険度</Type>
+<SignificancyPart>
+<Base>
+<Local>
+<AreaName>海上</AreaName>
+<Significancy refID="1" type="風危険度">
+<Name>注意報級</Name>
+<Code>10</Code>
+</Significancy>
+<Significancy refID="2" type="風危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="3" type="風危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="4" type="風危険度">
+<Name>注意報級</Name>
+<Code>10</Code>
+</Significancy>
+<Significancy refID="5" type="風危険度">
+<Name>注意報級</Name>
+<Code>10</Code>
+</Significancy>
+<Significancy refID="6" type="風危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="7" type="風危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="8" type="風危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="9" type="風危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+</Local>
+</Base>
+</SignificancyPart>
+</Property>
+<Property>
+<Type>風</Type>
+<WindDirectionPart>
+<Base>
+<Local>
+<AreaName>海上</AreaName>
+<jmx_eb:WindDirection condition="値なし" refID="1" type="風向" unit="８方位漢字"/>
+<jmx_eb:WindDirection description="南西の風" refID="2" type="風向" unit="８方位漢字">南西</jmx_eb:WindDirection>
+<jmx_eb:WindDirection description="南西の風" refID="3" type="風向" unit="８方位漢字">南西</jmx_eb:WindDirection>
+<jmx_eb:WindDirection description="南西の風" refID="4" type="風向" unit="８方位漢字">南西</jmx_eb:WindDirection>
+<jmx_eb:WindDirection description="南西の風" refID="5" type="風向" unit="８方位漢字">南西</jmx_eb:WindDirection>
+<jmx_eb:WindDirection condition="値なし" refID="6" type="風向" unit="８方位漢字"/>
+<jmx_eb:WindDirection condition="値なし" refID="7" type="風向" unit="８方位漢字"/>
+<jmx_eb:WindDirection condition="値なし" refID="8" type="風向" unit="８方位漢字"/>
+<jmx_eb:WindDirection condition="値なし" refID="9" type="風向" unit="８方位漢字"/>
+</Local>
+</Base>
+</WindDirectionPart>
+<WindSpeedPart>
+<Base>
+<Local>
+<AreaName>海上</AreaName>
+<jmx_eb:WindSpeed condition="値なし" refID="1" type="最大風速" unit="m/s"/>
+<jmx_eb:WindSpeed description="６メートル" refID="2" type="最大風速" unit="m/s">6</jmx_eb:WindSpeed>
+<jmx_eb:WindSpeed description="８メートル" refID="3" type="最大風速" unit="m/s">8</jmx_eb:WindSpeed>
+<jmx_eb:WindSpeed description="１５メートル" refID="4" type="最大風速" unit="m/s">15</jmx_eb:WindSpeed>
+<jmx_eb:WindSpeed description="１５メートル" refID="5" type="最大風速" unit="m/s">15</jmx_eb:WindSpeed>
+<jmx_eb:WindSpeed condition="値なし" refID="6" type="最大風速" unit="m/s"/>
+<jmx_eb:WindSpeed condition="値なし" refID="7" type="最大風速" unit="m/s"/>
+<jmx_eb:WindSpeed condition="値なし" refID="8" type="最大風速" unit="m/s"/>
+<jmx_eb:WindSpeed condition="値なし" refID="9" type="最大風速" unit="m/s"/>
+</Local>
+</Base>
+</WindSpeedPart>
+</Property>
+</Kind>
+<Area>
+<Name>仙台市東部</Name>
+<Code>0410001</Code>
+</Area>
+</Item>
+<Item>
+<Kind>
+<Name>強風注意報</Name>
+<Code>15</Code>
+<Property>
+<Type>危険度</Type>
+<SignificancyPart>
+<Base>
+<Local>
+<AreaName>海上</AreaName>
+<Significancy refID="1" type="風危険度">
+<Name>注意報級</Name>
+<Code>10</Code>
+</Significancy>
+<Significancy refID="2" type="風危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="3" type="風危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="4" type="風危険度">
+<Name>注意報級</Name>
+<Code>10</Code>
+</Significancy>
+<Significancy refID="5" type="風危険度">
+<Name>注意報級</Name>
+<Code>10</Code>
+</Significancy>
+<Significancy refID="6" type="風危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="7" type="風危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="8" type="風危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="9" type="風危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+</Local>
+</Base>
+</SignificancyPart>
+</Property>
+<Property>
+<Type>風</Type>
+<WindDirectionPart>
+<Base>
+<Local>
+<AreaName>海上</AreaName>
+<jmx_eb:WindDirection condition="値なし" refID="1" type="風向" unit="８方位漢字"/>
+<jmx_eb:WindDirection description="南西の風" refID="2" type="風向" unit="８方位漢字">南西</jmx_eb:WindDirection>
+<jmx_eb:WindDirection description="南西の風" refID="3" type="風向" unit="８方位漢字">南西</jmx_eb:WindDirection>
+<jmx_eb:WindDirection description="南西の風" refID="4" type="風向" unit="８方位漢字">南西</jmx_eb:WindDirection>
+<jmx_eb:WindDirection description="南西の風" refID="5" type="風向" unit="８方位漢字">南西</jmx_eb:WindDirection>
+<jmx_eb:WindDirection condition="値なし" refID="6" type="風向" unit="８方位漢字"/>
+<jmx_eb:WindDirection condition="値なし" refID="7" type="風向" unit="８方位漢字"/>
+<jmx_eb:WindDirection condition="値なし" refID="8" type="風向" unit="８方位漢字"/>
+<jmx_eb:WindDirection condition="値なし" refID="9" type="風向" unit="８方位漢字"/>
+</Local>
+</Base>
+</WindDirectionPart>
+<WindSpeedPart>
+<Base>
+<Local>
+<AreaName>海上</AreaName>
+<jmx_eb:WindSpeed condition="値なし" refID="1" type="最大風速" unit="m/s"/>
+<jmx_eb:WindSpeed description="６メートル" refID="2" type="最大風速" unit="m/s">6</jmx_eb:WindSpeed>
+<jmx_eb:WindSpeed description="８メートル" refID="3" type="最大風速" unit="m/s">8</jmx_eb:WindSpeed>
+<jmx_eb:WindSpeed description="１５メートル" refID="4" type="最大風速" unit="m/s">15</jmx_eb:WindSpeed>
+<jmx_eb:WindSpeed description="１５メートル" refID="5" type="最大風速" unit="m/s">15</jmx_eb:WindSpeed>
+<jmx_eb:WindSpeed condition="値なし" refID="6" type="最大風速" unit="m/s"/>
+<jmx_eb:WindSpeed condition="値なし" refID="7" type="最大風速" unit="m/s"/>
+<jmx_eb:WindSpeed condition="値なし" refID="8" type="最大風速" unit="m/s"/>
+<jmx_eb:WindSpeed condition="値なし" refID="9" type="最大風速" unit="m/s"/>
+</Local>
+</Base>
+</WindSpeedPart>
+</Property>
+</Kind>
+<Area>
+<Name>石巻市</Name>
+<Code>0420200</Code>
+</Area>
+</Item>
+<Item>
+<Kind>
+<Name>強風注意報</Name>
+<Code>15</Code>
+<Property>
+<Type>危険度</Type>
+<SignificancyPart>
+<Base>
+<Local>
+<AreaName>海上</AreaName>
+<Significancy refID="1" type="風危険度">
+<Name>注意報級</Name>
+<Code>10</Code>
+</Significancy>
+<Significancy refID="2" type="風危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="3" type="風危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="4" type="風危険度">
+<Name>注意報級</Name>
+<Code>10</Code>
+</Significancy>
+<Significancy refID="5" type="風危険度">
+<Name>注意報級</Name>
+<Code>10</Code>
+</Significancy>
+<Significancy refID="6" type="風危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="7" type="風危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="8" type="風危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="9" type="風危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+</Local>
+</Base>
+</SignificancyPart>
+</Property>
+<Property>
+<Type>風</Type>
+<WindDirectionPart>
+<Base>
+<Local>
+<AreaName>海上</AreaName>
+<jmx_eb:WindDirection condition="値なし" refID="1" type="風向" unit="８方位漢字"/>
+<jmx_eb:WindDirection description="南西の風" refID="2" type="風向" unit="８方位漢字">南西</jmx_eb:WindDirection>
+<jmx_eb:WindDirection description="南西の風" refID="3" type="風向" unit="８方位漢字">南西</jmx_eb:WindDirection>
+<jmx_eb:WindDirection description="南西の風" refID="4" type="風向" unit="８方位漢字">南西</jmx_eb:WindDirection>
+<jmx_eb:WindDirection description="南西の風" refID="5" type="風向" unit="８方位漢字">南西</jmx_eb:WindDirection>
+<jmx_eb:WindDirection condition="値なし" refID="6" type="風向" unit="８方位漢字"/>
+<jmx_eb:WindDirection condition="値なし" refID="7" type="風向" unit="８方位漢字"/>
+<jmx_eb:WindDirection condition="値なし" refID="8" type="風向" unit="８方位漢字"/>
+<jmx_eb:WindDirection condition="値なし" refID="9" type="風向" unit="８方位漢字"/>
+</Local>
+</Base>
+</WindDirectionPart>
+<WindSpeedPart>
+<Base>
+<Local>
+<AreaName>海上</AreaName>
+<jmx_eb:WindSpeed condition="値なし" refID="1" type="最大風速" unit="m/s"/>
+<jmx_eb:WindSpeed description="６メートル" refID="2" type="最大風速" unit="m/s">6</jmx_eb:WindSpeed>
+<jmx_eb:WindSpeed description="８メートル" refID="3" type="最大風速" unit="m/s">8</jmx_eb:WindSpeed>
+<jmx_eb:WindSpeed description="１５メートル" refID="4" type="最大風速" unit="m/s">15</jmx_eb:WindSpeed>
+<jmx_eb:WindSpeed description="１５メートル" refID="5" type="最大風速" unit="m/s">15</jmx_eb:WindSpeed>
+<jmx_eb:WindSpeed condition="値なし" refID="6" type="最大風速" unit="m/s"/>
+<jmx_eb:WindSpeed condition="値なし" refID="7" type="最大風速" unit="m/s"/>
+<jmx_eb:WindSpeed condition="値なし" refID="8" type="最大風速" unit="m/s"/>
+<jmx_eb:WindSpeed condition="値なし" refID="9" type="最大風速" unit="m/s"/>
+</Local>
+</Base>
+</WindSpeedPart>
+</Property>
+</Kind>
+<Area>
+<Name>塩竈市</Name>
+<Code>0420300</Code>
+</Area>
+</Item>
+<Item>
+<Kind>
+<Name>強風注意報</Name>
+<Code>15</Code>
+<Property>
+<Type>危険度</Type>
+<SignificancyPart>
+<Base>
+<Local>
+<AreaName>海上</AreaName>
+<Significancy refID="1" type="風危険度">
+<Name>注意報級</Name>
+<Code>10</Code>
+</Significancy>
+<Significancy refID="2" type="風危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="3" type="風危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="4" type="風危険度">
+<Name>注意報級</Name>
+<Code>10</Code>
+</Significancy>
+<Significancy refID="5" type="風危険度">
+<Name>注意報級</Name>
+<Code>10</Code>
+</Significancy>
+<Significancy refID="6" type="風危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="7" type="風危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="8" type="風危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="9" type="風危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+</Local>
+</Base>
+</SignificancyPart>
+</Property>
+<Property>
+<Type>風</Type>
+<WindDirectionPart>
+<Base>
+<Local>
+<AreaName>海上</AreaName>
+<jmx_eb:WindDirection condition="値なし" refID="1" type="風向" unit="８方位漢字"/>
+<jmx_eb:WindDirection description="南西の風" refID="2" type="風向" unit="８方位漢字">南西</jmx_eb:WindDirection>
+<jmx_eb:WindDirection description="南西の風" refID="3" type="風向" unit="８方位漢字">南西</jmx_eb:WindDirection>
+<jmx_eb:WindDirection description="南西の風" refID="4" type="風向" unit="８方位漢字">南西</jmx_eb:WindDirection>
+<jmx_eb:WindDirection description="南西の風" refID="5" type="風向" unit="８方位漢字">南西</jmx_eb:WindDirection>
+<jmx_eb:WindDirection condition="値なし" refID="6" type="風向" unit="８方位漢字"/>
+<jmx_eb:WindDirection condition="値なし" refID="7" type="風向" unit="８方位漢字"/>
+<jmx_eb:WindDirection condition="値なし" refID="8" type="風向" unit="８方位漢字"/>
+<jmx_eb:WindDirection condition="値なし" refID="9" type="風向" unit="８方位漢字"/>
+</Local>
+</Base>
+</WindDirectionPart>
+<WindSpeedPart>
+<Base>
+<Local>
+<AreaName>海上</AreaName>
+<jmx_eb:WindSpeed condition="値なし" refID="1" type="最大風速" unit="m/s"/>
+<jmx_eb:WindSpeed description="６メートル" refID="2" type="最大風速" unit="m/s">6</jmx_eb:WindSpeed>
+<jmx_eb:WindSpeed description="８メートル" refID="3" type="最大風速" unit="m/s">8</jmx_eb:WindSpeed>
+<jmx_eb:WindSpeed description="１５メートル" refID="4" type="最大風速" unit="m/s">15</jmx_eb:WindSpeed>
+<jmx_eb:WindSpeed description="１５メートル" refID="5" type="最大風速" unit="m/s">15</jmx_eb:WindSpeed>
+<jmx_eb:WindSpeed condition="値なし" refID="6" type="最大風速" unit="m/s"/>
+<jmx_eb:WindSpeed condition="値なし" refID="7" type="最大風速" unit="m/s"/>
+<jmx_eb:WindSpeed condition="値なし" refID="8" type="最大風速" unit="m/s"/>
+<jmx_eb:WindSpeed condition="値なし" refID="9" type="最大風速" unit="m/s"/>
+</Local>
+</Base>
+</WindSpeedPart>
+</Property>
+</Kind>
+<Area>
+<Name>気仙沼市</Name>
+<Code>0420500</Code>
+</Area>
+</Item>
+<Item>
+<Kind>
+<Name>強風注意報</Name>
+<Code>15</Code>
+<Property>
+<Type>危険度</Type>
+<SignificancyPart>
+<Base>
+<Local>
+<AreaName>海上</AreaName>
+<Significancy refID="1" type="風危険度">
+<Name>注意報級</Name>
+<Code>10</Code>
+</Significancy>
+<Significancy refID="2" type="風危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="3" type="風危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="4" type="風危険度">
+<Name>注意報級</Name>
+<Code>10</Code>
+</Significancy>
+<Significancy refID="5" type="風危険度">
+<Name>注意報級</Name>
+<Code>10</Code>
+</Significancy>
+<Significancy refID="6" type="風危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="7" type="風危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="8" type="風危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="9" type="風危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+</Local>
+</Base>
+</SignificancyPart>
+</Property>
+<Property>
+<Type>風</Type>
+<WindDirectionPart>
+<Base>
+<Local>
+<AreaName>海上</AreaName>
+<jmx_eb:WindDirection condition="値なし" refID="1" type="風向" unit="８方位漢字"/>
+<jmx_eb:WindDirection description="南西の風" refID="2" type="風向" unit="８方位漢字">南西</jmx_eb:WindDirection>
+<jmx_eb:WindDirection description="南西の風" refID="3" type="風向" unit="８方位漢字">南西</jmx_eb:WindDirection>
+<jmx_eb:WindDirection description="南西の風" refID="4" type="風向" unit="８方位漢字">南西</jmx_eb:WindDirection>
+<jmx_eb:WindDirection description="南西の風" refID="5" type="風向" unit="８方位漢字">南西</jmx_eb:WindDirection>
+<jmx_eb:WindDirection condition="値なし" refID="6" type="風向" unit="８方位漢字"/>
+<jmx_eb:WindDirection condition="値なし" refID="7" type="風向" unit="８方位漢字"/>
+<jmx_eb:WindDirection condition="値なし" refID="8" type="風向" unit="８方位漢字"/>
+<jmx_eb:WindDirection condition="値なし" refID="9" type="風向" unit="８方位漢字"/>
+</Local>
+</Base>
+</WindDirectionPart>
+<WindSpeedPart>
+<Base>
+<Local>
+<AreaName>海上</AreaName>
+<jmx_eb:WindSpeed condition="値なし" refID="1" type="最大風速" unit="m/s"/>
+<jmx_eb:WindSpeed description="６メートル" refID="2" type="最大風速" unit="m/s">6</jmx_eb:WindSpeed>
+<jmx_eb:WindSpeed description="８メートル" refID="3" type="最大風速" unit="m/s">8</jmx_eb:WindSpeed>
+<jmx_eb:WindSpeed description="１５メートル" refID="4" type="最大風速" unit="m/s">15</jmx_eb:WindSpeed>
+<jmx_eb:WindSpeed description="１５メートル" refID="5" type="最大風速" unit="m/s">15</jmx_eb:WindSpeed>
+<jmx_eb:WindSpeed condition="値なし" refID="6" type="最大風速" unit="m/s"/>
+<jmx_eb:WindSpeed condition="値なし" refID="7" type="最大風速" unit="m/s"/>
+<jmx_eb:WindSpeed condition="値なし" refID="8" type="最大風速" unit="m/s"/>
+<jmx_eb:WindSpeed condition="値なし" refID="9" type="最大風速" unit="m/s"/>
+</Local>
+</Base>
+</WindSpeedPart>
+</Property>
+</Kind>
+<Area>
+<Name>名取市</Name>
+<Code>0420700</Code>
+</Area>
+</Item>
+<Item>
+<Kind>
+<Name>強風注意報</Name>
+<Code>15</Code>
+<Property>
+<Type>危険度</Type>
+<SignificancyPart>
+<Base>
+<Local>
+<AreaName>海上</AreaName>
+<Significancy refID="1" type="風危険度">
+<Name>注意報級</Name>
+<Code>10</Code>
+</Significancy>
+<Significancy refID="2" type="風危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="3" type="風危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="4" type="風危険度">
+<Name>注意報級</Name>
+<Code>10</Code>
+</Significancy>
+<Significancy refID="5" type="風危険度">
+<Name>注意報級</Name>
+<Code>10</Code>
+</Significancy>
+<Significancy refID="6" type="風危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="7" type="風危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="8" type="風危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="9" type="風危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+</Local>
+</Base>
+</SignificancyPart>
+</Property>
+<Property>
+<Type>風</Type>
+<WindDirectionPart>
+<Base>
+<Local>
+<AreaName>海上</AreaName>
+<jmx_eb:WindDirection condition="値なし" refID="1" type="風向" unit="８方位漢字"/>
+<jmx_eb:WindDirection description="南西の風" refID="2" type="風向" unit="８方位漢字">南西</jmx_eb:WindDirection>
+<jmx_eb:WindDirection description="南西の風" refID="3" type="風向" unit="８方位漢字">南西</jmx_eb:WindDirection>
+<jmx_eb:WindDirection description="南西の風" refID="4" type="風向" unit="８方位漢字">南西</jmx_eb:WindDirection>
+<jmx_eb:WindDirection description="南西の風" refID="5" type="風向" unit="８方位漢字">南西</jmx_eb:WindDirection>
+<jmx_eb:WindDirection condition="値なし" refID="6" type="風向" unit="８方位漢字"/>
+<jmx_eb:WindDirection condition="値なし" refID="7" type="風向" unit="８方位漢字"/>
+<jmx_eb:WindDirection condition="値なし" refID="8" type="風向" unit="８方位漢字"/>
+<jmx_eb:WindDirection condition="値なし" refID="9" type="風向" unit="８方位漢字"/>
+</Local>
+</Base>
+</WindDirectionPart>
+<WindSpeedPart>
+<Base>
+<Local>
+<AreaName>海上</AreaName>
+<jmx_eb:WindSpeed condition="値なし" refID="1" type="最大風速" unit="m/s"/>
+<jmx_eb:WindSpeed description="６メートル" refID="2" type="最大風速" unit="m/s">6</jmx_eb:WindSpeed>
+<jmx_eb:WindSpeed description="８メートル" refID="3" type="最大風速" unit="m/s">8</jmx_eb:WindSpeed>
+<jmx_eb:WindSpeed description="１５メートル" refID="4" type="最大風速" unit="m/s">15</jmx_eb:WindSpeed>
+<jmx_eb:WindSpeed description="１５メートル" refID="5" type="最大風速" unit="m/s">15</jmx_eb:WindSpeed>
+<jmx_eb:WindSpeed condition="値なし" refID="6" type="最大風速" unit="m/s"/>
+<jmx_eb:WindSpeed condition="値なし" refID="7" type="最大風速" unit="m/s"/>
+<jmx_eb:WindSpeed condition="値なし" refID="8" type="最大風速" unit="m/s"/>
+<jmx_eb:WindSpeed condition="値なし" refID="9" type="最大風速" unit="m/s"/>
+</Local>
+</Base>
+</WindSpeedPart>
+</Property>
+</Kind>
+<Area>
+<Name>多賀城市</Name>
+<Code>0420900</Code>
+</Area>
+</Item>
+<Item>
+<Kind>
+<Name>強風注意報</Name>
+<Code>15</Code>
+<Property>
+<Type>危険度</Type>
+<SignificancyPart>
+<Base>
+<Local>
+<AreaName>海上</AreaName>
+<Significancy refID="1" type="風危険度">
+<Name>注意報級</Name>
+<Code>10</Code>
+</Significancy>
+<Significancy refID="2" type="風危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="3" type="風危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="4" type="風危険度">
+<Name>注意報級</Name>
+<Code>10</Code>
+</Significancy>
+<Significancy refID="5" type="風危険度">
+<Name>注意報級</Name>
+<Code>10</Code>
+</Significancy>
+<Significancy refID="6" type="風危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="7" type="風危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="8" type="風危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="9" type="風危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+</Local>
+</Base>
+</SignificancyPart>
+</Property>
+<Property>
+<Type>風</Type>
+<WindDirectionPart>
+<Base>
+<Local>
+<AreaName>海上</AreaName>
+<jmx_eb:WindDirection condition="値なし" refID="1" type="風向" unit="８方位漢字"/>
+<jmx_eb:WindDirection description="南西の風" refID="2" type="風向" unit="８方位漢字">南西</jmx_eb:WindDirection>
+<jmx_eb:WindDirection description="南西の風" refID="3" type="風向" unit="８方位漢字">南西</jmx_eb:WindDirection>
+<jmx_eb:WindDirection description="南西の風" refID="4" type="風向" unit="８方位漢字">南西</jmx_eb:WindDirection>
+<jmx_eb:WindDirection description="南西の風" refID="5" type="風向" unit="８方位漢字">南西</jmx_eb:WindDirection>
+<jmx_eb:WindDirection condition="値なし" refID="6" type="風向" unit="８方位漢字"/>
+<jmx_eb:WindDirection condition="値なし" refID="7" type="風向" unit="８方位漢字"/>
+<jmx_eb:WindDirection condition="値なし" refID="8" type="風向" unit="８方位漢字"/>
+<jmx_eb:WindDirection condition="値なし" refID="9" type="風向" unit="８方位漢字"/>
+</Local>
+</Base>
+</WindDirectionPart>
+<WindSpeedPart>
+<Base>
+<Local>
+<AreaName>海上</AreaName>
+<jmx_eb:WindSpeed condition="値なし" refID="1" type="最大風速" unit="m/s"/>
+<jmx_eb:WindSpeed description="６メートル" refID="2" type="最大風速" unit="m/s">6</jmx_eb:WindSpeed>
+<jmx_eb:WindSpeed description="８メートル" refID="3" type="最大風速" unit="m/s">8</jmx_eb:WindSpeed>
+<jmx_eb:WindSpeed description="１５メートル" refID="4" type="最大風速" unit="m/s">15</jmx_eb:WindSpeed>
+<jmx_eb:WindSpeed description="１５メートル" refID="5" type="最大風速" unit="m/s">15</jmx_eb:WindSpeed>
+<jmx_eb:WindSpeed condition="値なし" refID="6" type="最大風速" unit="m/s"/>
+<jmx_eb:WindSpeed condition="値なし" refID="7" type="最大風速" unit="m/s"/>
+<jmx_eb:WindSpeed condition="値なし" refID="8" type="最大風速" unit="m/s"/>
+<jmx_eb:WindSpeed condition="値なし" refID="9" type="最大風速" unit="m/s"/>
+</Local>
+</Base>
+</WindSpeedPart>
+</Property>
+</Kind>
+<Area>
+<Name>岩沼市</Name>
+<Code>0421100</Code>
+</Area>
+</Item>
+<Item>
+<Kind>
+<Name>強風注意報</Name>
+<Code>15</Code>
+<Property>
+<Type>危険度</Type>
+<SignificancyPart>
+<Base>
+<Local>
+<AreaName>海上</AreaName>
+<Significancy refID="1" type="風危険度">
+<Name>注意報級</Name>
+<Code>10</Code>
+</Significancy>
+<Significancy refID="2" type="風危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="3" type="風危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="4" type="風危険度">
+<Name>注意報級</Name>
+<Code>10</Code>
+</Significancy>
+<Significancy refID="5" type="風危険度">
+<Name>注意報級</Name>
+<Code>10</Code>
+</Significancy>
+<Significancy refID="6" type="風危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="7" type="風危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="8" type="風危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="9" type="風危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+</Local>
+</Base>
+</SignificancyPart>
+</Property>
+<Property>
+<Type>風</Type>
+<WindDirectionPart>
+<Base>
+<Local>
+<AreaName>海上</AreaName>
+<jmx_eb:WindDirection condition="値なし" refID="1" type="風向" unit="８方位漢字"/>
+<jmx_eb:WindDirection description="南西の風" refID="2" type="風向" unit="８方位漢字">南西</jmx_eb:WindDirection>
+<jmx_eb:WindDirection description="南西の風" refID="3" type="風向" unit="８方位漢字">南西</jmx_eb:WindDirection>
+<jmx_eb:WindDirection description="南西の風" refID="4" type="風向" unit="８方位漢字">南西</jmx_eb:WindDirection>
+<jmx_eb:WindDirection description="南西の風" refID="5" type="風向" unit="８方位漢字">南西</jmx_eb:WindDirection>
+<jmx_eb:WindDirection condition="値なし" refID="6" type="風向" unit="８方位漢字"/>
+<jmx_eb:WindDirection condition="値なし" refID="7" type="風向" unit="８方位漢字"/>
+<jmx_eb:WindDirection condition="値なし" refID="8" type="風向" unit="８方位漢字"/>
+<jmx_eb:WindDirection condition="値なし" refID="9" type="風向" unit="８方位漢字"/>
+</Local>
+</Base>
+</WindDirectionPart>
+<WindSpeedPart>
+<Base>
+<Local>
+<AreaName>海上</AreaName>
+<jmx_eb:WindSpeed condition="値なし" refID="1" type="最大風速" unit="m/s"/>
+<jmx_eb:WindSpeed description="６メートル" refID="2" type="最大風速" unit="m/s">6</jmx_eb:WindSpeed>
+<jmx_eb:WindSpeed description="８メートル" refID="3" type="最大風速" unit="m/s">8</jmx_eb:WindSpeed>
+<jmx_eb:WindSpeed description="１５メートル" refID="4" type="最大風速" unit="m/s">15</jmx_eb:WindSpeed>
+<jmx_eb:WindSpeed description="１５メートル" refID="5" type="最大風速" unit="m/s">15</jmx_eb:WindSpeed>
+<jmx_eb:WindSpeed condition="値なし" refID="6" type="最大風速" unit="m/s"/>
+<jmx_eb:WindSpeed condition="値なし" refID="7" type="最大風速" unit="m/s"/>
+<jmx_eb:WindSpeed condition="値なし" refID="8" type="最大風速" unit="m/s"/>
+<jmx_eb:WindSpeed condition="値なし" refID="9" type="最大風速" unit="m/s"/>
+</Local>
+</Base>
+</WindSpeedPart>
+</Property>
+</Kind>
+<Area>
+<Name>東松島市</Name>
+<Code>0421400</Code>
+</Area>
+</Item>
+<Item>
+<Kind>
+<Name>強風注意報</Name>
+<Code>15</Code>
+<Property>
+<Type>危険度</Type>
+<SignificancyPart>
+<Base>
+<Local>
+<AreaName>海上</AreaName>
+<Significancy refID="1" type="風危険度">
+<Name>注意報級</Name>
+<Code>10</Code>
+</Significancy>
+<Significancy refID="2" type="風危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="3" type="風危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="4" type="風危険度">
+<Name>注意報級</Name>
+<Code>10</Code>
+</Significancy>
+<Significancy refID="5" type="風危険度">
+<Name>注意報級</Name>
+<Code>10</Code>
+</Significancy>
+<Significancy refID="6" type="風危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="7" type="風危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="8" type="風危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="9" type="風危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+</Local>
+</Base>
+</SignificancyPart>
+</Property>
+<Property>
+<Type>風</Type>
+<WindDirectionPart>
+<Base>
+<Local>
+<AreaName>海上</AreaName>
+<jmx_eb:WindDirection condition="値なし" refID="1" type="風向" unit="８方位漢字"/>
+<jmx_eb:WindDirection description="南西の風" refID="2" type="風向" unit="８方位漢字">南西</jmx_eb:WindDirection>
+<jmx_eb:WindDirection description="南西の風" refID="3" type="風向" unit="８方位漢字">南西</jmx_eb:WindDirection>
+<jmx_eb:WindDirection description="南西の風" refID="4" type="風向" unit="８方位漢字">南西</jmx_eb:WindDirection>
+<jmx_eb:WindDirection description="南西の風" refID="5" type="風向" unit="８方位漢字">南西</jmx_eb:WindDirection>
+<jmx_eb:WindDirection condition="値なし" refID="6" type="風向" unit="８方位漢字"/>
+<jmx_eb:WindDirection condition="値なし" refID="7" type="風向" unit="８方位漢字"/>
+<jmx_eb:WindDirection condition="値なし" refID="8" type="風向" unit="８方位漢字"/>
+<jmx_eb:WindDirection condition="値なし" refID="9" type="風向" unit="８方位漢字"/>
+</Local>
+</Base>
+</WindDirectionPart>
+<WindSpeedPart>
+<Base>
+<Local>
+<AreaName>海上</AreaName>
+<jmx_eb:WindSpeed condition="値なし" refID="1" type="最大風速" unit="m/s"/>
+<jmx_eb:WindSpeed description="６メートル" refID="2" type="最大風速" unit="m/s">6</jmx_eb:WindSpeed>
+<jmx_eb:WindSpeed description="８メートル" refID="3" type="最大風速" unit="m/s">8</jmx_eb:WindSpeed>
+<jmx_eb:WindSpeed description="１５メートル" refID="4" type="最大風速" unit="m/s">15</jmx_eb:WindSpeed>
+<jmx_eb:WindSpeed description="１５メートル" refID="5" type="最大風速" unit="m/s">15</jmx_eb:WindSpeed>
+<jmx_eb:WindSpeed condition="値なし" refID="6" type="最大風速" unit="m/s"/>
+<jmx_eb:WindSpeed condition="値なし" refID="7" type="最大風速" unit="m/s"/>
+<jmx_eb:WindSpeed condition="値なし" refID="8" type="最大風速" unit="m/s"/>
+<jmx_eb:WindSpeed condition="値なし" refID="9" type="最大風速" unit="m/s"/>
+</Local>
+</Base>
+</WindSpeedPart>
+</Property>
+</Kind>
+<Area>
+<Name>亘理町</Name>
+<Code>0436100</Code>
+</Area>
+</Item>
+<Item>
+<Kind>
+<Name>強風注意報</Name>
+<Code>15</Code>
+<Property>
+<Type>危険度</Type>
+<SignificancyPart>
+<Base>
+<Local>
+<AreaName>海上</AreaName>
+<Significancy refID="1" type="風危険度">
+<Name>注意報級</Name>
+<Code>10</Code>
+</Significancy>
+<Significancy refID="2" type="風危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="3" type="風危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="4" type="風危険度">
+<Name>注意報級</Name>
+<Code>10</Code>
+</Significancy>
+<Significancy refID="5" type="風危険度">
+<Name>注意報級</Name>
+<Code>10</Code>
+</Significancy>
+<Significancy refID="6" type="風危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="7" type="風危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="8" type="風危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="9" type="風危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+</Local>
+</Base>
+</SignificancyPart>
+</Property>
+<Property>
+<Type>風</Type>
+<WindDirectionPart>
+<Base>
+<Local>
+<AreaName>海上</AreaName>
+<jmx_eb:WindDirection condition="値なし" refID="1" type="風向" unit="８方位漢字"/>
+<jmx_eb:WindDirection description="南西の風" refID="2" type="風向" unit="８方位漢字">南西</jmx_eb:WindDirection>
+<jmx_eb:WindDirection description="南西の風" refID="3" type="風向" unit="８方位漢字">南西</jmx_eb:WindDirection>
+<jmx_eb:WindDirection description="南西の風" refID="4" type="風向" unit="８方位漢字">南西</jmx_eb:WindDirection>
+<jmx_eb:WindDirection description="南西の風" refID="5" type="風向" unit="８方位漢字">南西</jmx_eb:WindDirection>
+<jmx_eb:WindDirection condition="値なし" refID="6" type="風向" unit="８方位漢字"/>
+<jmx_eb:WindDirection condition="値なし" refID="7" type="風向" unit="８方位漢字"/>
+<jmx_eb:WindDirection condition="値なし" refID="8" type="風向" unit="８方位漢字"/>
+<jmx_eb:WindDirection condition="値なし" refID="9" type="風向" unit="８方位漢字"/>
+</Local>
+</Base>
+</WindDirectionPart>
+<WindSpeedPart>
+<Base>
+<Local>
+<AreaName>海上</AreaName>
+<jmx_eb:WindSpeed condition="値なし" refID="1" type="最大風速" unit="m/s"/>
+<jmx_eb:WindSpeed description="６メートル" refID="2" type="最大風速" unit="m/s">6</jmx_eb:WindSpeed>
+<jmx_eb:WindSpeed description="８メートル" refID="3" type="最大風速" unit="m/s">8</jmx_eb:WindSpeed>
+<jmx_eb:WindSpeed description="１５メートル" refID="4" type="最大風速" unit="m/s">15</jmx_eb:WindSpeed>
+<jmx_eb:WindSpeed description="１５メートル" refID="5" type="最大風速" unit="m/s">15</jmx_eb:WindSpeed>
+<jmx_eb:WindSpeed condition="値なし" refID="6" type="最大風速" unit="m/s"/>
+<jmx_eb:WindSpeed condition="値なし" refID="7" type="最大風速" unit="m/s"/>
+<jmx_eb:WindSpeed condition="値なし" refID="8" type="最大風速" unit="m/s"/>
+<jmx_eb:WindSpeed condition="値なし" refID="9" type="最大風速" unit="m/s"/>
+</Local>
+</Base>
+</WindSpeedPart>
+</Property>
+</Kind>
+<Area>
+<Name>山元町</Name>
+<Code>0436200</Code>
+</Area>
+</Item>
+<Item>
+<Kind>
+<Name>強風注意報</Name>
+<Code>15</Code>
+<Property>
+<Type>危険度</Type>
+<SignificancyPart>
+<Base>
+<Local>
+<AreaName>海上</AreaName>
+<Significancy refID="1" type="風危険度">
+<Name>注意報級</Name>
+<Code>10</Code>
+</Significancy>
+<Significancy refID="2" type="風危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="3" type="風危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="4" type="風危険度">
+<Name>注意報級</Name>
+<Code>10</Code>
+</Significancy>
+<Significancy refID="5" type="風危険度">
+<Name>注意報級</Name>
+<Code>10</Code>
+</Significancy>
+<Significancy refID="6" type="風危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="7" type="風危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="8" type="風危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="9" type="風危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+</Local>
+</Base>
+</SignificancyPart>
+</Property>
+<Property>
+<Type>風</Type>
+<WindDirectionPart>
+<Base>
+<Local>
+<AreaName>海上</AreaName>
+<jmx_eb:WindDirection condition="値なし" refID="1" type="風向" unit="８方位漢字"/>
+<jmx_eb:WindDirection description="南西の風" refID="2" type="風向" unit="８方位漢字">南西</jmx_eb:WindDirection>
+<jmx_eb:WindDirection description="南西の風" refID="3" type="風向" unit="８方位漢字">南西</jmx_eb:WindDirection>
+<jmx_eb:WindDirection description="南西の風" refID="4" type="風向" unit="８方位漢字">南西</jmx_eb:WindDirection>
+<jmx_eb:WindDirection description="南西の風" refID="5" type="風向" unit="８方位漢字">南西</jmx_eb:WindDirection>
+<jmx_eb:WindDirection condition="値なし" refID="6" type="風向" unit="８方位漢字"/>
+<jmx_eb:WindDirection condition="値なし" refID="7" type="風向" unit="８方位漢字"/>
+<jmx_eb:WindDirection condition="値なし" refID="8" type="風向" unit="８方位漢字"/>
+<jmx_eb:WindDirection condition="値なし" refID="9" type="風向" unit="８方位漢字"/>
+</Local>
+</Base>
+</WindDirectionPart>
+<WindSpeedPart>
+<Base>
+<Local>
+<AreaName>海上</AreaName>
+<jmx_eb:WindSpeed condition="値なし" refID="1" type="最大風速" unit="m/s"/>
+<jmx_eb:WindSpeed description="６メートル" refID="2" type="最大風速" unit="m/s">6</jmx_eb:WindSpeed>
+<jmx_eb:WindSpeed description="８メートル" refID="3" type="最大風速" unit="m/s">8</jmx_eb:WindSpeed>
+<jmx_eb:WindSpeed description="１５メートル" refID="4" type="最大風速" unit="m/s">15</jmx_eb:WindSpeed>
+<jmx_eb:WindSpeed description="１５メートル" refID="5" type="最大風速" unit="m/s">15</jmx_eb:WindSpeed>
+<jmx_eb:WindSpeed condition="値なし" refID="6" type="最大風速" unit="m/s"/>
+<jmx_eb:WindSpeed condition="値なし" refID="7" type="最大風速" unit="m/s"/>
+<jmx_eb:WindSpeed condition="値なし" refID="8" type="最大風速" unit="m/s"/>
+<jmx_eb:WindSpeed condition="値なし" refID="9" type="最大風速" unit="m/s"/>
+</Local>
+</Base>
+</WindSpeedPart>
+</Property>
+</Kind>
+<Area>
+<Name>松島町</Name>
+<Code>0440100</Code>
+</Area>
+</Item>
+<Item>
+<Kind>
+<Name>強風注意報</Name>
+<Code>15</Code>
+<Property>
+<Type>危険度</Type>
+<SignificancyPart>
+<Base>
+<Local>
+<AreaName>海上</AreaName>
+<Significancy refID="1" type="風危険度">
+<Name>注意報級</Name>
+<Code>10</Code>
+</Significancy>
+<Significancy refID="2" type="風危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="3" type="風危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="4" type="風危険度">
+<Name>注意報級</Name>
+<Code>10</Code>
+</Significancy>
+<Significancy refID="5" type="風危険度">
+<Name>注意報級</Name>
+<Code>10</Code>
+</Significancy>
+<Significancy refID="6" type="風危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="7" type="風危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="8" type="風危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="9" type="風危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+</Local>
+</Base>
+</SignificancyPart>
+</Property>
+<Property>
+<Type>風</Type>
+<WindDirectionPart>
+<Base>
+<Local>
+<AreaName>海上</AreaName>
+<jmx_eb:WindDirection condition="値なし" refID="1" type="風向" unit="８方位漢字"/>
+<jmx_eb:WindDirection description="南西の風" refID="2" type="風向" unit="８方位漢字">南西</jmx_eb:WindDirection>
+<jmx_eb:WindDirection description="南西の風" refID="3" type="風向" unit="８方位漢字">南西</jmx_eb:WindDirection>
+<jmx_eb:WindDirection description="南西の風" refID="4" type="風向" unit="８方位漢字">南西</jmx_eb:WindDirection>
+<jmx_eb:WindDirection description="南西の風" refID="5" type="風向" unit="８方位漢字">南西</jmx_eb:WindDirection>
+<jmx_eb:WindDirection condition="値なし" refID="6" type="風向" unit="８方位漢字"/>
+<jmx_eb:WindDirection condition="値なし" refID="7" type="風向" unit="８方位漢字"/>
+<jmx_eb:WindDirection condition="値なし" refID="8" type="風向" unit="８方位漢字"/>
+<jmx_eb:WindDirection condition="値なし" refID="9" type="風向" unit="８方位漢字"/>
+</Local>
+</Base>
+</WindDirectionPart>
+<WindSpeedPart>
+<Base>
+<Local>
+<AreaName>海上</AreaName>
+<jmx_eb:WindSpeed condition="値なし" refID="1" type="最大風速" unit="m/s"/>
+<jmx_eb:WindSpeed description="６メートル" refID="2" type="最大風速" unit="m/s">6</jmx_eb:WindSpeed>
+<jmx_eb:WindSpeed description="８メートル" refID="3" type="最大風速" unit="m/s">8</jmx_eb:WindSpeed>
+<jmx_eb:WindSpeed description="１５メートル" refID="4" type="最大風速" unit="m/s">15</jmx_eb:WindSpeed>
+<jmx_eb:WindSpeed description="１５メートル" refID="5" type="最大風速" unit="m/s">15</jmx_eb:WindSpeed>
+<jmx_eb:WindSpeed condition="値なし" refID="6" type="最大風速" unit="m/s"/>
+<jmx_eb:WindSpeed condition="値なし" refID="7" type="最大風速" unit="m/s"/>
+<jmx_eb:WindSpeed condition="値なし" refID="8" type="最大風速" unit="m/s"/>
+<jmx_eb:WindSpeed condition="値なし" refID="9" type="最大風速" unit="m/s"/>
+</Local>
+</Base>
+</WindSpeedPart>
+</Property>
+</Kind>
+<Area>
+<Name>七ヶ浜町</Name>
+<Code>0440400</Code>
+</Area>
+</Item>
+<Item>
+<Kind>
+<Name>強風注意報</Name>
+<Code>15</Code>
+<Property>
+<Type>危険度</Type>
+<SignificancyPart>
+<Base>
+<Local>
+<AreaName>海上</AreaName>
+<Significancy refID="1" type="風危険度">
+<Name>注意報級</Name>
+<Code>10</Code>
+</Significancy>
+<Significancy refID="2" type="風危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="3" type="風危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="4" type="風危険度">
+<Name>注意報級</Name>
+<Code>10</Code>
+</Significancy>
+<Significancy refID="5" type="風危険度">
+<Name>注意報級</Name>
+<Code>10</Code>
+</Significancy>
+<Significancy refID="6" type="風危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="7" type="風危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="8" type="風危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="9" type="風危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+</Local>
+</Base>
+</SignificancyPart>
+</Property>
+<Property>
+<Type>風</Type>
+<WindDirectionPart>
+<Base>
+<Local>
+<AreaName>海上</AreaName>
+<jmx_eb:WindDirection condition="値なし" refID="1" type="風向" unit="８方位漢字"/>
+<jmx_eb:WindDirection description="南西の風" refID="2" type="風向" unit="８方位漢字">南西</jmx_eb:WindDirection>
+<jmx_eb:WindDirection description="南西の風" refID="3" type="風向" unit="８方位漢字">南西</jmx_eb:WindDirection>
+<jmx_eb:WindDirection description="南西の風" refID="4" type="風向" unit="８方位漢字">南西</jmx_eb:WindDirection>
+<jmx_eb:WindDirection description="南西の風" refID="5" type="風向" unit="８方位漢字">南西</jmx_eb:WindDirection>
+<jmx_eb:WindDirection condition="値なし" refID="6" type="風向" unit="８方位漢字"/>
+<jmx_eb:WindDirection condition="値なし" refID="7" type="風向" unit="８方位漢字"/>
+<jmx_eb:WindDirection condition="値なし" refID="8" type="風向" unit="８方位漢字"/>
+<jmx_eb:WindDirection condition="値なし" refID="9" type="風向" unit="８方位漢字"/>
+</Local>
+</Base>
+</WindDirectionPart>
+<WindSpeedPart>
+<Base>
+<Local>
+<AreaName>海上</AreaName>
+<jmx_eb:WindSpeed condition="値なし" refID="1" type="最大風速" unit="m/s"/>
+<jmx_eb:WindSpeed description="６メートル" refID="2" type="最大風速" unit="m/s">6</jmx_eb:WindSpeed>
+<jmx_eb:WindSpeed description="８メートル" refID="3" type="最大風速" unit="m/s">8</jmx_eb:WindSpeed>
+<jmx_eb:WindSpeed description="１５メートル" refID="4" type="最大風速" unit="m/s">15</jmx_eb:WindSpeed>
+<jmx_eb:WindSpeed description="１５メートル" refID="5" type="最大風速" unit="m/s">15</jmx_eb:WindSpeed>
+<jmx_eb:WindSpeed condition="値なし" refID="6" type="最大風速" unit="m/s"/>
+<jmx_eb:WindSpeed condition="値なし" refID="7" type="最大風速" unit="m/s"/>
+<jmx_eb:WindSpeed condition="値なし" refID="8" type="最大風速" unit="m/s"/>
+<jmx_eb:WindSpeed condition="値なし" refID="9" type="最大風速" unit="m/s"/>
+</Local>
+</Base>
+</WindSpeedPart>
+</Property>
+</Kind>
+<Area>
+<Name>利府町</Name>
+<Code>0440600</Code>
+</Area>
+</Item>
+<Item>
+<Kind>
+<Name>強風注意報</Name>
+<Code>15</Code>
+<Property>
+<Type>危険度</Type>
+<SignificancyPart>
+<Base>
+<Local>
+<AreaName>海上</AreaName>
+<Significancy refID="1" type="風危険度">
+<Name>注意報級</Name>
+<Code>10</Code>
+</Significancy>
+<Significancy refID="2" type="風危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="3" type="風危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="4" type="風危険度">
+<Name>注意報級</Name>
+<Code>10</Code>
+</Significancy>
+<Significancy refID="5" type="風危険度">
+<Name>注意報級</Name>
+<Code>10</Code>
+</Significancy>
+<Significancy refID="6" type="風危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="7" type="風危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="8" type="風危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="9" type="風危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+</Local>
+</Base>
+</SignificancyPart>
+</Property>
+<Property>
+<Type>風</Type>
+<WindDirectionPart>
+<Base>
+<Local>
+<AreaName>海上</AreaName>
+<jmx_eb:WindDirection condition="値なし" refID="1" type="風向" unit="８方位漢字"/>
+<jmx_eb:WindDirection description="南西の風" refID="2" type="風向" unit="８方位漢字">南西</jmx_eb:WindDirection>
+<jmx_eb:WindDirection description="南西の風" refID="3" type="風向" unit="８方位漢字">南西</jmx_eb:WindDirection>
+<jmx_eb:WindDirection description="南西の風" refID="4" type="風向" unit="８方位漢字">南西</jmx_eb:WindDirection>
+<jmx_eb:WindDirection description="南西の風" refID="5" type="風向" unit="８方位漢字">南西</jmx_eb:WindDirection>
+<jmx_eb:WindDirection condition="値なし" refID="6" type="風向" unit="８方位漢字"/>
+<jmx_eb:WindDirection condition="値なし" refID="7" type="風向" unit="８方位漢字"/>
+<jmx_eb:WindDirection condition="値なし" refID="8" type="風向" unit="８方位漢字"/>
+<jmx_eb:WindDirection condition="値なし" refID="9" type="風向" unit="８方位漢字"/>
+</Local>
+</Base>
+</WindDirectionPart>
+<WindSpeedPart>
+<Base>
+<Local>
+<AreaName>海上</AreaName>
+<jmx_eb:WindSpeed condition="値なし" refID="1" type="最大風速" unit="m/s"/>
+<jmx_eb:WindSpeed description="６メートル" refID="2" type="最大風速" unit="m/s">6</jmx_eb:WindSpeed>
+<jmx_eb:WindSpeed description="８メートル" refID="3" type="最大風速" unit="m/s">8</jmx_eb:WindSpeed>
+<jmx_eb:WindSpeed description="１５メートル" refID="4" type="最大風速" unit="m/s">15</jmx_eb:WindSpeed>
+<jmx_eb:WindSpeed description="１５メートル" refID="5" type="最大風速" unit="m/s">15</jmx_eb:WindSpeed>
+<jmx_eb:WindSpeed condition="値なし" refID="6" type="最大風速" unit="m/s"/>
+<jmx_eb:WindSpeed condition="値なし" refID="7" type="最大風速" unit="m/s"/>
+<jmx_eb:WindSpeed condition="値なし" refID="8" type="最大風速" unit="m/s"/>
+<jmx_eb:WindSpeed condition="値なし" refID="9" type="最大風速" unit="m/s"/>
+</Local>
+</Base>
+</WindSpeedPart>
+</Property>
+</Kind>
+<Area>
+<Name>女川町</Name>
+<Code>0458100</Code>
+</Area>
+</Item>
+<Item>
+<Kind>
+<Name>強風注意報</Name>
+<Code>15</Code>
+<Property>
+<Type>危険度</Type>
+<SignificancyPart>
+<Base>
+<Local>
+<AreaName>海上</AreaName>
+<Significancy refID="1" type="風危険度">
+<Name>注意報級</Name>
+<Code>10</Code>
+</Significancy>
+<Significancy refID="2" type="風危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="3" type="風危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="4" type="風危険度">
+<Name>注意報級</Name>
+<Code>10</Code>
+</Significancy>
+<Significancy refID="5" type="風危険度">
+<Name>注意報級</Name>
+<Code>10</Code>
+</Significancy>
+<Significancy refID="6" type="風危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="7" type="風危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="8" type="風危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="9" type="風危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+</Local>
+</Base>
+</SignificancyPart>
+</Property>
+<Property>
+<Type>風</Type>
+<WindDirectionPart>
+<Base>
+<Local>
+<AreaName>海上</AreaName>
+<jmx_eb:WindDirection condition="値なし" refID="1" type="風向" unit="８方位漢字"/>
+<jmx_eb:WindDirection description="南西の風" refID="2" type="風向" unit="８方位漢字">南西</jmx_eb:WindDirection>
+<jmx_eb:WindDirection description="南西の風" refID="3" type="風向" unit="８方位漢字">南西</jmx_eb:WindDirection>
+<jmx_eb:WindDirection description="南西の風" refID="4" type="風向" unit="８方位漢字">南西</jmx_eb:WindDirection>
+<jmx_eb:WindDirection description="南西の風" refID="5" type="風向" unit="８方位漢字">南西</jmx_eb:WindDirection>
+<jmx_eb:WindDirection condition="値なし" refID="6" type="風向" unit="８方位漢字"/>
+<jmx_eb:WindDirection condition="値なし" refID="7" type="風向" unit="８方位漢字"/>
+<jmx_eb:WindDirection condition="値なし" refID="8" type="風向" unit="８方位漢字"/>
+<jmx_eb:WindDirection condition="値なし" refID="9" type="風向" unit="８方位漢字"/>
+</Local>
+</Base>
+</WindDirectionPart>
+<WindSpeedPart>
+<Base>
+<Local>
+<AreaName>海上</AreaName>
+<jmx_eb:WindSpeed condition="値なし" refID="1" type="最大風速" unit="m/s"/>
+<jmx_eb:WindSpeed description="６メートル" refID="2" type="最大風速" unit="m/s">6</jmx_eb:WindSpeed>
+<jmx_eb:WindSpeed description="８メートル" refID="3" type="最大風速" unit="m/s">8</jmx_eb:WindSpeed>
+<jmx_eb:WindSpeed description="１５メートル" refID="4" type="最大風速" unit="m/s">15</jmx_eb:WindSpeed>
+<jmx_eb:WindSpeed description="１５メートル" refID="5" type="最大風速" unit="m/s">15</jmx_eb:WindSpeed>
+<jmx_eb:WindSpeed condition="値なし" refID="6" type="最大風速" unit="m/s"/>
+<jmx_eb:WindSpeed condition="値なし" refID="7" type="最大風速" unit="m/s"/>
+<jmx_eb:WindSpeed condition="値なし" refID="8" type="最大風速" unit="m/s"/>
+<jmx_eb:WindSpeed condition="値なし" refID="9" type="最大風速" unit="m/s"/>
+</Local>
+</Base>
+</WindSpeedPart>
+</Property>
+</Kind>
+<Area>
+<Name>南三陸町</Name>
+<Code>0460600</Code>
+</Area>
+</Item>
+</TimeSeriesInfo>
+<TimeSeriesInfo>
+<TimeDefines>
+<TimeDefine timeId="1">
+<DateTime>2026-12-04T00:00:00+09:00</DateTime>
 <Duration>P1D</Duration>
-<Name>３日</Name>
+<Name>４日</Name>
+</TimeDefine>
+<TimeDefine timeId="2">
+<DateTime>2026-12-05T00:00:00+09:00</DateTime>
+<Duration>P1D</Duration>
+<Name>５日</Name>
+</TimeDefine>
+<TimeDefine timeId="3">
+<DateTime>2026-12-06T00:00:00+09:00</DateTime>
+<Duration>P1D</Duration>
+<Name>６日</Name>
 </TimeDefine>
 </TimeDefines>
 <Item>
@@ -2057,7 +3283,7 @@
 <HumidityPart>
 <Base>
 <jmx_eb:Humidity description="３５パーセント" refID="1" type="最小湿度" unit="%">35</jmx_eb:Humidity>
-<jmx_eb:Humidity description="３５パーセント" refID="2" type="最小湿度" unit="%">35</jmx_eb:Humidity>
+<jmx_eb:Humidity description="４０パーセント" refID="2" type="最小湿度" unit="%">40</jmx_eb:Humidity>
 <jmx_eb:Humidity condition="値なし" refID="3" type="最小湿度" unit="%"/>
 </Base>
 </HumidityPart>
@@ -2103,7 +3329,7 @@
 <HumidityPart>
 <Base>
 <jmx_eb:Humidity description="３５パーセント" refID="1" type="最小湿度" unit="%">35</jmx_eb:Humidity>
-<jmx_eb:Humidity description="３５パーセント" refID="2" type="最小湿度" unit="%">35</jmx_eb:Humidity>
+<jmx_eb:Humidity description="４０パーセント" refID="2" type="最小湿度" unit="%">40</jmx_eb:Humidity>
 <jmx_eb:Humidity condition="値なし" refID="3" type="最小湿度" unit="%"/>
 </Base>
 </HumidityPart>
@@ -2149,7 +3375,7 @@
 <HumidityPart>
 <Base>
 <jmx_eb:Humidity description="３５パーセント" refID="1" type="最小湿度" unit="%">35</jmx_eb:Humidity>
-<jmx_eb:Humidity description="３５パーセント" refID="2" type="最小湿度" unit="%">35</jmx_eb:Humidity>
+<jmx_eb:Humidity description="４０パーセント" refID="2" type="最小湿度" unit="%">40</jmx_eb:Humidity>
 <jmx_eb:Humidity condition="値なし" refID="3" type="最小湿度" unit="%"/>
 </Base>
 </HumidityPart>
@@ -2195,7 +3421,7 @@
 <HumidityPart>
 <Base>
 <jmx_eb:Humidity description="３５パーセント" refID="1" type="最小湿度" unit="%">35</jmx_eb:Humidity>
-<jmx_eb:Humidity description="３５パーセント" refID="2" type="最小湿度" unit="%">35</jmx_eb:Humidity>
+<jmx_eb:Humidity description="４０パーセント" refID="2" type="最小湿度" unit="%">40</jmx_eb:Humidity>
 <jmx_eb:Humidity condition="値なし" refID="3" type="最小湿度" unit="%"/>
 </Base>
 </HumidityPart>
@@ -2241,7 +3467,7 @@
 <HumidityPart>
 <Base>
 <jmx_eb:Humidity description="３５パーセント" refID="1" type="最小湿度" unit="%">35</jmx_eb:Humidity>
-<jmx_eb:Humidity description="３５パーセント" refID="2" type="最小湿度" unit="%">35</jmx_eb:Humidity>
+<jmx_eb:Humidity description="４０パーセント" refID="2" type="最小湿度" unit="%">40</jmx_eb:Humidity>
 <jmx_eb:Humidity condition="値なし" refID="3" type="最小湿度" unit="%"/>
 </Base>
 </HumidityPart>
@@ -2287,7 +3513,7 @@
 <HumidityPart>
 <Base>
 <jmx_eb:Humidity description="３５パーセント" refID="1" type="最小湿度" unit="%">35</jmx_eb:Humidity>
-<jmx_eb:Humidity description="３５パーセント" refID="2" type="最小湿度" unit="%">35</jmx_eb:Humidity>
+<jmx_eb:Humidity description="４０パーセント" refID="2" type="最小湿度" unit="%">40</jmx_eb:Humidity>
 <jmx_eb:Humidity condition="値なし" refID="3" type="最小湿度" unit="%"/>
 </Base>
 </HumidityPart>
@@ -2333,7 +3559,7 @@
 <HumidityPart>
 <Base>
 <jmx_eb:Humidity description="３５パーセント" refID="1" type="最小湿度" unit="%">35</jmx_eb:Humidity>
-<jmx_eb:Humidity description="３５パーセント" refID="2" type="最小湿度" unit="%">35</jmx_eb:Humidity>
+<jmx_eb:Humidity description="４０パーセント" refID="2" type="最小湿度" unit="%">40</jmx_eb:Humidity>
 <jmx_eb:Humidity condition="値なし" refID="3" type="最小湿度" unit="%"/>
 </Base>
 </HumidityPart>
@@ -2379,7 +3605,7 @@
 <HumidityPart>
 <Base>
 <jmx_eb:Humidity description="３５パーセント" refID="1" type="最小湿度" unit="%">35</jmx_eb:Humidity>
-<jmx_eb:Humidity description="３５パーセント" refID="2" type="最小湿度" unit="%">35</jmx_eb:Humidity>
+<jmx_eb:Humidity description="４０パーセント" refID="2" type="最小湿度" unit="%">40</jmx_eb:Humidity>
 <jmx_eb:Humidity condition="値なし" refID="3" type="最小湿度" unit="%"/>
 </Base>
 </HumidityPart>
@@ -2425,7 +3651,7 @@
 <HumidityPart>
 <Base>
 <jmx_eb:Humidity description="３５パーセント" refID="1" type="最小湿度" unit="%">35</jmx_eb:Humidity>
-<jmx_eb:Humidity description="３５パーセント" refID="2" type="最小湿度" unit="%">35</jmx_eb:Humidity>
+<jmx_eb:Humidity description="４０パーセント" refID="2" type="最小湿度" unit="%">40</jmx_eb:Humidity>
 <jmx_eb:Humidity condition="値なし" refID="3" type="最小湿度" unit="%"/>
 </Base>
 </HumidityPart>
@@ -2471,7 +3697,7 @@
 <HumidityPart>
 <Base>
 <jmx_eb:Humidity description="３５パーセント" refID="1" type="最小湿度" unit="%">35</jmx_eb:Humidity>
-<jmx_eb:Humidity description="３５パーセント" refID="2" type="最小湿度" unit="%">35</jmx_eb:Humidity>
+<jmx_eb:Humidity description="４０パーセント" refID="2" type="最小湿度" unit="%">40</jmx_eb:Humidity>
 <jmx_eb:Humidity condition="値なし" refID="3" type="最小湿度" unit="%"/>
 </Base>
 </HumidityPart>
@@ -2517,7 +3743,7 @@
 <HumidityPart>
 <Base>
 <jmx_eb:Humidity description="３５パーセント" refID="1" type="最小湿度" unit="%">35</jmx_eb:Humidity>
-<jmx_eb:Humidity description="３５パーセント" refID="2" type="最小湿度" unit="%">35</jmx_eb:Humidity>
+<jmx_eb:Humidity description="４０パーセント" refID="2" type="最小湿度" unit="%">40</jmx_eb:Humidity>
 <jmx_eb:Humidity condition="値なし" refID="3" type="最小湿度" unit="%"/>
 </Base>
 </HumidityPart>
@@ -2563,7 +3789,7 @@
 <HumidityPart>
 <Base>
 <jmx_eb:Humidity description="３５パーセント" refID="1" type="最小湿度" unit="%">35</jmx_eb:Humidity>
-<jmx_eb:Humidity description="３５パーセント" refID="2" type="最小湿度" unit="%">35</jmx_eb:Humidity>
+<jmx_eb:Humidity description="４０パーセント" refID="2" type="最小湿度" unit="%">40</jmx_eb:Humidity>
 <jmx_eb:Humidity condition="値なし" refID="3" type="最小湿度" unit="%"/>
 </Base>
 </HumidityPart>
@@ -2609,7 +3835,7 @@
 <HumidityPart>
 <Base>
 <jmx_eb:Humidity description="３５パーセント" refID="1" type="最小湿度" unit="%">35</jmx_eb:Humidity>
-<jmx_eb:Humidity description="３５パーセント" refID="2" type="最小湿度" unit="%">35</jmx_eb:Humidity>
+<jmx_eb:Humidity description="４０パーセント" refID="2" type="最小湿度" unit="%">40</jmx_eb:Humidity>
 <jmx_eb:Humidity condition="値なし" refID="3" type="最小湿度" unit="%"/>
 </Base>
 </HumidityPart>
@@ -2655,7 +3881,7 @@
 <HumidityPart>
 <Base>
 <jmx_eb:Humidity description="３５パーセント" refID="1" type="最小湿度" unit="%">35</jmx_eb:Humidity>
-<jmx_eb:Humidity description="３５パーセント" refID="2" type="最小湿度" unit="%">35</jmx_eb:Humidity>
+<jmx_eb:Humidity description="４０パーセント" refID="2" type="最小湿度" unit="%">40</jmx_eb:Humidity>
 <jmx_eb:Humidity condition="値なし" refID="3" type="最小湿度" unit="%"/>
 </Base>
 </HumidityPart>
@@ -2701,7 +3927,7 @@
 <HumidityPart>
 <Base>
 <jmx_eb:Humidity description="３５パーセント" refID="1" type="最小湿度" unit="%">35</jmx_eb:Humidity>
-<jmx_eb:Humidity description="３５パーセント" refID="2" type="最小湿度" unit="%">35</jmx_eb:Humidity>
+<jmx_eb:Humidity description="４０パーセント" refID="2" type="最小湿度" unit="%">40</jmx_eb:Humidity>
 <jmx_eb:Humidity condition="値なし" refID="3" type="最小湿度" unit="%"/>
 </Base>
 </HumidityPart>
@@ -2747,7 +3973,7 @@
 <HumidityPart>
 <Base>
 <jmx_eb:Humidity description="３５パーセント" refID="1" type="最小湿度" unit="%">35</jmx_eb:Humidity>
-<jmx_eb:Humidity description="３５パーセント" refID="2" type="最小湿度" unit="%">35</jmx_eb:Humidity>
+<jmx_eb:Humidity description="４０パーセント" refID="2" type="最小湿度" unit="%">40</jmx_eb:Humidity>
 <jmx_eb:Humidity condition="値なし" refID="3" type="最小湿度" unit="%"/>
 </Base>
 </HumidityPart>
@@ -2793,7 +4019,7 @@
 <HumidityPart>
 <Base>
 <jmx_eb:Humidity description="３５パーセント" refID="1" type="最小湿度" unit="%">35</jmx_eb:Humidity>
-<jmx_eb:Humidity description="３５パーセント" refID="2" type="最小湿度" unit="%">35</jmx_eb:Humidity>
+<jmx_eb:Humidity description="４０パーセント" refID="2" type="最小湿度" unit="%">40</jmx_eb:Humidity>
 <jmx_eb:Humidity condition="値なし" refID="3" type="最小湿度" unit="%"/>
 </Base>
 </HumidityPart>
@@ -2839,7 +4065,7 @@
 <HumidityPart>
 <Base>
 <jmx_eb:Humidity description="３５パーセント" refID="1" type="最小湿度" unit="%">35</jmx_eb:Humidity>
-<jmx_eb:Humidity description="３５パーセント" refID="2" type="最小湿度" unit="%">35</jmx_eb:Humidity>
+<jmx_eb:Humidity description="４０パーセント" refID="2" type="最小湿度" unit="%">40</jmx_eb:Humidity>
 <jmx_eb:Humidity condition="値なし" refID="3" type="最小湿度" unit="%"/>
 </Base>
 </HumidityPart>
@@ -2885,7 +4111,7 @@
 <HumidityPart>
 <Base>
 <jmx_eb:Humidity description="３５パーセント" refID="1" type="最小湿度" unit="%">35</jmx_eb:Humidity>
-<jmx_eb:Humidity description="３５パーセント" refID="2" type="最小湿度" unit="%">35</jmx_eb:Humidity>
+<jmx_eb:Humidity description="４０パーセント" refID="2" type="最小湿度" unit="%">40</jmx_eb:Humidity>
 <jmx_eb:Humidity condition="値なし" refID="3" type="最小湿度" unit="%"/>
 </Base>
 </HumidityPart>
@@ -2931,7 +4157,7 @@
 <HumidityPart>
 <Base>
 <jmx_eb:Humidity description="３５パーセント" refID="1" type="最小湿度" unit="%">35</jmx_eb:Humidity>
-<jmx_eb:Humidity description="３５パーセント" refID="2" type="最小湿度" unit="%">35</jmx_eb:Humidity>
+<jmx_eb:Humidity description="４０パーセント" refID="2" type="最小湿度" unit="%">40</jmx_eb:Humidity>
 <jmx_eb:Humidity condition="値なし" refID="3" type="最小湿度" unit="%"/>
 </Base>
 </HumidityPart>
@@ -2977,7 +4203,7 @@
 <HumidityPart>
 <Base>
 <jmx_eb:Humidity description="３５パーセント" refID="1" type="最小湿度" unit="%">35</jmx_eb:Humidity>
-<jmx_eb:Humidity description="３５パーセント" refID="2" type="最小湿度" unit="%">35</jmx_eb:Humidity>
+<jmx_eb:Humidity description="４０パーセント" refID="2" type="最小湿度" unit="%">40</jmx_eb:Humidity>
 <jmx_eb:Humidity condition="値なし" refID="3" type="最小湿度" unit="%"/>
 </Base>
 </HumidityPart>
@@ -3023,7 +4249,7 @@
 <HumidityPart>
 <Base>
 <jmx_eb:Humidity description="３５パーセント" refID="1" type="最小湿度" unit="%">35</jmx_eb:Humidity>
-<jmx_eb:Humidity description="３５パーセント" refID="2" type="最小湿度" unit="%">35</jmx_eb:Humidity>
+<jmx_eb:Humidity description="４０パーセント" refID="2" type="最小湿度" unit="%">40</jmx_eb:Humidity>
 <jmx_eb:Humidity condition="値なし" refID="3" type="最小湿度" unit="%"/>
 </Base>
 </HumidityPart>
@@ -3069,7 +4295,7 @@
 <HumidityPart>
 <Base>
 <jmx_eb:Humidity description="３５パーセント" refID="1" type="最小湿度" unit="%">35</jmx_eb:Humidity>
-<jmx_eb:Humidity description="３５パーセント" refID="2" type="最小湿度" unit="%">35</jmx_eb:Humidity>
+<jmx_eb:Humidity description="４０パーセント" refID="2" type="最小湿度" unit="%">40</jmx_eb:Humidity>
 <jmx_eb:Humidity condition="値なし" refID="3" type="最小湿度" unit="%"/>
 </Base>
 </HumidityPart>
@@ -3115,7 +4341,7 @@
 <HumidityPart>
 <Base>
 <jmx_eb:Humidity description="３５パーセント" refID="1" type="最小湿度" unit="%">35</jmx_eb:Humidity>
-<jmx_eb:Humidity description="３５パーセント" refID="2" type="最小湿度" unit="%">35</jmx_eb:Humidity>
+<jmx_eb:Humidity description="４０パーセント" refID="2" type="最小湿度" unit="%">40</jmx_eb:Humidity>
 <jmx_eb:Humidity condition="値なし" refID="3" type="最小湿度" unit="%"/>
 </Base>
 </HumidityPart>
@@ -3161,7 +4387,7 @@
 <HumidityPart>
 <Base>
 <jmx_eb:Humidity description="３５パーセント" refID="1" type="最小湿度" unit="%">35</jmx_eb:Humidity>
-<jmx_eb:Humidity description="３５パーセント" refID="2" type="最小湿度" unit="%">35</jmx_eb:Humidity>
+<jmx_eb:Humidity description="４０パーセント" refID="2" type="最小湿度" unit="%">40</jmx_eb:Humidity>
 <jmx_eb:Humidity condition="値なし" refID="3" type="最小湿度" unit="%"/>
 </Base>
 </HumidityPart>
@@ -3207,7 +4433,7 @@
 <HumidityPart>
 <Base>
 <jmx_eb:Humidity description="３５パーセント" refID="1" type="最小湿度" unit="%">35</jmx_eb:Humidity>
-<jmx_eb:Humidity description="３５パーセント" refID="2" type="最小湿度" unit="%">35</jmx_eb:Humidity>
+<jmx_eb:Humidity description="４０パーセント" refID="2" type="最小湿度" unit="%">40</jmx_eb:Humidity>
 <jmx_eb:Humidity condition="値なし" refID="3" type="最小湿度" unit="%"/>
 </Base>
 </HumidityPart>
@@ -3253,7 +4479,7 @@
 <HumidityPart>
 <Base>
 <jmx_eb:Humidity description="３５パーセント" refID="1" type="最小湿度" unit="%">35</jmx_eb:Humidity>
-<jmx_eb:Humidity description="３５パーセント" refID="2" type="最小湿度" unit="%">35</jmx_eb:Humidity>
+<jmx_eb:Humidity description="４０パーセント" refID="2" type="最小湿度" unit="%">40</jmx_eb:Humidity>
 <jmx_eb:Humidity condition="値なし" refID="3" type="最小湿度" unit="%"/>
 </Base>
 </HumidityPart>
@@ -3299,7 +4525,7 @@
 <HumidityPart>
 <Base>
 <jmx_eb:Humidity description="３５パーセント" refID="1" type="最小湿度" unit="%">35</jmx_eb:Humidity>
-<jmx_eb:Humidity description="３５パーセント" refID="2" type="最小湿度" unit="%">35</jmx_eb:Humidity>
+<jmx_eb:Humidity description="４０パーセント" refID="2" type="最小湿度" unit="%">40</jmx_eb:Humidity>
 <jmx_eb:Humidity condition="値なし" refID="3" type="最小湿度" unit="%"/>
 </Base>
 </HumidityPart>
@@ -3345,7 +4571,7 @@
 <HumidityPart>
 <Base>
 <jmx_eb:Humidity description="３５パーセント" refID="1" type="最小湿度" unit="%">35</jmx_eb:Humidity>
-<jmx_eb:Humidity description="３５パーセント" refID="2" type="最小湿度" unit="%">35</jmx_eb:Humidity>
+<jmx_eb:Humidity description="４０パーセント" refID="2" type="最小湿度" unit="%">40</jmx_eb:Humidity>
 <jmx_eb:Humidity condition="値なし" refID="3" type="最小湿度" unit="%"/>
 </Base>
 </HumidityPart>
@@ -3391,7 +4617,7 @@
 <HumidityPart>
 <Base>
 <jmx_eb:Humidity description="３５パーセント" refID="1" type="最小湿度" unit="%">35</jmx_eb:Humidity>
-<jmx_eb:Humidity description="３５パーセント" refID="2" type="最小湿度" unit="%">35</jmx_eb:Humidity>
+<jmx_eb:Humidity description="４０パーセント" refID="2" type="最小湿度" unit="%">40</jmx_eb:Humidity>
 <jmx_eb:Humidity condition="値なし" refID="3" type="最小湿度" unit="%"/>
 </Base>
 </HumidityPart>
@@ -3437,7 +4663,7 @@
 <HumidityPart>
 <Base>
 <jmx_eb:Humidity description="３５パーセント" refID="1" type="最小湿度" unit="%">35</jmx_eb:Humidity>
-<jmx_eb:Humidity description="３５パーセント" refID="2" type="最小湿度" unit="%">35</jmx_eb:Humidity>
+<jmx_eb:Humidity description="４０パーセント" refID="2" type="最小湿度" unit="%">40</jmx_eb:Humidity>
 <jmx_eb:Humidity condition="値なし" refID="3" type="最小湿度" unit="%"/>
 </Base>
 </HumidityPart>
@@ -3483,7 +4709,7 @@
 <HumidityPart>
 <Base>
 <jmx_eb:Humidity description="３５パーセント" refID="1" type="最小湿度" unit="%">35</jmx_eb:Humidity>
-<jmx_eb:Humidity description="３５パーセント" refID="2" type="最小湿度" unit="%">35</jmx_eb:Humidity>
+<jmx_eb:Humidity description="４０パーセント" refID="2" type="最小湿度" unit="%">40</jmx_eb:Humidity>
 <jmx_eb:Humidity condition="値なし" refID="3" type="最小湿度" unit="%"/>
 </Base>
 </HumidityPart>
@@ -3529,7 +4755,7 @@
 <HumidityPart>
 <Base>
 <jmx_eb:Humidity description="３５パーセント" refID="1" type="最小湿度" unit="%">35</jmx_eb:Humidity>
-<jmx_eb:Humidity description="３５パーセント" refID="2" type="最小湿度" unit="%">35</jmx_eb:Humidity>
+<jmx_eb:Humidity description="４０パーセント" refID="2" type="最小湿度" unit="%">40</jmx_eb:Humidity>
 <jmx_eb:Humidity condition="値なし" refID="3" type="最小湿度" unit="%"/>
 </Base>
 </HumidityPart>
@@ -3575,7 +4801,7 @@
 <HumidityPart>
 <Base>
 <jmx_eb:Humidity description="３５パーセント" refID="1" type="最小湿度" unit="%">35</jmx_eb:Humidity>
-<jmx_eb:Humidity description="３５パーセント" refID="2" type="最小湿度" unit="%">35</jmx_eb:Humidity>
+<jmx_eb:Humidity description="４０パーセント" refID="2" type="最小湿度" unit="%">40</jmx_eb:Humidity>
 <jmx_eb:Humidity condition="値なし" refID="3" type="最小湿度" unit="%"/>
 </Base>
 </HumidityPart>
@@ -3621,7 +4847,7 @@
 <HumidityPart>
 <Base>
 <jmx_eb:Humidity description="３５パーセント" refID="1" type="最小湿度" unit="%">35</jmx_eb:Humidity>
-<jmx_eb:Humidity description="３５パーセント" refID="2" type="最小湿度" unit="%">35</jmx_eb:Humidity>
+<jmx_eb:Humidity description="４０パーセント" refID="2" type="最小湿度" unit="%">40</jmx_eb:Humidity>
 <jmx_eb:Humidity condition="値なし" refID="3" type="最小湿度" unit="%"/>
 </Base>
 </HumidityPart>
@@ -3667,7 +4893,7 @@
 <HumidityPart>
 <Base>
 <jmx_eb:Humidity description="３５パーセント" refID="1" type="最小湿度" unit="%">35</jmx_eb:Humidity>
-<jmx_eb:Humidity description="３５パーセント" refID="2" type="最小湿度" unit="%">35</jmx_eb:Humidity>
+<jmx_eb:Humidity description="４０パーセント" refID="2" type="最小湿度" unit="%">40</jmx_eb:Humidity>
 <jmx_eb:Humidity condition="値なし" refID="3" type="最小湿度" unit="%"/>
 </Base>
 </HumidityPart>
@@ -3713,7 +4939,7 @@
 <HumidityPart>
 <Base>
 <jmx_eb:Humidity description="３５パーセント" refID="1" type="最小湿度" unit="%">35</jmx_eb:Humidity>
-<jmx_eb:Humidity description="３５パーセント" refID="2" type="最小湿度" unit="%">35</jmx_eb:Humidity>
+<jmx_eb:Humidity description="４０パーセント" refID="2" type="最小湿度" unit="%">40</jmx_eb:Humidity>
 <jmx_eb:Humidity condition="値なし" refID="3" type="最小湿度" unit="%"/>
 </Base>
 </HumidityPart>
@@ -3759,7 +4985,7 @@
 <HumidityPart>
 <Base>
 <jmx_eb:Humidity description="３５パーセント" refID="1" type="最小湿度" unit="%">35</jmx_eb:Humidity>
-<jmx_eb:Humidity description="３５パーセント" refID="2" type="最小湿度" unit="%">35</jmx_eb:Humidity>
+<jmx_eb:Humidity description="４０パーセント" refID="2" type="最小湿度" unit="%">40</jmx_eb:Humidity>
 <jmx_eb:Humidity condition="値なし" refID="3" type="最小湿度" unit="%"/>
 </Base>
 </HumidityPart>
@@ -3805,7 +5031,7 @@
 <HumidityPart>
 <Base>
 <jmx_eb:Humidity description="３５パーセント" refID="1" type="最小湿度" unit="%">35</jmx_eb:Humidity>
-<jmx_eb:Humidity description="３５パーセント" refID="2" type="最小湿度" unit="%">35</jmx_eb:Humidity>
+<jmx_eb:Humidity description="４０パーセント" refID="2" type="最小湿度" unit="%">40</jmx_eb:Humidity>
 <jmx_eb:Humidity condition="値なし" refID="3" type="最小湿度" unit="%"/>
 </Base>
 </HumidityPart>
