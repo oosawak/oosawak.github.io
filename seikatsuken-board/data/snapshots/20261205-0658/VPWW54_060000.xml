@@ -2,15 +2,15 @@
 <Report xmlns="http://xml.kishou.go.jp/jmaxml1/" xmlns:jmx="http://xml.kishou.go.jp/jmaxml1/" xmlns:jmx_add="http://xml.kishou.go.jp/jmaxml1/addition1/">
 <Control>
 <Title>気象警報・注意報（Ｈ２７）</Title>
-<DateTime>2026-12-01T19:57:52Z</DateTime>
+<DateTime>2026-12-04T19:57:50Z</DateTime>
 <Status>通常</Status>
 <EditorialOffice>山形地方気象台</EditorialOffice>
 <PublishingOffice>山形地方気象台</PublishingOffice>
 </Control>
 <Head xmlns="http://xml.kishou.go.jp/jmaxml1/informationBasis1/">
 <Title>山形県気象警報・注意報</Title>
-<ReportDateTime>2026-12-02T04:57:00+09:00</ReportDateTime>
-<TargetDateTime>2026-12-02T04:57:00+09:00</TargetDateTime>
+<ReportDateTime>2026-12-05T04:57:00+09:00</ReportDateTime>
+<TargetDateTime>2026-12-05T04:57:00+09:00</TargetDateTime>
 <EventID/>
 <InfoType>発表</InfoType>
 <Serial/>
@@ -630,49 +630,49 @@
 <TimeSeriesInfo>
 <TimeDefines>
 <TimeDefine timeId="1">
-<DateTime>2026-12-02T03:00:00+09:00</DateTime>
+<DateTime>2026-12-05T03:00:00+09:00</DateTime>
 <Duration>PT3H</Duration>
-<Name>２日明け方</Name>
+<Name>５日明け方</Name>
 </TimeDefine>
 <TimeDefine timeId="2">
-<DateTime>2026-12-02T06:00:00+09:00</DateTime>
+<DateTime>2026-12-05T06:00:00+09:00</DateTime>
 <Duration>PT3H</Duration>
-<Name>２日朝</Name>
+<Name>５日朝</Name>
 </TimeDefine>
 <TimeDefine timeId="3">
-<DateTime>2026-12-02T09:00:00+09:00</DateTime>
+<DateTime>2026-12-05T09:00:00+09:00</DateTime>
 <Duration>PT3H</Duration>
-<Name>２日昼前</Name>
+<Name>５日昼前</Name>
 </TimeDefine>
 <TimeDefine timeId="4">
-<DateTime>2026-12-02T12:00:00+09:00</DateTime>
+<DateTime>2026-12-05T12:00:00+09:00</DateTime>
 <Duration>PT3H</Duration>
-<Name>２日昼過ぎ</Name>
+<Name>５日昼過ぎ</Name>
 </TimeDefine>
 <TimeDefine timeId="5">
-<DateTime>2026-12-02T15:00:00+09:00</DateTime>
+<DateTime>2026-12-05T15:00:00+09:00</DateTime>
 <Duration>PT3H</Duration>
-<Name>２日夕方</Name>
+<Name>５日夕方</Name>
 </TimeDefine>
 <TimeDefine timeId="6">
-<DateTime>2026-12-02T18:00:00+09:00</DateTime>
+<DateTime>2026-12-05T18:00:00+09:00</DateTime>
 <Duration>PT3H</Duration>
-<Name>２日夜のはじめ頃</Name>
+<Name>５日夜のはじめ頃</Name>
 </TimeDefine>
 <TimeDefine timeId="7">
-<DateTime>2026-12-02T21:00:00+09:00</DateTime>
+<DateTime>2026-12-05T21:00:00+09:00</DateTime>
 <Duration>PT3H</Duration>
-<Name>２日夜遅く</Name>
+<Name>５日夜遅く</Name>
 </TimeDefine>
 <TimeDefine timeId="8">
-<DateTime>2026-12-03T00:00:00+09:00</DateTime>
+<DateTime>2026-12-06T00:00:00+09:00</DateTime>
 <Duration>PT3H</Duration>
-<Name>３日未明</Name>
+<Name>６日未明</Name>
 </TimeDefine>
 <TimeDefine timeId="9">
-<DateTime>2026-12-03T03:00:00+09:00</DateTime>
+<DateTime>2026-12-06T03:00:00+09:00</DateTime>
 <Duration>PT3H</Duration>
-<Name>３日明け方</Name>
+<Name>６日明け方</Name>
 </TimeDefine>
 </TimeDefines>
 <Item>
@@ -692,8 +692,8 @@
 <Code>10</Code>
 </Significancy>
 <Significancy refID="3" type="波危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
+<Name>注意報級未満</Name>
+<Code>00</Code>
 </Significancy>
 <Significancy refID="4" type="波危険度">
 <Name>注意報級未満</Name>
@@ -728,7 +728,7 @@
 <Base>
 <jmx_eb:WaveHeight condition="値なし" refID="1" type="波高" unit="m"/>
 <jmx_eb:WaveHeight description="３メートル" refID="2" type="波高" unit="m">3</jmx_eb:WaveHeight>
-<jmx_eb:WaveHeight description="３メートル" refID="3" type="波高" unit="m">3</jmx_eb:WaveHeight>
+<jmx_eb:WaveHeight condition="値なし" refID="3" type="波高" unit="m"/>
 <jmx_eb:WaveHeight condition="値なし" refID="4" type="波高" unit="m"/>
 <jmx_eb:WaveHeight condition="値なし" refID="5" type="波高" unit="m"/>
 <jmx_eb:WaveHeight condition="値なし" refID="6" type="波高" unit="m"/>
@@ -761,8 +761,8 @@
 <Code>10</Code>
 </Significancy>
 <Significancy refID="3" type="波危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
+<Name>注意報級未満</Name>
+<Code>00</Code>
 </Significancy>
 <Significancy refID="4" type="波危険度">
 <Name>注意報級未満</Name>
@@ -797,7 +797,7 @@
 <Base>
 <jmx_eb:WaveHeight condition="値なし" refID="1" type="波高" unit="m"/>
 <jmx_eb:WaveHeight description="３メートル" refID="2" type="波高" unit="m">3</jmx_eb:WaveHeight>
-<jmx_eb:WaveHeight description="３メートル" refID="3" type="波高" unit="m">3</jmx_eb:WaveHeight>
+<jmx_eb:WaveHeight condition="値なし" refID="3" type="波高" unit="m"/>
 <jmx_eb:WaveHeight condition="値なし" refID="4" type="波高" unit="m"/>
 <jmx_eb:WaveHeight condition="値なし" refID="5" type="波高" unit="m"/>
 <jmx_eb:WaveHeight condition="値なし" refID="6" type="波高" unit="m"/>
@@ -830,8 +830,8 @@
 <Code>10</Code>
 </Significancy>
 <Significancy refID="3" type="波危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
+<Name>注意報級未満</Name>
+<Code>00</Code>
 </Significancy>
 <Significancy refID="4" type="波危険度">
 <Name>注意報級未満</Name>
@@ -866,7 +866,7 @@
 <Base>
 <jmx_eb:WaveHeight condition="値なし" refID="1" type="波高" unit="m"/>
 <jmx_eb:WaveHeight description="３メートル" refID="2" type="波高" unit="m">3</jmx_eb:WaveHeight>
-<jmx_eb:WaveHeight description="３メートル" refID="3" type="波高" unit="m">3</jmx_eb:WaveHeight>
+<jmx_eb:WaveHeight condition="値なし" refID="3" type="波高" unit="m"/>
 <jmx_eb:WaveHeight condition="値なし" refID="4" type="波高" unit="m"/>
 <jmx_eb:WaveHeight condition="値なし" refID="5" type="波高" unit="m"/>
 <jmx_eb:WaveHeight condition="値なし" refID="6" type="波高" unit="m"/>
