@@ -2,27 +2,27 @@
 <Report xmlns="http://xml.kishou.go.jp/jmaxml1/" xmlns:jmx="http://xml.kishou.go.jp/jmaxml1/" xmlns:jmx_add="http://xml.kishou.go.jp/jmaxml1/addition1/">
 <Control>
 <Title>気象警報・注意報（Ｈ２７）</Title>
-<DateTime>2026-12-01T07:08:58Z</DateTime>
+<DateTime>2026-12-04T01:45:42Z</DateTime>
 <Status>通常</Status>
 <EditorialOffice>福島地方気象台</EditorialOffice>
 <PublishingOffice>福島地方気象台</PublishingOffice>
 </Control>
 <Head xmlns="http://xml.kishou.go.jp/jmaxml1/informationBasis1/">
 <Title>福島県気象警報・注意報</Title>
-<ReportDateTime>2026-12-01T16:08:00+09:00</ReportDateTime>
-<TargetDateTime>2026-12-01T16:08:00+09:00</TargetDateTime>
+<ReportDateTime>2026-12-04T10:45:00+09:00</ReportDateTime>
+<TargetDateTime>2026-12-04T10:45:00+09:00</TargetDateTime>
 <EventID/>
 <InfoType>発表</InfoType>
 <Serial/>
 <InfoKind>気象警報・注意報</InfoKind>
 <InfoKindVersion>1.2_2</InfoKindVersion>
 <Headline>
-<Text>会津では、なだれに注意してください。</Text>
+<Text>中通りでは、空気の乾燥した状態が続くため、火の取り扱いに注意してください。</Text>
 <Information type="気象警報・注意報（府県予報区等）">
 <Item>
 <Kind>
-<Name>なだれ注意報</Name>
-<Code>22</Code>
+<Name>乾燥注意報</Name>
+<Code>21</Code>
 </Kind>
 <Areas codeType="気象情報／府県予報区・細分区域等">
 <Area>
@@ -35,8 +35,8 @@
 <Information type="気象警報・注意報（一次細分区域等）">
 <Item>
 <Kind>
-<Name>解除</Name>
-<Code>00</Code>
+<Name>乾燥注意報</Name>
+<Code>21</Code>
 </Kind>
 <Areas codeType="気象情報／府県予報区・細分区域等">
 <Area>
@@ -57,24 +57,12 @@
 </Area>
 </Areas>
 </Item>
-<Item>
-<Kind>
-<Name>なだれ注意報</Name>
-<Code>22</Code>
-</Kind>
-<Areas codeType="気象情報／府県予報区・細分区域等">
-<Area>
-<Name>会津</Name>
-<Code>070030</Code>
-</Area>
-</Areas>
-</Item>
 </Information>
 <Information type="気象警報・注意報（市町村等をまとめた地域等）">
 <Item>
 <Kind>
-<Name>解除</Name>
-<Code>00</Code>
+<Name>乾燥注意報</Name>
+<Code>21</Code>
 </Kind>
 <Areas codeType="気象情報／府県予報区・細分区域等">
 <Area>
@@ -85,8 +73,8 @@
 </Item>
 <Item>
 <Kind>
-<Name>解除</Name>
-<Code>00</Code>
+<Name>乾燥注意報</Name>
+<Code>21</Code>
 </Kind>
 <Areas codeType="気象情報／府県予報区・細分区域等">
 <Area>
@@ -143,48 +131,12 @@
 </Area>
 </Areas>
 </Item>
-<Item>
-<Kind>
-<Name>なだれ注意報</Name>
-<Code>22</Code>
-</Kind>
-<Areas codeType="気象情報／府県予報区・細分区域等">
-<Area>
-<Name>会津北部</Name>
-<Code>070031</Code>
-</Area>
-</Areas>
-</Item>
-<Item>
-<Kind>
-<Name>解除</Name>
-<Code>00</Code>
-</Kind>
-<Areas codeType="気象情報／府県予報区・細分区域等">
-<Area>
-<Name>会津中部</Name>
-<Code>070032</Code>
-</Area>
-</Areas>
-</Item>
-<Item>
-<Kind>
-<Name>なだれ注意報</Name>
-<Code>22</Code>
-</Kind>
-<Areas codeType="気象情報／府県予報区・細分区域等">
-<Area>
-<Name>会津南部</Name>
-<Code>070033</Code>
-</Area>
-</Areas>
-</Item>
 </Information>
 <Information type="気象警報・注意報（市町村等）">
 <Item>
 <Kind>
-<Name>解除</Name>
-<Code>00</Code>
+<Name>乾燥注意報</Name>
+<Code>21</Code>
 </Kind>
 <Areas codeType="気象・地震・火山情報／市町村等">
 <Area>
@@ -195,37 +147,13 @@
 </Item>
 <Item>
 <Kind>
-<Name>解除</Name>
-<Code>00</Code>
-</Kind>
-<Areas codeType="気象・地震・火山情報／市町村等">
-<Area>
-<Name>会津若松市</Name>
-<Code>0720200</Code>
-</Area>
-</Areas>
-</Item>
-<Item>
-<Kind>
-<Name>解除</Name>
-<Code>00</Code>
+<Name>乾燥注意報</Name>
+<Code>21</Code>
 </Kind>
 <Areas codeType="気象・地震・火山情報／市町村等">
 <Area>
 <Name>郡山市</Name>
 <Code>0720301</Code>
-</Area>
-</Areas>
-</Item>
-<Item>
-<Kind>
-<Name>解除</Name>
-<Code>00</Code>
-</Kind>
-<Areas codeType="気象・地震・火山情報／市町村等">
-<Area>
-<Name>郡山市湖南</Name>
-<Code>0720302</Code>
 </Area>
 </Areas>
 </Item>
@@ -255,25 +183,13 @@
 </Item>
 <Item>
 <Kind>
-<Name>解除</Name>
-<Code>00</Code>
+<Name>乾燥注意報</Name>
+<Code>21</Code>
 </Kind>
 <Areas codeType="気象・地震・火山情報／市町村等">
 <Area>
 <Name>須賀川市</Name>
 <Code>0720700</Code>
-</Area>
-</Areas>
-</Item>
-<Item>
-<Kind>
-<Name>なだれ注意報</Name>
-<Code>22</Code>
-</Kind>
-<Areas codeType="気象・地震・火山情報／市町村等">
-<Area>
-<Name>喜多方市</Name>
-<Code>0720800</Code>
 </Area>
 </Areas>
 </Item>
@@ -291,8 +207,8 @@
 </Item>
 <Item>
 <Kind>
-<Name>解除</Name>
-<Code>00</Code>
+<Name>乾燥注意報</Name>
+<Code>21</Code>
 </Kind>
 <Areas codeType="気象・地震・火山情報／市町村等">
 <Area>
@@ -303,8 +219,8 @@
 </Item>
 <Item>
 <Kind>
-<Name>解除</Name>
-<Code>00</Code>
+<Name>乾燥注意報</Name>
+<Code>21</Code>
 </Kind>
 <Areas codeType="気象・地震・火山情報／市町村等">
 <Area>
@@ -327,8 +243,8 @@
 </Item>
 <Item>
 <Kind>
-<Name>解除</Name>
-<Code>00</Code>
+<Name>乾燥注意報</Name>
+<Code>21</Code>
 </Kind>
 <Areas codeType="気象・地震・火山情報／市町村等">
 <Area>
@@ -339,8 +255,8 @@
 </Item>
 <Item>
 <Kind>
-<Name>解除</Name>
-<Code>00</Code>
+<Name>乾燥注意報</Name>
+<Code>21</Code>
 </Kind>
 <Areas codeType="気象・地震・火山情報／市町村等">
 <Area>
@@ -351,8 +267,8 @@
 </Item>
 <Item>
 <Kind>
-<Name>解除</Name>
-<Code>00</Code>
+<Name>乾燥注意報</Name>
+<Code>21</Code>
 </Kind>
 <Areas codeType="気象・地震・火山情報／市町村等">
 <Area>
@@ -363,8 +279,8 @@
 </Item>
 <Item>
 <Kind>
-<Name>解除</Name>
-<Code>00</Code>
+<Name>乾燥注意報</Name>
+<Code>21</Code>
 </Kind>
 <Areas codeType="気象・地震・火山情報／市町村等">
 <Area>
@@ -375,8 +291,8 @@
 </Item>
 <Item>
 <Kind>
-<Name>解除</Name>
-<Code>00</Code>
+<Name>乾燥注意報</Name>
+<Code>21</Code>
 </Kind>
 <Areas codeType="気象・地震・火山情報／市町村等">
 <Area>
@@ -387,8 +303,8 @@
 </Item>
 <Item>
 <Kind>
-<Name>解除</Name>
-<Code>00</Code>
+<Name>乾燥注意報</Name>
+<Code>21</Code>
 </Kind>
 <Areas codeType="気象・地震・火山情報／市町村等">
 <Area>
@@ -399,8 +315,8 @@
 </Item>
 <Item>
 <Kind>
-<Name>解除</Name>
-<Code>00</Code>
+<Name>乾燥注意報</Name>
+<Code>21</Code>
 </Kind>
 <Areas codeType="気象・地震・火山情報／市町村等">
 <Area>
@@ -411,205 +327,13 @@
 </Item>
 <Item>
 <Kind>
-<Name>解除</Name>
-<Code>00</Code>
+<Name>乾燥注意報</Name>
+<Code>21</Code>
 </Kind>
 <Areas codeType="気象・地震・火山情報／市町村等">
 <Area>
 <Name>天栄村</Name>
 <Code>0734401</Code>
-</Area>
-</Areas>
-</Item>
-<Item>
-<Kind>
-<Name>解除</Name>
-<Code>00</Code>
-</Kind>
-<Areas codeType="気象・地震・火山情報／市町村等">
-<Area>
-<Name>天栄村湯本</Name>
-<Code>0734402</Code>
-</Area>
-</Areas>
-</Item>
-<Item>
-<Kind>
-<Name>解除</Name>
-<Code>00</Code>
-</Kind>
-<Areas codeType="気象・地震・火山情報／市町村等">
-<Area>
-<Name>下郷町</Name>
-<Code>0736200</Code>
-</Area>
-</Areas>
-</Item>
-<Item>
-<Kind>
-<Name>なだれ注意報</Name>
-<Code>22</Code>
-</Kind>
-<Areas codeType="気象・地震・火山情報／市町村等">
-<Area>
-<Name>檜枝岐村</Name>
-<Code>0736400</Code>
-</Area>
-</Areas>
-</Item>
-<Item>
-<Kind>
-<Name>なだれ注意報</Name>
-<Code>22</Code>
-</Kind>
-<Areas codeType="気象・地震・火山情報／市町村等">
-<Area>
-<Name>只見町</Name>
-<Code>0736700</Code>
-</Area>
-</Areas>
-</Item>
-<Item>
-<Kind>
-<Name>なだれ注意報</Name>
-<Code>22</Code>
-</Kind>
-<Areas codeType="気象・地震・火山情報／市町村等">
-<Area>
-<Name>南会津町</Name>
-<Code>0736800</Code>
-</Area>
-</Areas>
-</Item>
-<Item>
-<Kind>
-<Name>なだれ注意報</Name>
-<Code>22</Code>
-</Kind>
-<Areas codeType="気象・地震・火山情報／市町村等">
-<Area>
-<Name>北塩原村</Name>
-<Code>0740200</Code>
-</Area>
-</Areas>
-</Item>
-<Item>
-<Kind>
-<Name>なだれ注意報</Name>
-<Code>22</Code>
-</Kind>
-<Areas codeType="気象・地震・火山情報／市町村等">
-<Area>
-<Name>西会津町</Name>
-<Code>0740500</Code>
-</Area>
-</Areas>
-</Item>
-<Item>
-<Kind>
-<Name>なだれ注意報</Name>
-<Code>22</Code>
-</Kind>
-<Areas codeType="気象・地震・火山情報／市町村等">
-<Area>
-<Name>磐梯町</Name>
-<Code>0740700</Code>
-</Area>
-</Areas>
-</Item>
-<Item>
-<Kind>
-<Name>なだれ注意報</Name>
-<Code>22</Code>
-</Kind>
-<Areas codeType="気象・地震・火山情報／市町村等">
-<Area>
-<Name>猪苗代町</Name>
-<Code>0740800</Code>
-</Area>
-</Areas>
-</Item>
-<Item>
-<Kind>
-<Name>解除</Name>
-<Code>00</Code>
-</Kind>
-<Areas codeType="気象・地震・火山情報／市町村等">
-<Area>
-<Name>会津坂下町</Name>
-<Code>0742100</Code>
-</Area>
-</Areas>
-</Item>
-<Item>
-<Kind>
-<Name>解除</Name>
-<Code>00</Code>
-</Kind>
-<Areas codeType="気象・地震・火山情報／市町村等">
-<Area>
-<Name>湯川村</Name>
-<Code>0742200</Code>
-</Area>
-</Areas>
-</Item>
-<Item>
-<Kind>
-<Name>解除</Name>
-<Code>00</Code>
-</Kind>
-<Areas codeType="気象・地震・火山情報／市町村等">
-<Area>
-<Name>柳津町</Name>
-<Code>0742300</Code>
-</Area>
-</Areas>
-</Item>
-<Item>
-<Kind>
-<Name>解除</Name>
-<Code>00</Code>
-</Kind>
-<Areas codeType="気象・地震・火山情報／市町村等">
-<Area>
-<Name>三島町</Name>
-<Code>0744400</Code>
-</Area>
-</Areas>
-</Item>
-<Item>
-<Kind>
-<Name>解除</Name>
-<Code>00</Code>
-</Kind>
-<Areas codeType="気象・地震・火山情報／市町村等">
-<Area>
-<Name>金山町</Name>
-<Code>0744500</Code>
-</Area>
-</Areas>
-</Item>
-<Item>
-<Kind>
-<Name>解除</Name>
-<Code>00</Code>
-</Kind>
-<Areas codeType="気象・地震・火山情報／市町村等">
-<Area>
-<Name>昭和村</Name>
-<Code>0744600</Code>
-</Area>
-</Areas>
-</Item>
-<Item>
-<Kind>
-<Name>解除</Name>
-<Code>00</Code>
-</Kind>
-<Areas codeType="気象・地震・火山情報／市町村等">
-<Area>
-<Name>会津美里町</Name>
-<Code>0744700</Code>
 </Area>
 </Areas>
 </Item>
@@ -771,8 +495,8 @@
 </Item>
 <Item>
 <Kind>
-<Name>解除</Name>
-<Code>00</Code>
+<Name>乾燥注意報</Name>
+<Code>21</Code>
 </Kind>
 <Areas codeType="気象・地震・火山情報／市町村等">
 <Area>
@@ -783,8 +507,8 @@
 </Item>
 <Item>
 <Kind>
-<Name>解除</Name>
-<Code>00</Code>
+<Name>乾燥注意報</Name>
+<Code>21</Code>
 </Kind>
 <Areas codeType="気象・地震・火山情報／市町村等">
 <Area>
@@ -917,17 +641,17 @@
 <Information type="気象警報・注意報（警報注意報種別毎）">
 <Item>
 <Kind>
-<Name>なだれ注意報</Name>
-<Code>22</Code>
+<Name>乾燥注意報</Name>
+<Code>21</Code>
 </Kind>
 <Areas codeType="気象情報／府県予報区・細分区域等">
 <Area>
-<Name>会津北部</Name>
-<Code>070031</Code>
+<Name>中通り北部</Name>
+<Code>070011</Code>
 </Area>
 <Area>
-<Name>会津南部</Name>
-<Code>070033</Code>
+<Name>中通り中部</Name>
+<Code>070012</Code>
 </Area>
 </Areas>
 </Item>
@@ -940,15 +664,6 @@
 <Warning type="気象警報・注意報（府県予報区等）">
 <Item>
 <Kind>
-<Name>雷注意報</Name>
-<Code>14</Code>
-<Status>解除</Status>
-<LastKind>
-<Name>雷注意報</Name>
-<Code>14</Code>
-</LastKind>
-</Kind>
-<Kind>
 <Name>強風注意報</Name>
 <Code>15</Code>
 <Status>解除</Status>
@@ -958,12 +673,12 @@
 </LastKind>
 </Kind>
 <Kind>
-<Name>なだれ注意報</Name>
-<Code>22</Code>
+<Name>乾燥注意報</Name>
+<Code>21</Code>
 <Status>継続</Status>
 <LastKind>
-<Name>なだれ注意報</Name>
-<Code>22</Code>
+<Name>乾燥注意報</Name>
+<Code>21</Code>
 </LastKind>
 </Kind>
 <Area>
@@ -986,13 +701,22 @@
 <Code>15</Code>
 </LastKind>
 </Kind>
+<Kind>
+<Name>乾燥注意報</Name>
+<Code>21</Code>
+<Status>継続</Status>
+<LastKind>
+<Name>乾燥注意報</Name>
+<Code>21</Code>
+</LastKind>
+</Kind>
 <Area>
 <Name>中通り</Name>
 <Code>070010</Code>
 </Area>
 <ChangeStatus>警報・注意報種別に変化有</ChangeStatus>
-<FullStatus>全域</FullStatus>
-<EditingMark>1</EditingMark>
+<FullStatus>一部</FullStatus>
+<EditingMark>0</EditingMark>
 </Item>
 <Item>
 <Kind>
@@ -1014,30 +738,12 @@
 </Item>
 <Item>
 <Kind>
-<Name>雷注意報</Name>
-<Code>14</Code>
-<Status>解除</Status>
-<LastKind>
-<Name>雷注意報</Name>
-<Code>14</Code>
-</LastKind>
-</Kind>
-<Kind>
-<Name>なだれ注意報</Name>
-<Code>22</Code>
-<Status>継続</Status>
-<LastKind>
-<Name>なだれ注意報</Name>
-<Code>22</Code>
-</LastKind>
+<Status>発表警報・注意報はなし</Status>
 </Kind>
 <Area>
 <Name>会津</Name>
 <Code>070030</Code>
 </Area>
-<ChangeStatus>警報・注意報種別に変化有</ChangeStatus>
-<FullStatus>一部</FullStatus>
-<EditingMark>0</EditingMark>
 </Item>
 </Warning>
 <Warning type="気象警報・注意報（市町村等をまとめた地域等）">
@@ -1051,13 +757,22 @@
 <Code>15</Code>
 </LastKind>
 </Kind>
+<Kind>
+<Name>乾燥注意報</Name>
+<Code>21</Code>
+<Status>継続</Status>
+<LastKind>
+<Name>乾燥注意報</Name>
+<Code>21</Code>
+</LastKind>
+</Kind>
 <Area>
 <Name>中通り北部</Name>
 <Code>070011</Code>
 </Area>
 <ChangeStatus>警報・注意報種別に変化有</ChangeStatus>
 <FullStatus>全域</FullStatus>
-<EditingMark>0</EditingMark>
+<EditingMark>1</EditingMark>
 </Item>
 <Item>
 <Kind>
@@ -1069,13 +784,22 @@
 <Code>15</Code>
 </LastKind>
 </Kind>
+<Kind>
+<Name>乾燥注意報</Name>
+<Code>21</Code>
+<Status>継続</Status>
+<LastKind>
+<Name>乾燥注意報</Name>
+<Code>21</Code>
+</LastKind>
+</Kind>
 <Area>
 <Name>中通り中部</Name>
 <Code>070012</Code>
 </Area>
 <ChangeStatus>警報・注意報種別に変化有</ChangeStatus>
 <FullStatus>全域</FullStatus>
-<EditingMark>0</EditingMark>
+<EditingMark>1</EditingMark>
 </Item>
 <Item>
 <Kind>
@@ -1093,7 +817,7 @@
 </Area>
 <ChangeStatus>警報・注意報種別に変化有</ChangeStatus>
 <FullStatus>全域</FullStatus>
-<EditingMark>0</EditingMark>
+<EditingMark>1</EditingMark>
 </Item>
 <Item>
 <Kind>
@@ -1151,75 +875,30 @@
 </Item>
 <Item>
 <Kind>
-<Name>雷注意報</Name>
-<Code>14</Code>
-<Status>解除</Status>
-<LastKind>
-<Name>雷注意報</Name>
-<Code>14</Code>
-</LastKind>
-</Kind>
-<Kind>
-<Name>なだれ注意報</Name>
-<Code>22</Code>
-<Status>継続</Status>
-<LastKind>
-<Name>なだれ注意報</Name>
-<Code>22</Code>
-</LastKind>
+<Status>発表警報・注意報はなし</Status>
 </Kind>
 <Area>
 <Name>会津北部</Name>
 <Code>070031</Code>
 </Area>
-<ChangeStatus>警報・注意報種別に変化有</ChangeStatus>
-<FullStatus>全域</FullStatus>
-<EditingMark>1</EditingMark>
 </Item>
 <Item>
 <Kind>
-<Name>雷注意報</Name>
-<Code>14</Code>
-<Status>解除</Status>
-<LastKind>
-<Name>雷注意報</Name>
-<Code>14</Code>
-</LastKind>
+<Status>発表警報・注意報はなし</Status>
 </Kind>
 <Area>
 <Name>会津中部</Name>
 <Code>070032</Code>
 </Area>
-<ChangeStatus>警報・注意報種別に変化有</ChangeStatus>
-<FullStatus>全域</FullStatus>
-<EditingMark>1</EditingMark>
 </Item>
 <Item>
 <Kind>
-<Name>雷注意報</Name>
-<Code>14</Code>
-<Status>解除</Status>
-<LastKind>
-<Name>雷注意報</Name>
-<Code>14</Code>
-</LastKind>
-</Kind>
-<Kind>
-<Name>なだれ注意報</Name>
-<Code>22</Code>
-<Status>継続</Status>
-<LastKind>
-<Name>なだれ注意報</Name>
-<Code>22</Code>
-</LastKind>
+<Status>発表警報・注意報はなし</Status>
 </Kind>
 <Area>
 <Name>会津南部</Name>
 <Code>070033</Code>
 </Area>
-<ChangeStatus>警報・注意報種別に変化有</ChangeStatus>
-<FullStatus>一部</FullStatus>
-<EditingMark>1</EditingMark>
 </Item>
 </Warning>
 <Warning type="気象警報・注意報（市町村等）">
@@ -1233,6 +912,15 @@
 <Code>15</Code>
 </LastKind>
 </Kind>
+<Kind>
+<Name>乾燥注意報</Name>
+<Code>21</Code>
+<Status>継続</Status>
+<LastKind>
+<Name>乾燥注意報</Name>
+<Code>21</Code>
+</LastKind>
+</Kind>
 <Area>
 <Name>福島市</Name>
 <Code>0720100</Code>
@@ -1241,19 +929,12 @@
 </Item>
 <Item>
 <Kind>
-<Name>雷注意報</Name>
-<Code>14</Code>
-<Status>解除</Status>
-<LastKind>
-<Name>雷注意報</Name>
-<Code>14</Code>
-</LastKind>
+<Status>発表警報・注意報はなし</Status>
 </Kind>
 <Area>
 <Name>会津若松市</Name>
 <Code>0720200</Code>
 </Area>
-<ChangeStatus>警報・注意報種別に変化有</ChangeStatus>
 </Item>
 <Item>
 <Kind>
@@ -1263,6 +944,15 @@
 <LastKind>
 <Name>強風注意報</Name>
 <Code>15</Code>
+</LastKind>
+</Kind>
+<Kind>
+<Name>乾燥注意報</Name>
+<Code>21</Code>
+<Status>継続</Status>
+<LastKind>
+<Name>乾燥注意報</Name>
+<Code>21</Code>
 </LastKind>
 </Kind>
 <Area>
@@ -1273,19 +963,12 @@
 </Item>
 <Item>
 <Kind>
-<Name>雷注意報</Name>
-<Code>14</Code>
-<Status>解除</Status>
-<LastKind>
-<Name>雷注意報</Name>
-<Code>14</Code>
-</LastKind>
+<Status>発表警報・注意報はなし</Status>
 </Kind>
 <Area>
 <Name>郡山市湖南</Name>
 <Code>0720302</Code>
 </Area>
-<ChangeStatus>警報・注意報種別に変化有</ChangeStatus>
 </Item>
 <Item>
 <Kind>
@@ -1329,6 +1012,15 @@
 <Code>15</Code>
 </LastKind>
 </Kind>
+<Kind>
+<Name>乾燥注意報</Name>
+<Code>21</Code>
+<Status>継続</Status>
+<LastKind>
+<Name>乾燥注意報</Name>
+<Code>21</Code>
+</LastKind>
+</Kind>
 <Area>
 <Name>須賀川市</Name>
 <Code>0720700</Code>
@@ -1337,28 +1029,12 @@
 </Item>
 <Item>
 <Kind>
-<Name>雷注意報</Name>
-<Code>14</Code>
-<Status>解除</Status>
-<LastKind>
-<Name>雷注意報</Name>
-<Code>14</Code>
-</LastKind>
-</Kind>
-<Kind>
-<Name>なだれ注意報</Name>
-<Code>22</Code>
-<Status>継続</Status>
-<LastKind>
-<Name>なだれ注意報</Name>
-<Code>22</Code>
-</LastKind>
+<Status>発表警報・注意報はなし</Status>
 </Kind>
 <Area>
 <Name>喜多方市</Name>
 <Code>0720800</Code>
 </Area>
-<ChangeStatus>警報・注意報種別に変化有</ChangeStatus>
 </Item>
 <Item>
 <Kind>
@@ -1386,6 +1062,15 @@
 <Code>15</Code>
 </LastKind>
 </Kind>
+<Kind>
+<Name>乾燥注意報</Name>
+<Code>21</Code>
+<Status>継続</Status>
+<LastKind>
+<Name>乾燥注意報</Name>
+<Code>21</Code>
+</LastKind>
+</Kind>
 <Area>
 <Name>二本松市</Name>
 <Code>0721000</Code>
@@ -1400,6 +1085,15 @@
 <LastKind>
 <Name>強風注意報</Name>
 <Code>15</Code>
+</LastKind>
+</Kind>
+<Kind>
+<Name>乾燥注意報</Name>
+<Code>21</Code>
+<Status>継続</Status>
+<LastKind>
+<Name>乾燥注意報</Name>
+<Code>21</Code>
 </LastKind>
 </Kind>
 <Area>
@@ -1434,6 +1128,15 @@
 <Code>15</Code>
 </LastKind>
 </Kind>
+<Kind>
+<Name>乾燥注意報</Name>
+<Code>21</Code>
+<Status>継続</Status>
+<LastKind>
+<Name>乾燥注意報</Name>
+<Code>21</Code>
+</LastKind>
+</Kind>
 <Area>
 <Name>伊達市</Name>
 <Code>0721300</Code>
@@ -1448,6 +1151,15 @@
 <LastKind>
 <Name>強風注意報</Name>
 <Code>15</Code>
+</LastKind>
+</Kind>
+<Kind>
+<Name>乾燥注意報</Name>
+<Code>21</Code>
+<Status>継続</Status>
+<LastKind>
+<Name>乾燥注意報</Name>
+<Code>21</Code>
 </LastKind>
 </Kind>
 <Area>
@@ -1466,6 +1178,15 @@
 <Code>15</Code>
 </LastKind>
 </Kind>
+<Kind>
+<Name>乾燥注意報</Name>
+<Code>21</Code>
+<Status>継続</Status>
+<LastKind>
+<Name>乾燥注意報</Name>
+<Code>21</Code>
+</LastKind>
+</Kind>
 <Area>
 <Name>桑折町</Name>
 <Code>0730100</Code>
@@ -1480,6 +1201,15 @@
 <LastKind>
 <Name>強風注意報</Name>
 <Code>15</Code>
+</LastKind>
+</Kind>
+<Kind>
+<Name>乾燥注意報</Name>
+<Code>21</Code>
+<Status>継続</Status>
+<LastKind>
+<Name>乾燥注意報</Name>
+<Code>21</Code>
 </LastKind>
 </Kind>
 <Area>
@@ -1498,6 +1228,15 @@
 <Code>15</Code>
 </LastKind>
 </Kind>
+<Kind>
+<Name>乾燥注意報</Name>
+<Code>21</Code>
+<Status>継続</Status>
+<LastKind>
+<Name>乾燥注意報</Name>
+<Code>21</Code>
+</LastKind>
+</Kind>
 <Area>
 <Name>川俣町</Name>
 <Code>0730800</Code>
@@ -1512,6 +1251,15 @@
 <LastKind>
 <Name>強風注意報</Name>
 <Code>15</Code>
+</LastKind>
+</Kind>
+<Kind>
+<Name>乾燥注意報</Name>
+<Code>21</Code>
+<Status>継続</Status>
+<LastKind>
+<Name>乾燥注意報</Name>
+<Code>21</Code>
 </LastKind>
 </Kind>
 <Area>
@@ -1530,6 +1278,15 @@
 <Code>15</Code>
 </LastKind>
 </Kind>
+<Kind>
+<Name>乾燥注意報</Name>
+<Code>21</Code>
+<Status>継続</Status>
+<LastKind>
+<Name>乾燥注意報</Name>
+<Code>21</Code>
+</LastKind>
+</Kind>
 <Area>
 <Name>鏡石町</Name>
 <Code>0734200</Code>
@@ -1546,6 +1303,15 @@
 <Code>15</Code>
 </LastKind>
 </Kind>
+<Kind>
+<Name>乾燥注意報</Name>
+<Code>21</Code>
+<Status>継続</Status>
+<LastKind>
+<Name>乾燥注意報</Name>
+<Code>21</Code>
+</LastKind>
+</Kind>
 <Area>
 <Name>天栄村</Name>
 <Code>0734401</Code>
@@ -1554,322 +1320,147 @@
 </Item>
 <Item>
 <Kind>
-<Name>雷注意報</Name>
-<Code>14</Code>
-<Status>解除</Status>
-<LastKind>
-<Name>雷注意報</Name>
-<Code>14</Code>
-</LastKind>
+<Status>発表警報・注意報はなし</Status>
 </Kind>
 <Area>
 <Name>天栄村湯本</Name>
 <Code>0734402</Code>
 </Area>
-<ChangeStatus>警報・注意報種別に変化有</ChangeStatus>
 </Item>
 <Item>
 <Kind>
-<Name>雷注意報</Name>
-<Code>14</Code>
-<Status>解除</Status>
-<LastKind>
-<Name>雷注意報</Name>
-<Code>14</Code>
-</LastKind>
+<Status>発表警報・注意報はなし</Status>
 </Kind>
 <Area>
 <Name>下郷町</Name>
 <Code>0736200</Code>
 </Area>
-<ChangeStatus>警報・注意報種別に変化有</ChangeStatus>
 </Item>
 <Item>
 <Kind>
-<Name>雷注意報</Name>
-<Code>14</Code>
-<Status>解除</Status>
-<LastKind>
-<Name>雷注意報</Name>
-<Code>14</Code>
-</LastKind>
-</Kind>
-<Kind>
-<Name>なだれ注意報</Name>
-<Code>22</Code>
-<Status>継続</Status>
-<LastKind>
-<Name>なだれ注意報</Name>
-<Code>22</Code>
-</LastKind>
+<Status>発表警報・注意報はなし</Status>
 </Kind>
 <Area>
 <Name>檜枝岐村</Name>
 <Code>0736400</Code>
 </Area>
-<ChangeStatus>警報・注意報種別に変化有</ChangeStatus>
 </Item>
 <Item>
 <Kind>
-<Name>雷注意報</Name>
-<Code>14</Code>
-<Status>解除</Status>
-<LastKind>
-<Name>雷注意報</Name>
-<Code>14</Code>
-</LastKind>
-</Kind>
-<Kind>
-<Name>なだれ注意報</Name>
-<Code>22</Code>
-<Status>継続</Status>
-<LastKind>
-<Name>なだれ注意報</Name>
-<Code>22</Code>
-</LastKind>
+<Status>発表警報・注意報はなし</Status>
 </Kind>
 <Area>
 <Name>只見町</Name>
 <Code>0736700</Code>
 </Area>
-<ChangeStatus>警報・注意報種別に変化有</ChangeStatus>
 </Item>
 <Item>
 <Kind>
-<Name>雷注意報</Name>
-<Code>14</Code>
-<Status>解除</Status>
-<LastKind>
-<Name>雷注意報</Name>
-<Code>14</Code>
-</LastKind>
-</Kind>
-<Kind>
-<Name>なだれ注意報</Name>
-<Code>22</Code>
-<Status>継続</Status>
-<LastKind>
-<Name>なだれ注意報</Name>
-<Code>22</Code>
-</LastKind>
+<Status>発表警報・注意報はなし</Status>
 </Kind>
 <Area>
 <Name>南会津町</Name>
 <Code>0736800</Code>
 </Area>
-<ChangeStatus>警報・注意報種別に変化有</ChangeStatus>
 </Item>
 <Item>
 <Kind>
-<Name>雷注意報</Name>
-<Code>14</Code>
-<Status>解除</Status>
-<LastKind>
-<Name>雷注意報</Name>
-<Code>14</Code>
-</LastKind>
-</Kind>
-<Kind>
-<Name>なだれ注意報</Name>
-<Code>22</Code>
-<Status>継続</Status>
-<LastKind>
-<Name>なだれ注意報</Name>
-<Code>22</Code>
-</LastKind>
+<Status>発表警報・注意報はなし</Status>
 </Kind>
 <Area>
 <Name>北塩原村</Name>
 <Code>0740200</Code>
 </Area>
-<ChangeStatus>警報・注意報種別に変化有</ChangeStatus>
 </Item>
 <Item>
 <Kind>
-<Name>雷注意報</Name>
-<Code>14</Code>
-<Status>解除</Status>
-<LastKind>
-<Name>雷注意報</Name>
-<Code>14</Code>
-</LastKind>
-</Kind>
-<Kind>
-<Name>なだれ注意報</Name>
-<Code>22</Code>
-<Status>継続</Status>
-<LastKind>
-<Name>なだれ注意報</Name>
-<Code>22</Code>
-</LastKind>
+<Status>発表警報・注意報はなし</Status>
 </Kind>
 <Area>
 <Name>西会津町</Name>
 <Code>0740500</Code>
 </Area>
-<ChangeStatus>警報・注意報種別に変化有</ChangeStatus>
 </Item>
 <Item>
 <Kind>
-<Name>雷注意報</Name>
-<Code>14</Code>
-<Status>解除</Status>
-<LastKind>
-<Name>雷注意報</Name>
-<Code>14</Code>
-</LastKind>
-</Kind>
-<Kind>
-<Name>なだれ注意報</Name>
-<Code>22</Code>
-<Status>継続</Status>
-<LastKind>
-<Name>なだれ注意報</Name>
-<Code>22</Code>
-</LastKind>
+<Status>発表警報・注意報はなし</Status>
 </Kind>
 <Area>
 <Name>磐梯町</Name>
 <Code>0740700</Code>
 </Area>
-<ChangeStatus>警報・注意報種別に変化有</ChangeStatus>
 </Item>
 <Item>
 <Kind>
-<Name>雷注意報</Name>
-<Code>14</Code>
-<Status>解除</Status>
-<LastKind>
-<Name>雷注意報</Name>
-<Code>14</Code>
-</LastKind>
-</Kind>
-<Kind>
-<Name>なだれ注意報</Name>
-<Code>22</Code>
-<Status>継続</Status>
-<LastKind>
-<Name>なだれ注意報</Name>
-<Code>22</Code>
-</LastKind>
+<Status>発表警報・注意報はなし</Status>
 </Kind>
 <Area>
 <Name>猪苗代町</Name>
 <Code>0740800</Code>
 </Area>
-<ChangeStatus>警報・注意報種別に変化有</ChangeStatus>
 </Item>
 <Item>
 <Kind>
-<Name>雷注意報</Name>
-<Code>14</Code>
-<Status>解除</Status>
-<LastKind>
-<Name>雷注意報</Name>
-<Code>14</Code>
-</LastKind>
+<Status>発表警報・注意報はなし</Status>
 </Kind>
 <Area>
 <Name>会津坂下町</Name>
 <Code>0742100</Code>
 </Area>
-<ChangeStatus>警報・注意報種別に変化有</ChangeStatus>
 </Item>
 <Item>
 <Kind>
-<Name>雷注意報</Name>
-<Code>14</Code>
-<Status>解除</Status>
-<LastKind>
-<Name>雷注意報</Name>
-<Code>14</Code>
-</LastKind>
+<Status>発表警報・注意報はなし</Status>
 </Kind>
 <Area>
 <Name>湯川村</Name>
 <Code>0742200</Code>
 </Area>
-<ChangeStatus>警報・注意報種別に変化有</ChangeStatus>
 </Item>
 <Item>
 <Kind>
-<Name>雷注意報</Name>
-<Code>14</Code>
-<Status>解除</Status>
-<LastKind>
-<Name>雷注意報</Name>
-<Code>14</Code>
-</LastKind>
+<Status>発表警報・注意報はなし</Status>
 </Kind>
 <Area>
 <Name>柳津町</Name>
 <Code>0742300</Code>
 </Area>
-<ChangeStatus>警報・注意報種別に変化有</ChangeStatus>
 </Item>
 <Item>
 <Kind>
-<Name>雷注意報</Name>
-<Code>14</Code>
-<Status>解除</Status>
-<LastKind>
-<Name>雷注意報</Name>
-<Code>14</Code>
-</LastKind>
+<Status>発表警報・注意報はなし</Status>
 </Kind>
 <Area>
 <Name>三島町</Name>
 <Code>0744400</Code>
 </Area>
-<ChangeStatus>警報・注意報種別に変化有</ChangeStatus>
 </Item>
 <Item>
 <Kind>
-<Name>雷注意報</Name>
-<Code>14</Code>
-<Status>解除</Status>
-<LastKind>
-<Name>雷注意報</Name>
-<Code>14</Code>
-</LastKind>
+<Status>発表警報・注意報はなし</Status>
 </Kind>
 <Area>
 <Name>金山町</Name>
 <Code>0744500</Code>
 </Area>
-<ChangeStatus>警報・注意報種別に変化有</ChangeStatus>
 </Item>
 <Item>
 <Kind>
-<Name>雷注意報</Name>
-<Code>14</Code>
-<Status>解除</Status>
-<LastKind>
-<Name>雷注意報</Name>
-<Code>14</Code>
-</LastKind>
+<Status>発表警報・注意報はなし</Status>
 </Kind>
 <Area>
 <Name>昭和村</Name>
 <Code>0744600</Code>
 </Area>
-<ChangeStatus>警報・注意報種別に変化有</ChangeStatus>
 </Item>
 <Item>
 <Kind>
-<Name>雷注意報</Name>
-<Code>14</Code>
-<Status>解除</Status>
-<LastKind>
-<Name>雷注意報</Name>
-<Code>14</Code>
-</LastKind>
+<Status>発表警報・注意報はなし</Status>
 </Kind>
 <Area>
 <Name>会津美里町</Name>
 <Code>0744700</Code>
 </Area>
-<ChangeStatus>警報・注意報種別に変化有</ChangeStatus>
 </Item>
 <Item>
 <Kind>
@@ -2089,6 +1680,15 @@
 <Code>15</Code>
 </LastKind>
 </Kind>
+<Kind>
+<Name>乾燥注意報</Name>
+<Code>21</Code>
+<Status>継続</Status>
+<LastKind>
+<Name>乾燥注意報</Name>
+<Code>21</Code>
+</LastKind>
+</Kind>
 <Area>
 <Name>三春町</Name>
 <Code>0752100</Code>
@@ -2103,6 +1703,15 @@
 <LastKind>
 <Name>強風注意報</Name>
 <Code>15</Code>
+</LastKind>
+</Kind>
+<Kind>
+<Name>乾燥注意報</Name>
+<Code>21</Code>
+<Status>継続</Status>
+<LastKind>
+<Name>乾燥注意報</Name>
+<Code>21</Code>
 </LastKind>
 </Kind>
 <Area>
@@ -2276,251 +1885,709 @@
 <TimeSeriesInfo>
 <TimeDefines>
 <TimeDefine timeId="1">
-<DateTime>2026-12-01T00:00:00+09:00</DateTime>
+<DateTime>2026-12-04T00:00:00+09:00</DateTime>
 <Duration>P1D</Duration>
-<Name>１日</Name>
+<Name>４日</Name>
 </TimeDefine>
 <TimeDefine timeId="2">
-<DateTime>2026-12-02T00:00:00+09:00</DateTime>
+<DateTime>2026-12-05T00:00:00+09:00</DateTime>
 <Duration>P1D</Duration>
-<Name>２日</Name>
+<Name>５日</Name>
 </TimeDefine>
 <TimeDefine timeId="3">
-<DateTime>2026-12-03T00:00:00+09:00</DateTime>
+<DateTime>2026-12-06T00:00:00+09:00</DateTime>
 <Duration>P1D</Duration>
-<Name>３日</Name>
+<Name>６日</Name>
 </TimeDefine>
 </TimeDefines>
 <Item>
 <Kind>
-<Name>なだれ注意報</Name>
-<Code>22</Code>
+<Name>乾燥注意報</Name>
+<Code>21</Code>
 <Property>
 <Type>危険度</Type>
 <SignificancyPart>
 <Base>
-<Significancy refID="1" type="なだれ危険度">
+<Significancy refID="1" type="乾燥危険度">
 <Name>注意報級</Name>
 <Code>10</Code>
 </Significancy>
-<Significancy refID="2" type="なだれ危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
+<Significancy refID="2" type="乾燥危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
 </Significancy>
-<Significancy refID="3" type="なだれ危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
+<Significancy refID="3" type="乾燥危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
 </Significancy>
 </Base>
 </SignificancyPart>
 </Property>
+<Property>
+<Type>乾燥</Type>
+<HumidityPart>
+<Base>
+<jmx_eb:Humidity description="６０パーセント" refID="1" type="実効湿度" unit="%">60</jmx_eb:Humidity>
+<jmx_eb:Humidity condition="値なし" refID="2" type="実効湿度" unit="%"/>
+<jmx_eb:Humidity condition="値なし" refID="3" type="実効湿度" unit="%"/>
+</Base>
+</HumidityPart>
+<HumidityPart>
+<Base>
+<jmx_eb:Humidity description="４０パーセント" refID="1" type="最小湿度" unit="%">40</jmx_eb:Humidity>
+<jmx_eb:Humidity condition="値なし" refID="2" type="最小湿度" unit="%"/>
+<jmx_eb:Humidity condition="値なし" refID="3" type="最小湿度" unit="%"/>
+</Base>
+</HumidityPart>
+</Property>
 </Kind>
 <Area>
-<Name>喜多方市</Name>
-<Code>0720800</Code>
+<Name>福島市</Name>
+<Code>0720100</Code>
 </Area>
 </Item>
 <Item>
 <Kind>
-<Name>なだれ注意報</Name>
-<Code>22</Code>
+<Name>乾燥注意報</Name>
+<Code>21</Code>
 <Property>
 <Type>危険度</Type>
 <SignificancyPart>
 <Base>
-<Significancy refID="1" type="なだれ危険度">
+<Significancy refID="1" type="乾燥危険度">
 <Name>注意報級</Name>
 <Code>10</Code>
 </Significancy>
-<Significancy refID="2" type="なだれ危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
+<Significancy refID="2" type="乾燥危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
 </Significancy>
-<Significancy refID="3" type="なだれ危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
+<Significancy refID="3" type="乾燥危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
 </Significancy>
 </Base>
 </SignificancyPart>
 </Property>
+<Property>
+<Type>乾燥</Type>
+<HumidityPart>
+<Base>
+<jmx_eb:Humidity description="６０パーセント" refID="1" type="実効湿度" unit="%">60</jmx_eb:Humidity>
+<jmx_eb:Humidity condition="値なし" refID="2" type="実効湿度" unit="%"/>
+<jmx_eb:Humidity condition="値なし" refID="3" type="実効湿度" unit="%"/>
+</Base>
+</HumidityPart>
+<HumidityPart>
+<Base>
+<jmx_eb:Humidity description="４０パーセント" refID="1" type="最小湿度" unit="%">40</jmx_eb:Humidity>
+<jmx_eb:Humidity condition="値なし" refID="2" type="最小湿度" unit="%"/>
+<jmx_eb:Humidity condition="値なし" refID="3" type="最小湿度" unit="%"/>
+</Base>
+</HumidityPart>
+</Property>
 </Kind>
 <Area>
-<Name>檜枝岐村</Name>
-<Code>0736400</Code>
+<Name>郡山市</Name>
+<Code>0720301</Code>
 </Area>
 </Item>
 <Item>
 <Kind>
-<Name>なだれ注意報</Name>
-<Code>22</Code>
+<Name>乾燥注意報</Name>
+<Code>21</Code>
 <Property>
 <Type>危険度</Type>
 <SignificancyPart>
 <Base>
-<Significancy refID="1" type="なだれ危険度">
+<Significancy refID="1" type="乾燥危険度">
 <Name>注意報級</Name>
 <Code>10</Code>
 </Significancy>
-<Significancy refID="2" type="なだれ危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
+<Significancy refID="2" type="乾燥危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
 </Significancy>
-<Significancy refID="3" type="なだれ危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
+<Significancy refID="3" type="乾燥危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
 </Significancy>
 </Base>
 </SignificancyPart>
 </Property>
+<Property>
+<Type>乾燥</Type>
+<HumidityPart>
+<Base>
+<jmx_eb:Humidity description="６０パーセント" refID="1" type="実効湿度" unit="%">60</jmx_eb:Humidity>
+<jmx_eb:Humidity condition="値なし" refID="2" type="実効湿度" unit="%"/>
+<jmx_eb:Humidity condition="値なし" refID="3" type="実効湿度" unit="%"/>
+</Base>
+</HumidityPart>
+<HumidityPart>
+<Base>
+<jmx_eb:Humidity description="４０パーセント" refID="1" type="最小湿度" unit="%">40</jmx_eb:Humidity>
+<jmx_eb:Humidity condition="値なし" refID="2" type="最小湿度" unit="%"/>
+<jmx_eb:Humidity condition="値なし" refID="3" type="最小湿度" unit="%"/>
+</Base>
+</HumidityPart>
+</Property>
 </Kind>
 <Area>
-<Name>只見町</Name>
-<Code>0736700</Code>
+<Name>須賀川市</Name>
+<Code>0720700</Code>
 </Area>
 </Item>
 <Item>
 <Kind>
-<Name>なだれ注意報</Name>
-<Code>22</Code>
+<Name>乾燥注意報</Name>
+<Code>21</Code>
 <Property>
 <Type>危険度</Type>
 <SignificancyPart>
 <Base>
-<Significancy refID="1" type="なだれ危険度">
+<Significancy refID="1" type="乾燥危険度">
 <Name>注意報級</Name>
 <Code>10</Code>
 </Significancy>
-<Significancy refID="2" type="なだれ危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
+<Significancy refID="2" type="乾燥危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
 </Significancy>
-<Significancy refID="3" type="なだれ危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
+<Significancy refID="3" type="乾燥危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
 </Significancy>
 </Base>
 </SignificancyPart>
 </Property>
+<Property>
+<Type>乾燥</Type>
+<HumidityPart>
+<Base>
+<jmx_eb:Humidity description="６０パーセント" refID="1" type="実効湿度" unit="%">60</jmx_eb:Humidity>
+<jmx_eb:Humidity condition="値なし" refID="2" type="実効湿度" unit="%"/>
+<jmx_eb:Humidity condition="値なし" refID="3" type="実効湿度" unit="%"/>
+</Base>
+</HumidityPart>
+<HumidityPart>
+<Base>
+<jmx_eb:Humidity description="４０パーセント" refID="1" type="最小湿度" unit="%">40</jmx_eb:Humidity>
+<jmx_eb:Humidity condition="値なし" refID="2" type="最小湿度" unit="%"/>
+<jmx_eb:Humidity condition="値なし" refID="3" type="最小湿度" unit="%"/>
+</Base>
+</HumidityPart>
+</Property>
 </Kind>
 <Area>
-<Name>南会津町</Name>
-<Code>0736800</Code>
+<Name>二本松市</Name>
+<Code>0721000</Code>
 </Area>
 </Item>
 <Item>
 <Kind>
-<Name>なだれ注意報</Name>
-<Code>22</Code>
+<Name>乾燥注意報</Name>
+<Code>21</Code>
 <Property>
 <Type>危険度</Type>
 <SignificancyPart>
 <Base>
-<Significancy refID="1" type="なだれ危険度">
+<Significancy refID="1" type="乾燥危険度">
 <Name>注意報級</Name>
 <Code>10</Code>
 </Significancy>
-<Significancy refID="2" type="なだれ危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
+<Significancy refID="2" type="乾燥危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
 </Significancy>
-<Significancy refID="3" type="なだれ危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
+<Significancy refID="3" type="乾燥危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
 </Significancy>
 </Base>
 </SignificancyPart>
 </Property>
+<Property>
+<Type>乾燥</Type>
+<HumidityPart>
+<Base>
+<jmx_eb:Humidity description="６０パーセント" refID="1" type="実効湿度" unit="%">60</jmx_eb:Humidity>
+<jmx_eb:Humidity condition="値なし" refID="2" type="実効湿度" unit="%"/>
+<jmx_eb:Humidity condition="値なし" refID="3" type="実効湿度" unit="%"/>
+</Base>
+</HumidityPart>
+<HumidityPart>
+<Base>
+<jmx_eb:Humidity description="４０パーセント" refID="1" type="最小湿度" unit="%">40</jmx_eb:Humidity>
+<jmx_eb:Humidity condition="値なし" refID="2" type="最小湿度" unit="%"/>
+<jmx_eb:Humidity condition="値なし" refID="3" type="最小湿度" unit="%"/>
+</Base>
+</HumidityPart>
+</Property>
 </Kind>
 <Area>
-<Name>北塩原村</Name>
-<Code>0740200</Code>
+<Name>田村市</Name>
+<Code>0721100</Code>
 </Area>
 </Item>
 <Item>
 <Kind>
-<Name>なだれ注意報</Name>
-<Code>22</Code>
+<Name>乾燥注意報</Name>
+<Code>21</Code>
 <Property>
 <Type>危険度</Type>
 <SignificancyPart>
 <Base>
-<Significancy refID="1" type="なだれ危険度">
+<Significancy refID="1" type="乾燥危険度">
 <Name>注意報級</Name>
 <Code>10</Code>
 </Significancy>
-<Significancy refID="2" type="なだれ危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
+<Significancy refID="2" type="乾燥危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
 </Significancy>
-<Significancy refID="3" type="なだれ危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
+<Significancy refID="3" type="乾燥危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
 </Significancy>
 </Base>
 </SignificancyPart>
 </Property>
+<Property>
+<Type>乾燥</Type>
+<HumidityPart>
+<Base>
+<jmx_eb:Humidity description="６０パーセント" refID="1" type="実効湿度" unit="%">60</jmx_eb:Humidity>
+<jmx_eb:Humidity condition="値なし" refID="2" type="実効湿度" unit="%"/>
+<jmx_eb:Humidity condition="値なし" refID="3" type="実効湿度" unit="%"/>
+</Base>
+</HumidityPart>
+<HumidityPart>
+<Base>
+<jmx_eb:Humidity description="４０パーセント" refID="1" type="最小湿度" unit="%">40</jmx_eb:Humidity>
+<jmx_eb:Humidity condition="値なし" refID="2" type="最小湿度" unit="%"/>
+<jmx_eb:Humidity condition="値なし" refID="3" type="最小湿度" unit="%"/>
+</Base>
+</HumidityPart>
+</Property>
 </Kind>
 <Area>
-<Name>西会津町</Name>
-<Code>0740500</Code>
+<Name>伊達市</Name>
+<Code>0721300</Code>
 </Area>
 </Item>
 <Item>
 <Kind>
-<Name>なだれ注意報</Name>
-<Code>22</Code>
+<Name>乾燥注意報</Name>
+<Code>21</Code>
 <Property>
 <Type>危険度</Type>
 <SignificancyPart>
 <Base>
-<Significancy refID="1" type="なだれ危険度">
+<Significancy refID="1" type="乾燥危険度">
 <Name>注意報級</Name>
 <Code>10</Code>
 </Significancy>
-<Significancy refID="2" type="なだれ危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
+<Significancy refID="2" type="乾燥危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
 </Significancy>
-<Significancy refID="3" type="なだれ危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
+<Significancy refID="3" type="乾燥危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
 </Significancy>
 </Base>
 </SignificancyPart>
 </Property>
+<Property>
+<Type>乾燥</Type>
+<HumidityPart>
+<Base>
+<jmx_eb:Humidity description="６０パーセント" refID="1" type="実効湿度" unit="%">60</jmx_eb:Humidity>
+<jmx_eb:Humidity condition="値なし" refID="2" type="実効湿度" unit="%"/>
+<jmx_eb:Humidity condition="値なし" refID="3" type="実効湿度" unit="%"/>
+</Base>
+</HumidityPart>
+<HumidityPart>
+<Base>
+<jmx_eb:Humidity description="４０パーセント" refID="1" type="最小湿度" unit="%">40</jmx_eb:Humidity>
+<jmx_eb:Humidity condition="値なし" refID="2" type="最小湿度" unit="%"/>
+<jmx_eb:Humidity condition="値なし" refID="3" type="最小湿度" unit="%"/>
+</Base>
+</HumidityPart>
+</Property>
 </Kind>
 <Area>
-<Name>磐梯町</Name>
-<Code>0740700</Code>
+<Name>本宮市</Name>
+<Code>0721400</Code>
 </Area>
 </Item>
 <Item>
 <Kind>
-<Name>なだれ注意報</Name>
-<Code>22</Code>
+<Name>乾燥注意報</Name>
+<Code>21</Code>
 <Property>
 <Type>危険度</Type>
 <SignificancyPart>
 <Base>
-<Significancy refID="1" type="なだれ危険度">
+<Significancy refID="1" type="乾燥危険度">
 <Name>注意報級</Name>
 <Code>10</Code>
 </Significancy>
-<Significancy refID="2" type="なだれ危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
+<Significancy refID="2" type="乾燥危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
 </Significancy>
-<Significancy refID="3" type="なだれ危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
+<Significancy refID="3" type="乾燥危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
 </Significancy>
 </Base>
 </SignificancyPart>
 </Property>
+<Property>
+<Type>乾燥</Type>
+<HumidityPart>
+<Base>
+<jmx_eb:Humidity description="６０パーセント" refID="1" type="実効湿度" unit="%">60</jmx_eb:Humidity>
+<jmx_eb:Humidity condition="値なし" refID="2" type="実効湿度" unit="%"/>
+<jmx_eb:Humidity condition="値なし" refID="3" type="実効湿度" unit="%"/>
+</Base>
+</HumidityPart>
+<HumidityPart>
+<Base>
+<jmx_eb:Humidity description="４０パーセント" refID="1" type="最小湿度" unit="%">40</jmx_eb:Humidity>
+<jmx_eb:Humidity condition="値なし" refID="2" type="最小湿度" unit="%"/>
+<jmx_eb:Humidity condition="値なし" refID="3" type="最小湿度" unit="%"/>
+</Base>
+</HumidityPart>
+</Property>
 </Kind>
 <Area>
-<Name>猪苗代町</Name>
-<Code>0740800</Code>
+<Name>桑折町</Name>
+<Code>0730100</Code>
+</Area>
+</Item>
+<Item>
+<Kind>
+<Name>乾燥注意報</Name>
+<Code>21</Code>
+<Property>
+<Type>危険度</Type>
+<SignificancyPart>
+<Base>
+<Significancy refID="1" type="乾燥危険度">
+<Name>注意報級</Name>
+<Code>10</Code>
+</Significancy>
+<Significancy refID="2" type="乾燥危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="3" type="乾燥危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+</Base>
+</SignificancyPart>
+</Property>
+<Property>
+<Type>乾燥</Type>
+<HumidityPart>
+<Base>
+<jmx_eb:Humidity description="６０パーセント" refID="1" type="実効湿度" unit="%">60</jmx_eb:Humidity>
+<jmx_eb:Humidity condition="値なし" refID="2" type="実効湿度" unit="%"/>
+<jmx_eb:Humidity condition="値なし" refID="3" type="実効湿度" unit="%"/>
+</Base>
+</HumidityPart>
+<HumidityPart>
+<Base>
+<jmx_eb:Humidity description="４０パーセント" refID="1" type="最小湿度" unit="%">40</jmx_eb:Humidity>
+<jmx_eb:Humidity condition="値なし" refID="2" type="最小湿度" unit="%"/>
+<jmx_eb:Humidity condition="値なし" refID="3" type="最小湿度" unit="%"/>
+</Base>
+</HumidityPart>
+</Property>
+</Kind>
+<Area>
+<Name>国見町</Name>
+<Code>0730300</Code>
+</Area>
+</Item>
+<Item>
+<Kind>
+<Name>乾燥注意報</Name>
+<Code>21</Code>
+<Property>
+<Type>危険度</Type>
+<SignificancyPart>
+<Base>
+<Significancy refID="1" type="乾燥危険度">
+<Name>注意報級</Name>
+<Code>10</Code>
+</Significancy>
+<Significancy refID="2" type="乾燥危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="3" type="乾燥危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+</Base>
+</SignificancyPart>
+</Property>
+<Property>
+<Type>乾燥</Type>
+<HumidityPart>
+<Base>
+<jmx_eb:Humidity description="６０パーセント" refID="1" type="実効湿度" unit="%">60</jmx_eb:Humidity>
+<jmx_eb:Humidity condition="値なし" refID="2" type="実効湿度" unit="%"/>
+<jmx_eb:Humidity condition="値なし" refID="3" type="実効湿度" unit="%"/>
+</Base>
+</HumidityPart>
+<HumidityPart>
+<Base>
+<jmx_eb:Humidity description="４０パーセント" refID="1" type="最小湿度" unit="%">40</jmx_eb:Humidity>
+<jmx_eb:Humidity condition="値なし" refID="2" type="最小湿度" unit="%"/>
+<jmx_eb:Humidity condition="値なし" refID="3" type="最小湿度" unit="%"/>
+</Base>
+</HumidityPart>
+</Property>
+</Kind>
+<Area>
+<Name>川俣町</Name>
+<Code>0730800</Code>
+</Area>
+</Item>
+<Item>
+<Kind>
+<Name>乾燥注意報</Name>
+<Code>21</Code>
+<Property>
+<Type>危険度</Type>
+<SignificancyPart>
+<Base>
+<Significancy refID="1" type="乾燥危険度">
+<Name>注意報級</Name>
+<Code>10</Code>
+</Significancy>
+<Significancy refID="2" type="乾燥危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="3" type="乾燥危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+</Base>
+</SignificancyPart>
+</Property>
+<Property>
+<Type>乾燥</Type>
+<HumidityPart>
+<Base>
+<jmx_eb:Humidity description="６０パーセント" refID="1" type="実効湿度" unit="%">60</jmx_eb:Humidity>
+<jmx_eb:Humidity condition="値なし" refID="2" type="実効湿度" unit="%"/>
+<jmx_eb:Humidity condition="値なし" refID="3" type="実効湿度" unit="%"/>
+</Base>
+</HumidityPart>
+<HumidityPart>
+<Base>
+<jmx_eb:Humidity description="４０パーセント" refID="1" type="最小湿度" unit="%">40</jmx_eb:Humidity>
+<jmx_eb:Humidity condition="値なし" refID="2" type="最小湿度" unit="%"/>
+<jmx_eb:Humidity condition="値なし" refID="3" type="最小湿度" unit="%"/>
+</Base>
+</HumidityPart>
+</Property>
+</Kind>
+<Area>
+<Name>大玉村</Name>
+<Code>0732200</Code>
+</Area>
+</Item>
+<Item>
+<Kind>
+<Name>乾燥注意報</Name>
+<Code>21</Code>
+<Property>
+<Type>危険度</Type>
+<SignificancyPart>
+<Base>
+<Significancy refID="1" type="乾燥危険度">
+<Name>注意報級</Name>
+<Code>10</Code>
+</Significancy>
+<Significancy refID="2" type="乾燥危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="3" type="乾燥危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+</Base>
+</SignificancyPart>
+</Property>
+<Property>
+<Type>乾燥</Type>
+<HumidityPart>
+<Base>
+<jmx_eb:Humidity description="６０パーセント" refID="1" type="実効湿度" unit="%">60</jmx_eb:Humidity>
+<jmx_eb:Humidity condition="値なし" refID="2" type="実効湿度" unit="%"/>
+<jmx_eb:Humidity condition="値なし" refID="3" type="実効湿度" unit="%"/>
+</Base>
+</HumidityPart>
+<HumidityPart>
+<Base>
+<jmx_eb:Humidity description="４０パーセント" refID="1" type="最小湿度" unit="%">40</jmx_eb:Humidity>
+<jmx_eb:Humidity condition="値なし" refID="2" type="最小湿度" unit="%"/>
+<jmx_eb:Humidity condition="値なし" refID="3" type="最小湿度" unit="%"/>
+</Base>
+</HumidityPart>
+</Property>
+</Kind>
+<Area>
+<Name>鏡石町</Name>
+<Code>0734200</Code>
+</Area>
+</Item>
+<Item>
+<Kind>
+<Name>乾燥注意報</Name>
+<Code>21</Code>
+<Property>
+<Type>危険度</Type>
+<SignificancyPart>
+<Base>
+<Significancy refID="1" type="乾燥危険度">
+<Name>注意報級</Name>
+<Code>10</Code>
+</Significancy>
+<Significancy refID="2" type="乾燥危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="3" type="乾燥危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+</Base>
+</SignificancyPart>
+</Property>
+<Property>
+<Type>乾燥</Type>
+<HumidityPart>
+<Base>
+<jmx_eb:Humidity description="６０パーセント" refID="1" type="実効湿度" unit="%">60</jmx_eb:Humidity>
+<jmx_eb:Humidity condition="値なし" refID="2" type="実効湿度" unit="%"/>
+<jmx_eb:Humidity condition="値なし" refID="3" type="実効湿度" unit="%"/>
+</Base>
+</HumidityPart>
+<HumidityPart>
+<Base>
+<jmx_eb:Humidity description="４０パーセント" refID="1" type="最小湿度" unit="%">40</jmx_eb:Humidity>
+<jmx_eb:Humidity condition="値なし" refID="2" type="最小湿度" unit="%"/>
+<jmx_eb:Humidity condition="値なし" refID="3" type="最小湿度" unit="%"/>
+</Base>
+</HumidityPart>
+</Property>
+</Kind>
+<Area>
+<Name>天栄村</Name>
+<Code>0734401</Code>
+</Area>
+</Item>
+<Item>
+<Kind>
+<Name>乾燥注意報</Name>
+<Code>21</Code>
+<Property>
+<Type>危険度</Type>
+<SignificancyPart>
+<Base>
+<Significancy refID="1" type="乾燥危険度">
+<Name>注意報級</Name>
+<Code>10</Code>
+</Significancy>
+<Significancy refID="2" type="乾燥危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="3" type="乾燥危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+</Base>
+</SignificancyPart>
+</Property>
+<Property>
+<Type>乾燥</Type>
+<HumidityPart>
+<Base>
+<jmx_eb:Humidity description="６０パーセント" refID="1" type="実効湿度" unit="%">60</jmx_eb:Humidity>
+<jmx_eb:Humidity condition="値なし" refID="2" type="実効湿度" unit="%"/>
+<jmx_eb:Humidity condition="値なし" refID="3" type="実効湿度" unit="%"/>
+</Base>
+</HumidityPart>
+<HumidityPart>
+<Base>
+<jmx_eb:Humidity description="４０パーセント" refID="1" type="最小湿度" unit="%">40</jmx_eb:Humidity>
+<jmx_eb:Humidity condition="値なし" refID="2" type="最小湿度" unit="%"/>
+<jmx_eb:Humidity condition="値なし" refID="3" type="最小湿度" unit="%"/>
+</Base>
+</HumidityPart>
+</Property>
+</Kind>
+<Area>
+<Name>三春町</Name>
+<Code>0752100</Code>
+</Area>
+</Item>
+<Item>
+<Kind>
+<Name>乾燥注意報</Name>
+<Code>21</Code>
+<Property>
+<Type>危険度</Type>
+<SignificancyPart>
+<Base>
+<Significancy refID="1" type="乾燥危険度">
+<Name>注意報級</Name>
+<Code>10</Code>
+</Significancy>
+<Significancy refID="2" type="乾燥危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="3" type="乾燥危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+</Base>
+</SignificancyPart>
+</Property>
+<Property>
+<Type>乾燥</Type>
+<HumidityPart>
+<Base>
+<jmx_eb:Humidity description="６０パーセント" refID="1" type="実効湿度" unit="%">60</jmx_eb:Humidity>
+<jmx_eb:Humidity condition="値なし" refID="2" type="実効湿度" unit="%"/>
+<jmx_eb:Humidity condition="値なし" refID="3" type="実効湿度" unit="%"/>
+</Base>
+</HumidityPart>
+<HumidityPart>
+<Base>
+<jmx_eb:Humidity description="４０パーセント" refID="1" type="最小湿度" unit="%">40</jmx_eb:Humidity>
+<jmx_eb:Humidity condition="値なし" refID="2" type="最小湿度" unit="%"/>
+<jmx_eb:Humidity condition="値なし" refID="3" type="最小湿度" unit="%"/>
+</Base>
+</HumidityPart>
+</Property>
+</Kind>
+<Area>
+<Name>小野町</Name>
+<Code>0752200</Code>
 </Area>
 </Item>
 </TimeSeriesInfo>
