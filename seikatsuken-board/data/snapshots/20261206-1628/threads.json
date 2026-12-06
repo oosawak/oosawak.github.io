@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-03T00:57:11+09:00",
+  "generatedAt": "2026-12-06T07:57:17+09:00",
   "places": {
     "仙台": {
       "query": "仙台",
-      "fetchedAt": "2026-12-03T00:57:11+09:00",
+      "fetchedAt": "2026-12-06T07:57:17+09:00",
       "posts": [
         {
           "username": "c57.180.banetsulineg",
@@ -430,7 +430,7 @@
     },
     "松島": {
       "query": "松島",
-      "fetchedAt": "2026-12-03T00:57:11+09:00",
+      "fetchedAt": "2026-12-06T07:57:17+09:00",
       "posts": [
         {
           "username": "hanapyon.87",
@@ -452,7 +452,7 @@
     },
     "山形": {
       "query": "山形",
-      "fetchedAt": "2026-12-03T00:57:11+09:00",
+      "fetchedAt": "2026-12-06T07:57:17+09:00",
       "posts": [
         {
           "username": "hu709746",
@@ -1374,7 +1374,7 @@
     },
     "東根": {
       "query": "東根",
-      "fetchedAt": "2026-12-03T00:57:11+09:00",
+      "fetchedAt": "2026-12-06T07:57:17+09:00",
       "posts": [
         {
           "username": "hiroshi0700",
@@ -1411,7 +1411,7 @@
     },
     "米沢": {
       "query": "米沢",
-      "fetchedAt": "2026-12-03T00:57:11+09:00",
+      "fetchedAt": "2026-12-06T07:57:17+09:00",
       "posts": [
         {
           "username": "da0510n",
@@ -1553,8 +1553,23 @@
     },
     "福島": {
       "query": "福島",
-      "fetchedAt": "2026-12-03T00:57:11+09:00",
+      "fetchedAt": "2026-12-06T07:57:17+09:00",
       "posts": [
+        {
+          "username": "bousaishi_kazu",
+          "url": "https://www.threads.com/@bousaishi_kazu/post/DglTsyIGquv",
+          "text": "冬は、雪で通行止めになる道路があります。 福島県の山口土木事務所のページでは、南会津の地域などの、冬の通行止めの区間と、始まった日時が一覧になっています。11月26日の更新では、只見町や檜枝岐村などの区間で、11月から通行止めが始まっていました。 ほかの福島県の道路の通行止めは、福島県土木部の道路管理課のページで見られます。国道4号や13号などは、国土交通省の福島河川国道事務所の「冬みち情報」に、",
+          "likeCount": 0,
+          "takenAt": "2026-12-06T07:03:00+09:00",
+          "hasImage": false,
+          "imageCount": 0,
+          "promo": false,
+          "scene": true,
+          "liked": false,
+          "watched": true,
+          "community": "道路交通情報",
+          "spot": "福島"
+        },
         {
           "username": "tc_highway",
           "url": "https://www.threads.com/@tc_highway/post/Dgc3QctE2di",
