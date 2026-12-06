@@ -241,6 +241,9 @@ fetch_threads.py が liked と合わせて threads.json へ反映する。
   - https://www.threads.com/@iiyone2020/post/Df9gEr0I6oD
 
 ## 福島
+- [2026-12-06 18:51] @takatruck いいね0 コミュニティ:道路交通情報 地名:福島
+  - 🚧 【E4 東北自動車道】福島飯坂IC〜桑折JCT 夜間通行止め 12/10 21時〜23時 通る予定の方はご注意を。 ▶ https://youtube.com/shorts/wVf_pkT9d9w ※非公式・出典 NEXCO東日本。最新は NEXCO東日本 の発表で確認を 出典: https://www.e-nexco.co.jp/news/important_info/2026/1202/r
+  - https://www.threads.com/@takatruck/post/DgmkwOplK2E
 - [2026-12-06 07:03] @bousaishi_kazu いいね0 コミュニティ:道路交通情報 地名:福島
   - 冬は、雪で通行止めになる道路があります。 福島県の山口土木事務所のページでは、南会津の地域などの、冬の通行止めの区間と、始まった日時が一覧になっています。11月26日の更新では、只見町や檜枝岐村などの区間で、11月から通行止めが始まっていました。 ほかの福島県の道路の通行止めは、福島県土木部の道路管理課のページで見られます。国道4号や13号などは、国土交通省の福島河川国道事務所の「冬みち情報」に、
   - https://www.threads.com/@bousaishi_kazu/post/DglTsyIGquv
