@@ -1,10 +1,25 @@
 {
-  "generatedAt": "2026-12-07T09:57:21+09:00",
+  "generatedAt": "2026-12-07T10:57:06+09:00",
   "places": {
     "仙台": {
       "query": "仙台",
-      "fetchedAt": "2026-12-07T09:57:21+09:00",
+      "fetchedAt": "2026-12-07T10:57:06+09:00",
       "posts": [
+        {
+          "username": "rose201969",
+          "url": "https://www.threads.com/@rose201969/post/DgoF3Elo3Kn",
+          "text": "おはようございます😊☔️ 夜中から雨が止みませんね(´・ω・｀) 仙台⇒宇都宮まで全ベタ🥺 久しぶりの芋🥔 そうです、某ポテトチップスメーカーへの。 二本松で430なう。 まだ150キロぐらいあるんですけど〜〜😞 雨なので皆さんスリップに注意して下さい🙇‍♀️ 今週もご安全にです🫡⛑️",
+          "likeCount": 9,
+          "takenAt": "2026-12-07T09:00:00+09:00",
+          "hasImage": true,
+          "imageCount": 1,
+          "promo": false,
+          "scene": true,
+          "liked": false,
+          "watched": true,
+          "community": "#宮城県道路情報",
+          "spot": "仙台"
+        },
         {
           "username": "c57.180.banetsulineg",
           "url": "https://www.threads.com/@c57.180.banetsulineg/post/DgXGKOonwZU",
@@ -430,7 +445,7 @@
     },
     "松島": {
       "query": "松島",
-      "fetchedAt": "2026-12-07T09:57:21+09:00",
+      "fetchedAt": "2026-12-07T10:57:06+09:00",
       "posts": [
         {
           "username": "hanapyon.87",
@@ -452,7 +467,7 @@
     },
     "山形": {
       "query": "山形",
-      "fetchedAt": "2026-12-07T09:57:21+09:00",
+      "fetchedAt": "2026-12-07T10:57:06+09:00",
       "posts": [
         {
           "username": "tc_highway",
@@ -1389,7 +1404,7 @@
     },
     "東根": {
       "query": "東根",
-      "fetchedAt": "2026-12-07T09:57:21+09:00",
+      "fetchedAt": "2026-12-07T10:57:06+09:00",
       "posts": [
         {
           "username": "hiroshi0700",
@@ -1426,7 +1441,7 @@
     },
     "米沢": {
       "query": "米沢",
-      "fetchedAt": "2026-12-07T09:57:21+09:00",
+      "fetchedAt": "2026-12-07T10:57:06+09:00",
       "posts": [
         {
           "username": "da0510n",
@@ -1568,7 +1583,7 @@
     },
     "福島": {
       "query": "福島",
-      "fetchedAt": "2026-12-07T09:57:21+09:00",
+      "fetchedAt": "2026-12-07T10:57:06+09:00",
       "posts": [
         {
           "username": "tc_highway",
