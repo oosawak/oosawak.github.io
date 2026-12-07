@@ -25,28 +25,37 @@
   h1 .sub{display:block;font-size:17px;font-weight:600;color:var(--olive);margin-top:10px;letter-spacing:.06em}
   .lead{color:var(--ink);max-width:660px;margin:16px auto 0;font-size:17px}
   .lead b{color:var(--terra)}
+  .cover{margin:30px auto 0;max-width:820px}
+  .cover img{width:100%;height:auto;border-radius:14px;border:1px solid var(--line);display:block}
   .cta{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin:28px 0 6px}
   .cta a{display:inline-block;padding:11px 26px;border-radius:10px;text-decoration:none;font-weight:700}
   .cta .primary{background:var(--terra);color:#fff}
-  .cta .ghost{background:var(--paper);color:var(--olive);border:1.5px solid var(--olive)}
   section{padding:40px 0 6px}
   h2{font-size:24px;margin:0 0 6px;padding-left:12px;border-left:5px solid var(--terra)}
   .sec-lead{color:var(--muted);margin:4px 0 18px}
+  .body p{margin:0 0 14px}
   .cards{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
   .card{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:18px 20px}
   .card h3{margin:0 0 6px;font-size:17px;color:var(--olive)}
-  .card p{margin:0;font-size:15px}
+  .card p{margin:0 0 10px;font-size:15px}
+  .card p:last-child{margin-bottom:0}
   .card a{color:var(--terra);font-weight:700;text-decoration:none}
   .card .tag{display:inline-block;font-size:12px;font-weight:700;color:var(--terra);
     border:1px solid var(--terra);border-radius:999px;padding:0 10px;margin-bottom:8px}
-  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:6px 0 8px}
+  .card.wide{grid-column:1 / -1}
+  .shots{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:18px 0 4px}
+  .shots.two{grid-template-columns:repeat(2,1fr)}
+  figure{margin:0;background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:10px}
+  figure img{width:100%;height:auto;border-radius:8px;display:block}
+  figcaption{font-size:13px;color:var(--muted);padding:8px 4px 2px}
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:18px 0 8px}
   .stat{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:16px 10px;text-align:center}
   .stat .num{font-size:26px;font-weight:800;color:var(--olive)}
   .stat .num small{font-size:14px;font-weight:700}
   .stat .cap{font-size:12.5px;color:var(--muted);margin-top:2px}
-  .tech{background:var(--olive-soft);border-radius:12px;padding:20px 24px}
-  .tech p{margin:6px 0;font-size:15px}
-  .tech b{color:var(--olive)}
+  .video{margin:14px auto 0;max-width:760px}
+  .video .frame{position:relative;padding-top:56.25%;border-radius:14px;overflow:hidden;border:1px solid var(--line);background:var(--paper)}
+  .video iframe{position:absolute;inset:0;width:100%;height:100%;border:0;display:block}
   footer{margin:52px 0 0;border-top:1px solid var(--line);padding:22px 0 40px;
     color:var(--muted);font-size:13.5px;text-align:center}
   footer a{color:var(--olive)}
@@ -54,6 +63,8 @@
     h1{font-size:28px}
     .stats{grid-template-columns:repeat(2,1fr)}
     .cards{grid-template-columns:1fr}
+    .shots,.shots.two{grid-template-columns:1fr}
+    .shots figure{max-width:340px;margin:0 auto}
   }
 </style>
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "cdf4ee53507948e4a412f503875833cd"}'></script>
@@ -70,25 +81,28 @@
     </h1>
     <p class="lead">hako@linux は、スマホや Mac の中に立つ Linux の「箱」です。<br>
     製品版は<b>小さな核だけ</b>。このページでは、その核の説明のあとに、核を使って生まれた実例と、姉妹品、これからの構想を紹介します。</p>
+    <div class="cover"><img src="cover-v1.jpg" alt="スマホとノートパソコンの中に立つ、開いた箱のイラスト"></div>
   </header>
 
   <section>
     <h2>製品版 hako@linux</h2>
     <p class="sec-lead">配るのは、箱の核になる小さな部分だけです。</p>
-    <div class="tech">
-      <p><b>形:</b> Android アプリ。スマホの画面は状態の表示とボタンだけで、操作は PC から SSH でつないで行います。</p>
-      <p><b>土台:</b> Bionic、Alpine、Debian、Ubuntu、Amazon Linux の5つを切り替えて使えます。土台を切り替えても SSH の接続は切れません。</p>
-      <p><b>使い方:</b> ネットの無い場所に置きっぱなしにする用途が得意です。サーバーにも、開発の作業場にもなります。</p>
-      <p><b>価格:</b> Google Play で 1,500円（米価格 9.99ドル）。現在はクローズドテストを実施中です。</p>
+    <div class="body">
+      <p>Android アプリです。スマホの画面は状態の表示とボタンだけで、操作は PC から SSH でつないで行います。SSH サーバーは、Rust のライブラリ russh を使って自作したものです。</p>
+      <p>箱の土台は、Bionic、Alpine、Debian、Ubuntu、Amazon Linux の5つから選んで切り替えられます。SSH サーバーは土台の外側で動いているので、土台を切り替えても接続は切れません。壊れたら箱ごと捨てて、作り直せば元通りです。</p>
+      <p>ネットの無い場所に置きっぱなしにする用途が得意です。センサーや GPS の記録を取る箱にも、家の中の小さなサーバーにも、開発の作業場にもなります。箱の中からセンサーを使う時は、専用の窓口（センサーブリッジ）を通る時だけで、呼ばれない限り位置情報は取りません。</p>
+      <p>Google Play で 1,500円（米価格 9.99ドル）で販売する予定で、現在はクローズドテストを実施中です。</p>
     </div>
     <div class="stats">
       <div class="stat"><div class="num">879<small>ms</small></div><div class="cap">起動時間（Pixel 3a 実測）</div></div>
       <div class="stat"><div class="num">37.9<small>MiB</small></div><div class="cap">待機メモリ（Pixel 3a 実測）</div></div>
+      <div class="stat"><div class="num">約12<small>MB</small></div><div class="cap">Android アプリの大きさ</div></div>
       <div class="stat"><div class="num">5<small>つ</small></div><div class="cap">切り替えられる土台</div></div>
-      <div class="stat"><div class="num">400<small>KB</small></div><div class="cap">核の大きさの目安（Rust 製）</div></div>
     </div>
-    <div class="cta">
-      <a class="ghost" href="../hako/">詳しい紹介ページ（Android 版と Mac 版）</a>
+    <div class="shots">
+      <figure><img src="status.jpg" alt="hako@linux の状態表示画面"><figcaption>状態の表示とボタンだけの画面</figcaption></figure>
+      <figure><img src="base-switch.jpg" alt="土台の切り替え画面"><figcaption>土台の切り替え</figcaption></figure>
+      <figure><img src="sensor.png" alt="センサーブリッジの画面"><figcaption>センサーブリッジ</figcaption></figure>
     </div>
   </section>
 
@@ -96,38 +110,46 @@
     <h2>実例</h2>
     <p class="sec-lead">製品版の核を使って、実際に動いている物です。</p>
     <div class="cards">
-      <div class="card">
+      <div class="card wide">
         <span class="tag">実機で動作</span>
         <h3>中華エミュ機版</h3>
-        <p>RG34XXSP のような中華ゲーム機の中でも箱が立ちます。Godot で作った3タイトルと LINE BOY が、実機でそのまま動きました。</p>
+        <p>RG34XXSP のような中華ゲーム機の中でも箱が立ちます。Godot で作った3タイトル（CubeBoy、LINE BOY、Wide Shooter）と、Pyxel 版の CubeBoy が実機で動きました。メモリ 2GB の小さな機械でも、箱の仕組みはそのまま使えます。</p>
+        <div class="shots two">
+          <figure><img src="rg34xxsp-godot-compat.jpg" alt="RG34XXSP の実機写真"><figcaption>RG34XXSP の実機</figcaption></figure>
+          <figure><img src="rg34xxsp-lineboy.jpg" alt="RG34XXSP で動く LINE BOY"><figcaption>実機で動く LINE BOY</figcaption></figure>
+        </div>
       </div>
       <div class="card">
         <span class="tag">実機で動作</span>
         <h3>hako@gpulab</h3>
-        <p>箱の中からスマホの GPU を使う実験場です。Pixel 7a では Godot 4.3 が 64〜78fps で描画し、Galaxy S20 では llama.cpp の事前計算が 38.08 tok/s まで出ました。</p>
+        <p>箱の中からスマホの GPU を使う実験場です。Pixel 7a では、箱の中の Godot 4.3 が 64〜78fps で描画しました。Galaxy S20 では、llama.cpp の事前計算が 38.08 tok/s、文章の生成が 4.91 tok/s まで出ています。箱の中からでも、GPU の計算に手が届くところまで来ました。</p>
       </div>
       <div class="card">
         <span class="tag">公開中</span>
         <h3>Android Pyxel Player</h3>
-        <p>Pyxel で作られたゲームを Android で遊ぶためのプレイヤーです。無料アプリとして Google Play のクローズドテストで公開中です。</p>
+        <p>Pyxel で作られたゲームを Android で遊ぶためのプレイヤーです。起動したら環境構築のボタンを押し、出てきたランチャーからゲームを選ぶだけです。画面の中に仮想パッドも出ます。無料アプリとして、Google Play のクローズドテストで公開中です。</p>
         <p><a href="https://play.google.com/apps/testing/com.lyre3.hako.pyxel">テスター参加ページ</a></p>
       </div>
-      <div class="card">
+      <div class="card wide">
         <span class="tag">実機で動作</span>
         <h3>どこでもマイクラ</h3>
-        <p>箱の中で Minecraft の Java 版サーバー（Paper）が立ちます。Geyser の橋渡しで、Nintendo Switch からも同じサーバーに入れることを実機で確認しました。</p>
-        <p><a href="https://muse.ai/s/minecraft-xiang-rantiya-shuo-34953a1b-xoa73cax0hlxny/ruVq9LOYvnp4Os1ALq1aUEaVTBdT8NP4wv-HF8qJRTg">箱ランチャーの説明資料</a></p>
+        <p>箱の中で Minecraft の Java 版サーバー（Paper）が立ちます。Geyser と Floodgate の橋渡しで、Nintendo Switch からも同じサーバーに入れることを実機で確認しました。ワールドの持ち込みは、フォルダごとサーバーに置く形です。PC 側には、フォルダを選ぶだけでワールドを送れる専用アプリ「HAKO World Share」も用意しました。</p>
       </div>
-      <div class="card">
+      <div class="card wide">
         <span class="tag">実機で動作</span>
         <h3>Mac版</h3>
-        <p>Mac の中に立つ箱です。Wayland のデスクトップが約1秒で起動し、箱の複製は約5ミリ秒で作れます。AI に作業を任せる版と、学校で使う版の土台になっています。</p>
-        <p><a href="https://youtu.be/0UZ9z6JfuPM">紹介動画（YouTube）</a></p>
+        <p>Mac の中に立つ箱です。土台は libkrun で、画面は Wayland のデスクトップです。起動は約1秒、箱の複製は約5ミリ秒で作れるので、壊しても平気な作業場をいくつも並べられます。この Mac版が、後ろの「これからの構想」にある AI 特化型と教育型の土台になっています。</p>
+        <div class="video"><div class="frame"><iframe src="https://www.youtube.com/embed/0UZ9z6JfuPM" title="hako@linux.mac 紹介動画" loading="lazy" allowfullscreen></iframe></div></div>
       </div>
-      <div class="card">
+      <div class="card wide">
         <span class="tag">実機で動作</span>
         <h3>SDL 版（MSX と Pyxel）</h3>
-        <p>箱の中の SDL で、MSX のゲームや Pyxel のゲームが 60fps で動きます。エミュレータのコアは blueMSX です。</p>
+        <p>箱の中の SDL で画面を出す版です。Pixel 7a の実測で、起動 93.64ミリ秒、59.73〜60.99 fps、入力から表示までの遅れは 14.47〜18.70ミリ秒でした。エミュレータのコアは blueMSX で、MSX2+ の LINE BOY や Pyxel のゲームが 60fps で動きます。</p>
+        <div class="shots">
+          <figure><img src="sdl-shot-msx.png" alt="SDL 版で動く MSX"><figcaption>MSX（blueMSX）</figcaption></figure>
+          <figure><img src="sdl-shot-lineboy.png" alt="SDL 版で動く LINE BOY"><figcaption>LINE BOY</figcaption></figure>
+          <figure><img src="sdl-shot-pyxel-iso.png" alt="SDL 版で動く Pyxel"><figcaption>Pyxel</figcaption></figure>
+        </div>
       </div>
     </div>
   </section>
@@ -142,7 +164,7 @@
       </div>
       <div class="card">
         <h3>どこでもソース管理</h3>
-        <p>箱と Forgejo と VS Code Server を組み合わせた、Windows と Mac のアプリです。BOOTH で試用版を販売中です。</p>
+        <p>箱の中に Forgejo と VS Code Server を入れた、Windows と Mac のアプリです。ソース管理と編集が、手元の機械の中で完結します。バックアップはデータ全体の写しに照合を組み合わせた形です。BOOTH で試用版（Mac 版、2,000円）を販売中です。</p>
         <p><a href="https://lyre3-games.booth.pm/items/9205179">BOOTH のページ</a></p>
       </div>
     </div>
@@ -154,26 +176,26 @@
     <div class="cards">
       <div class="card">
         <h3>Godot 開発環境と Player</h3>
-        <p>Rust、JavaScript、Pyxel で作ったゲームを並べて遊べる多言語プレイヤーと、その開発環境です。最終形は「Android Godot Player」のイメージで考えています。</p>
+        <p>Rust、JavaScript、Pyxel で作ったゲームを並べて遊べる多言語プレイヤーと、その開発環境です。ゲームの一覧と説明のページは Markdown CMS が作り、プレイヤーが読み込んで起動する形を考えています。最終形は「Android Godot Player」のイメージです。</p>
       </div>
       <div class="card">
         <h3>電話の棚（分散 llama）</h3>
-        <p>安い中古のスマホを何台もつなぎ、メモリを束ねて大きなモデルを載せる構想です。速さではなく「載る」境目を広げる狙いです。</p>
+        <p>画面割れなどで安くなったスマホを何台も USB でつなぎ、メモリを束ねて大きなモデルを載せる構想です。束ねても速くはなりません。広がるのは「載る」境目です。1台ごとの GPU の実測は、実例の gpulab で始まっています。</p>
       </div>
       <div class="card">
         <h3>hako.linux.wasm</h3>
-        <p>ブラウザの中で Linux のカーネルそのものが動く版です。シェルの動作までは実証済みで、製品としての形はこれからです。</p>
+        <p>ブラウザの中で Linux のカーネルそのものが動く版です。シェルの動作や、ブラウザの中でのファイルの保存まで実証済みで、製品としての形はこれからです。</p>
       </div>
       <div class="card">
         <h3>教育型と AI 特化型</h3>
-        <p>Mac版の先の形です。教育型は学校の授業で Blender が実用に動くこと、AI 特化型は AI エージェントに作業を任せられる作業場を目指します。</p>
+        <p>Mac版の先の形です。教育型は、学校の授業で Blender が箱の中で実用に動くことを大事にします。AI 特化型は、ターミナルとブラウザとファイルを AI エージェントに任せられる作業場を目指します。</p>
       </div>
     </div>
   </section>
 
   <footer>
     <p>hako@linux ― Lyre3 Games<br>
-    <a href="../hako/">詳しい紹介ページ</a> ／ <a href="en.html">English</a></p>
+    <a href="en.html">English</a></p>
   </footer>
 
 </div>
