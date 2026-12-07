@@ -55,6 +55,7 @@
   .stat .cap{font-size:12.5px;color:var(--muted);margin-top:2px}
   .card video{width:100%;height:auto;border-radius:8px;display:block;margin-top:10px}
   .shots.one{grid-template-columns:1fr;max-width:300px;margin-left:auto;margin-right:auto}
+  .shots.stack{grid-template-columns:1fr}
   .video{margin:14px auto 0;max-width:760px}
   .video .frame{position:relative;padding-top:56.25%;border-radius:14px;overflow:hidden;border:1px solid var(--line);background:var(--paper)}
   .video iframe{position:absolute;inset:0;width:100%;height:100%;border:0;display:block}
@@ -133,9 +134,9 @@
         <span class="tag">公開中</span>
         <h3>Android Pyxel Player</h3>
         <p>Pyxel で作られたゲームを Android で遊ぶためのプレイヤーです。製品版の箱だけでは足りず、画面を出すための SDL ブリッジと、Pyxel そのものと、プレイヤー専用の画面が別に必要でした。起動したら環境構築のボタンを押し、出てきたランチャーからゲームを選ぶだけです。画面の中に仮想パッドも出ます。無料アプリとして、Google Play のクローズドテストで公開中です。</p>
-        <div class="shots">
-          <figure><img src="pyxel-01-launcher-bundled-landscape.png" alt="Android Pyxel Player のランチャー"><figcaption>ランチャー。同梱ゲームと HAKO GUIDE が並びます</figcaption></figure>
-          <figure><img src="pyxel-02-game-lineboy-landscape.png" alt="LINE BOY のプレイ画面"><figcaption>同梱の LINE BOY を遊んでいるところ</figcaption></figure>
+        <div class="shots stack">
+          <figure><img src="pyxel-01-launcher-bundled-landscape.png" alt="Android Pyxel Player のランチャー"></figure>
+          <figure><img src="pyxel-02-game-lineboy-landscape.png" alt="LINE BOY のプレイ画面"></figure>
         </div>
         <p><a href="https://play.google.com/apps/testing/com.lyre3.hako.pyxel">テスター参加ページ</a></p>
       </div>
