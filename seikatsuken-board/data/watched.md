@@ -241,6 +241,9 @@ fetch_threads.py が liked と合わせて threads.json へ反映する。
   - https://www.threads.com/@iiyone2020/post/Df9gEr0I6oD
 
 ## 福島
+- [2026-12-07 09:30] @tc_highway いいね0 コミュニティ:#宮城県道路情報 地名:福島
+  - #東北道 #東北中央道 白石市内で衝突事故 通行止め解除まで数時間の見込み #tc_highway #通行止 #福島県道路情報 #宮城県道路情報 NEXCO東日本などによると、12月7日01:00頃、宮城県白石市の東北自動車道で発生した事故のレッカー作業などのため、08:00から、東北自動車道/東北中央自動車道で一部通行止めとなっています。 https://news.jp/i/1502467434
+  - https://www.threads.com/@tc_highway/post/DgoJWoQE7nG
 - [2026-12-06 18:51] @takatruck いいね0 コミュニティ:道路交通情報 地名:福島
   - 🚧 【E4 東北自動車道】福島飯坂IC〜桑折JCT 夜間通行止め 12/10 21時〜23時 通る予定の方はご注意を。 ▶ https://youtube.com/shorts/wVf_pkT9d9w ※非公式・出典 NEXCO東日本。最新は NEXCO東日本 の発表で確認を 出典: https://www.e-nexco.co.jp/news/important_info/2026/1202/r
   - https://www.threads.com/@takatruck/post/DgmkwOplK2E

@@ -1,6 +1,6 @@
 # 現地の声（Threads・本人のいいね）— 生活圏防災ライブボード
 
-生成日時: 2026-12-07 04:57（日本時間）
+生成日時: 2026-12-07 09:57（日本時間）
 本人が Threads で「いいね」した投稿だけを、place-aliases.md の対応で各場所に振り分けたもの。
 正本は liked.md。地名キーワード検索による収集は 2026-11-20 に廃止した。
 
@@ -321,6 +321,9 @@
   - https://www.threads.com/@merry.boss_nob/post/Df8o2O7Eip_
 
 ## 福島
+- [2026-12-07 09:30] @tc_highway いいね0 見張り:#宮城県道路情報 地名:福島
+  - #東北道 #東北中央道 白石市内で衝突事故 通行止め解除まで数時間の見込み #tc_highway #通行止 #福島県道路情報 #宮城県道路情報 NEXCO東日本などによると、12月7日01:00頃、宮城県白石市の東北自動車道で発生した事故のレッカー作業などのため、08:00から、東北自動車道/東北中央自動車道で一部通
+  - https://www.threads.com/@tc_highway/post/DgoJWoQE7nG
 - [2026-12-06 18:51] @takatruck いいね0 見張り:道路交通情報 地名:福島
   - 🚧 【E4 東北自動車道】福島飯坂IC〜桑折JCT 夜間通行止め 12/10 21時〜23時 通る予定の方はご注意を。 ▶ https://youtube.com/shorts/wVf_pkT9d9w ※非公式・出典 NEXCO東日本。最新は NEXCO東日本 の発表で確認を 出典: https://www.e-nex
   - https://www.threads.com/@takatruck/post/DgmkwOplK2E

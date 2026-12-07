@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-07T04:57:10+09:00",
+  "generatedAt": "2026-12-07T09:57:21+09:00",
   "places": {
     "仙台": {
       "query": "仙台",
-      "fetchedAt": "2026-12-07T04:57:10+09:00",
+      "fetchedAt": "2026-12-07T09:57:21+09:00",
       "posts": [
         {
           "username": "c57.180.banetsulineg",
@@ -430,7 +430,7 @@
     },
     "松島": {
       "query": "松島",
-      "fetchedAt": "2026-12-07T04:57:10+09:00",
+      "fetchedAt": "2026-12-07T09:57:21+09:00",
       "posts": [
         {
           "username": "hanapyon.87",
@@ -452,7 +452,7 @@
     },
     "山形": {
       "query": "山形",
-      "fetchedAt": "2026-12-07T04:57:10+09:00",
+      "fetchedAt": "2026-12-07T09:57:21+09:00",
       "posts": [
         {
           "username": "tc_highway",
@@ -1389,7 +1389,7 @@
     },
     "東根": {
       "query": "東根",
-      "fetchedAt": "2026-12-07T04:57:10+09:00",
+      "fetchedAt": "2026-12-07T09:57:21+09:00",
       "posts": [
         {
           "username": "hiroshi0700",
@@ -1426,7 +1426,7 @@
     },
     "米沢": {
       "query": "米沢",
-      "fetchedAt": "2026-12-07T04:57:10+09:00",
+      "fetchedAt": "2026-12-07T09:57:21+09:00",
       "posts": [
         {
           "username": "da0510n",
@@ -1568,8 +1568,23 @@
     },
     "福島": {
       "query": "福島",
-      "fetchedAt": "2026-12-07T04:57:10+09:00",
+      "fetchedAt": "2026-12-07T09:57:21+09:00",
       "posts": [
+        {
+          "username": "tc_highway",
+          "url": "https://www.threads.com/@tc_highway/post/DgoJWoQE7nG",
+          "text": "#東北道 #東北中央道 白石市内で衝突事故 通行止め解除まで数時間の見込み #tc_highway #通行止 #福島県道路情報 #宮城県道路情報 NEXCO東日本などによると、12月7日01:00頃、宮城県白石市の東北自動車道で発生した事故のレッカー作業などのため、08:00から、東北自動車道/東北中央自動車道で一部通行止めとなっています。 https://news.jp/i/1502467434",
+          "likeCount": 0,
+          "takenAt": "2026-12-07T09:30:00+09:00",
+          "hasImage": false,
+          "imageCount": 0,
+          "promo": false,
+          "scene": true,
+          "liked": false,
+          "watched": true,
+          "community": "#宮城県道路情報",
+          "spot": "福島"
+        },
         {
           "username": "takatruck",
           "url": "https://www.threads.com/@takatruck/post/DgmkwOplK2E",
