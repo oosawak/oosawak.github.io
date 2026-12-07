@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>どこでもマイクラ ― 余ったスマホが Minecraft サーバーになります</title>
+<meta name="description" content="hako@linux の箱の中で Minecraft の Java 版サーバー（Paper）を動かし、統合版や Switch からも同じワールドに入れる仕組みです。現在できている部分だけを紹介します。">
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "cdf4ee53507948e4a412f503875833cd"}'></script>
+<style>
+  :root{
+    --bg:#faf4e6; --paper:#fffdf6; --ink:#26302a; --muted:#6b7268;
+    --green:#1f4d2e; --green2:#2c5f3f; --line:#ddd3ba; --terra:#c96f4a;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);
+    font-family:"Hiragino Kaku Gothic ProN","Hiragino Sans","Noto Sans JP",sans-serif;
+    line-height:1.8;font-size:16px}
+  .wrap{max-width:880px;margin:0 auto;padding:0 20px 56px}
+  header{padding:44px 0 8px;text-align:left}
+  .badge{display:inline-block;background:#26302a;color:#faf4e6;border-radius:999px;
+    padding:2px 14px;font-size:13px;letter-spacing:.14em;font-weight:700}
+  h1{font-size:32px;line-height:1.35;margin:16px 0 10px;color:var(--green)}
+  .lead{font-size:17px;max-width:640px}
+  .tags{margin:16px 0 4px;display:flex;flex-wrap:wrap;gap:8px}
+  .tag{background:#fff;border:1.5px solid var(--green2);color:var(--green);
+    border-radius:999px;padding:1px 12px;font-size:13.5px;font-weight:700}
+  .hero{margin:20px 0 8px}
+  .hero img{width:100%;height:auto;border-radius:14px;display:block}
+  h2{font-size:23px;color:var(--green);margin:44px 0 6px;
+    border-bottom:3px solid var(--green);padding-bottom:6px}
+  .sec-lead{color:var(--muted);margin:6px 0 14px}
+  .cards{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+  .card{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:18px}
+  .card.wide{grid-column:1 / -1}
+  .card h3{margin:0 0 8px;font-size:18px;color:var(--green)}
+  .card p{margin:0 0 8px}
+  .card img{width:100%;height:auto;border-radius:10px;display:block;margin-top:10px}
+  .duo{display:flex;gap:12px;margin-top:10px;align-items:flex-start}
+  .duo .side-a{flex:0 0 32%}
+  .duo .side-b{flex:1}
+  .duo img{width:100%;height:auto;border-radius:10px;display:block;margin-top:0}
+  .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:14px}
+  .step{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:14px 12px}
+  .step .n{display:inline-block;background:var(--green);color:#fff;border-radius:999px;
+    width:26px;height:26px;line-height:26px;text-align:center;font-weight:700;margin-bottom:6px}
+  .step p{margin:0;font-size:14.5px}
+  table{border-collapse:collapse;margin-top:12px;background:var(--paper)}
+  th,td{border:1px solid var(--line);padding:8px 14px;text-align:left;font-size:15px}
+  th{background:#f1ead3;color:var(--green)}
+  .future{background:#f3eedd;border:1px dashed var(--green2);border-radius:14px;padding:18px;margin-top:14px}
+  .future h3{margin:0 0 8px;color:var(--green);font-size:18px}
+  .future ul{margin:0;padding-left:20px}
+  footer{margin-top:48px;color:var(--muted);font-size:14px;text-align:center}
+  a{color:var(--green2)}
+  @media (max-width:640px){
+    .cards{grid-template-columns:1fr}
+    .steps{grid-template-columns:1fr 1fr}
+    h1{font-size:26px}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <span class="badge">HAKO × MINECRAFT</span>
+    <h1>余ったスマホが、Minecraft サーバーになります</h1>
+    <p class="lead">hako@linux の「箱」の中で、Minecraft の Java 版サーバー（Paper）を動かす仕組みです。統合版や Nintendo Switch からも、同じワールドに入れます。このページでは、現在できている部分だけを紹介します。</p>
+    <div class="tags">
+      <span class="tag">土台 Hako@Linux</span>
+      <span class="tag">サーバー Paper</span>
+      <span class="tag">統合版接続 Geyser + Floodgate</span>
+      <span class="tag">Switch 実機で確認済み</span>
+    </div>
+    <div class="hero"><img src="hero-box.jpg" alt="箱から Minecraft のワールドが立ち上がるイラスト"></div>
+  </header>
+
+  <section>
+    <h2>できていること</h2>
+    <p class="sec-lead">実機で動くところまで確認した物です。</p>
+    <div class="cards">
+      <div class="card">
+        <h3>箱の中のサーバー</h3>
+        <p>スマホの中の箱で、Java 版サーバー（Paper）が動きます。スマホ側のランチャーは、状態の表示とボタンだけです。ボタンを押せばサーバーが立ち上がり、止める時もボタン1つです。</p>
+        <img src="mc-launcher.png" alt="Minecraft 箱ランチャーの画面">
+      </div>
+      <div class="card">
+        <h3>Java 版と統合版が、同じワールドへ</h3>
+        <p>橋渡しの Geyser と Floodgate が箱の中に入っていて、Java 版と統合版（Bedrock）が同じサーバーに入れます。Nintendo Switch から箱のサーバーが見えて入れることを、実機で確認しました。</p>
+        <img src="network.jpg" alt="スマホのサーバーに各機種がつながるイラスト">
+      </div>
+      <div class="card wide">
+        <h3>ポケットサーバー</h3>
+        <p>サーバー役はスマホなので、持って行けばその場がサーバーの置き場所になります。同じ Wi-Fi につながった機械同士で、そのまま一緒に遊べます。</p>
+        <div class="duo">
+          <div class="side-a"><img src="pocket-kids.jpg" alt="子供たちが集まって一緒に遊ぶイラスト"></div>
+          <div class="side-b"><img src="mc-trio.jpg" alt="スマホと ODIN と Switch が同じサーバーにつながった実機写真"></div>
+        </div>
+      </div>
+      <div class="card">
+        <h3>ワールドの持ち込み</h3>
+        <p>遊びたいワールドは、フォルダごとサーバーに置く形で持ち込めます。統合版の配布ワールド（.mcworld）は変換して読み込めることを、こども家庭庁の配布ワールドで確認しました。地形と建物は変換されますが、統合版の仕掛けは落ちます。</p>
+        <img src="world-import.jpg" alt="ワールドがスマホに入っていくイラスト">
+      </div>
+      <div class="card">
+        <h3>ワールドを送る</h3>
+        <p>PC 側の専用アプリ「HAKO World Share」（Mac 版）でフォルダを選ぶと、統合版のワールドは Java 形式に変換してから送れます。スマホのランチャーは、QR コードからワールドを受け取れます。</p>
+        <img src="mc-worldshare.png" alt="HAKO World Share の画面">
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>使い方</h2>
+    <div class="steps">
+      <div class="step"><span class="n">1</span><p>スマホにランチャーアプリを入れる</p></div>
+      <div class="step"><span class="n">2</span><p>ボタンでサーバーを立てる</p></div>
+      <div class="step"><span class="n">3</span><p>遊びたいワールドを入れる</p></div>
+      <div class="step"><span class="n">4</span><p>同じ Wi-Fi から、みんなで入る</p></div>
+    </div>
+    <table>
+      <tr><th>入る側</th><th>接続先</th></tr>
+      <tr><td>Java 版</td><td>スマホの IP アドレス、ポート 25565（TCP）</td></tr>
+      <tr><td>統合版（Switch など）</td><td>スマホの IP アドレス、ポート 19132（UDP）</td></tr>
+    </table>
+  </section>
+
+  <section>
+    <h2>これからやること</h2>
+    <p class="sec-lead">まだできていない物です。上の「できていること」には入れていません。</p>
+    <div class="future">
+      <ul>
+        <li>Velocity で、複数の箱のサーバーを束ねる連携</li>
+        <li>BLE のすれ違い通信で名刺を交換する仕組み</li>
+        <li>HAKO World Share の Windows 版</li>
+        <li>Markdown CMS のレシピから、サーバーのセットを自動で作る形</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <h2>詳しくはこちら</h2>
+    <p><a href="https://muse.ai/s/minecraft-xiang-rantiya-shuo-34953a1b-xoa73cax0hlxny/ruVq9LOYvnp4Os1ALq1aUEaVTBdT8NP4wv-HF8qJRTg">Minecraft 箱ランチャーの説明資料</a>（仕組みの全体像）</p>
+    <p><a href="https://oosawak.github.io/materials/hako/">hako@linux の紹介ページ</a>（土台の箱について）</p>
+  </section>
+
+  <footer>
+    <p>どこでもマイクラ ― Lyre3 Games<br>
+    <a href="en.html">English</a></p>
+  </footer>
+
+</div>
+</body>
+</html>
