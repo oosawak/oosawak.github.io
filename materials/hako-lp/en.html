@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>hako@linux — A small product, and a growing shelf of examples</title>
+<meta name="description" content="hako@linux is a Linux box that stands inside your phone or Mac. The product is a small core only. This page introduces the core, the working examples built on it, its sister products, and what comes next.">
+<style>
+  :root{
+    --cream:#FAF6EE; --paper:#FFFDF8; --ink:#2B2B28; --muted:#6E6A5E;
+    --olive:#5F6B3A; --olive-soft:#EDF0E2; --terra:#C4663B; --line:#E3DCCB;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--cream);color:var(--ink);
+    font-family:"Hiragino Kaku Gothic ProN","Hiragino Sans","Noto Sans JP",system-ui,sans-serif;
+    line-height:1.85;font-size:16px}
+  .wrap{max-width:860px;margin:0 auto;padding:0 24px}
+  .langbar{display:flex;justify-content:flex-end;padding:14px 0 0}
+  .langbar a{color:var(--olive);font-size:13.5px;font-weight:700;text-decoration:none;
+    border:1.5px solid var(--olive);border-radius:999px;padding:4px 16px;background:var(--paper)}
+  header{padding:48px 0 8px;text-align:center}
+  .badge{display:inline-block;background:var(--olive);color:#fff;font-size:13px;
+    padding:2px 14px;border-radius:999px;letter-spacing:.08em}
+  h1{font-size:38px;line-height:1.4;margin:20px 0 6px;font-weight:800}
+  h1 .sub{display:block;font-size:17px;font-weight:600;color:var(--olive);margin-top:10px;letter-spacing:.06em}
+  .lead{color:var(--ink);max-width:660px;margin:16px auto 0;font-size:17px}
+  .lead b{color:var(--terra)}
+  .cta{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin:28px 0 6px}
+  .cta a{display:inline-block;padding:11px 26px;border-radius:10px;text-decoration:none;font-weight:700}
+  .cta .primary{background:var(--terra);color:#fff}
+  .cta .ghost{background:var(--paper);color:var(--olive);border:1.5px solid var(--olive)}
+  section{padding:40px 0 6px}
+  h2{font-size:24px;margin:0 0 6px;padding-left:12px;border-left:5px solid var(--terra)}
+  .sec-lead{color:var(--muted);margin:4px 0 18px}
+  .cards{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+  .card{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:18px 20px}
+  .card h3{margin:0 0 6px;font-size:17px;color:var(--olive)}
+  .card p{margin:0;font-size:15px}
+  .card a{color:var(--terra);font-weight:700;text-decoration:none}
+  .card .tag{display:inline-block;font-size:12px;font-weight:700;color:var(--terra);
+    border:1px solid var(--terra);border-radius:999px;padding:0 10px;margin-bottom:8px}
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:6px 0 8px}
+  .stat{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:16px 10px;text-align:center}
+  .stat .num{font-size:26px;font-weight:800;color:var(--olive)}
+  .stat .num small{font-size:14px;font-weight:700}
+  .stat .cap{font-size:12.5px;color:var(--muted);margin-top:2px}
+  .tech{background:var(--olive-soft);border-radius:12px;padding:20px 24px}
+  .tech p{margin:6px 0;font-size:15px}
+  .tech b{color:var(--olive)}
+  footer{margin:52px 0 0;border-top:1px solid var(--line);padding:22px 0 40px;
+    color:var(--muted);font-size:13.5px;text-align:center}
+  footer a{color:var(--olive)}
+  @media (max-width:720px){
+    h1{font-size:28px}
+    .stats{grid-template-columns:repeat(2,1fr)}
+    .cards{grid-template-columns:1fr}
+  }
+</style>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "cdf4ee53507948e4a412f503875833cd"}'></script>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="langbar"><a href="index.html">日本語</a></div>
+
+  <header>
+    <span class="badge">Lyre3 Games</span>
+    <h1>hako@linux
+      <span class="sub">A small product, and a growing shelf of examples</span>
+    </h1>
+    <p class="lead">hako@linux is a Linux "box" that stands inside your phone or Mac.<br>
+    The product itself is <b>a small core only</b>. Below the core, this page shows the working examples built on it, its sister products, and what comes next.</p>
+  </header>
+
+  <section>
+    <h2>The product: hako@linux</h2>
+    <p class="sec-lead">What ships is just the small core of the box.</p>
+    <div class="tech">
+      <p><b>Form:</b> An Android app. The phone screen shows status and buttons only; you work from a PC over SSH.</p>
+      <p><b>Bases:</b> Switch between five bases — Bionic, Alpine, Debian, Ubuntu and Amazon Linux. Switching the base does not drop your SSH connection.</p>
+      <p><b>Use:</b> Made to be left running in places with no network. It works as a server and as a development workbench.</p>
+      <p><b>Price:</b> ¥1,500 on Google Play (US $9.99). Currently in closed testing.</p>
+    </div>
+    <div class="stats">
+      <div class="stat"><div class="num">879<small>ms</small></div><div class="cap">Startup (measured on Pixel 3a)</div></div>
+      <div class="stat"><div class="num">37.9<small>MiB</small></div><div class="cap">Standby memory (Pixel 3a)</div></div>
+      <div class="stat"><div class="num">5</div><div class="cap">Switchable bases</div></div>
+      <div class="stat"><div class="num">400<small>KB</small></div><div class="cap">Core size, roughly (written in Rust)</div></div>
+    </div>
+    <div class="cta">
+      <a class="ghost" href="../hako/en.html">Full introduction (Android and Mac editions)</a>
+    </div>
+  </section>
+
+  <section>
+    <h2>Examples</h2>
+    <p class="sec-lead">Things actually running on the product's core.</p>
+    <div class="cards">
+      <div class="card">
+        <span class="tag">Running on real hardware</span>
+        <h3>Handheld edition</h3>
+        <p>The box also stands inside handheld game consoles such as the RG34XXSP. Three Godot titles and LINE BOY ran on the real device as-is.</p>
+      </div>
+      <div class="card">
+        <span class="tag">Running on real hardware</span>
+        <h3>hako@gpulab</h3>
+        <p>A lab for using the phone's GPU from inside the box. On Pixel 7a, Godot 4.3 rendered at 64–78 fps; on Galaxy S20, llama.cpp prompt processing reached 38.08 tok/s.</p>
+      </div>
+      <div class="card">
+        <span class="tag">Available now</span>
+        <h3>Android Pyxel Player</h3>
+        <p>A player for games made with Pyxel, on Android. Free, and in closed testing on Google Play.</p>
+        <p><a href="https://play.google.com/apps/testing/com.lyre3.hako.pyxel">Tester page</a></p>
+      </div>
+      <div class="card">
+        <span class="tag">Running on real hardware</span>
+        <h3>Minecraft, anywhere</h3>
+        <p>A Java-edition Minecraft server (Paper) stands inside the box. Through the Geyser bridge, a Nintendo Switch joined the same server — verified on real hardware.</p>
+        <p><a href="https://muse.ai/s/minecraft-xiang-rantiya-shuo-34953a1b-xoa73cax0hlxny/ruVq9LOYvnp4Os1ALq1aUEaVTBdT8NP4wv-HF8qJRTg">About the box launcher</a></p>
+      </div>
+      <div class="card">
+        <span class="tag">Running on real hardware</span>
+        <h3>Mac edition</h3>
+        <p>The box standing inside a Mac. A Wayland desktop starts in about a second, and a box clones in about 5 milliseconds. It is the base for an AI workbench edition and an education edition.</p>
+        <p><a href="https://youtu.be/Vcf6ha3fGGs">Video (YouTube)</a></p>
+      </div>
+      <div class="card">
+        <span class="tag">Running on real hardware</span>
+        <h3>SDL edition (MSX and Pyxel)</h3>
+        <p>With SDL inside the box, MSX games and Pyxel games run at 60 fps. The emulator core is blueMSX.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Sister products</h2>
+    <p class="sec-lead">Separate products built on the same idea.</p>
+    <div class="cards">
+      <div class="card">
+        <h3>File management, anywhere</h3>
+        <p>A sister product with the same idea: manage your files the same way, anywhere, whatever machine is in front of you.</p>
+      </div>
+      <div class="card">
+        <h3>Source Control Anywhere</h3>
+        <p>A Windows and Mac app combining the box, Forgejo and VS Code Server. A trial edition is on sale at BOOTH.</p>
+        <p><a href="https://lyre3-games.booth.pm/items/9205179">BOOTH page</a></p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>What comes next</h2>
+    <p class="sec-lead">Not built yet — the ideas ahead.</p>
+    <div class="cards">
+      <div class="card">
+        <h3>Godot development environment and Player</h3>
+        <p>A multi-language player that lines up games made in Rust, JavaScript and Pyxel, with its development environment. The final shape in mind is an "Android Godot Player".</p>
+      </div>
+      <div class="card">
+        <h3>The phone shelf (distributed llama)</h3>
+        <p>Connect several inexpensive used phones and pool their memory, so larger models fit. The aim is not speed — it is widening what fits.</p>
+      </div>
+      <div class="card">
+        <h3>hako.linux.wasm</h3>
+        <p>An edition where the Linux kernel itself runs inside the browser. A working shell is proven; its product shape is still ahead.</p>
+      </div>
+      <div class="card">
+        <h3>Education and AI editions</h3>
+        <p>What follows the Mac edition. The education edition aims for Blender running practically inside the box in classrooms; the AI edition, for a workbench where AI agents can be trusted with the work.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>hako@linux — Lyre3 Games<br>
+    <a href="../hako/en.html">Full introduction</a> / <a href="index.html">日本語</a></p>
+  </footer>
+
+</div>
+</body>
+</html>
