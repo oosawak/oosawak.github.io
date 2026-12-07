@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>hako@linux — Posts (the r/hakolinux archive)</title>
+<meta name="description" content="The posts published on r/hakolinux, kept here: the home base of hako@linux, on our own page.">
+<style>
+  :root{
+    --cream:#FAF6EE; --paper:#FFFDF8; --ink:#2B2B28; --muted:#6E6A5E;
+    --olive:#5F6B3A; --olive-soft:#EDF0E2; --terra:#C4663B; --line:#E3DCCB;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--cream);color:var(--ink);
+    font-family:"Hiragino Kaku Gothic ProN","Hiragino Sans","Noto Sans JP",system-ui,sans-serif;
+    line-height:1.85;font-size:16px}
+  .wrap{max-width:860px;margin:0 auto;padding:0 24px}
+  .langbar{display:flex;justify-content:flex-end;padding:14px 0 0}
+  .langbar .group{display:inline-flex;border:1.5px solid var(--olive);border-radius:999px;overflow:hidden}
+  .langbar button{appearance:none;border:0;background:var(--paper);color:var(--olive);
+    font:inherit;font-size:13.5px;font-weight:700;padding:4px 16px;cursor:pointer}
+  .langbar button.chosen{background:var(--olive);color:#fff}
+  header{padding:56px 0 8px;text-align:center}
+  .cover-pair{display:grid;gap:14px;max-width:1020px;margin:26px auto 6px}
+  .cover-pair figure{margin:0}
+  .cover-pair img{width:100%;height:100%;object-fit:cover;border-radius:14px;border:1px solid var(--line);display:block}
+  .cover-pair figcaption{font-size:13px;color:var(--muted);padding:8px 4px 2px}
+  @media (min-width:760px){.cover-pair{grid-template-columns:1fr 1fr}}
+  .badge{display:inline-block;background:var(--olive);color:#fff;font-size:13px;
+    padding:2px 14px;border-radius:999px;letter-spacing:.08em}
+  h1{font-size:38px;line-height:1.4;margin:20px 0 6px;font-weight:800}
+  h1 .sub{display:block;font-size:17px;font-weight:600;color:var(--olive);margin-top:10px;letter-spacing:.06em}
+  .lead{color:var(--ink);max-width:660px;margin:16px auto 0;font-size:17px}
+  .lead b{color:var(--terra)}
+  .cover{margin:34px auto 0;max-width:760px}
+  .cover img{width:100%;height:auto;border-radius:14px;border:1px solid var(--line);display:block}
+  .cta{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin:28px 0 6px}
+  .cta a{display:inline-block;padding:11px 26px;border-radius:10px;text-decoration:none;font-weight:700}
+  .cta .primary{background:var(--terra);color:#fff}
+  .cta .ghost{background:var(--paper);color:var(--olive);border:1.5px solid var(--olive)}
+  section{padding:40px 0 6px}
+  h2{font-size:24px;margin:0 0 6px;padding-left:12px;border-left:5px solid var(--terra)}
+  .sec-lead{color:var(--muted);margin:4px 0 18px}
+  .cards{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+  .card{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:18px 20px}
+  .card h3{margin:0 0 6px;font-size:17px;color:var(--olive)}
+  .card p{margin:0;font-size:15px}
+  .scenes{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+  .scene{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:18px}
+  .scene img{width:100%;height:auto;border-radius:8px;display:block;margin:0 0 12px}
+  .scene h3{margin:0 0 6px;font-size:16.5px;color:var(--terra)}
+  .scene p{margin:0;font-size:14.5px}
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:6px 0 8px}
+  .stat{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:16px 10px;text-align:center}
+  .stat .num{font-size:26px;font-weight:800;color:var(--olive)}
+  .stat .num small{font-size:14px;font-weight:700}
+  .stat .cap{font-size:12.5px;color:var(--muted);margin-top:2px}
+  .shots{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+  figure{margin:0;background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:10px}
+  figure img{width:100%;height:auto;border-radius:8px;display:block}
+  figcaption{font-size:13px;color:var(--muted);padding:8px 4px 2px}
+  .tech{background:var(--olive-soft);border-radius:12px;padding:20px 24px}
+  .tech p{margin:6px 0;font-size:15px}
+  .tech b{color:var(--olive)}
+  footer{margin:52px 0 0;border-top:1px solid var(--line);padding:22px 0 40px;
+    color:var(--muted);font-size:13.5px;text-align:center}
+  footer a{color:var(--olive)}
+  @media (max-width:720px){
+    h1{font-size:28px}
+    .stats{grid-template-columns:repeat(2,1fr)}
+    .cards,.scenes{grid-template-columns:1fr}
+    .shots{grid-template-columns:1fr}
+    .shots figure{max-width:340px;margin:0 auto}
+  }
+
+/* --- mac lp additions --- */
+
+  :root{
+    --cream:#FAF6EE; --paper:#FFFDF8; --ink:#2B2B28; --muted:#6E6A5E;
+    --olive:#5F6B3A; --olive-soft:#EDF0E2; --terra:#C4663B; --line:#E3DCCB;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--cream);color:var(--ink);
+    font-family:"Hiragino Kaku Gothic ProN","Hiragino Sans","Noto Sans JP",system-ui,sans-serif;
+    line-height:1.85;font-size:16px}
+  .wrap{max-width:860px;margin:0 auto;padding:0 24px}
+  .langbar{display:flex;justify-content:flex-end;padding:14px 0 0}
+  .langbar .group{display:inline-flex;border:1.5px solid var(--olive);border-radius:999px;overflow:hidden}
+  .langbar button{appearance:none;border:0;background:var(--paper);color:var(--olive);
+    font:inherit;font-size:13.5px;font-weight:700;padding:4px 16px;cursor:pointer}
+  .langbar button.chosen{background:var(--olive);color:#fff}
+  header{padding:56px 0 8px;text-align:center}
+  .badge{display:inline-block;background:var(--olive);color:#fff;font-size:13px;
+    padding:2px 14px;border-radius:999px;letter-spacing:.08em}
+  h1{font-size:38px;line-height:1.4;margin:20px 0 6px;font-weight:800}
+  h1 .sub{display:block;font-size:17px;font-weight:600;color:var(--olive);margin-top:10px;letter-spacing:.06em}
+  .lead{color:var(--ink);max-width:660px;margin:16px auto 0;font-size:17px}
+  .lead b{color:var(--terra)}
+  .video{margin:34px auto 0;max-width:760px}
+  .video .frame{position:relative;padding-top:56.25%;border-radius:14px;overflow:hidden;border:1px solid var(--line);background:var(--paper)}
+  .video iframe{position:absolute;inset:0;width:100%;height:100%;border:0;display:block}
+  .video figcaption{font-size:13px;color:var(--muted);padding:8px 4px 2px;text-align:left}
+  .cta{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin:28px 0 6px}
+  .cta a{display:inline-block;padding:11px 26px;border-radius:10px;text-decoration:none;font-weight:700}
+  .cta .primary{background:var(--terra);color:#fff}
+  .cta .ghost{background:var(--paper);color:var(--olive);border:1.5px solid var(--olive)}
+  section{padding:40px 0 6px}
+  h2{font-size:24px;margin:0 0 6px;padding-left:12px;border-left:5px solid var(--terra)}
+  .sec-lead{color:var(--muted);margin:4px 0 18px}
+  .cards{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+  .card{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:18px 20px}
+  .card h3{margin:0 0 6px;font-size:17px;color:var(--olive)}
+  .card p{margin:0;font-size:15px}
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:6px 0 8px}
+  .stat{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:16px 10px;text-align:center}
+  .stat .num{font-size:26px;font-weight:800;color:var(--olive)}
+  .stat .num small{font-size:14px;font-weight:700}
+  .stat .cap{font-size:12.5px;color:var(--muted);margin-top:2px}
+  .tech{background:var(--olive-soft);border-radius:12px;padding:20px 24px}
+  .tech p{margin:6px 0;font-size:15px}
+  .tech b{color:var(--olive)}
+  footer{margin:52px 0 0;border-top:1px solid var(--line);padding:22px 0 40px;
+    color:var(--muted);font-size:13.5px;text-align:center}
+  footer a{color:var(--olive)}
+  @media (max-width:720px){
+    h1{font-size:28px}
+    .stats{grid-template-columns:repeat(2,1fr)}
+    .cards{grid-template-columns:1fr}
+  }
+
+  .shots{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:18px 0 6px}
+  .shots figure{margin:0}
+  .shots img{width:100%;display:block;border-radius:12px;border:1px solid var(--line)}
+  .shots figcaption{font-size:12.5px;color:var(--muted);padding:6px 2px 0}
+  @media (max-width:720px){ .shots{grid-template-columns:1fr} }
+
+  article.post{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:26px 26px 10px;margin:0 0 22px}
+  article.post h2{border:none;padding:0;margin:0 0 4px;font-size:23px}
+  .post-meta{color:var(--muted);font-size:13px;margin:0 0 14px}
+  article.post p, article.post li{font-size:15.5px}
+  .post-note{background:var(--accent-soft);border-radius:10px;padding:10px 14px;font-size:14px}
+
+  .vids{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:14px 0 6px}
+  .vids figure{margin:0}
+  .vids video{width:100%;display:block;border-radius:12px;border:1px solid var(--line);background:#000}
+  .vids figcaption{font-size:12.5px;color:var(--muted);padding:6px 2px 0}
+  @media (max-width:720px){ .vids{grid-template-columns:1fr} }
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="hero">
+  <h1>hako@linux — Posts</h1>
+  <p class="lead">This page is the home base now: the posts that were published on r/hakolinux, kept here on our own site.</p>
+  <p>On 2026-11-29, Reddit closed r/hakolinux (the notice said Rule 2). The texts were saved, so the record lives here instead — and new posts will be published here first. Nothing about the box changed: same posts, same measurements, a door we hold the key to.</p>
+  <p><a href="./en.html">← Back to the hako@linux page</a></p>
+</header>
+<main>
+<article class="post"><h2>First, the box itself: what hako@linux is</h2><p class="post-meta">Posted 2026-11-28 · was pinned at the top of r/hakolinux</p><p>Before the Android app, the specs, any of it — the simple version of what I built.</p>
+<p><b>hako@linux is a "box" for Linux.</b></p>
+<p>A box is a small, self-contained Linux environment with a few properties I cared about:</p>
+<ul>
+<li><b>It starts fast and can be thrown away.</b> Copy it, snapshot it, break it, restore it. The box is disposable; what you keep is your data.</li>
+<li><b>The distro inside is a swappable base.</b> Ubuntu, Alpine, Debian and others each keep their own normal package management. The box holds the distro; it doesn't replace the distro's world with its own.</li>
+<li><b>The door stays open while you change the room.</b> The SSH server lives in a layer above the bases, so you can swap the base underneath and your session stays alive.</li>
+<li><b>It's a workspace you can hand over.</b> To a person, or to an AI agent: files and text, no admin panel, small enough to inspect and restart.</li>
+</ul>
+<p>That's the box. Everything else is an edition of it.</p>
+<p><b>This way of thinking is older than the box itself.</b> Before hako@linux, I built Source Control Anywhere (どこでもソース管理) on the same idea: your git hosting in a small self-contained environment you carry with you, instead of someone else's cloud. I also built earlier versions of the idea on QEMU — whole machines in a box. hako@linux is where the box itself became the product: smaller, faster, and made to be handed over.</p>
+<p><b>The Android edition came first</b>: the box running inside an Android phone, so an old phone becomes a small always-on Linux machine you reach over SSH. There's also a Mac edition now, built with the same box — it just runs on a different floor.</p>
+<p>The next posts get concrete: what the Android edition does today (with measurements), how to join its closed test, the Mac edition, and the articles so far.</p>
+<p>— Lyre3 Games (solo dev, Japan)</p></article>
+<article class="post"><h2>Welcome to r/hakolinux — what this box can do, with numbers</h2><p class="post-meta">Posted 2026-11-28</p><p>I'm a solo dev in Japan (Lyre3 Games). This subreddit is the home base for hako@linux, the Linux box I've been building — news, releases, measurements, and questions are all welcome here.</p>
+<p><b>What it is</b></p>
+<p>A Linux environment that runs inside an Android phone, built to be used over SSH and left running. Not a terminal app with a package world of its own: the box has switchable distro bases, and each base uses its own normal package management.</p>
+<p><b>What it can do today</b></p>
+<ul>
+<li><b>Five switchable bases</b>: native Bionic, plus Alpine 3.24, Debian 12, Ubuntu 24.04 and Amazon Linux 2023 through proot. Switch the base and your SSH session stays alive — the SSH server is written in Rust (russh) and lives in a layer above the bases, so existing sessions keep running on the base they started on.</li>
+<li><b>Measured on a Pixel 3a</b>: 879 ms cold start, 37.9 MiB idle memory.</li>
+<li><b>Sensor bridge + store-and-forward logging</b>: pressure, light, battery and location, recorded in the background and synced in batches. On a Pixel 4 it logged GPS for 15.6 hours straight with the screen off (99.5% fix rate, median accuracy 11.4 m). On a Pixel 3a: 20.5 hours, 2,422 records, about 1.67% battery per hour.</li>
+<li><b>Run services in the box</b>: Forgejo (git hosting) and code-server run inside the bases, so an old phone becomes a small always-on server you fully control — no cloud account.</li>
+</ul>
+<p><b>Status</b></p>
+<p>Closed test on Google Play, free until Dec 11. There's a separate post in this subreddit with how to join the test.</p>
+<p>Questions, criticism and "will it run X?" are all welcome — measurements preferred over claims, mine included.</p></article>
+<article class="post"><h2>The box on Mac: same hako, boots in about half a second</h2><p class="post-meta">Posted 2026-11-28</p><p>Following on from the Android introduction: the same hako box also runs on Mac.</p>
+<p>The Mac edition runs the box on libkrun instead of Android/proot, and it is fast in a way that still surprises me:</p>
+<ul>
+<li><b>About 0.5 seconds</b> from launch to a working shell (direct boot, median 0.509 s in my measurements).</li>
+<li>The same switchable bases idea: swap the distro underneath while the Rust SSH server stays up in the host layer, so SSH sessions survive the switch — on Mac the base switch itself measured about 63 ms in the Windows comparison runs and is effectively instant in daily use.</li>
+<li>A Wayland desktop through direct display (virtio-gpu), with Firefox and YouTube playing smoothly — 2D software rendering, about 29 fps at 1080p.</li>
+<li>Forgejo and code-server answer in about a second after boot.</li>
+</ul>
+<p>Why a Mac edition of a phone tool? Because the box is the product, not the phone: a small, disposable Linux environment you can snapshot, break, and restore — on the phone in your pocket, or on the desk machine. Android is where it started; Mac is where it got fast.</p>
+<p>Here it is in motion (105 s): <a href="https://youtu.be/0UZ9z6JfuPM">https://youtu.be/0UZ9z6JfuPM</a></p>
+<p>Questions about the Mac side — boot, display, base switching — welcome here too.</p></article>
+<article class="post"><h2>Closed test is live — free until Dec 11, testers welcome</h2><p class="post-meta">Posted 2026-11-28</p><p>hako@linux is in closed testing on Google Play, and I'd love more testers — especially people who like the idea of an old Android phone as an always-on Linux box.</p>
+<p><b>The deal</b></p>
+<ul>
+<li>Free until Dec 11 (the test-period sale). After that it becomes a paid app.</li>
+<li>Google requires closed-test apps to have at least 12 testers opted in for 14 days before production release — joining genuinely helps, even if you only poke at it now and then.</li>
+</ul>
+<p><b>How to join</b></p>
+<p>1. Fill in the signup form: <a href="https://docs.google.com/forms/d/e/1FAIpQLSeiZeQQ8Q5tHEFBc5D3JECItSC0zWtNDU4hHPnpptGHaqmJwg/viewform">https://docs.google.com/forms/d/e/1FAIpQLSeiZeQQ8Q5tHEFBc5D3JECItSC0zWtNDU4hHPnpptGHaqmJwg/viewform</a></p>
+<p>2. You'll be added to the tester Google Group, then you can install from Google Play.</p>
+<p><b>Community</b></p>
+<ul>
+<li>Google Group: Lyre3 Games (you'll be invited through the form)</li>
+<li>Discord: <a href="https://discord.gg/g6UF36QQw">https://discord.gg/g6UF36QQw</a></li>
+<li>And of course, right here in r/hakolinux.</li>
+</ul>
+<p>Bug reports, "it doesn't start on my phone", battery numbers, requests — all of it is useful. I read everything, and I'll post progress and measurements here as the test goes on.</p>
+<p>— Lyre3 Games (solo dev, Japan)</p>
+<p class="post-note">Archive note: the closed test reached its tester target (12+ opted in), and recruiting has ended. This post is kept as a record.</p></article>
+<article class="post"><h2>Reading list: the story so far (articles, LP, video)</h2><p class="post-meta">Posted 2026-11-28</p><p>For anyone arriving new, here is the existing material on hako@linux in one place. (These were written for my Japanese blog and product pages; the posts here in r/hakolinux are the English home from now on.)</p>
+<ul>
+<li><b>Tech blog — how hako@linux works, with measurements</b> (Japanese): the design of the box, the switchable bases, the Rust SSH server, and the Pixel 3a benchmarks against Termux.</li>
+</ul>
+<p>  <a href="https://oosawak.github.io/tech/#/post/hako-at-linux">https://oosawak.github.io/tech/#/post/hako-at-linux</a></p>
+<ul>
+<li><b>Product page (LP)</b>: what the app is, what's in the box, and how the closed test works.</li>
+</ul>
+<p>  <a href="https://oosawak.github.io/materials/hako-at-linux/">https://oosawak.github.io/materials/hako-at-linux/</a></p>
+<ul>
+<li><b>Promo video (52 s)</b>: the box switching bases, SSH from a Mac, recording with the screen off.</li>
+</ul>
+<p>  <a href="https://youtu.be/o_mpWKFgxCg">https://youtu.be/o_mpWKFgxCg</a></p>
+<p>New measurements and release notes will be posted here first. If there's a topic you'd like covered — battery behaviour, the phantom process killer, base switching internals — say so and I'll measure it.</p></article>
+<article class="post"><h2>The box has a screen now: SDL2 display edition, running Pyxel games and an MSX emulator</h2><p class="post-meta">Posted 2026-11-29</p><p>hako@linux.android started as a leave-it-running box: an SSH server in your phone, no screen of its own. The question I kept coming back to was whether the box could have a display of its own — not X, not VNC, something native.</p>
+<p>So I put SDL2 inside the box. This is hako@linux.android.sdl, the display edition, and it is alive:</p>
+<ul>
+<li><b>Pyxel games run on it.</b> The screenshots are from the actual phone screen, touch buttons and all.</li>
+<li><b>An MSX emulator runs on it.</b> The MSX2+ version of my game LINE BOY — a 16KB ROM I built as a test ROM for exactly this — plays inside the box.</li>
+</ul>
+<p>Measured on a Pixel 7a: the display runs at 60fps, tap latency is 14–19ms, and audio is stable.</p>
+<p>The combined page for both editions now has a section on this edition, with the screenshots: <a href="https://oosawak.github.io/materials/hako/en.html">https://oosawak.github.io/materials/hako/en.html</a></p>
+<p>Next I am working on getting OpenGL to run on this display. Once 3D draws here, the box gains another whole dimension — a phone running a Linux box, running 3D games of its own.</p>
+<p>Termux has no virtual-machine foundation, so this is a shape it cannot copy. That is not an accident; it is why the box exists.</p>
+<div class="shots">
+  <figure><img src="sdl-shot-pyxel-iso.png" alt="A Pyxel game running on the SDL display edition"><figcaption>A Pyxel game, running on the box's screen.</figcaption></figure>
+  <figure><img src="sdl-shot-lineboy.png" alt="LINE BOY running on the SDL display edition"><figcaption>LINE BOY, a game I made with Pyxel, runs too.</figcaption></figure>
+  <figure><img src="sdl-shot-msx.png" alt="An MSX emulator running on the SDL display edition"><figcaption>And an MSX emulator.</figcaption></figure>
+  <figure><img src="sdl-shot-opengl.png" alt="An OpenGL 3D app running on the SDL display edition"><figcaption>And an OpenGL (OSMesa) 3D app.</figcaption></figure>
+</div>
+
+<div class="vids">
+  <figure><video src="sdl-video-before-gl.mp4" controls playsinline preload="metadata"></video><figcaption>Before OpenGL: a Pyxel game running on the box's SDL display, played through to the summit.</figcaption></figure>
+  <figure><video src="sdl-video-opengl.mp4" controls playsinline preload="metadata"></video><figcaption>Update, same day: OpenGL (OSMesa) is in. The same game, now rendered in 3D on the box's display.</figcaption></figure>
+</div>
+<p class="post-note">Follow-up, the same day: OpenGL (OSMesa) was made to run after this post, and the two gameplay videos above were added as comments to the original post. Next step: handing rendering to the Mali GPU.</p></article>
+
+<article class="post"><h2>Update: 3D now renders on the Mali GPU</h2><p class="post-meta">Posted 2026-11-29 · here on our own page</p>
+<p>The SDL display edition started the morning with software rendering: OpenGL through OSMesa, drawn by the CPU. The stated next step was handing the rendering to the phone's own GPU.</p>
+<p>That step is done. 3D on the box's display now renders on the Mali GPU — the smooth shading in this video is the hardware drawing, inside the box, on the phone's screen.</p>
+<div class="vids">
+  <figure><video src="sdl-video-mali-main.mp4" controls playsinline preload="metadata"></video><figcaption>A 3D sample rendered on the Mali GPU, inside the box.</figcaption></figure>
+  <figure><video src="sdl-video-mali-device.mp4" controls playsinline preload="metadata"></video><figcaption>The same rendering on the device, touch buttons and all.</figcaption></figure>
+</div>
+<p>In one day the box went from no screen, to a screen, to OpenGL, to its own GPU. The box is a game machine now, too.</p></article>
+</main>
+<footer>© Lyre3 Games — hako@linux posts archive.</footer>
+</div>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "14ab308e5c8b4e01a14d0be98b595db2"}'></script>
+</body>
+</html>
