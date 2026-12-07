@@ -53,6 +53,8 @@
   .stat .num{font-size:26px;font-weight:800;color:var(--olive)}
   .stat .num small{font-size:14px;font-weight:700}
   .stat .cap{font-size:12.5px;color:var(--muted);margin-top:2px}
+  .card video{width:100%;height:auto;border-radius:8px;display:block;margin-top:10px}
+  .shots.one{grid-template-columns:1fr;max-width:300px;margin-left:auto;margin-right:auto}
   .video{margin:14px auto 0;max-width:760px}
   .video .frame{position:relative;padding-top:56.25%;border-radius:14px;overflow:hidden;border:1px solid var(--line);background:var(--paper)}
   .video iframe{position:absolute;inset:0;width:100%;height:100%;border:0;display:block}
@@ -125,6 +127,7 @@
         <h3>hako@gpulab</h3>
         <p>A lab for using the phone's GPU from inside the box. The product edition cannot reach the GPU as it is — a bridge to the GPU is needed on top: MaliSX2 for Mali, and the KGSL Turnip driver for Adreno.</p>
         <p>On Pixel 7a, Godot 4.3 inside the box rendered at 64–78 fps. On Galaxy S20, llama.cpp prompt processing reached 38.08 tok/s and generation 4.91 tok/s. GPU computing is now within reach from inside the box.</p>
+        <video src="gpulab-mali.mp4" controls playsinline preload="metadata"></video>
       </div>
       <div class="card">
         <span class="tag">Available now</span>
@@ -136,6 +139,9 @@
         <span class="tag">Running on real hardware</span>
         <h3>Minecraft, anywhere</h3>
         <p>Inside hako@linux.android sit a Java-edition Minecraft server (Paper) and the bridges for the Bedrock edition (Geyser and Floodgate). Through those bridges, a Nintendo Switch joined the same server — verified on real hardware. Worlds move in as whole folders, and on the PC side there is a dedicated app, HAKO World Share, that sends a world with nothing more than choosing its folder.</p>
+        <div class="shots one">
+          <figure><img src="mc-launcher.png" alt="The Minecraft box launcher screen"><figcaption>The launcher on the phone — the server starts with buttons only</figcaption></figure>
+        </div>
       </div>
       <div class="card wide">
         <span class="tag">Running on real hardware</span>

@@ -53,6 +53,8 @@
   .stat .num{font-size:26px;font-weight:800;color:var(--olive)}
   .stat .num small{font-size:14px;font-weight:700}
   .stat .cap{font-size:12.5px;color:var(--muted);margin-top:2px}
+  .card video{width:100%;height:auto;border-radius:8px;display:block;margin-top:10px}
+  .shots.one{grid-template-columns:1fr;max-width:300px;margin-left:auto;margin-right:auto}
   .video{margin:14px auto 0;max-width:760px}
   .video .frame{position:relative;padding-top:56.25%;border-radius:14px;overflow:hidden;border:1px solid var(--line);background:var(--paper)}
   .video iframe{position:absolute;inset:0;width:100%;height:100%;border:0;display:block}
@@ -125,6 +127,7 @@
         <h3>hako@gpulab</h3>
         <p>箱の中からスマホの GPU を使う実験場です。製品版のままでは GPU は使えません。GPU へ届くための橋が別に必要で、Mali には MaliSX2、Adreno には KGSL Turnip のドライバを使っています。</p>
         <p>Pixel 7a では、箱の中の Godot 4.3 が 64〜78fps で描画しました。Galaxy S20 では、llama.cpp の事前計算が 38.08 tok/s、文章の生成が 4.91 tok/s まで出ています。箱の中からでも、GPU の計算に手が届くところまで来ました。</p>
+        <video src="gpulab-mali.mp4" controls playsinline preload="metadata"></video>
       </div>
       <div class="card">
         <span class="tag">公開中</span>
@@ -136,6 +139,9 @@
         <span class="tag">実機で動作</span>
         <h3>どこでもマイクラ</h3>
         <p>hako@linux.android の中に、Minecraft の Java 版サーバー（Paper）と、統合版向けの橋渡し（Geyser と Floodgate）を入れたものです。その橋渡しで、Nintendo Switch からも同じサーバーに入れることを実機で確認しました。ワールドの持ち込みは、フォルダごとサーバーに置く形です。PC 側には、フォルダを選ぶだけでワールドを送れる専用アプリ「HAKO World Share」も用意しました。</p>
+        <div class="shots one">
+          <figure><img src="mc-launcher.png" alt="Minecraft 箱ランチャーの画面"><figcaption>スマホ側のランチャー。ボタンだけでサーバーが立ちます</figcaption></figure>
+        </div>
       </div>
       <div class="card wide">
         <span class="tag">実機で動作</span>
