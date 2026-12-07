@@ -1,10 +1,25 @@
 {
-  "generatedAt": "2026-12-07T10:57:06+09:00",
+  "generatedAt": "2026-12-07T21:57:26+09:00",
   "places": {
     "仙台": {
       "query": "仙台",
-      "fetchedAt": "2026-12-07T10:57:06+09:00",
+      "fetchedAt": "2026-12-07T21:57:26+09:00",
       "posts": [
+        {
+          "username": "totemo_11op",
+          "url": "https://www.threads.com/@totemo_11op/post/DgpDXkPCcbS",
+          "text": "仙台東インター出口手前で故障車！",
+          "likeCount": 6,
+          "takenAt": "2026-12-07T17:57:00+09:00",
+          "hasImage": true,
+          "imageCount": 1,
+          "promo": false,
+          "scene": true,
+          "liked": false,
+          "watched": true,
+          "community": "道路交通情報",
+          "spot": "仙台"
+        },
         {
           "username": "rose201969",
           "url": "https://www.threads.com/@rose201969/post/DgoF3Elo3Kn",
@@ -445,7 +460,7 @@
     },
     "松島": {
       "query": "松島",
-      "fetchedAt": "2026-12-07T10:57:06+09:00",
+      "fetchedAt": "2026-12-07T21:57:26+09:00",
       "posts": [
         {
           "username": "hanapyon.87",
@@ -467,7 +482,7 @@
     },
     "山形": {
       "query": "山形",
-      "fetchedAt": "2026-12-07T10:57:06+09:00",
+      "fetchedAt": "2026-12-07T21:57:26+09:00",
       "posts": [
         {
           "username": "tc_highway",
@@ -1404,7 +1419,7 @@
     },
     "東根": {
       "query": "東根",
-      "fetchedAt": "2026-12-07T10:57:06+09:00",
+      "fetchedAt": "2026-12-07T21:57:26+09:00",
       "posts": [
         {
           "username": "hiroshi0700",
@@ -1441,7 +1456,7 @@
     },
     "米沢": {
       "query": "米沢",
-      "fetchedAt": "2026-12-07T10:57:06+09:00",
+      "fetchedAt": "2026-12-07T21:57:26+09:00",
       "posts": [
         {
           "username": "da0510n",
@@ -1583,7 +1598,7 @@
     },
     "福島": {
       "query": "福島",
-      "fetchedAt": "2026-12-07T10:57:06+09:00",
+      "fetchedAt": "2026-12-07T21:57:26+09:00",
       "posts": [
         {
           "username": "tc_highway",
