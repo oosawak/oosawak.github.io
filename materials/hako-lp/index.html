@@ -123,18 +123,19 @@
       <div class="card">
         <span class="tag">実機で動作</span>
         <h3>hako@gpulab</h3>
-        <p>箱の中からスマホの GPU を使う実験場です。Pixel 7a では、箱の中の Godot 4.3 が 64〜78fps で描画しました。Galaxy S20 では、llama.cpp の事前計算が 38.08 tok/s、文章の生成が 4.91 tok/s まで出ています。箱の中からでも、GPU の計算に手が届くところまで来ました。</p>
+        <p>箱の中からスマホの GPU を使う実験場です。製品版のままでは GPU は使えません。GPU へ届くための橋が別に必要で、Mali には MaliSX2、Adreno には KGSL Turnip のドライバを使っています。</p>
+        <p>Pixel 7a では、箱の中の Godot 4.3 が 64〜78fps で描画しました。Galaxy S20 では、llama.cpp の事前計算が 38.08 tok/s、文章の生成が 4.91 tok/s まで出ています。箱の中からでも、GPU の計算に手が届くところまで来ました。</p>
       </div>
       <div class="card">
         <span class="tag">公開中</span>
         <h3>Android Pyxel Player</h3>
-        <p>Pyxel で作られたゲームを Android で遊ぶためのプレイヤーです。起動したら環境構築のボタンを押し、出てきたランチャーからゲームを選ぶだけです。画面の中に仮想パッドも出ます。無料アプリとして、Google Play のクローズドテストで公開中です。</p>
+        <p>Pyxel で作られたゲームを Android で遊ぶためのプレイヤーです。製品版の箱だけでは足りず、画面を出すための SDL ブリッジと、Pyxel そのものと、プレイヤー専用の画面が別に必要でした。起動したら環境構築のボタンを押し、出てきたランチャーからゲームを選ぶだけです。画面の中に仮想パッドも出ます。無料アプリとして、Google Play のクローズドテストで公開中です。</p>
         <p><a href="https://play.google.com/apps/testing/com.lyre3.hako.pyxel">テスター参加ページ</a></p>
       </div>
       <div class="card wide">
         <span class="tag">実機で動作</span>
         <h3>どこでもマイクラ</h3>
-        <p>箱の中で Minecraft の Java 版サーバー（Paper）が立ちます。Geyser と Floodgate の橋渡しで、Nintendo Switch からも同じサーバーに入れることを実機で確認しました。ワールドの持ち込みは、フォルダごとサーバーに置く形です。PC 側には、フォルダを選ぶだけでワールドを送れる専用アプリ「HAKO World Share」も用意しました。</p>
+        <p>箱の中で Minecraft の Java 版サーバー（Paper）が立ちます。箱だけではサーバーにはならず、Paper 本体が別に必要です。統合版から入るには Geyser と Floodgate の橋渡しも要ります。その橋渡しで、Nintendo Switch からも同じサーバーに入れることを実機で確認しました。ワールドの持ち込みは、フォルダごとサーバーに置く形です。PC 側には、フォルダを選ぶだけでワールドを送れる専用アプリ「HAKO World Share」も用意しました。</p>
       </div>
       <div class="card wide">
         <span class="tag">実機で動作</span>
@@ -146,7 +147,7 @@
       <div class="card wide">
         <span class="tag">実機で動作</span>
         <h3>SDL 版（MSX と Pyxel）</h3>
-        <p>箱の中の SDL で画面を出す版です。Pixel 7a の実測で、起動 93.64ミリ秒、59.73〜60.99 fps、入力から表示までの遅れは 14.47〜18.70ミリ秒でした。エミュレータのコアは blueMSX で、MSX2+ の LINE BOY や Pyxel のゲームが 60fps で動きます。</p>
+        <p>箱の中の SDL で画面を出す版です。製品版の箱には画面を出す仕組みが無いので、箱の中から Android の画面へ届く特製の SDL2 が別に必要でした。Pixel 7a の実測で、起動 93.64ミリ秒、59.73〜60.99 fps、入力から表示までの遅れは 14.47〜18.70ミリ秒でした。エミュレータのコアは blueMSX で、MSX2+ の LINE BOY や Pyxel のゲームが 60fps で動きます。</p>
         <div class="shots">
           <figure><img src="sdl-shot-msx.png" alt="SDL 版で動く MSX"><figcaption>MSX（blueMSX）</figcaption></figure>
           <figure><img src="sdl-shot-lineboy.png" alt="SDL 版で動く LINE BOY"><figcaption>LINE BOY</figcaption></figure>

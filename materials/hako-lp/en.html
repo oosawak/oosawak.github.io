@@ -123,18 +123,19 @@
       <div class="card">
         <span class="tag">Running on real hardware</span>
         <h3>hako@gpulab</h3>
-        <p>A lab for using the phone's GPU from inside the box. On Pixel 7a, Godot 4.3 inside the box rendered at 64–78 fps. On Galaxy S20, llama.cpp prompt processing reached 38.08 tok/s and generation 4.91 tok/s. GPU computing is now within reach from inside the box.</p>
+        <p>A lab for using the phone's GPU from inside the box. The product edition cannot reach the GPU as it is — a bridge to the GPU is needed on top: MaliSX2 for Mali, and the KGSL Turnip driver for Adreno.</p>
+        <p>On Pixel 7a, Godot 4.3 inside the box rendered at 64–78 fps. On Galaxy S20, llama.cpp prompt processing reached 38.08 tok/s and generation 4.91 tok/s. GPU computing is now within reach from inside the box.</p>
       </div>
       <div class="card">
         <span class="tag">Available now</span>
         <h3>Android Pyxel Player</h3>
-        <p>A player for games made with Pyxel, on Android. Press the setup button, then pick a game from the launcher. An on-screen virtual pad is included. Free, and in closed testing on Google Play.</p>
+        <p>A player for games made with Pyxel, on Android. The product's box alone was not enough — the SDL bridge for drawing, Pyxel itself, and a dedicated player screen were needed on top. Press the setup button, then pick a game from the launcher. An on-screen virtual pad is included. Free, and in closed testing on Google Play.</p>
         <p><a href="https://play.google.com/apps/testing/com.lyre3.hako.pyxel">Tester page</a></p>
       </div>
       <div class="card wide">
         <span class="tag">Running on real hardware</span>
         <h3>Minecraft, anywhere</h3>
-        <p>A Java-edition Minecraft server (Paper) stands inside the box. Through the Geyser and Floodgate bridges, a Nintendo Switch joined the same server — verified on real hardware. Worlds move in as whole folders, and on the PC side there is a dedicated app, HAKO World Share, that sends a world with nothing more than choosing its folder.</p>
+        <p>A Java-edition Minecraft server (Paper) stands inside the box. The box alone is not a server — Paper itself is needed on top, and joining from the Bedrock edition takes the Geyser and Floodgate bridges as well. Through those bridges, a Nintendo Switch joined the same server — verified on real hardware. Worlds move in as whole folders, and on the PC side there is a dedicated app, HAKO World Share, that sends a world with nothing more than choosing its folder.</p>
       </div>
       <div class="card wide">
         <span class="tag">Running on real hardware</span>
@@ -146,7 +147,7 @@
       <div class="card wide">
         <span class="tag">Running on real hardware</span>
         <h3>SDL edition (MSX and Pyxel)</h3>
-        <p>An edition that draws through SDL inside the box. Measured on Pixel 7a: 93.64 ms startup, 59.73–60.99 fps, and 14.47–18.70 ms from input to display. The emulator core is blueMSX, and the MSX2+ LINE BOY and Pyxel games run at 60 fps.</p>
+        <p>An edition that draws through SDL inside the box. The product's box has no way to draw a screen, so a custom SDL2 that reaches the Android screen from inside the box was needed on top. Measured on Pixel 7a: 93.64 ms startup, 59.73–60.99 fps, and 14.47–18.70 ms from input to display. The emulator core is blueMSX, and the MSX2+ LINE BOY and Pyxel games run at 60 fps.</p>
         <div class="shots">
           <figure><img src="sdl-shot-msx.png" alt="MSX running in the SDL edition"><figcaption>MSX (blueMSX)</figcaption></figure>
           <figure><img src="sdl-shot-lineboy.png" alt="LINE BOY running in the SDL edition"><figcaption>LINE BOY</figcaption></figure>
