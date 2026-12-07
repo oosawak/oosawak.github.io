@@ -1,10 +1,25 @@
 {
-  "generatedAt": "2026-12-03T00:57:11+09:00",
+  "generatedAt": "2026-12-07T10:57:06+09:00",
   "places": {
     "仙台": {
       "query": "仙台",
-      "fetchedAt": "2026-12-03T00:57:11+09:00",
+      "fetchedAt": "2026-12-07T10:57:06+09:00",
       "posts": [
+        {
+          "username": "rose201969",
+          "url": "https://www.threads.com/@rose201969/post/DgoF3Elo3Kn",
+          "text": "おはようございます😊☔️ 夜中から雨が止みませんね(´・ω・｀) 仙台⇒宇都宮まで全ベタ🥺 久しぶりの芋🥔 そうです、某ポテトチップスメーカーへの。 二本松で430なう。 まだ150キロぐらいあるんですけど〜〜😞 雨なので皆さんスリップに注意して下さい🙇‍♀️ 今週もご安全にです🫡⛑️",
+          "likeCount": 9,
+          "takenAt": "2026-12-07T09:00:00+09:00",
+          "hasImage": true,
+          "imageCount": 1,
+          "promo": false,
+          "scene": true,
+          "liked": false,
+          "watched": true,
+          "community": "#宮城県道路情報",
+          "spot": "仙台"
+        },
         {
           "username": "c57.180.banetsulineg",
           "url": "https://www.threads.com/@c57.180.banetsulineg/post/DgXGKOonwZU",
@@ -430,7 +445,7 @@
     },
     "松島": {
       "query": "松島",
-      "fetchedAt": "2026-12-03T00:57:11+09:00",
+      "fetchedAt": "2026-12-07T10:57:06+09:00",
       "posts": [
         {
           "username": "hanapyon.87",
@@ -452,8 +467,23 @@
     },
     "山形": {
       "query": "山形",
-      "fetchedAt": "2026-12-03T00:57:11+09:00",
+      "fetchedAt": "2026-12-07T10:57:06+09:00",
       "posts": [
+        {
+          "username": "tc_highway",
+          "url": "https://www.threads.com/@tc_highway/post/Dgm6Kofk4A0",
+          "text": "#東北中央道 上山市内で事故復旧緊急工事 一部通行止め #tc_highway #通行止 #山形県道路情報 NEXCO東日本などによると、12月6日19:00過ぎ、山形県上山市の東北中央自動車道で発生した事故の復旧緊急工事のため、21:40から、上下線のかみのやま温泉IC＝山形上山IC間で通行止めとなっています。 https://news.jp/i/1502293233220780926",
+          "likeCount": 0,
+          "takenAt": "2026-12-06T21:58:00+09:00",
+          "hasImage": false,
+          "imageCount": 0,
+          "promo": false,
+          "scene": true,
+          "liked": false,
+          "watched": true,
+          "community": "#山形県道路情報",
+          "spot": "山形"
+        },
         {
           "username": "hu709746",
           "url": "https://www.threads.com/@hu709746/post/DgXNGvok1my",
@@ -1374,7 +1404,7 @@
     },
     "東根": {
       "query": "東根",
-      "fetchedAt": "2026-12-03T00:57:11+09:00",
+      "fetchedAt": "2026-12-07T10:57:06+09:00",
       "posts": [
         {
           "username": "hiroshi0700",
@@ -1411,7 +1441,7 @@
     },
     "米沢": {
       "query": "米沢",
-      "fetchedAt": "2026-12-03T00:57:11+09:00",
+      "fetchedAt": "2026-12-07T10:57:06+09:00",
       "posts": [
         {
           "username": "da0510n",
@@ -1553,8 +1583,53 @@
     },
     "福島": {
       "query": "福島",
-      "fetchedAt": "2026-12-03T00:57:11+09:00",
+      "fetchedAt": "2026-12-07T10:57:06+09:00",
       "posts": [
+        {
+          "username": "tc_highway",
+          "url": "https://www.threads.com/@tc_highway/post/DgoJWoQE7nG",
+          "text": "#東北道 #東北中央道 白石市内で衝突事故 通行止め解除まで数時間の見込み #tc_highway #通行止 #福島県道路情報 #宮城県道路情報 NEXCO東日本などによると、12月7日01:00頃、宮城県白石市の東北自動車道で発生した事故のレッカー作業などのため、08:00から、東北自動車道/東北中央自動車道で一部通行止めとなっています。 https://news.jp/i/1502467434",
+          "likeCount": 0,
+          "takenAt": "2026-12-07T09:30:00+09:00",
+          "hasImage": false,
+          "imageCount": 0,
+          "promo": false,
+          "scene": true,
+          "liked": false,
+          "watched": true,
+          "community": "#宮城県道路情報",
+          "spot": "福島"
+        },
+        {
+          "username": "takatruck",
+          "url": "https://www.threads.com/@takatruck/post/DgmkwOplK2E",
+          "text": "🚧 【E4 東北自動車道】福島飯坂IC〜桑折JCT 夜間通行止め 12/10 21時〜23時 通る予定の方はご注意を。 ▶ https://youtube.com/shorts/wVf_pkT9d9w ※非公式・出典 NEXCO東日本。最新は NEXCO東日本 の発表で確認を 出典: https://www.e-nexco.co.jp/news/important_info/2026/1202/r",
+          "likeCount": 0,
+          "takenAt": "2026-12-06T18:51:00+09:00",
+          "hasImage": false,
+          "imageCount": 0,
+          "promo": false,
+          "scene": true,
+          "liked": false,
+          "watched": true,
+          "community": "道路交通情報",
+          "spot": "福島"
+        },
+        {
+          "username": "bousaishi_kazu",
+          "url": "https://www.threads.com/@bousaishi_kazu/post/DglTsyIGquv",
+          "text": "冬は、雪で通行止めになる道路があります。 福島県の山口土木事務所のページでは、南会津の地域などの、冬の通行止めの区間と、始まった日時が一覧になっています。11月26日の更新では、只見町や檜枝岐村などの区間で、11月から通行止めが始まっていました。 ほかの福島県の道路の通行止めは、福島県土木部の道路管理課のページで見られます。国道4号や13号などは、国土交通省の福島河川国道事務所の「冬みち情報」に、",
+          "likeCount": 0,
+          "takenAt": "2026-12-06T07:03:00+09:00",
+          "hasImage": false,
+          "imageCount": 0,
+          "promo": false,
+          "scene": true,
+          "liked": false,
+          "watched": true,
+          "community": "道路交通情報",
+          "spot": "福島"
+        },
         {
           "username": "tc_highway",
           "url": "https://www.threads.com/@tc_highway/post/Dgc3QctE2di",
