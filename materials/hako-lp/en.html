@@ -98,6 +98,7 @@
     <div class="body">
       <p>It is an Android app. The phone screen shows status and buttons only; you work from a PC over SSH. The SSH server is our own, built on the Rust library russh.</p>
       <p>The box's base can be switched between five: Bionic, Alpine, Debian, Ubuntu and Amazon Linux. The SSH server runs outside the base, so switching bases never drops your connection. If a box breaks, throw it away and make a new one.</p>
+      <p>Package management is not provided by hako itself. Pick the base you like, and install the applications you need with that base's own package manager — apt install on a Debian-family base, for example.</p>
       <p>It is made to be left running in places with no network. The same box can log sensors and GPS, serve as a small home server, or be a development workbench. Sensors are only reached through a dedicated gate (the sensor bridge) — unless something calls it, no location is ever taken.</p>
       <p>It will sell on Google Play for ¥1,500 (US $9.99), and is currently in closed testing.</p>
       <p><a href="https://oosawak.github.io/materials/hako-at-linux/">The product page</a></p>
