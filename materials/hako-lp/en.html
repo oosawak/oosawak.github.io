@@ -56,6 +56,11 @@
   .card video{width:100%;height:auto;border-radius:8px;display:block;margin-top:10px}
   .shots.one{grid-template-columns:1fr;max-width:300px;margin-left:auto;margin-right:auto}
   .shots.stack{grid-template-columns:1fr}
+  .duo{display:flex;gap:10px;margin-top:12px;align-items:flex-start}
+  .duo .side-a{flex:0 0 34%}
+  .duo .side-b{flex:1;display:grid;gap:10px}
+  .duo figure{border:1px solid var(--line);border-radius:10px;overflow:hidden;background:#fff}
+  .duo img{width:100%;height:auto;display:block}
   .video{margin:14px auto 0;max-width:760px}
   .video .frame{position:relative;padding-top:56.25%;border-radius:14px;overflow:hidden;border:1px solid var(--line);background:var(--paper)}
   .video iframe{position:absolute;inset:0;width:100%;height:100%;border:0;display:block}
@@ -144,12 +149,14 @@
         <span class="tag">Running on real hardware</span>
         <h3>Minecraft, anywhere</h3>
         <p>Inside hako@linux.android sit a Java-edition Minecraft server (Paper) and the bridges for the Bedrock edition (Geyser and Floodgate). Through those bridges, a Nintendo Switch joined the same server — verified on real hardware. Worlds move in as whole folders, and on the PC side there is a dedicated app, HAKO World Share, that sends a world with nothing more than choosing its folder.</p>
-        <div class="shots one">
-          <figure><img src="mc-launcher.png" alt="The Minecraft box launcher screen"><figcaption>The launcher on the phone — the server starts with buttons only</figcaption></figure>
-        </div>
-        <div class="shots">
-          <figure><img src="mc-switch.jpg" alt="Minecraft open on a Switch Lite"><figcaption>The box's server, seen from Minecraft on a Switch Lite</figcaption></figure>
-          <figure><img src="mc-worldshare.png" alt="The HAKO World Share screen"><figcaption>The PC-side manager, HAKO World Share — pick a folder and send the world</figcaption></figure>
+        <div class="duo">
+          <div class="side-a">
+            <figure><img src="mc-launcher.png" alt="The Minecraft box launcher screen"></figure>
+          </div>
+          <div class="side-b">
+            <figure><img src="mc-switch.jpg" alt="Minecraft open on a Switch Lite"></figure>
+            <figure><img src="mc-worldshare.png" alt="The HAKO World Share screen"></figure>
+          </div>
         </div>
       </div>
       <div class="card wide">

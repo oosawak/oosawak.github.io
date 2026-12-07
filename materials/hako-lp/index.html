@@ -56,6 +56,11 @@
   .card video{width:100%;height:auto;border-radius:8px;display:block;margin-top:10px}
   .shots.one{grid-template-columns:1fr;max-width:300px;margin-left:auto;margin-right:auto}
   .shots.stack{grid-template-columns:1fr}
+  .duo{display:flex;gap:10px;margin-top:12px;align-items:flex-start}
+  .duo .side-a{flex:0 0 34%}
+  .duo .side-b{flex:1;display:grid;gap:10px}
+  .duo figure{border:1px solid var(--line);border-radius:10px;overflow:hidden;background:#fff}
+  .duo img{width:100%;height:auto;display:block}
   .video{margin:14px auto 0;max-width:760px}
   .video .frame{position:relative;padding-top:56.25%;border-radius:14px;overflow:hidden;border:1px solid var(--line);background:var(--paper)}
   .video iframe{position:absolute;inset:0;width:100%;height:100%;border:0;display:block}
@@ -144,12 +149,14 @@
         <span class="tag">実機で動作</span>
         <h3>どこでもマイクラ</h3>
         <p>hako@linux.android の中に、Minecraft の Java 版サーバー（Paper）と、統合版向けの橋渡し（Geyser と Floodgate）を入れたものです。その橋渡しで、Nintendo Switch からも同じサーバーに入れることを実機で確認しました。ワールドの持ち込みは、フォルダごとサーバーに置く形です。PC 側には、フォルダを選ぶだけでワールドを送れる専用アプリ「HAKO World Share」も用意しました。</p>
-        <div class="shots one">
-          <figure><img src="mc-launcher.png" alt="Minecraft 箱ランチャーの画面"><figcaption>スマホ側のランチャー。ボタンだけでサーバーが立ちます</figcaption></figure>
-        </div>
-        <div class="shots">
-          <figure><img src="mc-switch.jpg" alt="Switch Lite で Minecraft を開いたところ"><figcaption>Switch Lite の Minecraft から、箱のサーバーが見えています</figcaption></figure>
-          <figure><img src="mc-worldshare.png" alt="HAKO World Share の画面"><figcaption>PC 側の管理画面「HAKO World Share」。フォルダを選んでワールドを送ります</figcaption></figure>
+        <div class="duo">
+          <div class="side-a">
+            <figure><img src="mc-launcher.png" alt="Minecraft 箱ランチャーの画面"></figure>
+          </div>
+          <div class="side-b">
+            <figure><img src="mc-switch.jpg" alt="Switch Lite で Minecraft を開いたところ"></figure>
+            <figure><img src="mc-worldshare.png" alt="HAKO World Share の画面"></figure>
+          </div>
         </div>
       </div>
       <div class="card wide">
