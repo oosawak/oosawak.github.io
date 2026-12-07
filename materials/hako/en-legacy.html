@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>hako@linux — A Linux box that lives in your phone and on your Mac (Android & Mac editions)</title>
+<meta name="description" content="hako@linux is a Linux "box" that runs inside your Android phone or on your Mac, with switchable distro bases and an SSH server written in Rust. Both editions, hako@linux.android and hako@linux.mac, presented in full on one page.">
+<style>
+  :root{
+    --cream:#FAF6EE; --paper:#FFFDF8; --ink:#2B2B28; --muted:#6E6A5E;
+    --olive:#5F6B3A; --olive-soft:#EDF0E2; --terra:#C4663B; --line:#E3DCCB;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--cream);color:var(--ink);
+    font-family:"Hiragino Kaku Gothic ProN","Hiragino Sans","Noto Sans JP",system-ui,sans-serif;
+    line-height:1.85;font-size:16px}
+  .wrap{max-width:860px;margin:0 auto;padding:0 24px}
+  .langbar{display:flex;justify-content:flex-end;padding:14px 0 0}
+  .langbar .group{display:inline-flex;border:1.5px solid var(--olive);border-radius:999px;overflow:hidden}
+  .langbar button{appearance:none;border:0;background:var(--paper);color:var(--olive);
+    font:inherit;font-size:13.5px;font-weight:700;padding:4px 16px;cursor:pointer}
+  .langbar button.chosen{background:var(--olive);color:#fff}
+  header{padding:56px 0 8px;text-align:center}
+  .cover-pair{display:grid;gap:14px;max-width:1020px;margin:26px auto 6px}
+  .cover-pair figure{margin:0}
+  .cover-pair img{width:100%;height:100%;object-fit:cover;border-radius:14px;border:1px solid var(--line);display:block}
+  .cover-pair figcaption{font-size:13px;color:var(--muted);padding:8px 4px 2px}
+  @media (min-width:760px){.cover-pair{grid-template-columns:1fr 1fr}}
+  .badge{display:inline-block;background:var(--olive);color:#fff;font-size:13px;
+    padding:2px 14px;border-radius:999px;letter-spacing:.08em}
+  h1{font-size:38px;line-height:1.4;margin:20px 0 6px;font-weight:800}
+  h1 .sub{display:block;font-size:17px;font-weight:600;color:var(--olive);margin-top:10px;letter-spacing:.06em}
+  .lead{color:var(--ink);max-width:660px;margin:16px auto 0;font-size:17px}
+  .lead b{color:var(--terra)}
+  .cover{margin:34px auto 0;max-width:760px}
+  .cover img{width:100%;height:auto;border-radius:14px;border:1px solid var(--line);display:block}
+  .cta{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin:28px 0 6px}
+  .cta a{display:inline-block;padding:11px 26px;border-radius:10px;text-decoration:none;font-weight:700}
+  .cta .primary{background:var(--terra);color:#fff}
+  .cta .ghost{background:var(--paper);color:var(--olive);border:1.5px solid var(--olive)}
+  section{padding:40px 0 6px}
+  h2{font-size:24px;margin:0 0 6px;padding-left:12px;border-left:5px solid var(--terra)}
+  .sec-lead{color:var(--muted);margin:4px 0 18px}
+  .cards{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+  .card{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:18px 20px}
+  .card h3{margin:0 0 6px;font-size:17px;color:var(--olive)}
+  .card p{margin:0;font-size:15px}
+  .scenes{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+  .scene{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:18px}
+  .scene img{width:100%;height:auto;border-radius:8px;display:block;margin:0 0 12px}
+  .scene h3{margin:0 0 6px;font-size:16.5px;color:var(--terra)}
+  .scene p{margin:0;font-size:14.5px}
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:6px 0 8px}
+  .stat{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:16px 10px;text-align:center}
+  .stat .num{font-size:26px;font-weight:800;color:var(--olive)}
+  .stat .num small{font-size:14px;font-weight:700}
+  .stat .cap{font-size:12.5px;color:var(--muted);margin-top:2px}
+  .shots{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+  figure{margin:0;background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:10px}
+  figure img{width:100%;height:auto;border-radius:8px;display:block}
+  figcaption{font-size:13px;color:var(--muted);padding:8px 4px 2px}
+  .tech{background:var(--olive-soft);border-radius:12px;padding:20px 24px}
+  .tech p{margin:6px 0;font-size:15px}
+  .tech b{color:var(--olive)}
+  footer{margin:52px 0 0;border-top:1px solid var(--line);padding:22px 0 40px;
+    color:var(--muted);font-size:13.5px;text-align:center}
+  footer a{color:var(--olive)}
+  @media (max-width:720px){
+    h1{font-size:28px}
+    .stats{grid-template-columns:repeat(2,1fr)}
+    .cards,.scenes{grid-template-columns:1fr}
+    .shots{grid-template-columns:1fr}
+    .shots figure{max-width:340px;margin:0 auto}
+  }
+
+/* --- mac lp additions --- */
+
+  :root{
+    --cream:#FAF6EE; --paper:#FFFDF8; --ink:#2B2B28; --muted:#6E6A5E;
+    --olive:#5F6B3A; --olive-soft:#EDF0E2; --terra:#C4663B; --line:#E3DCCB;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--cream);color:var(--ink);
+    font-family:"Hiragino Kaku Gothic ProN","Hiragino Sans","Noto Sans JP",system-ui,sans-serif;
+    line-height:1.85;font-size:16px}
+  .wrap{max-width:860px;margin:0 auto;padding:0 24px}
+  .langbar{display:flex;justify-content:flex-end;padding:14px 0 0}
+  .langbar .group{display:inline-flex;border:1.5px solid var(--olive);border-radius:999px;overflow:hidden}
+  .langbar button{appearance:none;border:0;background:var(--paper);color:var(--olive);
+    font:inherit;font-size:13.5px;font-weight:700;padding:4px 16px;cursor:pointer}
+  .langbar button.chosen{background:var(--olive);color:#fff}
+  header{padding:56px 0 8px;text-align:center}
+  .badge{display:inline-block;background:var(--olive);color:#fff;font-size:13px;
+    padding:2px 14px;border-radius:999px;letter-spacing:.08em}
+  h1{font-size:38px;line-height:1.4;margin:20px 0 6px;font-weight:800}
+  h1 .sub{display:block;font-size:17px;font-weight:600;color:var(--olive);margin-top:10px;letter-spacing:.06em}
+  .lead{color:var(--ink);max-width:660px;margin:16px auto 0;font-size:17px}
+  .lead b{color:var(--terra)}
+  .video{margin:34px auto 0;max-width:760px}
+  .video .frame{position:relative;padding-top:56.25%;border-radius:14px;overflow:hidden;border:1px solid var(--line);background:var(--paper)}
+  .video iframe{position:absolute;inset:0;width:100%;height:100%;border:0;display:block}
+  .video figcaption{font-size:13px;color:var(--muted);padding:8px 4px 2px;text-align:left}
+  .cta{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin:28px 0 6px}
+  .cta a{display:inline-block;padding:11px 26px;border-radius:10px;text-decoration:none;font-weight:700}
+  .cta .primary{background:var(--terra);color:#fff}
+  .cta .ghost{background:var(--paper);color:var(--olive);border:1.5px solid var(--olive)}
+  section{padding:40px 0 6px}
+  h2{font-size:24px;margin:0 0 6px;padding-left:12px;border-left:5px solid var(--terra)}
+  .sec-lead{color:var(--muted);margin:4px 0 18px}
+  .cards{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+  .card{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:18px 20px}
+  .card h3{margin:0 0 6px;font-size:17px;color:var(--olive)}
+  .card p{margin:0;font-size:15px}
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:6px 0 8px}
+  .stat{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:16px 10px;text-align:center}
+  .stat .num{font-size:26px;font-weight:800;color:var(--olive)}
+  .stat .num small{font-size:14px;font-weight:700}
+  .stat .cap{font-size:12.5px;color:var(--muted);margin-top:2px}
+  .tech{background:var(--olive-soft);border-radius:12px;padding:20px 24px}
+  .tech p{margin:6px 0;font-size:15px}
+  .tech b{color:var(--olive)}
+  footer{margin:52px 0 0;border-top:1px solid var(--line);padding:22px 0 40px;
+    color:var(--muted);font-size:13.5px;text-align:center}
+  footer a{color:var(--olive)}
+  @media (max-width:720px){
+    h1{font-size:28px}
+    .stats{grid-template-columns:repeat(2,1fr)}
+    .cards{grid-template-columns:1fr}
+  }
+
+  .shots{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:18px 0 6px}
+  .shots figure{margin:0}
+  .shots img{width:100%;display:block;border-radius:12px;border:1px solid var(--line)}
+  .shots figcaption{font-size:12.5px;color:var(--muted);padding:6px 2px 0}
+  @media (max-width:720px){ .shots{grid-template-columns:1fr} }
+
+  .vids{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:14px 0 6px}
+  .vids figure{margin:0}
+  .vids video{width:100%;display:block;border-radius:12px;border:1px solid var(--line);background:#000}
+  .vids figcaption{font-size:12.5px;color:var(--muted);padding:6px 2px 0}
+  @media (max-width:720px){ .vids{grid-template-columns:1fr} }
+
+  /* top-level blocks outside .wrap get the same container */
+  body>header, body>section, body>footer{max-width:860px;margin-left:auto;margin-right:auto;padding-left:24px;padding-right:24px}
+</style>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "cdf4ee53507948e4a412f503875833cd"}'></script>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <span class="badge">Lyre3 Games</span>
+  <h1>A Linux box that lives in your phone<br>and on your Mac<span class="sub">hako@linux — hako＠linux.android / hako＠linux.mac</span></h1>
+  <p class="lead">hako@linux is a Linux "box" that runs inside a machine you already own. Its distro bases are switchable, and you drive it over SSH or on its own display. This page presents both editions, Android and Mac, in full.</p>
+  <div class="cta">
+    <a class="ghost" href="#mac">Mac edition</a>
+    <a class="ghost" href="#android">Android edition</a>
+    <a class="ghost" href="index.html">日本語</a>
+  </div>
+</header>
+<div id="mac"></div>
+
+</div>
+
+<header>
+  <span class="badge" data-i18n="badge">NEW — In development, baseline v0.1</span>
+  <h1 data-i18n="h1">A Linux box on your Mac,<br>up in about a second.<span class="sub">hako@linux.mac — Hako@Linux on Mac</span></h1>
+  <p class="lead" data-i18n="lead">After the Android version, the Mac version's baseline (v0.1) is ready. Open the app and a Linux desktop is there in about a second. Its maker uses it as an everyday YouTube player.</p>
+  <figure class="video">
+    <div class="frame"><iframe src="https://www.youtube-nocookie.com/embed/Vcf6ha3fGGs" title="hako@linux.mac 紹介動画" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>
+    <figcaption data-i18n="capVideo">Intro video (about 105 seconds): boot, the desktop, Firefox, Mac Japanese input and a theme change, recorded in real time.</figcaption>
+  </figure>
+  <div class="cta">
+    <a class="primary" href="https://youtu.be/Vcf6ha3fGGs" data-i18n="cta1">Watch the intro video (YouTube)</a>
+    <a class="ghost" href="https://oosawak.github.io/materials/hako-at-linux/" data-i18n="cta2">See the Android version</a>
+  </div>
+</header>
+
+<section>
+  <h2 data-i18n="i0h">The idea of the “box”</h2>
+  <p class="sec-lead" data-i18n="i0lead">Hako@Linux does not build Linux itself — it builds the box around it.</p>
+  <div class="cards">
+    <div class="card"><h3 data-i18n="i1h">Swap the inside, keep the entrance</h3><p data-i18n="i1p">Switch the Linux base inside the box, and the SSH entrance stays on the host side. Work in progress is not cut off; only new connections land in the new base.</p></div>
+    <div class="card"><h3 data-i18n="i2h">Clone it, throw it away</h3><p data-i18n="i2p">Cloning a box and taking a snapshot take about 5 milliseconds. Try things, break things, roll back. Experiment boxes are cheap to make and cheap to discard.</p></div>
+    <div class="card"><h3 data-i18n="i3h">Hand it to a person — or an AI</h3><p data-i18n="i3p">A workplace with a terminal, a browser and files, ready to hand over as-is. It is built as a place where AI agents can be given work.</p></div>
+    <div class="card"><h3 data-i18n="i4h">The core stays light</h3><p data-i18n="i4p">The basics stay small, and tools are added later. Bases and software are not bundled; they are assembled from recipes — that is the Hako@Linux way.</p></div>
+  </div>
+</section>
+
+<section>
+  <h2 data-i18n="s1h">What it does</h2>
+  <p class="sec-lead" data-i18n="s1lead">What baseline v0.1 does, verified on a real machine.</p>
+  <div class="cards">
+    <div class="card"><h3 data-i18n="c1h">Desktop in about a second</h3><p data-i18n="c1p">A Wayland desktop (labwc) is usable about a second after launch. A Linux with no waiting, resident on your Mac.</p></div>
+    <div class="card"><h3 data-i18n="c2h">Sound works</h3><p data-i18n="c2p">Audio goes from virtio-snd to macOS CoreAudio. YouTube sound plays in Firefox, too.</p></div>
+    <div class="card"><h3 data-i18n="c3h">Mac Japanese input arrives</h3><p data-i18n="c3p">Your Mac's Japanese IME input reaches apps inside the box as-is. The round trip measured about 66 milliseconds.</p></div>
+    <div class="card"><h3 data-i18n="c4h">Runs in 2 GB of memory</h3><p data-i18n="c4p">Firefox and YouTube playback were verified with a 2 GB memory setting. Resolution (1024×768 to 1920×1080) and memory/CPU (2 cores/2 GB to 6 cores/12 GB) switch from a menu.</p></div>
+    <div class="card"><h3 data-i18n="c5h">File sharing with the Mac</h3><p data-i18n="c5p">A shared folder (~/Mac) is readable and writable from inside the box. Files move between Mac and box directly.</p></div>
+    <div class="card"><h3 data-i18n="c6h">hako install</h3><p data-i18n="c6p">Tools such as the GitHub CLI and Codex can be added with <code>hako install</code> when you need them. The core stays light.</p></div>
+  </div>
+</section>
+
+<section>
+  <h2 data-i18n="u0h">Where it fits</h2>
+  <p class="sec-lead" data-i18n="u0lead">For example, in ways like these.</p>
+  <div class="cards">
+    <div class="card"><h3 data-i18n="u1h">A workplace for AI agents</h3><p data-i18n="u1p">Hand a clonable box to an AI and let it work there. If it fails, roll back from a snapshot.</p></div>
+    <div class="card"><h3 data-i18n="u2h">A lab you may break</h3><p data-i18n="u2p">A place to try new bases and software — inside the box only, without dirtying the Mac itself.</p></div>
+    <div class="card"><h3 data-i18n="u3h">An everyday small Linux</h3><p data-i18n="u3p">It comes up in about a second, so you can open it for every small job. Its maker uses it as an ordinary, everyday YouTube player.</p></div>
+  </div>
+</section>
+
+<section>
+  <h2 data-i18n="s4h">Measured numbers</h2>
+  <p class="sec-lead" data-i18n="s4lead">Numbers measured on a real machine (MacBook Pro 16, Apple M1 Max).</p>
+  <div class="stats">
+    <div class="stat"><div class="num" data-i18n="st1num">≈1<small> sec</small></div><div class="cap" data-i18n="st1cap">From launch to desktop</div></div>
+    <div class="stat"><div class="num" data-i18n="st2num">≈5<small> ms</small></div><div class="cap" data-i18n="st2cap">Cloning a box / taking a snapshot</div></div>
+    <div class="stat"><div class="num" data-i18n="st3num">66<small> ms</small></div><div class="cap" data-i18n="st3cap">For Mac Japanese input to arrive</div></div>
+    <div class="stat"><div class="num">2<small> GB</small></div><div class="cap" data-i18n="st4cap">Memory YouTube playback was verified with</div></div>
+  </div>
+</section>
+
+<section>
+  <h2 data-i18n="s3h">Features</h2>
+  <p class="sec-lead" data-i18n="s3lead">What is in baseline v0.1.</p>
+  <div class="cards">
+    <div class="card"><h3 data-i18n="f1h">The box itself</h3><p data-i18n="f1p">The base is Ubuntu 24.04-based, with a Wayland desktop (labwc). The disk is 16 GB (about 9.3 GB free). The app is named Hako@Linux.app.</p></div>
+    <div class="card"><h3 data-i18n="f2h">The entrance</h3><p data-i18n="f2p">An SSH server written in Rust (russh) stays resident on the host side. A connection measured 0.0311 seconds. Switching bases does not restart it, and live sessions are kept.</p></div>
+    <div class="card"><h3 data-i18n="f3h">Box management</h3><p data-i18n="f3p">Clone, snapshot, switch and roll back, using APFS copy-on-write. Before a rollback, a backup is saved automatically.</p></div>
+    <div class="card"><h3 data-i18n="f4h">Look switching</h3><p data-i18n="f4p">Hako Look switches themes and fonts (12/18/24pt). The status bar shows the resolution and CPU/memory usage.</p></div>
+    <div class="card"><h3 data-i18n="f5h">Adding tools</h3><p data-i18n="f5p"><code>hako list</code> / <code>hako install</code> add tools on demand. The basics stay light; you add only what you need.</p></div>
+  </div>
+</section>
+
+<section>
+  <h2 data-i18n="s6h">How it works (for the technical reader)</h2>
+  <div class="tech">
+    <p data-i18n="tech1"><b>The foundation is libkrun and Hypervisor.framework.</b> A Linux virtual machine runs on Apple Silicon Macs; the guest is Ubuntu 24.04-based with labwc (Wayland). The display is virtio-gpu direct display.</p>
+    <p data-i18n="tech2"><b>The entrance lives on the host side.</b> An SSH server built with Rust's russh sits outside the base, so connections survive base switches. Networking goes through gvproxy — the Japanese input path uses the same route, tuned down to about 66 milliseconds.</p>
+    <p data-i18n="tech2b"><b>Vulkan is verified in experiments.</b> 3D rendering over Venus works, measured at about 188x the CPU renderer on a 1080p shader (1,340 fps vs 7.12 fps). Kept separate from the display path, this is the line for GPU compute and offscreen rendering — and the one that matters for making Blender practical in the education edition. It is not in baseline v0.1 yet.</p>
+    <p data-i18n="tech3">The Android version's design and measurements are on the <a href="https://oosawak.github.io/materials/hako-at-linux/">Android version page</a>. The community is <a href="https://www.reddit.com/r/hakolinux/">r/hakolinux</a>.</p>
+  </div>
+</section>
+
+<section>
+  <h2 data-i18n="l0h">Current limits</h2>
+  <p class="sec-lead" data-i18n="l0lead">Stated honestly.</p>
+  <div class="cards">
+    <div class="card"><h3 data-i18n="l1h">Rendering is software 2D</h3><p data-i18n="l1p">Display rendering is software 2D (pixman); the display itself uses no 3D acceleration, though YouTube plays fine. Vulkan is verified in experiments; product integration is still to come.</p></div>
+    <div class="card"><h3 data-i18n="l2h">Resolution is chosen at launch</h3><p data-i18n="l2p">The resolution is set at launch. Resizing the window does not make the guest resolution follow automatically yet.</p></div>
+    <div class="card"><h3 data-i18n="l3h">Still a baseline</h3><p data-i18n="l3p">This is baseline v0.1. The AI-specialised and education distributions will be built on top of this foundation. Details may change.</p></div>
+  </div>
+</section>
+
+
+
+</div>
+<div id="android"></div>
+</div>
+
+<header>
+  <span class="badge" data-i18n="badge">In closed beta testing</span>
+  <h1 data-i18n="h1">The old phone in your drawer<br>becomes a server.<span class="sub">Hako@Linux — a Linux box inside your phone</span></h1>
+  <p class="lead" data-i18n="lead">Install one app, and your Android phone turns into a small Linux server. No new hardware to buy — the phone you already have is all you need. The Android version is in closed testing on Google Play.</p>
+  <div class="cover-pair">
+    <figure><img src="../hako-at-linux/cover.webp" data-i18n-alt="altCover" alt="スマートフォンの中に小さな Linux の箱が見えて、横のパソコンと鍵のかかった線で繋がっているイラスト"></figure>
+    <figure><img src="../hako-at-linux/tanbo-manga-en-v1.webp" data-en-src="../hako-at-linux/tanbo-manga-en-v1.webp" data-i18n-alt="altManga" alt="田んぼに置いた電話が、朝の設置、昼の自動送信、声と光のお知らせ、夕方のデータ確認までを描いた4コマ漫画"></figure>
+  </div>
+  <div class="cta">
+    <a class="primary tech-link" href="https://oosawak.github.io/tech/#/post/tech/hako-at-linux" data-i18n="cta1">Read how it works (technical article)</a>
+    <a class="ghost" href="https://oosawak.github.io/materials/hako-hub/" data-i18n="cta2">Browse Hako Hub</a>
+  </div>
+</header>
+
+<section>
+  <h2 data-i18n="s1h">What it does</h2>
+  <p class="sec-lead" data-i18n="s1lead">When people hear “server”, they picture big machines and contracts. This is different.</p>
+  <div class="cards">
+    <div class="card"><h3 data-i18n="c1h">Everything in one phone</h3><p data-i18n="c1p">What a normal server needs separately — a battery, a clock, sensors for pressure and light, a way to communicate — a phone already has all of it built in. Even in a blackout, it keeps running on its battery.</p></div>
+    <div class="card"><h3 data-i18n="c2h">Works without internet</h3><p data-i18n="c2p">It does not depend on outside services, so it runs inside a single classroom or a single building. Use it where there is no internet, or where you do not want your data to leave the room.</p></div>
+    <div class="card"><h3 data-i18n="c3h">Sips power</h3><p data-i18n="c3p">In a leave-it-running test with the screen off, the battery dropped 2% in one hour. On a full charge, that works out to roughly 50 hours of continuous measuring (measured at the experimental stage).</p></div>
+    <div class="card"><h3 data-i18n="c4h">Old phones come back to life</h3><p data-i18n="c4p">It runs on a Pixel 3a from 2019. The app itself is only 15.80 MiB, so a phone sleeping in a drawer gets a new job.</p></div>
+  </div>
+</section>
+
+<section>
+  <h2 data-i18n="s2h">Where it fits</h2>
+  <p class="sec-lead" data-i18n="s2lead">For example, in places like these.</p>
+  <div class="scenes">
+    <div class="scene"><img src="../hako-at-linux/media-generation-scene-school-v1-0-cbbd73fd-02a2-4bef-b30c-3f3bfc2cd16c.webp" data-i18n-alt="altSc1" alt="教室で、先生の机の電話を中心に生徒がノートパソコンで作業しているイラスト"><h3 data-i18n="sc1h">In the classroom</h3><p data-i18n="sc1p">One phone can host the place where students keep their source code for programming classes. No student accounts to register, and the class goes on even without internet.</p></div>
+    <div class="scene"><img src="../hako-at-linux/media-generation-scene-farm-v1-0-28bfab65-63bc-46ed-9381-cfa276b5df85.webp" data-i18n-alt="altSc2" alt="畑とハウスのそばに立てた電話が、天気を記録しているイラスト"><h3 data-i18n="sc2h">On the farm</h3><p data-i18n="sc2p">Place it by a field or a greenhouse and let it record pressure, light and more, unattended. The battery lasts, so it can sit where there is no outlet. Records can be collected later from a PC.</p></div>
+    <div class="scene"><img src="../hako-at-linux/media-generation-scene-fishery-v1-0-3dcdab0a-f7f0-4464-87dd-4c29ce2c92df.webp" data-i18n-alt="altSc3" alt="漁港の養殖いかだのそばで、電話が記録係をしているイラスト"><h3 data-i18n="sc3h">At the fishing port</h3><p data-i18n="sc3p">A recorder for places with weak networks, like fishing ports and fish farms. One phone records and stores what happens on site, and sends it all together when you get back.</p></div>
+    <div class="scene"><img src="../hako-at-linux/media-generation-scene-industry-v1-0-b3ed4b89-0b7e-4c1c-aad8-14faf64e4974.webp" data-i18n-alt="altSc4" alt="工場の現場事務所で、電話がデータの置き場になっているイラスト"><h3 data-i18n="sc4h">On industrial and construction sites</h3><p data-i18n="sc4p">A home for records that must not go out to the internet. Inside a closed network, the site's data stays right there on site.</p></div>
+  </div>
+</section>
+
+<section>
+  <h2 data-i18n="s3h">Features</h2>
+  <p class="sec-lead" data-i18n="s3lead">What the current Android version can do.</p>
+  <div class="cards">
+    <div class="card"><h3 data-i18n="f1h">The box itself</h3><p data-i18n="f1p">Install the app and your phone becomes a Linux server. Switch between three bases — Ubuntu 24.04, Alpine 3.24 and Bionic — and inside a base you install software the usual way, with apt or apk. You can switch bases from the app's button, or from inside SSH with hako base use.</p></div>
+    <div class="card"><h3 data-i18n="f2h">The entrance</h3><p data-i18n="f2p">A home-built SSH server (written in Rust) with password authentication, SFTP and port forwarding. Switching bases does not restart the SSH server: work in progress keeps going, and only new connections land in the new base. Even when a base is stopped, a Bionic-side shell answers. Connection details are shown as a QR code, and USB serial works too.</p></div>
+    <div class="card"><h3 data-i18n="f3h">Services</h3><p data-i18n="f3p">Forgejo, code-server, nginx and more can be added from recipes with hako up. Binaries are fetched from their official distributors and verified by hash. The catalog is Hako Hub.</p></div>
+    <div class="card"><h3 data-i18n="f4h">Native parts</h3><p data-i18n="f4p">git, curl, bash, tmux, Vim, jq, SQLite and more, built natively for Bionic.</p></div>
+    <div class="card"><h3 data-i18n="f5h">Sensors</h3><p data-i18n="f5p">Pressure, light, acceleration and battery state, readable from inside the box — including from Python. In a one-hour unattended recording test with the screen off, not a single record was missing.</p></div>
+  </div>
+</section>
+
+<section>
+  <h2 data-i18n="g0h">Games on the box, too</h2>
+  <p class="sec-lead" data-i18n="g0lead">The same box also plays games.</p>
+  <div class="cards">
+    <div class="card"><h3 data-i18n="g1h">Pyxel games on Android</h3><p data-i18n="g1p">On the Android box, an SDL bridge runs Pyxel games at 60 fps on a Pixel 7a. The free Android Pyxel Player, built on the same box, plays bundled games, official samples and community works from the <a href="https://github.com/kitao/pyxel-user-examples">pyxel-user-examples</a> archive. A closed test will start on Google Play.</p></div>
+  </div>
+</section>
+
+<section>
+  <h2 data-i18n="s4h">Measured numbers</h2>
+  <p class="sec-lead" data-i18n="s4lead">Numbers measured on real devices.</p>
+  <div class="stats">
+    <div class="stat"><div class="num">15.80<small> MiB</small></div><div class="cap" data-i18n="st1cap">Size of the app itself</div></div>
+    <div class="stat"><div class="num">879<small> ms</small></div><div class="cap" data-i18n="st2cap">Time to start (Pixel 3a)</div></div>
+    <div class="stat"><div class="num">37.9<small> MiB</small></div><div class="cap" data-i18n="st3cap">Memory while idle (Hako@Linux only)</div></div>
+    <div class="stat"><div class="num" data-i18n="st4num">≈50<small> hours</small></div><div class="cap" data-i18n="st4cap">Hours of measuring on a full charge (calculated)</div></div>
+  </div>
+</section>
+
+<section>
+  <h2 data-i18n="s5h">Screens</h2>
+  <p class="sec-lead" data-i18n="s5lead">The phone's screen is only for status and buttons. You operate it from a PC.</p>
+  <div class="shots">
+    <figure><img src="../hako-at-linux/status.jpg" data-i18n-alt="altShot1" alt="Hako@Linux の状態画面"><figcaption data-i18n="cap1">Status screen: the running base and how to connect.</figcaption></figure>
+    <figure><img src="../hako-at-linux/base-switch.jpg" data-i18n-alt="altShot2" alt="土台の切り替え画面"><figcaption data-i18n="cap2">Switching bases: choose Ubuntu, Alpine or Bionic.</figcaption></figure>
+    <figure><img src="../hako-at-linux/sensor.png" data-i18n-alt="altShot3" alt="センサーの現在値の表示"><figcaption data-i18n="cap3">Current sensor values: pressure, light, battery and acceleration on screen.</figcaption></figure>
+  </div>
+</section>
+
+<section>
+  <h2 data-i18n="s6h">How it works (for the technical reader)</h2>
+  <div class="tech">
+    <p data-i18n="tech1"><b>No virtual machine.</b> The phone's kernel is shared, and the bases (Ubuntu 24.04 / Alpine 3.24 / Bionic only) run inside proot. Measurements decided the split: what needs speed lives on the native Bionic side, what needs compatibility lives inside a base.</p>
+    <p data-i18n="tech2"><b>The entrance is a home-built SSH server.</b> Built with the Rust library russh: starts in 14.0 ms, waits in 2.43 MiB. Even when a base is stopped, a Bionic-side shell answers. Services (Forgejo, code-server, nginx) are not bundled; you add them from recipes with <code>hako up</code>. Binaries come from their official distributors and are verified by hash.</p>
+    <p data-i18n="tech3">Details and measurements are in the technical article <a class="tech-link" href="https://oosawak.github.io/tech/#/en/post/tech/hako-at-linux">“A Linux Box Inside Your Phone”</a>.</p>
+  </div>
+</section>
+
+
+
+</div>
+
+<section>
+  <h2>Android SDL display edition — hako＠linux.android.sdl (in testing)</h2>
+  <p class="sec-lead">An experimental edition that puts SDL2 inside the Android box and gives it a screen.</p>
+  <div class="shots">
+    <figure><img src="sdl-shot-pyxel-iso.png" alt="A Pyxel game running on the SDL display edition"><figcaption>A Pyxel game, running on the box's screen.</figcaption></figure>
+    <figure><img src="sdl-shot-lineboy.png" alt="LINE BOY running on the SDL display edition"><figcaption>LINE BOY, a game I made with Pyxel, runs too.</figcaption></figure>
+    <figure><img src="sdl-shot-msx.png" alt="An MSX emulator running on the SDL display edition"><figcaption>And an MSX emulator.</figcaption></figure>
+    <figure><img src="sdl-shot-opengl.png" alt="An OpenGL 3D app running on the SDL display edition"><figcaption>And an OpenGL (OSMesa) 3D app.</figcaption></figure>
+  </div>
+  <div class="tech">
+    <p><b>Native SDL2 display</b> — No X, no VNC: the box draws straight to its own screen, with touch buttons below the picture.</p>
+    <p><b>Measured</b> — On a Pixel 7a: 60fps display, 14–19ms tap latency, stable audio.</p>
+    <p><b>Already running</b> — Pyxel games and an MSX emulator. The MSX2+ LINE BOY ROM was made as a test ROM for this display edition.</p>
+    <p><b>Status</b> — In testing. With a screen, the box stops being only a leave-it-running server and becomes a machine you can play on.</p>
+    <p><b>OpenGL runs too</b> — With OSMesa, OpenGL 3D apps now draw on the display edition's screen. Software rendering, with the 3D entirely inside the box.</p>
+    <p><b>Now on the Mali GPU</b> — Rendering has been handed to the phone's Mali GPU: hardware 3D instead of OSMesa's software drawing. See the follow-up in <a href="posts.html">Posts</a>.</p>
+<div class="vids">
+  <figure><video src="sdl-video-before-gl.mp4" controls playsinline preload="metadata"></video><figcaption>Before OpenGL: a Pyxel game on the box's display, played through to the summit.</figcaption></figure>
+  <figure><video src="sdl-video-opengl.mp4" controls playsinline preload="metadata"></video><figcaption>With OpenGL (OSMesa): the same game, rendered in 3D.</figcaption></figure>
+</div>
+
+  </div>
+</section>
+
+<section>
+  <h2 data-i18n="n0h">What's next</h2>
+  <p class="sec-lead" data-i18n="n0lead">What we are adding from here.</p>
+  <div class="cards">
+    <div class="card"><h3 data-i18n="n1h">Wider GPU rendering</h3><p data-i18n="n1p">We will try <a href="https://github.com/bmdhacks/malisx2">MaliSX2</a>, a Vulkan driver for Mali GPUs, inside the box. With Vulkan in place, <a href="https://docs.mesa3d.org/drivers/zink.html">Zink</a> on top would bring OpenGL as well.</p></div>
+    <div class="card"><h3 data-i18n="n2h">Laravel Rust</h3><p data-i18n="n2p"><a href="https://laravel.com">Laravel Rust</a> will be bundled natively in the box. When Node is wanted, it goes through proot. We also published a <a href="https://oosawak.github.io/tech/#/post/laravel-rust-measured">measured comparison with Node</a>.</p></div>
+    <div class="card"><h3 data-i18n="n3h">Two Mac editions</h3><p data-i18n="n3p">An AI edition and an education edition. For the education edition, the goal is <a href="https://www.blender.org">Blender</a> running practically inside the box.</p></div>
+    <div class="card"><h3 data-i18n="n4h">An agent in the box</h3><p data-i18n="n4p">An agent that lives inside the box and takes on work there.</p></div>
+    <div class="card"><h3 data-i18n="n5h">A tool that makes Android environments</h3><p data-i18n="n5p">An internal tool to clone and swap Android test environments lightly, the way boxes are cloned.</p></div>
+    <div class="card"><h3 data-i18n="n6h">hako@cat, a messenger between boxes</h3><p data-i18n="n6p"><a href="https://github.com/oosawak/hako.cat">hako@cat</a> is a messenger that carries data between boxes, built on tailcat with UDP and the box mechanism added.</p></div>
+    <div class="card"><h3 data-i18n="n7h">A workplace for AI</h3><p data-i18n="n7p">As the Mac AI edition, a workplace where an AI agent can be entrusted with the terminal, the browser and the files.</p></div>
+    <div class="card"><h3 data-i18n="n8h">Android Pyxel Player</h3><p data-i18n="n8p">A free player app built on the same box technology. It plays <a href="https://play.google.com/apps/testing/com.lyre3.hako.pyxel">Pyxel games on Android</a> — bundled games, official samples and community works. A closed test is running on Google Play.</p></div>
+    <div class="card"><h3 data-i18n="n9h">A Minecraft server in the box</h3><p data-i18n="n9p">A launcher that runs a Minecraft (Paper) server inside the Android box — on Java 21, running on the box's Ubuntu base, verified on a real phone. Friends join from phones and PCs alike, and a world built on PC comes in with it: pick the folder in the PC tool, scan the QR card, and play. See <a href="https://muse.ai/s/minecraft-xiang-rantiya-shuo-34953a1b-xoa73cax0hlxny/ruVq9LOYvnp4Os1ALq1aUEaVTBdT8NP4wv-HF8qJRTg?lang=en">the plan</a>.</p></div>
+    <div class="card"><h3 data-i18n="n10h">Godot Player</h3><p data-i18n="n10p">A multi-language player that runs games written in Rust or JavaScript on Godot. Its three games already run on a retro handheld (Anbernic RG34XXSP) as ARM Linux builds, and an Android Godot Player is the goal.</p></div>
+  </div>
+  <div class="shots">
+    <figure><img src="rg34xxsp-godot-compat.jpg" alt="The Hako Godot compatibility check running on an Anbernic RG34XXSP"><figcaption>The Godot compatibility check, running on the RG34XXSP.</figcaption></figure>
+    <figure><img src="rg34xxsp-lineboy.jpg" alt="LINE BOY running on an Anbernic RG34XXSP"><figcaption>LINE BOY on the RG34XXSP.</figcaption></figure>
+  </div>
+</section>
+
+<footer><p>hako@linux by Lyre3 Games<br>
+<a href="https://oosawak.github.io/materials/hako-at-linux/">Android edition page</a> / <a href="https://oosawak.github.io/materials/hako-at-linux-mac/en.html">Mac edition page</a> / <a href="https://www.reddit.com/r/hakolinux/">r/hakolinux</a></p></footer>
+</div>
+</body>
+</html>
