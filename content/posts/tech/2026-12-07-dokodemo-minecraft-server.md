@@ -30,6 +30,8 @@ Nintendo Switch から箱のサーバーが見えて入れることを実機で�
 接続先は Java 版がポート 25565（TCP）で統合版がポート 19132（UDP）だ。\
 同じ Wi-Fi の中ではスマホの IP アドレスを指定すれば入れる。\
 
+![Minecraft 箱ランチャーの画面。Paper 26.3 の状態と接続ポートとプレイヤーの許可が出ている](tech/dokodemo-mc-launcher.png)
+
 ## 2 Switch から見えるまで
 
 統合版の接続で詰まったのは Switch からサーバーが見えない所だった。\
@@ -37,6 +39,8 @@ Nintendo Switch から箱のサーバーが見えて入れることを実機で�
 そこを通すと Switch の画面に箱のサーバーが現れた。\
 スマホと ODIN と Switch の3台が同じサーバーに入った状態を実機で確認した。\
 Java 版と統合版が同じワールドで一緒に遊べる。\
+
+![スマホと ODIN と Switch が同じサーバーにつながった所](tech/dokodemo-mc-trio.jpg)
 
 ## 3 ワールドの持ち込み
 
@@ -54,3 +58,5 @@ Java 版の ZIP はそのまま検査して送る。\
 送り先の指定は QR コードで、期限は15分にした。\
 スマホのランチャーは QR コードからワールドを受け取れる。\
 同じ Wi-Fi の中だけで使う前提の作りだ。\
+
+![HAKO World Share の画面。ワールドのフォルダを選んで送る所](tech/dokodemo-mc-worldshare.png)
