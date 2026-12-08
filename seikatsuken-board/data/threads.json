@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-08T04:57:13+09:00",
+  "generatedAt": "2026-12-08T18:57:11+09:00",
   "places": {
     "仙台": {
       "query": "仙台",
-      "fetchedAt": "2026-12-08T04:57:13+09:00",
+      "fetchedAt": "2026-12-08T18:57:11+09:00",
       "posts": [
         {
           "username": "rose201969",
@@ -445,7 +445,7 @@
     },
     "松島": {
       "query": "松島",
-      "fetchedAt": "2026-12-08T04:57:13+09:00",
+      "fetchedAt": "2026-12-08T18:57:11+09:00",
       "posts": [
         {
           "username": "hanapyon.87",
@@ -467,7 +467,7 @@
     },
     "山形": {
       "query": "山形",
-      "fetchedAt": "2026-12-08T04:57:13+09:00",
+      "fetchedAt": "2026-12-08T18:57:11+09:00",
       "posts": [
         {
           "username": "yy809141",
@@ -1419,7 +1419,7 @@
     },
     "東根": {
       "query": "東根",
-      "fetchedAt": "2026-12-08T04:57:13+09:00",
+      "fetchedAt": "2026-12-08T18:57:11+09:00",
       "posts": [
         {
           "username": "hiroshi0700",
@@ -1456,8 +1456,23 @@
     },
     "米沢": {
       "query": "米沢",
-      "fetchedAt": "2026-12-08T04:57:13+09:00",
+      "fetchedAt": "2026-12-08T18:57:11+09:00",
       "posts": [
+        {
+          "username": "iiyone2020",
+          "url": "https://www.threads.com/@iiyone2020/post/DgrrnR3kf2S",
+          "text": "🌈山形県米沢市（やまがたけん よねざわし）の道の駅米沢近くにある米沢市立第七中学校付近の景色です✨ 道路にも今は雪ありません☃️😊 #山形県米沢市 #米沢市 #道の駅米沢 #米沢市立第七中学校 #道路状況",
+          "likeCount": 2,
+          "takenAt": "2026-12-08T18:27:00+09:00",
+          "hasImage": true,
+          "imageCount": 1,
+          "promo": false,
+          "scene": true,
+          "liked": false,
+          "watched": true,
+          "community": "#山形県道路情報",
+          "spot": "米沢市"
+        },
         {
           "username": "da0510n",
           "url": "https://www.threads.com/@da0510n/post/DgOS9vQiLFA",
@@ -1598,7 +1613,7 @@
     },
     "福島": {
       "query": "福島",
-      "fetchedAt": "2026-12-08T04:57:13+09:00",
+      "fetchedAt": "2026-12-08T18:57:11+09:00",
       "posts": [
         {
           "username": "mypl.aizu",
