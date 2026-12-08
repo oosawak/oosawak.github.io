@@ -1,6 +1,6 @@
 # 通行止め情報（生活圏防災ライブボード）
 
-生成日時: 2026-12-08 08:58（日本時間）
+生成日時: 2026-12-08 09:13（日本時間）
 出典: 国土交通省 東北地方整備局 各河川国道事務所の道路規制情報ページ。
 取得に失敗した事務所は「なし」とせず、状態不明として記録する。
 
@@ -21,17 +21,15 @@
 - 状態: 取得OK
 - 記者発表の確認: OK（東北地方整備局の一覧、新着のみ72時間表示）
 - 出典ページ: https://www.thr.mlit.go.jp/yamagata/road/roadconstruction/
-- ページ更新日: 2026-12-01
+- ページ更新日: 2026-12-08
 - 【E13】東北中央自動車道(尾花沢北IC⇔舟形IC)上下線夜間通行止め
   - 期間: 11月30日~12月11日 / 理由: 道路工事 / 詳細: https://www.thr.mlit.go.jp/yamagata/road/roadconstruction/
-- 【E13】東北中央自動車道(東根IC⇔村山IC)上下線夜間通行止め
-  - 期間: 1東根IC~東根北IC 12月2日)(2東根北IC~村山IC 12月3日 / 理由: 道路工事 / 詳細: https://www.thr.mlit.go.jp/yamagata/road/roadconstruction/
 - 【E13】主寝坂道路(金山北IC(仮称)~及位IC(仮称))下り線通行止め
   - 期間: 12月8日~12月9日 / 理由: 道路工事 / 詳細: https://www.thr.mlit.go.jp/yamagata/road/roadconstruction/
+- 【E13】東北中央自動車道(東根IC下りオンランプ)夜間通行止め
+  - 期間: 12月11日~12月25日 / 理由: 道路工事 / 詳細: https://www.thr.mlit.go.jp/yamagata/road/roadconstruction/
 - 【E13】東北中央自動車道(尾花沢北IC⇔川原子IC)上下線夜間通行止め
   - 期間: 12月16日~12月25日 / 理由: 道路工事 / 詳細: https://www.thr.mlit.go.jp/yamagata/road/roadconstruction/
-- 【国道47号】新庄古口道路【升形交差点~津谷交差点】 下り線夜間通行止め
-  - 期間: 12月2日~12月3日 / 理由: 道路工事 / 詳細: https://www.thr.mlit.go.jp/yamagata/road/roadconstruction/
 - 【国道47号】新庄南バイパス(新庄IC⇔鳥越交差点) 上下線夜間通行止め
   - 期間: 12月9日~12月11日 / 理由: 道路工事 / 詳細: https://www.thr.mlit.go.jp/yamagata/road/roadconstruction/
 - 【国道113号】赤湯バイパス 鍋田交差点⇔深沼交差点 上下線夜間通行止め
