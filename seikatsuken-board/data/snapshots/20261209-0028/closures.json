@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T00:15:11+09:00",
+  "generatedAt": "2026-12-09T00:13:37+09:00",
   "sources": [
     {
       "office": "仙台河川国道事務所",
@@ -53,7 +53,7 @@
       "pref": "山形県",
       "sourceUrl": "https://www.thr.mlit.go.jp/yamagata/road/roadconstruction/",
       "status": "ok",
-      "pageUpdated": "2026-12-01",
+      "pageUpdated": "2026-12-08",
       "items": [
         {
           "route": "東北中央自動車道（E13）",
@@ -62,15 +62,6 @@
           "period": "11月30日~12月11日",
           "reason": "道路工事",
           "title": "【E13】東北中央自動車道(尾花沢北IC⇔舟形IC)上下線夜間通行止め",
-          "link": "https://www.thr.mlit.go.jp/yamagata/road/roadconstruction/"
-        },
-        {
-          "route": "東北中央自動車道（E13）",
-          "section": "",
-          "type": "上下線夜間通行止め",
-          "period": "1東根IC~東根北IC 12月2日)(2東根北IC~村山IC 12月3日",
-          "reason": "道路工事",
-          "title": "【E13】東北中央自動車道(東根IC⇔村山IC)上下線夜間通行止め",
           "link": "https://www.thr.mlit.go.jp/yamagata/road/roadconstruction/"
         },
         {
@@ -85,19 +76,19 @@
         {
           "route": "東北中央自動車道（E13）",
           "section": "",
+          "type": "夜間通行止め",
+          "period": "12月11日~12月25日",
+          "reason": "道路工事",
+          "title": "【E13】東北中央自動車道(東根IC下りオンランプ)夜間通行止め",
+          "link": "https://www.thr.mlit.go.jp/yamagata/road/roadconstruction/"
+        },
+        {
+          "route": "東北中央自動車道（E13）",
+          "section": "",
           "type": "上下線夜間通行止め",
           "period": "12月16日~12月25日",
           "reason": "道路工事",
           "title": "【E13】東北中央自動車道(尾花沢北IC⇔川原子IC)上下線夜間通行止め",
-          "link": "https://www.thr.mlit.go.jp/yamagata/road/roadconstruction/"
-        },
-        {
-          "route": "新庄古口道路【升形交差点~津谷交差点】 下り線夜間通行止め",
-          "section": "",
-          "type": "夜間通行止め",
-          "period": "12月2日~12月3日",
-          "reason": "道路工事",
-          "title": "【国道47号】新庄古口道路【升形交差点~津谷交差点】 下り線夜間通行止め",
           "link": "https://www.thr.mlit.go.jp/yamagata/road/roadconstruction/"
         },
         {
@@ -106,7 +97,7 @@
           "type": "上下線夜間通行止め",
           "period": "12月9日~12月11日",
           "reason": "道路工事",
-          "title": "【国道47号】新庄南バイパス(新庄IC⇔鳥越交差点) 上下線夜間通行止め",
+          "title": "【国道47号】新庄南バイパス(福田交差点⇔鳥越交差点) 上下線夜間通行止め",
           "link": "https://www.thr.mlit.go.jp/yamagata/road/roadconstruction/"
         },
         {
