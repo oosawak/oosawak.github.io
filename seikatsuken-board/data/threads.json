@@ -1,10 +1,25 @@
 {
-  "generatedAt": "2026-12-09T09:57:16+09:00",
+  "generatedAt": "2026-12-09T16:57:13+09:00",
   "places": {
     "仙台": {
       "query": "仙台",
-      "fetchedAt": "2026-12-09T09:57:16+09:00",
+      "fetchedAt": "2026-12-09T16:57:13+09:00",
       "posts": [
+        {
+          "username": "daisuke_h21",
+          "url": "https://www.threads.com/@daisuke_h21/post/Dgt_TeaGEyf",
+          "text": "仙台 R48愛子バイパス 除雪ステーション付近 15時18分 6℃ ☂️はパラパラと断続的に降っていて寒い午後です。 空も一面灰色に覆われていて路面と同じ色をしてました。 20261209",
+          "likeCount": 27,
+          "takenAt": "2026-12-09T15:58:00+09:00",
+          "hasImage": true,
+          "imageCount": 1,
+          "promo": false,
+          "scene": true,
+          "liked": false,
+          "watched": true,
+          "community": "道路交通情報",
+          "spot": "仙台"
+        },
         {
           "username": "rose201969",
           "url": "https://www.threads.com/@rose201969/post/DgoF3Elo3Kn",
@@ -445,7 +460,7 @@
     },
     "松島": {
       "query": "松島",
-      "fetchedAt": "2026-12-09T09:57:16+09:00",
+      "fetchedAt": "2026-12-09T16:57:13+09:00",
       "posts": [
         {
           "username": "hanapyon.87",
@@ -467,7 +482,7 @@
     },
     "山形": {
       "query": "山形",
-      "fetchedAt": "2026-12-09T09:57:16+09:00",
+      "fetchedAt": "2026-12-09T16:57:13+09:00",
       "posts": [
         {
           "username": "trafficlip",
@@ -1434,7 +1449,7 @@
     },
     "東根": {
       "query": "東根",
-      "fetchedAt": "2026-12-09T09:57:16+09:00",
+      "fetchedAt": "2026-12-09T16:57:13+09:00",
       "posts": [
         {
           "username": "masa.syo",
@@ -1486,7 +1501,7 @@
     },
     "米沢": {
       "query": "米沢",
-      "fetchedAt": "2026-12-09T09:57:16+09:00",
+      "fetchedAt": "2026-12-09T16:57:13+09:00",
       "posts": [
         {
           "username": "iiyone2020",
@@ -1643,7 +1658,7 @@
     },
     "福島": {
       "query": "福島",
-      "fetchedAt": "2026-12-09T09:57:16+09:00",
+      "fetchedAt": "2026-12-09T16:57:13+09:00",
       "posts": [
         {
           "username": "mypl.aizu",
