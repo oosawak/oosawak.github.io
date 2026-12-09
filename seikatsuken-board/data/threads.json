@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-08T19:57:17+09:00",
+  "generatedAt": "2026-12-09T09:57:16+09:00",
   "places": {
     "仙台": {
       "query": "仙台",
-      "fetchedAt": "2026-12-08T19:57:17+09:00",
+      "fetchedAt": "2026-12-09T09:57:16+09:00",
       "posts": [
         {
           "username": "rose201969",
@@ -445,7 +445,7 @@
     },
     "松島": {
       "query": "松島",
-      "fetchedAt": "2026-12-08T19:57:17+09:00",
+      "fetchedAt": "2026-12-09T09:57:16+09:00",
       "posts": [
         {
           "username": "hanapyon.87",
@@ -467,7 +467,7 @@
     },
     "山形": {
       "query": "山形",
-      "fetchedAt": "2026-12-08T19:57:17+09:00",
+      "fetchedAt": "2026-12-09T09:57:16+09:00",
       "posts": [
         {
           "username": "trafficlip",
@@ -1434,8 +1434,23 @@
     },
     "東根": {
       "query": "東根",
-      "fetchedAt": "2026-12-08T19:57:17+09:00",
+      "fetchedAt": "2026-12-09T09:57:16+09:00",
       "posts": [
+        {
+          "username": "masa.syo",
+          "url": "https://www.threads.com/@masa.syo/post/DgtPwv6gS4I",
+          "text": "先程、東根13号北進車線に移動型オービスが設置されてた！？ カメラ初めて見た",
+          "likeCount": 20,
+          "takenAt": "2026-12-09T09:02:00+09:00",
+          "hasImage": true,
+          "imageCount": 1,
+          "promo": false,
+          "scene": true,
+          "liked": false,
+          "watched": true,
+          "community": "#山形県道路情報",
+          "spot": "東根"
+        },
         {
           "username": "hiroshi0700",
           "url": "https://www.threads.com/@hiroshi0700/post/Df86qYSkqgG",
@@ -1471,7 +1486,7 @@
     },
     "米沢": {
       "query": "米沢",
-      "fetchedAt": "2026-12-08T19:57:17+09:00",
+      "fetchedAt": "2026-12-09T09:57:16+09:00",
       "posts": [
         {
           "username": "iiyone2020",
@@ -1628,7 +1643,7 @@
     },
     "福島": {
       "query": "福島",
-      "fetchedAt": "2026-12-08T19:57:17+09:00",
+      "fetchedAt": "2026-12-09T09:57:16+09:00",
       "posts": [
         {
           "username": "mypl.aizu",

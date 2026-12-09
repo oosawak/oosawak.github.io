@@ -231,6 +231,9 @@ fetch_threads.py が liked と合わせて threads.json へ反映する。
   - https://www.threads.com/@fumiya1118_09/post/Df8E327kz2i
 
 ## 東根
+- [2026-12-09 09:02] @masa.syo いいね20 画像つき コミュニティ:#山形県道路情報 地名:東根
+  - 先程、東根13号北進車線に移動型オービスが設置されてた！？ カメラ初めて見た
+  - https://www.threads.com/@masa.syo/post/DgtPwv6gS4I
 
 ## 米沢
 - [2026-12-08 18:27] @iiyone2020 いいね2 画像つき コミュニティ:#山形県道路情報 地名:米沢市

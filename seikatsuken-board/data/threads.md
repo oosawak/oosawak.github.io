@@ -1,6 +1,6 @@
 # 現地の声（Threads・本人のいいね）— 生活圏防災ライブボード
 
-生成日時: 2026-12-08 19:57（日本時間）
+生成日時: 2026-12-09 09:57（日本時間）
 本人が Threads で「いいね」した投稿だけを、place-aliases.md の対応で各場所に振り分けたもの。
 正本は liked.md。地名キーワード検索による収集は 2026-11-20 に廃止した。
 
@@ -293,6 +293,9 @@
   - https://www.threads.com/@izu_mi20/post/Df7MexnD5HP
 
 ## 東根
+- [2026-12-09 09:02] @masa.syo いいね20 見張り:#山形県道路情報 地名:東根 画像つき
+  - 先程、東根13号北進車線に移動型オービスが設置されてた！？ カメラ初めて見た
+  - https://www.threads.com/@masa.syo/post/DgtPwv6gS4I
 - [2026-11-19 21:34] @hiroshi0700 いいね7 本人のいいね 地名:東根市内 画像つき
   - 東根、雪スゴいな☃️
   - https://www.threads.com/@hiroshi0700/post/Df86qYSkqgG
