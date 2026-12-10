@@ -6,6 +6,9 @@ place-aliases.md の地名に当たった投稿のうち、現地の状況を伝
 fetch_threads.py が liked と合わせて threads.json へ反映する。
 
 ## 仙台
+- [2026-12-10 22:14] @wichigo_0ly いいね320 画像つき コミュニティ:#山形県道路情報 地名:仙台
+  - いきなり降りすぎではないですか、 仙台〜⛄️❄️⋆.˚ 仙山線、大幅遅延😭 皆さん呉々もお気をつけ。。
+  - https://www.threads.com/@wichigo_0ly/post/DgxPHDxH3dV
 - [2026-12-09 15:58] @daisuke_h21 いいね27 画像つき コミュニティ:道路交通情報 地名:仙台
   - 仙台 R48愛子バイパス 除雪ステーション付近 15時18分 6℃ ☂️はパラパラと断続的に降っていて寒い午後です。 空も一面灰色に覆われていて路面と同じ色をしてました。 20261209
   - https://www.threads.com/@daisuke_h21/post/Dgt_TeaGEyf
