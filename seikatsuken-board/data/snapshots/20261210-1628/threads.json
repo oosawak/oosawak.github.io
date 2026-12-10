@@ -1,10 +1,25 @@
 {
-  "generatedAt": "2026-12-07T10:57:06+09:00",
+  "generatedAt": "2026-12-09T21:57:04+09:00",
   "places": {
     "仙台": {
       "query": "仙台",
-      "fetchedAt": "2026-12-07T10:57:06+09:00",
+      "fetchedAt": "2026-12-09T21:57:04+09:00",
       "posts": [
+        {
+          "username": "daisuke_h21",
+          "url": "https://www.threads.com/@daisuke_h21/post/Dgt_TeaGEyf",
+          "text": "仙台 R48愛子バイパス 除雪ステーション付近 15時18分 6℃ ☂️はパラパラと断続的に降っていて寒い午後です。 空も一面灰色に覆われていて路面と同じ色をしてました。 20261209",
+          "likeCount": 27,
+          "takenAt": "2026-12-09T15:58:00+09:00",
+          "hasImage": true,
+          "imageCount": 1,
+          "promo": false,
+          "scene": true,
+          "liked": false,
+          "watched": true,
+          "community": "道路交通情報",
+          "spot": "仙台"
+        },
         {
           "username": "rose201969",
           "url": "https://www.threads.com/@rose201969/post/DgoF3Elo3Kn",
@@ -445,7 +460,7 @@
     },
     "松島": {
       "query": "松島",
-      "fetchedAt": "2026-12-07T10:57:06+09:00",
+      "fetchedAt": "2026-12-09T21:57:04+09:00",
       "posts": [
         {
           "username": "hanapyon.87",
@@ -467,8 +482,53 @@
     },
     "山形": {
       "query": "山形",
-      "fetchedAt": "2026-12-07T10:57:06+09:00",
+      "fetchedAt": "2026-12-09T21:57:04+09:00",
       "posts": [
+        {
+          "username": "trafficlip",
+          "url": "https://www.threads.com/@trafficlip/post/DgujzOgmOEq",
+          "text": "#国道47号 #新庄南バイパス で交通事故実況見分 一部通行止め #trafficlip #通行止 #山形県道路情報 山形河川国道事務所などによると、山形県新庄市の国道47号[新庄酒田道路/新庄南バイパス]で、山形県警による交通事故実況見分のため、12月9日21:00から、上下線の新庄IC＝福田IC間で通行止めとなっています。 https://news.jp/i/15028953036823758",
+          "likeCount": 0,
+          "takenAt": "2026-12-09T21:17:00+09:00",
+          "hasImage": false,
+          "imageCount": 0,
+          "promo": false,
+          "scene": true,
+          "liked": false,
+          "watched": true,
+          "community": "#山形県道路情報",
+          "spot": "国道47号"
+        },
+        {
+          "username": "trafficlip",
+          "url": "https://www.threads.com/@trafficlip/post/DgrzPntmPac",
+          "text": "#国道13号 新庄市内で事故 一部通行止め #trafficlip #通行止 #山形県道路情報 山形河川国道事務所などによると、山形県新庄市の国道13号で事故が発生し、12月8日18:30から、新庄市亀割付近の上り線(南行/鳥越方面)で通行止めとなっています。 https://news.jp/i/1502981621737095393",
+          "likeCount": 0,
+          "takenAt": "2026-12-08T19:34:00+09:00",
+          "hasImage": false,
+          "imageCount": 0,
+          "promo": false,
+          "scene": true,
+          "liked": false,
+          "watched": true,
+          "community": "#山形県道路情報",
+          "spot": "国道13号"
+        },
+        {
+          "username": "yy809141",
+          "url": "https://www.threads.com/@yy809141/post/DgpaCbEgi9w",
+          "text": "日東道の「かたのりざわトンネル」 何年か前から路面が隆起してて、 それがどんどん進んでる感じがする。 補修して、なだらかな坂にされてるけど、 ちょっとしたジャンプ台みたいな感じでもある。 普通車ならまだ良い方だけど、 荷物積んでる大型車は大変でしょう。 これ、路面を平坦にしないのは、 したくても出来ない理由があるんでしょうね。 リスクがあるとか、簡単には出来ないとか。 でも、どこまで隆起するんだろ",
+          "likeCount": 22,
+          "takenAt": "2026-12-07T21:25:00+09:00",
+          "hasImage": true,
+          "imageCount": 1,
+          "promo": false,
+          "scene": true,
+          "liked": false,
+          "watched": true,
+          "community": "#山形県道路情報",
+          "spot": "山形"
+        },
         {
           "username": "tc_highway",
           "url": "https://www.threads.com/@tc_highway/post/Dgm6Kofk4A0",
@@ -1404,8 +1464,23 @@
     },
     "東根": {
       "query": "東根",
-      "fetchedAt": "2026-12-07T10:57:06+09:00",
+      "fetchedAt": "2026-12-09T21:57:04+09:00",
       "posts": [
+        {
+          "username": "masa.syo",
+          "url": "https://www.threads.com/@masa.syo/post/DgtPwv6gS4I",
+          "text": "先程、東根13号北進車線に移動型オービスが設置されてた！？ カメラ初めて見た",
+          "likeCount": 20,
+          "takenAt": "2026-12-09T09:02:00+09:00",
+          "hasImage": true,
+          "imageCount": 1,
+          "promo": false,
+          "scene": true,
+          "liked": false,
+          "watched": true,
+          "community": "#山形県道路情報",
+          "spot": "東根"
+        },
         {
           "username": "hiroshi0700",
           "url": "https://www.threads.com/@hiroshi0700/post/Df86qYSkqgG",
@@ -1441,8 +1516,23 @@
     },
     "米沢": {
       "query": "米沢",
-      "fetchedAt": "2026-12-07T10:57:06+09:00",
+      "fetchedAt": "2026-12-09T21:57:04+09:00",
       "posts": [
+        {
+          "username": "iiyone2020",
+          "url": "https://www.threads.com/@iiyone2020/post/DgrrnR3kf2S",
+          "text": "🌈山形県米沢市（やまがたけん よねざわし）の道の駅米沢近くにある米沢市立第七中学校付近の景色です✨ 道路にも今は雪ありません☃️😊 #山形県米沢市 #米沢市 #道の駅米沢 #米沢市立第七中学校 #道路状況",
+          "likeCount": 2,
+          "takenAt": "2026-12-08T18:27:00+09:00",
+          "hasImage": true,
+          "imageCount": 1,
+          "promo": false,
+          "scene": true,
+          "liked": false,
+          "watched": true,
+          "community": "#山形県道路情報",
+          "spot": "米沢市"
+        },
         {
           "username": "da0510n",
           "url": "https://www.threads.com/@da0510n/post/DgOS9vQiLFA",
@@ -1583,8 +1673,23 @@
     },
     "福島": {
       "query": "福島",
-      "fetchedAt": "2026-12-07T10:57:06+09:00",
+      "fetchedAt": "2026-12-09T21:57:04+09:00",
       "posts": [
+        {
+          "username": "mypl.aizu",
+          "url": "https://www.threads.com/@mypl.aizu/post/DgpkZukj7FQ",
+          "text": "【会津の交通情報】12/7 21:00現在 ⚠️今朝、会津美里町橋丸の県道交差点で軽トラックとバイクが衝突する事故があり、バイクの84歳女性が亡くなりました。 交差点では一時停止と安全確認を、改めてお願いします。 🚧磐越道の夜間工事通行止め予定 ・12/8（火）21:00〜12/9（水）6:00 会津若松IC〜磐梯河東IC ・12/10（木）21:00〜12/11（金）6:00 猪苗代磐梯高原IC",
+          "likeCount": 23,
+          "takenAt": "2026-12-07T22:46:00+09:00",
+          "hasImage": false,
+          "imageCount": 0,
+          "promo": false,
+          "scene": true,
+          "liked": false,
+          "watched": true,
+          "community": "#宮城県道路情報",
+          "spot": "猪苗代"
+        },
         {
           "username": "tc_highway",
           "url": "https://www.threads.com/@tc_highway/post/DgoJWoQE7nG",
