@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-11T05:57:12+09:00",
+  "generatedAt": "2026-12-11T06:57:12+09:00",
   "places": {
     "仙台": {
       "query": "仙台",
-      "fetchedAt": "2026-12-11T05:57:12+09:00",
+      "fetchedAt": "2026-12-11T06:57:12+09:00",
       "posts": [
         {
           "username": "daisuke_h21",
@@ -475,7 +475,7 @@
     },
     "松島": {
       "query": "松島",
-      "fetchedAt": "2026-12-11T05:57:12+09:00",
+      "fetchedAt": "2026-12-11T06:57:12+09:00",
       "posts": [
         {
           "username": "hanapyon.87",
@@ -497,7 +497,7 @@
     },
     "山形": {
       "query": "山形",
-      "fetchedAt": "2026-12-11T05:57:12+09:00",
+      "fetchedAt": "2026-12-11T06:57:12+09:00",
       "posts": [
         {
           "username": "tc_highway",
@@ -1509,7 +1509,7 @@
     },
     "東根": {
       "query": "東根",
-      "fetchedAt": "2026-12-11T05:57:12+09:00",
+      "fetchedAt": "2026-12-11T06:57:12+09:00",
       "posts": [
         {
           "username": "masa.syo",
@@ -1561,7 +1561,7 @@
     },
     "米沢": {
       "query": "米沢",
-      "fetchedAt": "2026-12-11T05:57:12+09:00",
+      "fetchedAt": "2026-12-11T06:57:12+09:00",
       "posts": [
         {
           "username": "iiyone2020",
@@ -1718,8 +1718,23 @@
     },
     "福島": {
       "query": "福島",
-      "fetchedAt": "2026-12-11T05:57:12+09:00",
+      "fetchedAt": "2026-12-11T06:57:12+09:00",
       "posts": [
+        {
+          "username": "mypl.aizu",
+          "url": "https://www.threads.com/@mypl.aizu/post/DgyHbX5DwaC",
+          "text": "🚗今朝の会津の交通情報です 磐越道は小野IC〜猪苗代磐梯高原IC間の上下線で、冬用タイヤ装着規制と50キロ規制が継続中です（雪のため）。 猪苗代磐梯高原IC〜会津若松IC〜西会津IC間は規制が解除されています。 🚃JR磐越西線は津川〜馬下駅間が本日も終日運転見合わせ（落石の恐れ、代行輸送なし）。喜多方〜山都駅間の徐行運転も継続中です。 濃霧注意報も出ています。朝の運転は速度を落としてください。 会",
+          "likeCount": 7,
+          "takenAt": "2026-12-11T06:26:00+09:00",
+          "hasImage": false,
+          "imageCount": 0,
+          "promo": false,
+          "scene": true,
+          "liked": false,
+          "watched": true,
+          "community": "道路交通情報",
+          "spot": "猪苗代"
+        },
         {
           "username": "mypl.aizu",
           "url": "https://www.threads.com/@mypl.aizu/post/DgpkZukj7FQ",
