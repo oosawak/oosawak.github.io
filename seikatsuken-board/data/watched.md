@@ -70,6 +70,12 @@ fetch_threads.py が liked と合わせて threads.json へ反映する。
 ## 松島
 
 ## 山形
+- [2026-12-10 17:56] @tc_highway いいね0 コミュニティ:道路交通情報 地名:山形
+  - #冬用タイヤ規制 #山形道＝宮城/山形県内で実施 #tc_highway #宮城県道路情報 #山形県道路情報 NEXCO東日本などによると、東北南部で路面凍結のため、12月10日夕方から、山形自動車道で冬用タイヤ規制を実施しています。 https://news.jp/i/1503682010494074956
+  - https://www.threads.com/@tc_highway/post/Dgwxp0bkx85
+- [2026-12-10 17:46] @tomohisa_takeda いいね6 コミュニティ:#山形県道路情報 地名:月山道
+  - 月山道路、雪が降って視界不良です… 通行される方はお気をつけてください。
+  - https://www.threads.com/@tomohisa_takeda/post/Dgwwg3QkTjE
 - [2026-12-09 21:17] @trafficlip いいね0 コミュニティ:#山形県道路情報 地名:国道47号
   - #国道47号 #新庄南バイパス で交通事故実況見分 一部通行止め #trafficlip #通行止 #山形県道路情報 山形河川国道事務所などによると、山形県新庄市の国道47号[新庄酒田道路/新庄南バイパス]で、山形県警による交通事故実況見分のため、12月9日21:00から、上下線の新庄IC＝福田IC間で通行止めとなっています。 https://news.jp/i/15028953036823758
   - https://www.threads.com/@trafficlip/post/DgujzOgmOEq
