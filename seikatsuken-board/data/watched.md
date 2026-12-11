@@ -76,6 +76,9 @@ fetch_threads.py が liked と合わせて threads.json へ反映する。
 ## 松島
 
 ## 山形
+- [2026-12-11 18:41] @tc_highway いいね0 コミュニティ:#山形県道路情報 地名:山形
+  - #東北中央道 山形市内で故障車 一部通行止め #tc_highway #通行止 #山形県道路情報 NEXCO東日本などによると、山形県山形市の東北中央自動車道で故障車のため、12月11日17:43から、上り線(南行/かみのやま温泉方面)の山形中央IC→山形上山IC間で通行止めとなっています。 https://news.jp/i/1504055746312422302
+  - https://www.threads.com/@tc_highway/post/Dgzbnokk8P3
 - [2026-12-10 17:56] @tc_highway いいね0 コミュニティ:道路交通情報 地名:山形
   - #冬用タイヤ規制 #山形道＝宮城/山形県内で実施 #tc_highway #宮城県道路情報 #山形県道路情報 NEXCO東日本などによると、東北南部で路面凍結のため、12月10日夕方から、山形自動車道で冬用タイヤ規制を実施しています。 https://news.jp/i/1503682010494074956
   - https://www.threads.com/@tc_highway/post/Dgwxp0bkx85
