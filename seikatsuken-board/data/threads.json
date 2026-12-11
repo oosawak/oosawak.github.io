@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-11T08:57:19+09:00",
+  "generatedAt": "2026-12-11T15:58:03+09:00",
   "places": {
     "仙台": {
       "query": "仙台",
-      "fetchedAt": "2026-12-11T08:57:19+09:00",
+      "fetchedAt": "2026-12-11T15:58:03+09:00",
       "posts": [
         {
           "username": "genryuiwana",
@@ -490,7 +490,7 @@
     },
     "松島": {
       "query": "松島",
-      "fetchedAt": "2026-12-11T08:57:19+09:00",
+      "fetchedAt": "2026-12-11T15:58:03+09:00",
       "posts": [
         {
           "username": "hanapyon.87",
@@ -512,7 +512,7 @@
     },
     "山形": {
       "query": "山形",
-      "fetchedAt": "2026-12-11T08:57:19+09:00",
+      "fetchedAt": "2026-12-11T15:58:03+09:00",
       "posts": [
         {
           "username": "tc_highway",
@@ -1524,7 +1524,7 @@
     },
     "東根": {
       "query": "東根",
-      "fetchedAt": "2026-12-11T08:57:19+09:00",
+      "fetchedAt": "2026-12-11T15:58:03+09:00",
       "posts": [
         {
           "username": "masa.syo",
@@ -1576,8 +1576,23 @@
     },
     "米沢": {
       "query": "米沢",
-      "fetchedAt": "2026-12-11T08:57:19+09:00",
+      "fetchedAt": "2026-12-11T15:58:03+09:00",
       "posts": [
+        {
+          "username": "iiyone2020",
+          "url": "https://www.threads.com/@iiyone2020/post/DgzB7LXgNfF",
+          "text": "2026年12月11日（金）の山形県米沢市（やまがたけん よねざわし）の早朝の景色です😊 場所は米沢市立第一中学校近くにある住之江橋（すみのえばし）より✨ 雪の予報はなかったのですが、朝起きたらうっすらと雪が積もっていました☃️ 外に出たら顔が少し冷たくなりました🥲 #山形県米沢市 #米沢市 #住之江橋 #米沢市立第一中学校近く #朝起きたら雪",
+          "likeCount": 1,
+          "takenAt": "2026-12-11T14:57:00+09:00",
+          "hasImage": true,
+          "imageCount": 1,
+          "promo": false,
+          "scene": true,
+          "liked": false,
+          "watched": true,
+          "community": "#山形県道路情報",
+          "spot": "米沢市"
+        },
         {
           "username": "iiyone2020",
           "url": "https://www.threads.com/@iiyone2020/post/DgrrnR3kf2S",
@@ -1733,7 +1748,7 @@
     },
     "福島": {
       "query": "福島",
-      "fetchedAt": "2026-12-11T08:57:19+09:00",
+      "fetchedAt": "2026-12-11T15:58:03+09:00",
       "posts": [
         {
           "username": "tc_highway",
