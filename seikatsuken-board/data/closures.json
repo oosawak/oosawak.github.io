@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T10:43:49+09:00",
+  "generatedAt": "2026-12-11T10:58:49+09:00",
   "sources": [
     {
       "office": "仙台河川国道事務所",
@@ -53,7 +53,7 @@
       "pref": "山形県",
       "sourceUrl": "https://www.thr.mlit.go.jp/yamagata/road/roadconstruction/",
       "status": "ok",
-      "pageUpdated": "2026-12-08",
+      "pageUpdated": "2026-12-11",
       "items": [
         {
           "route": "東北中央自動車道（E13）",
@@ -89,6 +89,15 @@
           "period": "12月16日~12月25日",
           "reason": "道路工事",
           "title": "【E13】東北中央自動車道(尾花沢北IC⇔川原子IC)上下線夜間通行止め",
+          "link": "https://www.thr.mlit.go.jp/yamagata/road/roadconstruction/"
+        },
+        {
+          "route": "東北中央自動車道（E13）",
+          "section": "",
+          "type": "上下線夜間通行止め",
+          "period": "12月16日~12月18日",
+          "reason": "道路工事",
+          "title": "【E13】東北中央自動車道(東根IC⇔東根北IC)上下線夜間通行止め",
           "link": "https://www.thr.mlit.go.jp/yamagata/road/roadconstruction/"
         },
         {
