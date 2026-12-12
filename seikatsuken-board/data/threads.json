@@ -1,10 +1,25 @@
 {
-  "generatedAt": "2026-12-12T21:57:18+09:00",
+  "generatedAt": "2026-12-13T06:57:13+09:00",
   "places": {
     "仙台": {
       "query": "仙台",
-      "fetchedAt": "2026-12-12T21:57:18+09:00",
+      "fetchedAt": "2026-12-13T06:57:13+09:00",
       "posts": [
+        {
+          "username": "tc_highway",
+          "url": "https://www.threads.com/@tc_highway/post/Dg3ROfokyRX",
+          "text": "#仙台東部道路 岩沼市内で事故 通行止め解除まで長時間の見通し #tc_highway #通行止 #宮城県道路情報 NEXCO東日本などによると、12月13日04:00前、宮城県岩沼市の仙台東部道路で事故が発生し、04:24から、上下線の亘理IC＝岩沼IC間で通行止めとなっています。 https://news.jp/i/1504595921401364772",
+          "likeCount": 0,
+          "takenAt": "2026-12-13T06:28:00+09:00",
+          "hasImage": false,
+          "imageCount": 0,
+          "promo": false,
+          "scene": true,
+          "liked": false,
+          "watched": true,
+          "community": "#宮城県道路情報",
+          "spot": "仙台"
+        },
         {
           "username": "genryuiwana",
           "url": "https://www.threads.com/@genryuiwana/post/DgyPgqqkl3k",
@@ -490,7 +505,7 @@
     },
     "松島": {
       "query": "松島",
-      "fetchedAt": "2026-12-12T21:57:18+09:00",
+      "fetchedAt": "2026-12-13T06:57:13+09:00",
       "posts": [
         {
           "username": "hanapyon.87",
@@ -512,8 +527,23 @@
     },
     "山形": {
       "query": "山形",
-      "fetchedAt": "2026-12-12T21:57:18+09:00",
+      "fetchedAt": "2026-12-13T06:57:13+09:00",
       "posts": [
+        {
+          "username": "tc_highway",
+          "url": "https://www.threads.com/@tc_highway/post/Dg3Qh7EE4Ip",
+          "text": "#冬用タイヤ規制 #山形道＝宮城/山形県内で実施 #tc_highway #宮城県道路情報 #山形県道路情報 NEXCO東日本などによると、東北南部で路面凍結のため、12月12日夜遅くから、山形自動車道で冬用タイヤ規制を実施しています。 https://news.jp/i/1504594250002612871",
+          "likeCount": 0,
+          "takenAt": "2026-12-13T06:21:00+09:00",
+          "hasImage": false,
+          "imageCount": 0,
+          "promo": false,
+          "scene": true,
+          "liked": false,
+          "watched": true,
+          "community": "#山形県道路情報",
+          "spot": "山形"
+        },
         {
           "username": "tc_highway",
           "url": "https://www.threads.com/@tc_highway/post/Dg2RZvkk_Q_",
@@ -1569,7 +1599,7 @@
     },
     "東根": {
       "query": "東根",
-      "fetchedAt": "2026-12-12T21:57:18+09:00",
+      "fetchedAt": "2026-12-13T06:57:13+09:00",
       "posts": [
         {
           "username": "masa.syo",
@@ -1621,7 +1651,7 @@
     },
     "米沢": {
       "query": "米沢",
-      "fetchedAt": "2026-12-12T21:57:18+09:00",
+      "fetchedAt": "2026-12-13T06:57:13+09:00",
       "posts": [
         {
           "username": "iiyone2020",
@@ -1793,7 +1823,7 @@
     },
     "福島": {
       "query": "福島",
-      "fetchedAt": "2026-12-12T21:57:18+09:00",
+      "fetchedAt": "2026-12-13T06:57:13+09:00",
       "posts": [
         {
           "username": "tc_highway",
