@@ -6,6 +6,9 @@ place-aliases.md の地名に当たった投稿のうち、現地の状況を伝
 fetch_threads.py が liked と合わせて threads.json へ反映する。
 
 ## 仙台
+- [2026-12-13 07:29] @tc_highway いいね0 コミュニティ:#通行止 地名:仙台
+  - #仙台南部道路 太白区内で事故 一部通行止め #tc_highway #通行止 #宮城県道路情報 NEXCO東日本などによると、宮城県仙台市太白区の仙台南部道路で事故が発生し、12月13日06:55から、上下線の山田IC＝仙台南IC間で通行止めとなっています。 https://news.jp/i/1504611390191518251
+  - https://www.threads.com/@tc_highway/post/Dg3YP5pk7n-
 - [2026-12-13 06:28] @tc_highway いいね0 コミュニティ:#宮城県道路情報 地名:仙台
   - #仙台東部道路 岩沼市内で事故 通行止め解除まで長時間の見通し #tc_highway #通行止 #宮城県道路情報 NEXCO東日本などによると、12月13日04:00前、宮城県岩沼市の仙台東部道路で事故が発生し、04:24から、上下線の亘理IC＝岩沼IC間で通行止めとなっています。 https://news.jp/i/1504595921401364772
   - https://www.threads.com/@tc_highway/post/Dg3ROfokyRX
