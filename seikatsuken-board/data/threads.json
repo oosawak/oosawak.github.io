@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-11T18:57:04+09:00",
+  "generatedAt": "2026-12-12T13:57:00+09:00",
   "places": {
     "仙台": {
       "query": "仙台",
-      "fetchedAt": "2026-12-11T18:57:04+09:00",
+      "fetchedAt": "2026-12-12T13:57:00+09:00",
       "posts": [
         {
           "username": "genryuiwana",
@@ -490,7 +490,7 @@
     },
     "松島": {
       "query": "松島",
-      "fetchedAt": "2026-12-11T18:57:04+09:00",
+      "fetchedAt": "2026-12-12T13:57:00+09:00",
       "posts": [
         {
           "username": "hanapyon.87",
@@ -512,8 +512,23 @@
     },
     "山形": {
       "query": "山形",
-      "fetchedAt": "2026-12-11T18:57:04+09:00",
+      "fetchedAt": "2026-12-12T13:57:00+09:00",
       "posts": [
+        {
+          "username": "tc_highway",
+          "url": "https://www.threads.com/@tc_highway/post/Dg1cXuqE4kt",
+          "text": "#東北中央道 尾花沢新庄道路 尾花沢市内で事故 一部通行止め #tc_highway #通行止 #山形県道路情報 山形河川国道事務所などによると、山形県尾花沢市の東北中央自動車道[尾花沢新庄道路]で事故が発生し、12月12日13:00から、上り線(南行/大石田村山方面)の野黒沢IC→尾花沢IC間で通行止めとなっています。 https://news.jp/i/1504338877800906904",
+          "likeCount": 0,
+          "takenAt": "2026-12-12T13:26:00+09:00",
+          "hasImage": false,
+          "imageCount": 0,
+          "promo": false,
+          "scene": true,
+          "liked": false,
+          "watched": true,
+          "community": "#山形県道路情報",
+          "spot": "尾花沢市"
+        },
         {
           "username": "tc_highway",
           "url": "https://www.threads.com/@tc_highway/post/Dgzbnokk8P3",
@@ -1539,7 +1554,7 @@
     },
     "東根": {
       "query": "東根",
-      "fetchedAt": "2026-12-11T18:57:04+09:00",
+      "fetchedAt": "2026-12-12T13:57:00+09:00",
       "posts": [
         {
           "username": "masa.syo",
@@ -1591,7 +1606,7 @@
     },
     "米沢": {
       "query": "米沢",
-      "fetchedAt": "2026-12-11T18:57:04+09:00",
+      "fetchedAt": "2026-12-12T13:57:00+09:00",
       "posts": [
         {
           "username": "iiyone2020",
@@ -1763,7 +1778,7 @@
     },
     "福島": {
       "query": "福島",
-      "fetchedAt": "2026-12-11T18:57:04+09:00",
+      "fetchedAt": "2026-12-12T13:57:00+09:00",
       "posts": [
         {
           "username": "tc_highway",
