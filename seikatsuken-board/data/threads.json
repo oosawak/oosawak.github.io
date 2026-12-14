@@ -1,10 +1,25 @@
 {
-  "generatedAt": "2026-12-14T05:57:21+09:00",
+  "generatedAt": "2026-12-15T05:57:17+09:00",
   "places": {
     "仙台": {
       "query": "仙台",
-      "fetchedAt": "2026-12-14T05:57:21+09:00",
+      "fetchedAt": "2026-12-15T05:57:17+09:00",
       "posts": [
+        {
+          "username": "daisuke_h21",
+          "url": "https://www.threads.com/@daisuke_h21/post/Dg8QKS6GFi7",
+          "text": "仙台 北環状線折立交差点付近 04時27分 0℃ 寒い夜明け前❄️ 路面はドライで凍結はありませんでした✨ 20261215",
+          "likeCount": 41,
+          "takenAt": "2026-12-15T04:54:00+09:00",
+          "hasImage": true,
+          "imageCount": 1,
+          "promo": false,
+          "scene": true,
+          "liked": false,
+          "watched": true,
+          "community": "#宮城県道路情報",
+          "spot": "仙台"
+        },
         {
           "username": "daisuke_h21",
           "url": "https://www.threads.com/@daisuke_h21/post/Dg5rBecAHdE",
@@ -535,7 +550,7 @@
     },
     "松島": {
       "query": "松島",
-      "fetchedAt": "2026-12-14T05:57:21+09:00",
+      "fetchedAt": "2026-12-15T05:57:17+09:00",
       "posts": [
         {
           "username": "hanapyon.87",
@@ -557,7 +572,7 @@
     },
     "山形": {
       "query": "山形",
-      "fetchedAt": "2026-12-14T05:57:21+09:00",
+      "fetchedAt": "2026-12-15T05:57:17+09:00",
       "posts": [
         {
           "username": "tc_highway",
@@ -1629,7 +1644,7 @@
     },
     "東根": {
       "query": "東根",
-      "fetchedAt": "2026-12-14T05:57:21+09:00",
+      "fetchedAt": "2026-12-15T05:57:17+09:00",
       "posts": [
         {
           "username": "masa.syo",
@@ -1681,7 +1696,7 @@
     },
     "米沢": {
       "query": "米沢",
-      "fetchedAt": "2026-12-14T05:57:21+09:00",
+      "fetchedAt": "2026-12-15T05:57:17+09:00",
       "posts": [
         {
           "username": "iiyone2020",
@@ -1853,7 +1868,7 @@
     },
     "福島": {
       "query": "福島",
-      "fetchedAt": "2026-12-14T05:57:21+09:00",
+      "fetchedAt": "2026-12-15T05:57:17+09:00",
       "posts": [
         {
           "username": "tc_highway",
