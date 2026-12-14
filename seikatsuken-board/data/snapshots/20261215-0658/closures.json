@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T06:43:42+09:00",
+  "generatedAt": "2026-12-15T06:43:43+09:00",
   "sources": [
     {
       "office": "仙台河川国道事務所",
@@ -43,6 +43,15 @@
           "reason": "",
           "title": "一般国道48号仙台西道路(立町トンネル下り)夜間通行止めのお知らせ",
           "link": "https://www.thr.mlit.go.jp/Bumon/kisya/kisyah/images/107454_1.pdf"
+        },
+        {
+          "route": "一般国道48号",
+          "section": "仙台西道路(立町トンネル上り)",
+          "type": "夜間通行止め",
+          "period": "記者発表（12/13に新着確認）",
+          "reason": "",
+          "title": "一般国道48号仙台西道路(立町トンネル上り)夜間通行止めのお知らせ",
+          "link": "https://www.thr.mlit.go.jp/bumon/kisya/kisyah/images/109729_1.pdf"
         }
       ],
       "error": "",
