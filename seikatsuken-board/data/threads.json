@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-15T05:57:17+09:00",
+  "generatedAt": "2026-12-15T06:57:08+09:00",
   "places": {
     "仙台": {
       "query": "仙台",
-      "fetchedAt": "2026-12-15T05:57:17+09:00",
+      "fetchedAt": "2026-12-15T06:57:08+09:00",
       "posts": [
         {
           "username": "daisuke_h21",
@@ -550,7 +550,7 @@
     },
     "松島": {
       "query": "松島",
-      "fetchedAt": "2026-12-15T05:57:17+09:00",
+      "fetchedAt": "2026-12-15T06:57:08+09:00",
       "posts": [
         {
           "username": "hanapyon.87",
@@ -572,7 +572,7 @@
     },
     "山形": {
       "query": "山形",
-      "fetchedAt": "2026-12-15T05:57:17+09:00",
+      "fetchedAt": "2026-12-15T06:57:08+09:00",
       "posts": [
         {
           "username": "tc_highway",
@@ -1644,7 +1644,7 @@
     },
     "東根": {
       "query": "東根",
-      "fetchedAt": "2026-12-15T05:57:17+09:00",
+      "fetchedAt": "2026-12-15T06:57:08+09:00",
       "posts": [
         {
           "username": "masa.syo",
@@ -1696,7 +1696,7 @@
     },
     "米沢": {
       "query": "米沢",
-      "fetchedAt": "2026-12-15T05:57:17+09:00",
+      "fetchedAt": "2026-12-15T06:57:08+09:00",
       "posts": [
         {
           "username": "iiyone2020",
@@ -1868,8 +1868,23 @@
     },
     "福島": {
       "query": "福島",
-      "fetchedAt": "2026-12-15T05:57:17+09:00",
+      "fetchedAt": "2026-12-15T06:57:08+09:00",
       "posts": [
+        {
+          "username": "trafficlip",
+          "url": "https://www.threads.com/@trafficlip/post/Dg8aNU7E8qH",
+          "text": "#国道4号 郡山市内で事故 通行止め解除まで長時間の見通し #trafficlip #通行止 #福島県道路情報 郡山国道事務所などによると、福島県郡山市の国道4号で事故が発生し、12月15日03:05から、上下線の郡山市喜久田町四十坦＝荒池下間で通行止めとなっています。 https://news.jp/i/1505319347210436839",
+          "likeCount": 3,
+          "takenAt": "2026-12-15T06:22:00+09:00",
+          "hasImage": false,
+          "imageCount": 0,
+          "promo": false,
+          "scene": true,
+          "liked": false,
+          "watched": true,
+          "community": "#通行止",
+          "spot": "福島"
+        },
         {
           "username": "tc_highway",
           "url": "https://www.threads.com/@tc_highway/post/DgyTM06E-XJ",
