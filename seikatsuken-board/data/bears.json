@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-14T07:39:48+09:00",
+ "generatedAt": "2026-12-15T07:39:56+09:00",
  "windowDays": 45,
  "sources": {
   "宮城県": {
-   "status": "unchanged",
+   "status": "ok",
    "page": "https://www.pref.miyagi.jp/soshiki/sizenhogo/r8kumamokugeki.html"
   },
   "福島県": {
@@ -12,6 +12,51 @@
   }
  },
  "records": [
+  {
+   "date": "2026-12-11",
+   "time": "15:40",
+   "pref": "宮城県",
+   "muni": "石巻市",
+   "area": "石巻市",
+   "district": "北上町十三浜",
+   "kind": "目撃",
+   "count": 1,
+   "lat": 38.564878,
+   "lon": 141.428075,
+   "urban": "住居集合地域等以外",
+   "note": null,
+   "source": "宮城県「令和8年度クマ目撃等情報」"
+  },
+  {
+   "date": "2026-12-10",
+   "time": "19:30",
+   "pref": "宮城県",
+   "muni": "大和町",
+   "area": "大和町",
+   "district": "しあわせの杜",
+   "kind": "目撃",
+   "count": 1,
+   "lat": 38.391259,
+   "lon": 140.869138,
+   "urban": "住居集合地域等",
+   "note": null,
+   "source": "宮城県「令和8年度クマ目撃等情報」"
+  },
+  {
+   "date": "2026-12-10",
+   "time": "15:55",
+   "pref": "宮城県",
+   "muni": "気仙沼市",
+   "area": "気仙沼市",
+   "district": "東新城",
+   "kind": "目撃",
+   "count": 1,
+   "lat": 38.909913,
+   "lon": 141.549681,
+   "urban": "住居集合地域等",
+   "note": null,
+   "source": "宮城県「令和8年度クマ目撃等情報」"
+  },
   {
    "date": "2026-12-08",
    "time": "23:20",
@@ -1226,36 +1271,6 @@
    "urban": "住居集合地域等",
    "note": null,
    "source": "宮城県「令和8年度クマ目撃等情報」"
-  },
-  {
-   "date": "2026-10-30",
-   "time": "22:10",
-   "pref": "宮城県",
-   "muni": "利府町",
-   "area": "利府町",
-   "district": "沢乙字北橋",
-   "kind": "目撃",
-   "count": 1,
-   "lat": 38.332292,
-   "lon": 140.972281,
-   "urban": "不明",
-   "note": null,
-   "source": "宮城県「令和8年度クマ目撃等情報」"
-  },
-  {
-   "date": "2026-10-30",
-   "time": "16:35",
-   "pref": "福島県",
-   "muni": "只見町",
-   "area": "只見町",
-   "district": "南会津郡只見町大字只見字下田ノ口",
-   "kind": "目撃",
-   "count": 1,
-   "lat": null,
-   "lon": null,
-   "urban": "道路脇",
-   "note": "散歩中、神社付近を徘徊する熊1頭(体長約2m)を目撃したもの。",
-   "source": "福島県クマ目撃情報（県警発表に基づく）"
   }
  ]
 }
