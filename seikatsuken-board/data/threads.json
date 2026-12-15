@@ -1,10 +1,25 @@
 {
-  "generatedAt": "2026-12-15T15:58:46+09:00",
+  "generatedAt": "2026-12-16T05:57:13+09:00",
   "places": {
     "仙台": {
       "query": "仙台",
-      "fetchedAt": "2026-12-15T15:58:46+09:00",
+      "fetchedAt": "2026-12-16T05:57:13+09:00",
       "posts": [
+        {
+          "username": "daisuke_h21",
+          "url": "https://www.threads.com/@daisuke_h21/post/Dg-19iamKg3",
+          "text": "仙台 R48愛子バイパス〜北環状線折立交差点 04時24分 −3℃ 氷点下で突き刺さるような寒さの夜明け前。 路面はドライですが、橋の上は要注意です✨ 20261216",
+          "likeCount": 28,
+          "takenAt": "2026-12-16T05:03:00+09:00",
+          "hasImage": true,
+          "imageCount": 1,
+          "promo": false,
+          "scene": true,
+          "liked": false,
+          "watched": true,
+          "community": "#宮城県道路情報",
+          "spot": "仙台"
+        },
         {
           "username": "sanjinosuke",
           "url": "https://www.threads.com/@sanjinosuke/post/Dg8pI1fk_xO",
@@ -565,7 +580,7 @@
     },
     "松島": {
       "query": "松島",
-      "fetchedAt": "2026-12-15T15:58:46+09:00",
+      "fetchedAt": "2026-12-16T05:57:13+09:00",
       "posts": [
         {
           "username": "hanapyon.87",
@@ -587,7 +602,7 @@
     },
     "山形": {
       "query": "山形",
-      "fetchedAt": "2026-12-15T15:58:46+09:00",
+      "fetchedAt": "2026-12-16T05:57:13+09:00",
       "posts": [
         {
           "username": "tc_highway",
@@ -1674,7 +1689,7 @@
     },
     "東根": {
       "query": "東根",
-      "fetchedAt": "2026-12-15T15:58:46+09:00",
+      "fetchedAt": "2026-12-16T05:57:13+09:00",
       "posts": [
         {
           "username": "masa.syo",
@@ -1726,7 +1741,7 @@
     },
     "米沢": {
       "query": "米沢",
-      "fetchedAt": "2026-12-15T15:58:46+09:00",
+      "fetchedAt": "2026-12-16T05:57:13+09:00",
       "posts": [
         {
           "username": "iiyone2020",
@@ -1898,7 +1913,7 @@
     },
     "福島": {
       "query": "福島",
-      "fetchedAt": "2026-12-15T15:58:46+09:00",
+      "fetchedAt": "2026-12-16T05:57:13+09:00",
       "posts": [
         {
           "username": "trafficlip",
