@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T11:13:53+09:00",
+  "generatedAt": "2026-12-15T11:28:38+09:00",
   "sources": [
     {
       "office": "仙台河川国道事務所",
@@ -67,24 +67,6 @@
         {
           "route": "東北中央自動車道（E13）",
           "section": "",
-          "type": "上下線夜間通行止め",
-          "period": "11月30日~12月11日",
-          "reason": "道路工事",
-          "title": "【E13】東北中央自動車道(尾花沢北IC⇔舟形IC)上下線夜間通行止め",
-          "link": "https://www.thr.mlit.go.jp/yamagata/road/roadconstruction/"
-        },
-        {
-          "route": "主寝坂道路（E13）",
-          "section": "",
-          "type": "通行止め",
-          "period": "12月8日~12月9日",
-          "reason": "道路工事",
-          "title": "【E13】主寝坂道路(金山北IC(仮称)~及位IC(仮称))下り線通行止め",
-          "link": "https://www.thr.mlit.go.jp/yamagata/road/roadconstruction/"
-        },
-        {
-          "route": "東北中央自動車道（E13）",
-          "section": "",
           "type": "夜間通行止め",
           "period": "12月11日~12月25日",
           "reason": "道路工事",
@@ -107,24 +89,6 @@
           "period": "12月16日~12月18日",
           "reason": "道路工事",
           "title": "【E13】東北中央自動車道(東根IC⇔東根北IC)上下線夜間通行止め",
-          "link": "https://www.thr.mlit.go.jp/yamagata/road/roadconstruction/"
-        },
-        {
-          "route": "新庄南バイパス",
-          "section": "",
-          "type": "上下線夜間通行止め",
-          "period": "12月9日~12月11日",
-          "reason": "道路工事",
-          "title": "【国道47号】新庄南バイパス(福田交差点⇔鳥越交差点) 上下線夜間通行止め",
-          "link": "https://www.thr.mlit.go.jp/yamagata/road/roadconstruction/"
-        },
-        {
-          "route": "赤湯バイパス 鍋田交差点⇔深沼交差点 上下線夜間通行止め",
-          "section": "",
-          "type": "上下線夜間通行止め",
-          "period": "11月24日~12月11日",
-          "reason": "道路工事",
-          "title": "【国道113号】赤湯バイパス 鍋田交差点⇔深沼交差点 上下線夜間通行止め",
           "link": "https://www.thr.mlit.go.jp/yamagata/road/roadconstruction/"
         },
         {
