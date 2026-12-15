@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-15T14:57:22+09:00",
+  "generatedAt": "2026-12-15T14:58:24+09:00",
   "places": {
     "仙台": {
       "query": "仙台",
-      "fetchedAt": "2026-12-15T14:57:22+09:00",
+      "fetchedAt": "2026-12-15T14:58:24+09:00",
       "posts": [
         {
           "username": "sanjinosuke",
@@ -565,7 +565,7 @@
     },
     "松島": {
       "query": "松島",
-      "fetchedAt": "2026-12-15T14:57:22+09:00",
+      "fetchedAt": "2026-12-15T14:58:24+09:00",
       "posts": [
         {
           "username": "hanapyon.87",
@@ -587,7 +587,7 @@
     },
     "山形": {
       "query": "山形",
-      "fetchedAt": "2026-12-15T14:57:22+09:00",
+      "fetchedAt": "2026-12-15T14:58:24+09:00",
       "posts": [
         {
           "username": "tc_highway",
@@ -602,21 +602,6 @@
           "liked": false,
           "watched": true,
           "community": "#通行止",
-          "spot": "山形"
-        },
-        {
-          "username": "nobu1966a",
-          "url": "https://www.threads.com/@nobu1966a/post/Dg8MtgpkxFl",
-          "text": "オハヨーございます😊 今日は間違いなく凍結路だな😑 気を付けて行かねば… 山形県尾花沢、宮城県内の２回戦 出庫します！👋💨",
-          "likeCount": 73,
-          "takenAt": "2026-12-15T04:25:00+09:00",
-          "hasImage": true,
-          "imageCount": 1,
-          "promo": false,
-          "scene": true,
-          "liked": false,
-          "watched": true,
-          "community": "#宮城県道路情報",
           "spot": "山形"
         },
         {
@@ -1689,7 +1674,7 @@
     },
     "東根": {
       "query": "東根",
-      "fetchedAt": "2026-12-15T14:57:22+09:00",
+      "fetchedAt": "2026-12-15T14:58:24+09:00",
       "posts": [
         {
           "username": "masa.syo",
@@ -1741,7 +1726,7 @@
     },
     "米沢": {
       "query": "米沢",
-      "fetchedAt": "2026-12-15T14:57:22+09:00",
+      "fetchedAt": "2026-12-15T14:58:24+09:00",
       "posts": [
         {
           "username": "iiyone2020",
@@ -1913,7 +1898,7 @@
     },
     "福島": {
       "query": "福島",
-      "fetchedAt": "2026-12-15T14:57:22+09:00",
+      "fetchedAt": "2026-12-15T14:58:24+09:00",
       "posts": [
         {
           "username": "trafficlip",
