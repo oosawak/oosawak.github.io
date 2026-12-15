@@ -94,6 +94,12 @@ fetch_threads.py が liked と合わせて threads.json へ反映する。
 ## 松島
 
 ## 山形
+- [2026-12-16 06:21] @tc_highway いいね0 コミュニティ:#山形県道路情報 地名:山形
+  - #山形道 山形市内で事故 一部通行止め #tc_highway #通行止 #山形県道路情報 NEXCO東日本などによると、山形県山形市の山形自動車道で事故が発生し、12月16日05:55から、上り線(東行/山形蔵王方面)の山形JCT→山形北IC間で通行止めとなっています。 https://news.jp/i/1505680990582980841
+  - https://www.threads.com/@tc_highway/post/Dg--0NXk6bH
+- [2026-12-16 06:12] @tomohisa_takeda いいね7 画像つき コミュニティ:#山形県道路情報 地名:山形
+  - 山形道上り、山形ジャンクションから山形北が通行止め…
+  - https://www.threads.com/@tomohisa_takeda/post/Dg-92vLn-Lx
 - [2026-12-15 14:17] @tc_highway いいね1 コミュニティ:#通行止 地名:山形
   - #山形道 鶴岡市内で事故復旧緊急工事 一部通行止め #tc_highway #通行止 #山形県道路情報 NEXCO東日本などによると、12月15日12:00過ぎ、山形県鶴岡市の山形自動車道で発生した事故の復旧緊急工事のため、14:00から、上下線の湯殿山IC＝庄内あさひIC間で通行止めとなっています。 https://news.jp/i/1505438793281339458
   - https://www.threads.com/@tc_highway/post/Dg9QivJkxMs

@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-16T05:57:13+09:00",
+  "generatedAt": "2026-12-16T06:57:10+09:00",
   "places": {
     "仙台": {
       "query": "仙台",
-      "fetchedAt": "2026-12-16T05:57:13+09:00",
+      "fetchedAt": "2026-12-16T06:57:10+09:00",
       "posts": [
         {
           "username": "daisuke_h21",
@@ -580,7 +580,7 @@
     },
     "松島": {
       "query": "松島",
-      "fetchedAt": "2026-12-16T05:57:13+09:00",
+      "fetchedAt": "2026-12-16T06:57:10+09:00",
       "posts": [
         {
           "username": "hanapyon.87",
@@ -602,8 +602,38 @@
     },
     "山形": {
       "query": "山形",
-      "fetchedAt": "2026-12-16T05:57:13+09:00",
+      "fetchedAt": "2026-12-16T06:57:10+09:00",
       "posts": [
+        {
+          "username": "tc_highway",
+          "url": "https://www.threads.com/@tc_highway/post/Dg--0NXk6bH",
+          "text": "#山形道 山形市内で事故 一部通行止め #tc_highway #通行止 #山形県道路情報 NEXCO東日本などによると、山形県山形市の山形自動車道で事故が発生し、12月16日05:55から、上り線(東行/山形蔵王方面)の山形JCT→山形北IC間で通行止めとなっています。 https://news.jp/i/1505680990582980841",
+          "likeCount": 0,
+          "takenAt": "2026-12-16T06:21:00+09:00",
+          "hasImage": false,
+          "imageCount": 0,
+          "promo": false,
+          "scene": true,
+          "liked": false,
+          "watched": true,
+          "community": "#山形県道路情報",
+          "spot": "山形"
+        },
+        {
+          "username": "tomohisa_takeda",
+          "url": "https://www.threads.com/@tomohisa_takeda/post/Dg-92vLn-Lx",
+          "text": "山形道上り、山形ジャンクションから山形北が通行止め…",
+          "likeCount": 7,
+          "takenAt": "2026-12-16T06:12:00+09:00",
+          "hasImage": true,
+          "imageCount": 1,
+          "promo": false,
+          "scene": true,
+          "liked": false,
+          "watched": true,
+          "community": "#山形県道路情報",
+          "spot": "山形"
+        },
         {
           "username": "tc_highway",
           "url": "https://www.threads.com/@tc_highway/post/Dg9QivJkxMs",
@@ -1689,7 +1719,7 @@
     },
     "東根": {
       "query": "東根",
-      "fetchedAt": "2026-12-16T05:57:13+09:00",
+      "fetchedAt": "2026-12-16T06:57:10+09:00",
       "posts": [
         {
           "username": "masa.syo",
@@ -1741,7 +1771,7 @@
     },
     "米沢": {
       "query": "米沢",
-      "fetchedAt": "2026-12-16T05:57:13+09:00",
+      "fetchedAt": "2026-12-16T06:57:10+09:00",
       "posts": [
         {
           "username": "iiyone2020",
@@ -1913,7 +1943,7 @@
     },
     "福島": {
       "query": "福島",
-      "fetchedAt": "2026-12-16T05:57:13+09:00",
+      "fetchedAt": "2026-12-16T06:57:10+09:00",
       "posts": [
         {
           "username": "trafficlip",
