@@ -2,15 +2,15 @@
 <Report xmlns="http://xml.kishou.go.jp/jmaxml1/" xmlns:jmx="http://xml.kishou.go.jp/jmaxml1/" xmlns:jmx_add="http://xml.kishou.go.jp/jmaxml1/addition1/">
 <Control>
 <Title>気象警報・注意報（Ｈ２７）</Title>
-<DateTime>2026-12-12T19:57:48Z</DateTime>
+<DateTime>2026-12-15T19:57:41Z</DateTime>
 <Status>通常</Status>
 <EditorialOffice>山形地方気象台</EditorialOffice>
 <PublishingOffice>山形地方気象台</PublishingOffice>
 </Control>
 <Head xmlns="http://xml.kishou.go.jp/jmaxml1/informationBasis1/">
 <Title>山形県気象警報・注意報</Title>
-<ReportDateTime>2026-12-13T04:57:00+09:00</ReportDateTime>
-<TargetDateTime>2026-12-13T04:57:00+09:00</TargetDateTime>
+<ReportDateTime>2026-12-16T04:57:00+09:00</ReportDateTime>
+<TargetDateTime>2026-12-16T04:57:00+09:00</TargetDateTime>
 <EventID/>
 <InfoType>発表</InfoType>
 <Serial/>
@@ -1277,49 +1277,49 @@
 <TimeSeriesInfo>
 <TimeDefines>
 <TimeDefine timeId="1">
-<DateTime>2026-12-13T03:00:00+09:00</DateTime>
+<DateTime>2026-12-16T03:00:00+09:00</DateTime>
 <Duration>PT3H</Duration>
-<Name>１３日明け方</Name>
+<Name>１６日明け方</Name>
 </TimeDefine>
 <TimeDefine timeId="2">
-<DateTime>2026-12-13T06:00:00+09:00</DateTime>
+<DateTime>2026-12-16T06:00:00+09:00</DateTime>
 <Duration>PT3H</Duration>
-<Name>１３日朝</Name>
+<Name>１６日朝</Name>
 </TimeDefine>
 <TimeDefine timeId="3">
-<DateTime>2026-12-13T09:00:00+09:00</DateTime>
+<DateTime>2026-12-16T09:00:00+09:00</DateTime>
 <Duration>PT3H</Duration>
-<Name>１３日昼前</Name>
+<Name>１６日昼前</Name>
 </TimeDefine>
 <TimeDefine timeId="4">
-<DateTime>2026-12-13T12:00:00+09:00</DateTime>
+<DateTime>2026-12-16T12:00:00+09:00</DateTime>
 <Duration>PT3H</Duration>
-<Name>１３日昼過ぎ</Name>
+<Name>１６日昼過ぎ</Name>
 </TimeDefine>
 <TimeDefine timeId="5">
-<DateTime>2026-12-13T15:00:00+09:00</DateTime>
+<DateTime>2026-12-16T15:00:00+09:00</DateTime>
 <Duration>PT3H</Duration>
-<Name>１３日夕方</Name>
+<Name>１６日夕方</Name>
 </TimeDefine>
 <TimeDefine timeId="6">
-<DateTime>2026-12-13T18:00:00+09:00</DateTime>
+<DateTime>2026-12-16T18:00:00+09:00</DateTime>
 <Duration>PT3H</Duration>
-<Name>１３日夜のはじめ頃</Name>
+<Name>１６日夜のはじめ頃</Name>
 </TimeDefine>
 <TimeDefine timeId="7">
-<DateTime>2026-12-13T21:00:00+09:00</DateTime>
+<DateTime>2026-12-16T21:00:00+09:00</DateTime>
 <Duration>PT3H</Duration>
-<Name>１３日夜遅く</Name>
+<Name>１６日夜遅く</Name>
 </TimeDefine>
 <TimeDefine timeId="8">
-<DateTime>2026-12-14T00:00:00+09:00</DateTime>
+<DateTime>2026-12-17T00:00:00+09:00</DateTime>
 <Duration>PT3H</Duration>
-<Name>１４日未明</Name>
+<Name>１７日未明</Name>
 </TimeDefine>
 <TimeDefine timeId="9">
-<DateTime>2026-12-14T03:00:00+09:00</DateTime>
+<DateTime>2026-12-17T03:00:00+09:00</DateTime>
 <Duration>PT3H</Duration>
-<Name>１４日明け方</Name>
+<Name>１７日明け方</Name>
 </TimeDefine>
 </TimeDefines>
 <Item>
