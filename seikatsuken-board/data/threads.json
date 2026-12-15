@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-15T15:57:12+09:00",
+  "generatedAt": "2026-12-15T15:58:46+09:00",
   "places": {
     "仙台": {
       "query": "仙台",
-      "fetchedAt": "2026-12-15T15:57:12+09:00",
+      "fetchedAt": "2026-12-15T15:58:46+09:00",
       "posts": [
         {
           "username": "sanjinosuke",
@@ -565,7 +565,7 @@
     },
     "松島": {
       "query": "松島",
-      "fetchedAt": "2026-12-15T15:57:12+09:00",
+      "fetchedAt": "2026-12-15T15:58:46+09:00",
       "posts": [
         {
           "username": "hanapyon.87",
@@ -587,7 +587,7 @@
     },
     "山形": {
       "query": "山形",
-      "fetchedAt": "2026-12-15T15:57:12+09:00",
+      "fetchedAt": "2026-12-15T15:58:46+09:00",
       "posts": [
         {
           "username": "tc_highway",
@@ -603,21 +603,6 @@
           "watched": true,
           "community": "#通行止",
           "spot": "山形"
-        },
-        {
-          "username": "yy809141",
-          "url": "https://www.threads.com/@yy809141/post/Dg4pf4PgvmA",
-          "text": "今日、月山道路を走ったんですが、 雪がほんとにない。 豪雪地帯なのに、これしか雪が残ってない。 これから降るとは思うけど、少ないねぇ。 そして、雪が消えて気づいたんですが、 湯殿山トンネルの上のとこの木が めっちゃ折れて倒れてました。 明るい木の皮が見えて、ん？と思ったら デカめの木が真ん中あたりから折れて 逆さまになってた。 落雷でも受けたんでしょうか？ トンネルの入口よりも奥側の斜面なので 木",
-          "likeCount": 31,
-          "takenAt": "2026-12-13T19:32:00+09:00",
-          "hasImage": true,
-          "imageCount": 1,
-          "promo": false,
-          "scene": true,
-          "liked": false,
-          "watched": true,
-          "community": "#山形県道路情報",
-          "spot": "月山道"
         },
         {
           "username": "tc_highway",
@@ -1689,7 +1674,7 @@
     },
     "東根": {
       "query": "東根",
-      "fetchedAt": "2026-12-15T15:57:12+09:00",
+      "fetchedAt": "2026-12-15T15:58:46+09:00",
       "posts": [
         {
           "username": "masa.syo",
@@ -1741,7 +1726,7 @@
     },
     "米沢": {
       "query": "米沢",
-      "fetchedAt": "2026-12-15T15:57:12+09:00",
+      "fetchedAt": "2026-12-15T15:58:46+09:00",
       "posts": [
         {
           "username": "iiyone2020",
@@ -1913,7 +1898,7 @@
     },
     "福島": {
       "query": "福島",
-      "fetchedAt": "2026-12-15T15:57:12+09:00",
+      "fetchedAt": "2026-12-15T15:58:46+09:00",
       "posts": [
         {
           "username": "trafficlip",
