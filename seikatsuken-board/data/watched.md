@@ -319,6 +319,9 @@ fetch_threads.py が liked と合わせて threads.json へ反映する。
   - https://www.threads.com/@iiyone2020/post/Df9gEr0I6oD
 
 ## 福島
+- [2026-12-17 18:54] @tc_highway いいね1 コミュニティ:#通行止 地名:福島
+  - #常磐道 南相馬市内で故障車 一部通行止め #tc_highway #通行止 #福島県道路情報 NEXCO東日本などによると、福島県南相馬市の常磐自動車道で故障車のため、12月17日18:40から、上り線(南行/浪江方面)の相馬IC→南相馬IC間で通行止めとなっています。 https://news.jp/i/1506233212473557162
+  - https://www.threads.com/@tc_highway/post/DhC5zZ4Ewnw
 - [2026-12-17 17:46] @tc_highway いいね0 コミュニティ:#通行止 地名:福島
   - #東北道 泉崎村内で車両火災 一部通行止め #tc_highway #通行止 #福島県道路情報 NEXCO東日本などによると、12月17日17:00前、福島県泉崎村の東北自動車道で車両火災が発生し、17:30から、上り線(南行/那須方面)の矢吹IC→白河IC間で通行止めとなっています。 https://news.jp/i/1506216212258242629
   - https://www.threads.com/@tc_highway/post/DhCyC1kk3XI

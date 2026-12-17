@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-17T18:57:59+09:00",
+  "generatedAt": "2026-12-17T19:57:09+09:00",
   "places": {
     "仙台": {
       "query": "仙台",
-      "fetchedAt": "2026-12-17T18:57:59+09:00",
+      "fetchedAt": "2026-12-17T19:57:09+09:00",
       "posts": [
         {
           "username": "daisuke_h21",
@@ -580,7 +580,7 @@
     },
     "松島": {
       "query": "松島",
-      "fetchedAt": "2026-12-17T18:57:59+09:00",
+      "fetchedAt": "2026-12-17T19:57:09+09:00",
       "posts": [
         {
           "username": "hanapyon.87",
@@ -602,7 +602,7 @@
     },
     "山形": {
       "query": "山形",
-      "fetchedAt": "2026-12-17T18:57:59+09:00",
+      "fetchedAt": "2026-12-17T19:57:09+09:00",
       "posts": [
         {
           "username": "tc_highway",
@@ -1719,7 +1719,7 @@
     },
     "東根": {
       "query": "東根",
-      "fetchedAt": "2026-12-17T18:57:59+09:00",
+      "fetchedAt": "2026-12-17T19:57:09+09:00",
       "posts": [
         {
           "username": "masa.syo",
@@ -1771,7 +1771,7 @@
     },
     "米沢": {
       "query": "米沢",
-      "fetchedAt": "2026-12-17T18:57:59+09:00",
+      "fetchedAt": "2026-12-17T19:57:09+09:00",
       "posts": [
         {
           "username": "tc_highway",
@@ -1958,8 +1958,23 @@
     },
     "福島": {
       "query": "福島",
-      "fetchedAt": "2026-12-17T18:57:59+09:00",
+      "fetchedAt": "2026-12-17T19:57:09+09:00",
       "posts": [
+        {
+          "username": "tc_highway",
+          "url": "https://www.threads.com/@tc_highway/post/DhC5zZ4Ewnw",
+          "text": "#常磐道 南相馬市内で故障車 一部通行止め #tc_highway #通行止 #福島県道路情報 NEXCO東日本などによると、福島県南相馬市の常磐自動車道で故障車のため、12月17日18:40から、上り線(南行/浪江方面)の相馬IC→南相馬IC間で通行止めとなっています。 https://news.jp/i/1506233212473557162",
+          "likeCount": 1,
+          "takenAt": "2026-12-17T18:54:00+09:00",
+          "hasImage": false,
+          "imageCount": 0,
+          "promo": false,
+          "scene": true,
+          "liked": false,
+          "watched": true,
+          "community": "#通行止",
+          "spot": "福島"
+        },
         {
           "username": "tc_highway",
           "url": "https://www.threads.com/@tc_highway/post/DhCyC1kk3XI",
