@@ -316,6 +316,9 @@ fetch_threads.py が liked と合わせて threads.json へ反映する。
   - https://www.threads.com/@iiyone2020/post/Df9gEr0I6oD
 
 ## 福島
+- [2026-12-17 17:46] @tc_highway いいね0 コミュニティ:#通行止 地名:福島
+  - #東北道 泉崎村内で車両火災 一部通行止め #tc_highway #通行止 #福島県道路情報 NEXCO東日本などによると、12月17日17:00前、福島県泉崎村の東北自動車道で車両火災が発生し、17:30から、上り線(南行/那須方面)の矢吹IC→白河IC間で通行止めとなっています。 https://news.jp/i/1506216212258242629
+  - https://www.threads.com/@tc_highway/post/DhCyC1kk3XI
 - [2026-12-15 06:22] @trafficlip いいね3 コミュニティ:#通行止 地名:福島
   - #国道4号 郡山市内で事故 通行止め解除まで長時間の見通し #trafficlip #通行止 #福島県道路情報 郡山国道事務所などによると、福島県郡山市の国道4号で事故が発生し、12月15日03:05から、上下線の郡山市喜久田町四十坦＝荒池下間で通行止めとなっています。 https://news.jp/i/1505319347210436839
   - https://www.threads.com/@trafficlip/post/Dg8aNU7E8qH
