@@ -1,10 +1,25 @@
 {
-  "generatedAt": "2026-12-15T08:57:26+09:00",
+  "generatedAt": "2026-12-18T11:00:15+09:00",
   "places": {
     "仙台": {
       "query": "仙台",
-      "fetchedAt": "2026-12-15T08:57:26+09:00",
+      "fetchedAt": "2026-12-18T11:00:15+09:00",
       "posts": [
+        {
+          "username": "daisuke_h21",
+          "url": "https://www.threads.com/@daisuke_h21/post/Dg-19iamKg3",
+          "text": "仙台 R48愛子バイパス〜北環状線折立交差点 04時24分 −3℃ 氷点下で突き刺さるような寒さの夜明け前。 路面はドライですが、橋の上は要注意です✨ 20261216",
+          "likeCount": 28,
+          "takenAt": "2026-12-16T05:03:00+09:00",
+          "hasImage": true,
+          "imageCount": 1,
+          "promo": false,
+          "scene": true,
+          "liked": false,
+          "watched": true,
+          "community": "#宮城県道路情報",
+          "spot": "仙台"
+        },
         {
           "username": "sanjinosuke",
           "url": "https://www.threads.com/@sanjinosuke/post/Dg8pI1fk_xO",
@@ -565,7 +580,7 @@
     },
     "松島": {
       "query": "松島",
-      "fetchedAt": "2026-12-15T08:57:26+09:00",
+      "fetchedAt": "2026-12-18T11:00:15+09:00",
       "posts": [
         {
           "username": "hanapyon.87",
@@ -587,8 +602,68 @@
     },
     "山形": {
       "query": "山形",
-      "fetchedAt": "2026-12-15T08:57:26+09:00",
+      "fetchedAt": "2026-12-18T11:00:15+09:00",
       "posts": [
+        {
+          "username": "tc_highway",
+          "url": "https://www.threads.com/@tc_highway/post/DhEd7GHk3_l",
+          "text": "#東北中央道 福島/山形県境区間で事故 一部通行止め #tc_highway #通行止 #福島県道路情報 #山形県道路情報 福島河川国道事務所などによると、福島/山形県境区間の東北中央自動車道で事故が発生し、12月18日09:11から、上下線で一部通行止めとなっています。 https://news.jp/i/1506453480327037385",
+          "likeCount": 0,
+          "takenAt": "2026-12-18T09:29:00+09:00",
+          "hasImage": false,
+          "imageCount": 0,
+          "promo": false,
+          "scene": true,
+          "liked": false,
+          "watched": true,
+          "community": "#通行止",
+          "spot": "山形"
+        },
+        {
+          "username": "tc_highway",
+          "url": "https://www.threads.com/@tc_highway/post/Dg--0NXk6bH",
+          "text": "#山形道 山形市内で事故 一部通行止め #tc_highway #通行止 #山形県道路情報 NEXCO東日本などによると、山形県山形市の山形自動車道で事故が発生し、12月16日05:55から、上り線(東行/山形蔵王方面)の山形JCT→山形北IC間で通行止めとなっています。 https://news.jp/i/1505680990582980841",
+          "likeCount": 0,
+          "takenAt": "2026-12-16T06:21:00+09:00",
+          "hasImage": false,
+          "imageCount": 0,
+          "promo": false,
+          "scene": true,
+          "liked": false,
+          "watched": true,
+          "community": "#山形県道路情報",
+          "spot": "山形"
+        },
+        {
+          "username": "tomohisa_takeda",
+          "url": "https://www.threads.com/@tomohisa_takeda/post/Dg-92vLn-Lx",
+          "text": "山形道上り、山形ジャンクションから山形北が通行止め…",
+          "likeCount": 7,
+          "takenAt": "2026-12-16T06:12:00+09:00",
+          "hasImage": true,
+          "imageCount": 1,
+          "promo": false,
+          "scene": true,
+          "liked": false,
+          "watched": true,
+          "community": "#山形県道路情報",
+          "spot": "山形"
+        },
+        {
+          "username": "tc_highway",
+          "url": "https://www.threads.com/@tc_highway/post/Dg9QivJkxMs",
+          "text": "#山形道 鶴岡市内で事故復旧緊急工事 一部通行止め #tc_highway #通行止 #山形県道路情報 NEXCO東日本などによると、12月15日12:00過ぎ、山形県鶴岡市の山形自動車道で発生した事故の復旧緊急工事のため、14:00から、上下線の湯殿山IC＝庄内あさひIC間で通行止めとなっています。 https://news.jp/i/1505438793281339458",
+          "likeCount": 1,
+          "takenAt": "2026-12-15T14:17:00+09:00",
+          "hasImage": false,
+          "imageCount": 0,
+          "promo": false,
+          "scene": true,
+          "liked": false,
+          "watched": true,
+          "community": "#通行止",
+          "spot": "山形"
+        },
         {
           "username": "tc_highway",
           "url": "https://www.threads.com/@tc_highway/post/Dg3Qh7EE4Ip",
@@ -1659,7 +1734,7 @@
     },
     "東根": {
       "query": "東根",
-      "fetchedAt": "2026-12-15T08:57:26+09:00",
+      "fetchedAt": "2026-12-18T11:00:15+09:00",
       "posts": [
         {
           "username": "masa.syo",
@@ -1711,8 +1786,38 @@
     },
     "米沢": {
       "query": "米沢",
-      "fetchedAt": "2026-12-15T08:57:26+09:00",
+      "fetchedAt": "2026-12-18T11:00:15+09:00",
       "posts": [
+        {
+          "username": "tomohisa_takeda",
+          "url": "https://www.threads.com/@tomohisa_takeda/post/DhEh3-SnZv9",
+          "text": "東北中央自動車道 上り 米沢八幡原ICから福島JCT 下り 福島大笹生ICから米沢中央IC 事故のため全面通行止め、だそうです。 ご利用予定の方はご注意くださいー",
+          "likeCount": 6,
+          "takenAt": "2026-12-18T10:03:00+09:00",
+          "hasImage": false,
+          "imageCount": 0,
+          "promo": false,
+          "scene": true,
+          "liked": false,
+          "watched": true,
+          "community": "#宮城県道路情報",
+          "spot": "米沢"
+        },
+        {
+          "username": "tc_highway",
+          "url": "https://www.threads.com/@tc_highway/post/DhC3hCWE5XI",
+          "text": "#東北中央道 米沢市内で事故復旧緊急工事 一部通行止め #tc_highway #通行止 #山形県道路情報 NEXCO東日本などによると、12月17日16:00過ぎ、山形県米沢市の東北中央自動車道で発生した事故の復旧緊急工事のため、18:15から、上下線の米沢北IC＝南陽高畠IC間で通行止めとなっています。 https://news.jp/i/1506228193135559439",
+          "likeCount": 0,
+          "takenAt": "2026-12-17T18:34:00+09:00",
+          "hasImage": false,
+          "imageCount": 0,
+          "promo": false,
+          "scene": true,
+          "liked": false,
+          "watched": true,
+          "community": "#宮城県道路情報",
+          "spot": "米沢市"
+        },
         {
           "username": "iiyone2020",
           "url": "https://www.threads.com/@iiyone2020/post/DgzB7LXgNfF",
@@ -1883,8 +1988,38 @@
     },
     "福島": {
       "query": "福島",
-      "fetchedAt": "2026-12-15T08:57:26+09:00",
+      "fetchedAt": "2026-12-18T11:00:15+09:00",
       "posts": [
+        {
+          "username": "tc_highway",
+          "url": "https://www.threads.com/@tc_highway/post/DhC5zZ4Ewnw",
+          "text": "#常磐道 南相馬市内で故障車 一部通行止め #tc_highway #通行止 #福島県道路情報 NEXCO東日本などによると、福島県南相馬市の常磐自動車道で故障車のため、12月17日18:40から、上り線(南行/浪江方面)の相馬IC→南相馬IC間で通行止めとなっています。 https://news.jp/i/1506233212473557162",
+          "likeCount": 1,
+          "takenAt": "2026-12-17T18:54:00+09:00",
+          "hasImage": false,
+          "imageCount": 0,
+          "promo": false,
+          "scene": true,
+          "liked": false,
+          "watched": true,
+          "community": "#通行止",
+          "spot": "福島"
+        },
+        {
+          "username": "tc_highway",
+          "url": "https://www.threads.com/@tc_highway/post/DhCyC1kk3XI",
+          "text": "#東北道 泉崎村内で車両火災 一部通行止め #tc_highway #通行止 #福島県道路情報 NEXCO東日本などによると、12月17日17:00前、福島県泉崎村の東北自動車道で車両火災が発生し、17:30から、上り線(南行/那須方面)の矢吹IC→白河IC間で通行止めとなっています。 https://news.jp/i/1506216212258242629",
+          "likeCount": 0,
+          "takenAt": "2026-12-17T17:46:00+09:00",
+          "hasImage": false,
+          "imageCount": 0,
+          "promo": false,
+          "scene": true,
+          "liked": false,
+          "watched": true,
+          "community": "#通行止",
+          "spot": "福島"
+        },
         {
           "username": "trafficlip",
           "url": "https://www.threads.com/@trafficlip/post/Dg8aNU7E8qH",
