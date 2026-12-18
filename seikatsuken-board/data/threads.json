@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-18T09:59:39+09:00",
+  "generatedAt": "2026-12-18T11:00:15+09:00",
   "places": {
     "仙台": {
       "query": "仙台",
-      "fetchedAt": "2026-12-18T09:59:39+09:00",
+      "fetchedAt": "2026-12-18T11:00:15+09:00",
       "posts": [
         {
           "username": "daisuke_h21",
@@ -580,7 +580,7 @@
     },
     "松島": {
       "query": "松島",
-      "fetchedAt": "2026-12-18T09:59:39+09:00",
+      "fetchedAt": "2026-12-18T11:00:15+09:00",
       "posts": [
         {
           "username": "hanapyon.87",
@@ -602,7 +602,7 @@
     },
     "山形": {
       "query": "山形",
-      "fetchedAt": "2026-12-18T09:59:39+09:00",
+      "fetchedAt": "2026-12-18T11:00:15+09:00",
       "posts": [
         {
           "username": "tc_highway",
@@ -1734,7 +1734,7 @@
     },
     "東根": {
       "query": "東根",
-      "fetchedAt": "2026-12-18T09:59:39+09:00",
+      "fetchedAt": "2026-12-18T11:00:15+09:00",
       "posts": [
         {
           "username": "masa.syo",
@@ -1786,8 +1786,23 @@
     },
     "米沢": {
       "query": "米沢",
-      "fetchedAt": "2026-12-18T09:59:39+09:00",
+      "fetchedAt": "2026-12-18T11:00:15+09:00",
       "posts": [
+        {
+          "username": "tomohisa_takeda",
+          "url": "https://www.threads.com/@tomohisa_takeda/post/DhEh3-SnZv9",
+          "text": "東北中央自動車道 上り 米沢八幡原ICから福島JCT 下り 福島大笹生ICから米沢中央IC 事故のため全面通行止め、だそうです。 ご利用予定の方はご注意くださいー",
+          "likeCount": 6,
+          "takenAt": "2026-12-18T10:03:00+09:00",
+          "hasImage": false,
+          "imageCount": 0,
+          "promo": false,
+          "scene": true,
+          "liked": false,
+          "watched": true,
+          "community": "#宮城県道路情報",
+          "spot": "米沢"
+        },
         {
           "username": "tc_highway",
           "url": "https://www.threads.com/@tc_highway/post/DhC3hCWE5XI",
@@ -1973,7 +1988,7 @@
     },
     "福島": {
       "query": "福島",
-      "fetchedAt": "2026-12-18T09:59:39+09:00",
+      "fetchedAt": "2026-12-18T11:00:15+09:00",
       "posts": [
         {
           "username": "tc_highway",

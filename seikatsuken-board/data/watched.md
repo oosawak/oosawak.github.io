@@ -296,6 +296,9 @@ fetch_threads.py が liked と合わせて threads.json へ反映する。
   - https://www.threads.com/@masa.syo/post/DgtPwv6gS4I
 
 ## 米沢
+- [2026-12-18 10:03] @tomohisa_takeda いいね6 コミュニティ:#宮城県道路情報 地名:米沢
+  - 東北中央自動車道 上り 米沢八幡原ICから福島JCT 下り 福島大笹生ICから米沢中央IC 事故のため全面通行止め、だそうです。 ご利用予定の方はご注意くださいー
+  - https://www.threads.com/@tomohisa_takeda/post/DhEh3-SnZv9
 - [2026-12-17 18:34] @tc_highway いいね0 コミュニティ:#宮城県道路情報 地名:米沢市
   - #東北中央道 米沢市内で事故復旧緊急工事 一部通行止め #tc_highway #通行止 #山形県道路情報 NEXCO東日本などによると、12月17日16:00過ぎ、山形県米沢市の東北中央自動車道で発生した事故の復旧緊急工事のため、18:15から、上下線の米沢北IC＝南陽高畠IC間で通行止めとなっています。 https://news.jp/i/1506228193135559439
   - https://www.threads.com/@tc_highway/post/DhC3hCWE5XI
