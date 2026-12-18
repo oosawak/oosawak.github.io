@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-18T15:59:10+09:00",
+  "generatedAt": "2026-12-18T23:01:14+09:00",
   "places": {
     "仙台": {
       "query": "仙台",
-      "fetchedAt": "2026-12-18T15:59:10+09:00",
+      "fetchedAt": "2026-12-18T23:01:14+09:00",
       "posts": [
         {
           "username": "daisuke_h21",
@@ -580,7 +580,7 @@
     },
     "松島": {
       "query": "松島",
-      "fetchedAt": "2026-12-18T15:59:10+09:00",
+      "fetchedAt": "2026-12-18T23:01:14+09:00",
       "posts": [
         {
           "username": "hanapyon.87",
@@ -602,8 +602,23 @@
     },
     "山形": {
       "query": "山形",
-      "fetchedAt": "2026-12-18T15:59:10+09:00",
+      "fetchedAt": "2026-12-18T23:01:14+09:00",
       "posts": [
+        {
+          "username": "txnek2020",
+          "url": "https://www.threads.com/@txnek2020/post/DhFpTGdkvrQ",
+          "text": "山形市東北中央病院前の13号線バイパス。暗くて見えなかったんだろうな…。今も多分あるのでご注意を。",
+          "likeCount": 44,
+          "takenAt": "2026-12-18T20:27:00+09:00",
+          "hasImage": true,
+          "imageCount": 1,
+          "promo": false,
+          "scene": true,
+          "liked": false,
+          "watched": true,
+          "community": "#山形県道路情報",
+          "spot": "山形"
+        },
         {
           "username": "tc_highway",
           "url": "https://www.threads.com/@tc_highway/post/DhEd7GHk3_l",
@@ -1734,7 +1749,7 @@
     },
     "東根": {
       "query": "東根",
-      "fetchedAt": "2026-12-18T15:59:10+09:00",
+      "fetchedAt": "2026-12-18T23:01:14+09:00",
       "posts": [
         {
           "username": "masa.syo",
@@ -1786,7 +1801,7 @@
     },
     "米沢": {
       "query": "米沢",
-      "fetchedAt": "2026-12-18T15:59:10+09:00",
+      "fetchedAt": "2026-12-18T23:01:14+09:00",
       "posts": [
         {
           "username": "tomohisa_takeda",
@@ -1988,7 +2003,7 @@
     },
     "福島": {
       "query": "福島",
-      "fetchedAt": "2026-12-18T15:59:10+09:00",
+      "fetchedAt": "2026-12-18T23:01:14+09:00",
       "posts": [
         {
           "username": "tc_highway",
