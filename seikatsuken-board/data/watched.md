@@ -331,6 +331,9 @@ fetch_threads.py が liked と合わせて threads.json へ反映する。
   - https://www.threads.com/@iiyone2020/post/Df9gEr0I6oD
 
 ## 福島
+- [2026-12-19 14:04] @tc_highway いいね0 コミュニティ:#通行止 地名:福島
+  - #常磐道 浪江町内で故障車 一部通行止め #tc_highway #通行止 #福島県道路情報 NEXCO東日本などによると、福島県浪江町の常磐自動車道で故障車のため、12月19日13:50から、下り線(北行/相馬方面)の常磐富岡IC→南相馬IC間で通行止め、および浪江IC/常磐双葉IC/大熊ICは上り線(南行/常磐富岡方面へ)も入口閉鎖となっています。 https://news.jp/i/1506
+  - https://www.threads.com/@tc_highway/post/DhHiQpfEy76
 - [2026-12-18 15:40] @tc_highway いいね1 コミュニティ:#通行止 地名:福島
   - #常磐道 南相馬市内で衝突事故 一部通行止め #tc_highway #通行止 #福島県道路情報 NEXCO東日本などによると、福島県南相馬市の常磐自動車道で衝突事故が発生し、12月18日15:25から、上下線の常磐富岡IC＝南相馬IC間で通行止めとなっています。 https://news.jp/i/1506546937264194514
   - https://www.threads.com/@tc_highway/post/DhFIdAxk5-N
