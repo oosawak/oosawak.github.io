@@ -6,6 +6,9 @@ place-aliases.md の地名に当たった投稿のうち、現地の状況を伝
 fetch_threads.py が liked と合わせて threads.json へ反映する。
 
 ## 仙台
+- [2026-12-20 21:26] @trafficlip いいね0 コミュニティ:#宮城県道路情報 地名:仙台
+  - #国道4号 #仙台バイパス 太白区内で事故 一部通行止め #trafficlip #通行止 #宮城県道路情報 仙台河川国道事務所などによると、宮城県仙台市太白区の国道4号[仙台バイパス]で事故が発生し、12月20日20:35から、太白区鹿の又付近の上り線(南行/名取大橋方面)で通行止めとなっています。 https://news.jp/i/1507358872008115125
+  - https://www.threads.com/@trafficlip/post/DhK5pbpGPTN
 - [2026-12-20 14:54] @tc_highway いいね0 コミュニティ:#宮城県道路情報 地名:仙台
   - #IC閉鎖 #三陸道 仙台港北ICで事故 上り線出口規制 #tc_highway #宮城県道路情報 NEXCO東日本などによると、宮城県仙台市宮城野区の三陸自動車道仙台港北ICで事故が発生し、12月20日14:40から、上り線(南行/多賀城方面から)で出口閉鎖となっています。 https://news.jp/i/1507259968114639490
   - https://www.threads.com/@tc_highway/post/DhKMuUVE3NG

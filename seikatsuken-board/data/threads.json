@@ -1,10 +1,25 @@
 {
-  "generatedAt": "2026-12-20T15:57:13+09:00",
+  "generatedAt": "2026-12-20T21:57:09+09:00",
   "places": {
     "仙台": {
       "query": "仙台",
-      "fetchedAt": "2026-12-20T15:57:13+09:00",
+      "fetchedAt": "2026-12-20T21:57:09+09:00",
       "posts": [
+        {
+          "username": "trafficlip",
+          "url": "https://www.threads.com/@trafficlip/post/DhK5pbpGPTN",
+          "text": "#国道4号 #仙台バイパス 太白区内で事故 一部通行止め #trafficlip #通行止 #宮城県道路情報 仙台河川国道事務所などによると、宮城県仙台市太白区の国道4号[仙台バイパス]で事故が発生し、12月20日20:35から、太白区鹿の又付近の上り線(南行/名取大橋方面)で通行止めとなっています。 https://news.jp/i/1507358872008115125",
+          "likeCount": 0,
+          "takenAt": "2026-12-20T21:26:00+09:00",
+          "hasImage": false,
+          "imageCount": 0,
+          "promo": false,
+          "scene": true,
+          "liked": false,
+          "watched": true,
+          "community": "#宮城県道路情報",
+          "spot": "仙台"
+        },
         {
           "username": "tc_highway",
           "url": "https://www.threads.com/@tc_highway/post/DhKMuUVE3NG",
@@ -610,7 +625,7 @@
     },
     "松島": {
       "query": "松島",
-      "fetchedAt": "2026-12-20T15:57:13+09:00",
+      "fetchedAt": "2026-12-20T21:57:09+09:00",
       "posts": [
         {
           "username": "hanapyon.87",
@@ -632,7 +647,7 @@
     },
     "山形": {
       "query": "山形",
-      "fetchedAt": "2026-12-20T15:57:13+09:00",
+      "fetchedAt": "2026-12-20T21:57:09+09:00",
       "posts": [
         {
           "username": "tc_highway",
@@ -1809,7 +1824,7 @@
     },
     "東根": {
       "query": "東根",
-      "fetchedAt": "2026-12-20T15:57:13+09:00",
+      "fetchedAt": "2026-12-20T21:57:09+09:00",
       "posts": [
         {
           "username": "masa.syo",
@@ -1861,7 +1876,7 @@
     },
     "米沢": {
       "query": "米沢",
-      "fetchedAt": "2026-12-20T15:57:13+09:00",
+      "fetchedAt": "2026-12-20T21:57:09+09:00",
       "posts": [
         {
           "username": "tomohisa_takeda",
@@ -2063,7 +2078,7 @@
     },
     "福島": {
       "query": "福島",
-      "fetchedAt": "2026-12-20T15:57:13+09:00",
+      "fetchedAt": "2026-12-20T21:57:09+09:00",
       "posts": [
         {
           "username": "tc_highway",
