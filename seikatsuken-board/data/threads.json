@@ -1,10 +1,25 @@
 {
-  "generatedAt": "2026-12-20T09:57:10+09:00",
+  "generatedAt": "2026-12-20T14:57:19+09:00",
   "places": {
     "仙台": {
       "query": "仙台",
-      "fetchedAt": "2026-12-20T09:57:10+09:00",
+      "fetchedAt": "2026-12-20T14:57:19+09:00",
       "posts": [
+        {
+          "username": "tc_highway",
+          "url": "https://www.threads.com/@tc_highway/post/DhKMuUVE3NG",
+          "text": "#IC閉鎖 #三陸道 仙台港北ICで事故 上り線出口規制 #tc_highway #宮城県道路情報 NEXCO東日本などによると、宮城県仙台市宮城野区の三陸自動車道仙台港北ICで事故が発生し、12月20日14:40から、上り線(南行/多賀城方面から)で出口閉鎖となっています。 https://news.jp/i/1507259968114639490",
+          "likeCount": 0,
+          "takenAt": "2026-12-20T14:54:00+09:00",
+          "hasImage": false,
+          "imageCount": 0,
+          "promo": false,
+          "scene": true,
+          "liked": false,
+          "watched": true,
+          "community": "#宮城県道路情報",
+          "spot": "仙台"
+        },
         {
           "username": "tc_highway",
           "url": "https://www.threads.com/@tc_highway/post/DhHMnqSk3ks",
@@ -595,7 +610,7 @@
     },
     "松島": {
       "query": "松島",
-      "fetchedAt": "2026-12-20T09:57:10+09:00",
+      "fetchedAt": "2026-12-20T14:57:19+09:00",
       "posts": [
         {
           "username": "hanapyon.87",
@@ -617,7 +632,7 @@
     },
     "山形": {
       "query": "山形",
-      "fetchedAt": "2026-12-20T09:57:10+09:00",
+      "fetchedAt": "2026-12-20T14:57:19+09:00",
       "posts": [
         {
           "username": "hagamichiya",
@@ -1779,7 +1794,7 @@
     },
     "東根": {
       "query": "東根",
-      "fetchedAt": "2026-12-20T09:57:10+09:00",
+      "fetchedAt": "2026-12-20T14:57:19+09:00",
       "posts": [
         {
           "username": "masa.syo",
@@ -1831,7 +1846,7 @@
     },
     "米沢": {
       "query": "米沢",
-      "fetchedAt": "2026-12-20T09:57:10+09:00",
+      "fetchedAt": "2026-12-20T14:57:19+09:00",
       "posts": [
         {
           "username": "tomohisa_takeda",
@@ -2033,7 +2048,7 @@
     },
     "福島": {
       "query": "福島",
-      "fetchedAt": "2026-12-20T09:57:10+09:00",
+      "fetchedAt": "2026-12-20T14:57:19+09:00",
       "posts": [
         {
           "username": "tc_highway",

@@ -6,6 +6,9 @@ place-aliases.md の地名に当たった投稿のうち、現地の状況を伝
 fetch_threads.py が liked と合わせて threads.json へ反映する。
 
 ## 仙台
+- [2026-12-20 14:54] @tc_highway いいね0 コミュニティ:#宮城県道路情報 地名:仙台
+  - #IC閉鎖 #三陸道 仙台港北ICで事故 上り線出口規制 #tc_highway #宮城県道路情報 NEXCO東日本などによると、宮城県仙台市宮城野区の三陸自動車道仙台港北ICで事故が発生し、12月20日14:40から、上り線(南行/多賀城方面から)で出口閉鎖となっています。 https://news.jp/i/1507259968114639490
+  - https://www.threads.com/@tc_highway/post/DhKMuUVE3NG
 - [2026-12-19 10:55] @tc_highway いいね0 コミュニティ:#宮城県道路情報 地名:仙台
   - #仙台北部道路 大和町/富谷市境区間で事故 一部通行止め #tc_highway #通行止 #宮城県道路情報 NEXCO東日本などによると、宮城県の仙台北部道路で事故が発生し、12月19日10:40から、下り線(西行/東北道方面)の利府しらかし台IC→富谷IC間で通行止めとなっています。 https://news.jp/i/1506837603851551052
   - https://www.threads.com/@tc_highway/post/DhHMnqSk3ks
