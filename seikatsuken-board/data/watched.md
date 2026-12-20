@@ -97,6 +97,9 @@ fetch_threads.py が liked と合わせて threads.json へ反映する。
 ## 松島
 
 ## 山形
+- [2026-12-20 09:37] @hagamichiya いいね5 画像つき コミュニティ:#山形県道路情報 地名:月山道
+  - 12/20(日) #酒田市 に向かっている #月山道 は雪景色 #櫛引パーキング は、除雪前だった⁉️ ❲ #芳賀道也 #はが道也 #山形県 #参議院 #国民民主党
+  - https://www.threads.com/@hagamichiya/post/DhJogbFktqk
 - [2026-12-18 20:27] @txnek2020 いいね44 画像つき コミュニティ:#山形県道路情報 地名:山形
   - 山形市東北中央病院前の13号線バイパス。暗くて見えなかったんだろうな…。今も多分あるのでご注意を。
   - https://www.threads.com/@txnek2020/post/DhFpTGdkvrQ
