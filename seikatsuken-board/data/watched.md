@@ -100,6 +100,9 @@ fetch_threads.py が liked と合わせて threads.json へ反映する。
 ## 松島
 
 ## 山形
+- [2026-12-20 15:17] @tc_highway いいね0 コミュニティ:#通行止 地名:寒河江
+  - #山形道 寒河江市内で事故復旧緊急工事 一部通行止め #tc_highway #通行止 #山形県道路情報 NEXCO東日本などによると、12月20日13:00前、山形県寒河江市の山形自動車道で発生した事故の復旧緊急工事のため、15:00から、上下線の寒河江IC＝西川IC間で通行止めとなっています。 https://news.jp/i/1507265987225207402
+  - https://www.threads.com/@tc_highway/post/DhKPahbk5JJ
 - [2026-12-20 09:37] @hagamichiya いいね5 画像つき コミュニティ:#山形県道路情報 地名:月山道
   - 12/20(日) #酒田市 に向かっている #月山道 は雪景色 #櫛引パーキング は、除雪前だった⁉️ ❲ #芳賀道也 #はが道也 #山形県 #参議院 #国民民主党
   - https://www.threads.com/@hagamichiya/post/DhJogbFktqk
