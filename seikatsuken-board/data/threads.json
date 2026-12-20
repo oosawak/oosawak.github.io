@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-21T03:57:16+09:00",
+  "generatedAt": "2026-12-21T03:58:16+09:00",
   "places": {
     "仙台": {
       "query": "仙台",
-      "fetchedAt": "2026-12-21T03:57:16+09:00",
+      "fetchedAt": "2026-12-21T03:58:16+09:00",
       "posts": [
         {
           "username": "trafficlip",
@@ -625,7 +625,7 @@
     },
     "松島": {
       "query": "松島",
-      "fetchedAt": "2026-12-21T03:57:16+09:00",
+      "fetchedAt": "2026-12-21T03:58:16+09:00",
       "posts": [
         {
           "username": "hanapyon.87",
@@ -647,23 +647,8 @@
     },
     "山形": {
       "query": "山形",
-      "fetchedAt": "2026-12-21T03:57:16+09:00",
+      "fetchedAt": "2026-12-21T03:58:16+09:00",
       "posts": [
-        {
-          "username": "yabuki4588",
-          "url": "https://www.threads.com/@yabuki4588/post/DhKysWmjXtK",
-          "text": "東北自動車道山形自動車道雪☃️がー注意⚠️👀本線で作業中ですので注意されてください⚠️",
-          "likeCount": 10,
-          "takenAt": "2026-12-20T20:26:00+09:00",
-          "hasImage": true,
-          "imageCount": 1,
-          "promo": false,
-          "scene": true,
-          "liked": false,
-          "watched": true,
-          "community": "道路交通情報",
-          "spot": "山形"
-        },
         {
           "username": "tc_highway",
           "url": "https://www.threads.com/@tc_highway/post/DhKPahbk5JJ",
@@ -1839,7 +1824,7 @@
     },
     "東根": {
       "query": "東根",
-      "fetchedAt": "2026-12-21T03:57:16+09:00",
+      "fetchedAt": "2026-12-21T03:58:16+09:00",
       "posts": [
         {
           "username": "masa.syo",
@@ -1891,7 +1876,7 @@
     },
     "米沢": {
       "query": "米沢",
-      "fetchedAt": "2026-12-21T03:57:16+09:00",
+      "fetchedAt": "2026-12-21T03:58:16+09:00",
       "posts": [
         {
           "username": "tomohisa_takeda",
@@ -2093,7 +2078,7 @@
     },
     "福島": {
       "query": "福島",
-      "fetchedAt": "2026-12-21T03:57:16+09:00",
+      "fetchedAt": "2026-12-21T03:58:16+09:00",
       "posts": [
         {
           "username": "tc_highway",
