@@ -1,25 +1,10 @@
 {
-  "generatedAt": "2026-12-21T20:57:07+09:00",
+  "generatedAt": "2026-12-21T20:58:00+09:00",
   "places": {
     "仙台": {
       "query": "仙台",
-      "fetchedAt": "2026-12-21T20:57:07+09:00",
+      "fetchedAt": "2026-12-21T20:58:00+09:00",
       "posts": [
-        {
-          "username": "m_s20082011",
-          "url": "https://www.threads.com/@m_s20082011/post/DhNYzqvnexW",
-          "text": "今朝の東北道、仙台から福島・本宮方面へ🚗💨 あたり一面すっかり雪景色❄️ スタッドレスは履いているけど、気持ちまで滑らないように慎重に🤣 東北の冬、いよいよ本気を出してきましたね！ 今日も安全運転で仕事頑張りました💪",
-          "likeCount": 4,
-          "takenAt": "2026-12-21T20:37:00+09:00",
-          "hasImage": true,
-          "imageCount": 1,
-          "promo": false,
-          "scene": true,
-          "liked": false,
-          "watched": true,
-          "community": "#宮城県道路情報",
-          "spot": "仙台"
-        },
         {
           "username": "trafficlip",
           "url": "https://www.threads.com/@trafficlip/post/DhK5pbpGPTN",
@@ -640,7 +625,7 @@
     },
     "松島": {
       "query": "松島",
-      "fetchedAt": "2026-12-21T20:57:07+09:00",
+      "fetchedAt": "2026-12-21T20:58:00+09:00",
       "posts": [
         {
           "username": "hanapyon.87",
@@ -662,7 +647,7 @@
     },
     "山形": {
       "query": "山形",
-      "fetchedAt": "2026-12-21T20:57:07+09:00",
+      "fetchedAt": "2026-12-21T20:58:00+09:00",
       "posts": [
         {
           "username": "tc_highway",
@@ -1839,7 +1824,7 @@
     },
     "東根": {
       "query": "東根",
-      "fetchedAt": "2026-12-21T20:57:07+09:00",
+      "fetchedAt": "2026-12-21T20:58:00+09:00",
       "posts": [
         {
           "username": "masa.syo",
@@ -1891,7 +1876,7 @@
     },
     "米沢": {
       "query": "米沢",
-      "fetchedAt": "2026-12-21T20:57:07+09:00",
+      "fetchedAt": "2026-12-21T20:58:00+09:00",
       "posts": [
         {
           "username": "tomohisa_takeda",
@@ -2093,7 +2078,7 @@
     },
     "福島": {
       "query": "福島",
-      "fetchedAt": "2026-12-21T20:57:07+09:00",
+      "fetchedAt": "2026-12-21T20:58:00+09:00",
       "posts": [
         {
           "username": "tc_highway",
