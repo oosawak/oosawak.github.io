@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T07:39:55+09:00",
+ "generatedAt": "2026-12-23T07:39:51+09:00",
  "windowDays": 45,
  "sources": {
   "宮城県": {
@@ -7,11 +7,26 @@
    "page": "https://www.pref.miyagi.jp/soshiki/sizenhogo/r8kumamokugeki.html"
   },
   "福島県": {
-   "status": "ok",
+   "status": "unchanged",
    "page": "https://www.pref.fukushima.lg.jp/sec/16035b/tukinowaguma-mokugeki.html"
   }
  },
  "records": [
+  {
+   "date": "2026-12-21",
+   "time": "11:50",
+   "pref": "宮城県",
+   "muni": "気仙沼市",
+   "area": "気仙沼市",
+   "district": "滝の入",
+   "kind": "目撃",
+   "count": 1,
+   "lat": 38.914818,
+   "lon": 141.562437,
+   "urban": "住居集合地域等以外",
+   "note": null,
+   "source": "宮城県「令和8年度クマ目撃等情報」"
+  },
   {
    "date": "2026-12-17",
    "time": "15:30",
