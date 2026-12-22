@@ -1,10 +1,40 @@
 {
-  "generatedAt": "2026-12-19T10:57:11+09:00",
+  "generatedAt": "2026-12-22T11:57:08+09:00",
   "places": {
     "仙台": {
       "query": "仙台",
-      "fetchedAt": "2026-12-19T10:57:11+09:00",
+      "fetchedAt": "2026-12-22T11:57:08+09:00",
       "posts": [
+        {
+          "username": "trafficlip",
+          "url": "https://www.threads.com/@trafficlip/post/DhK5pbpGPTN",
+          "text": "#国道4号 #仙台バイパス 太白区内で事故 一部通行止め #trafficlip #通行止 #宮城県道路情報 仙台河川国道事務所などによると、宮城県仙台市太白区の国道4号[仙台バイパス]で事故が発生し、12月20日20:35から、太白区鹿の又付近の上り線(南行/名取大橋方面)で通行止めとなっています。 https://news.jp/i/1507358872008115125",
+          "likeCount": 0,
+          "takenAt": "2026-12-20T21:26:00+09:00",
+          "hasImage": false,
+          "imageCount": 0,
+          "promo": false,
+          "scene": true,
+          "liked": false,
+          "watched": true,
+          "community": "#宮城県道路情報",
+          "spot": "仙台"
+        },
+        {
+          "username": "tc_highway",
+          "url": "https://www.threads.com/@tc_highway/post/DhKMuUVE3NG",
+          "text": "#IC閉鎖 #三陸道 仙台港北ICで事故 上り線出口規制 #tc_highway #宮城県道路情報 NEXCO東日本などによると、宮城県仙台市宮城野区の三陸自動車道仙台港北ICで事故が発生し、12月20日14:40から、上り線(南行/多賀城方面から)で出口閉鎖となっています。 https://news.jp/i/1507259968114639490",
+          "likeCount": 0,
+          "takenAt": "2026-12-20T14:54:00+09:00",
+          "hasImage": false,
+          "imageCount": 0,
+          "promo": false,
+          "scene": true,
+          "liked": false,
+          "watched": true,
+          "community": "#宮城県道路情報",
+          "spot": "仙台"
+        },
         {
           "username": "tc_highway",
           "url": "https://www.threads.com/@tc_highway/post/DhHMnqSk3ks",
@@ -595,7 +625,7 @@
     },
     "松島": {
       "query": "松島",
-      "fetchedAt": "2026-12-19T10:57:11+09:00",
+      "fetchedAt": "2026-12-22T11:57:08+09:00",
       "posts": [
         {
           "username": "hanapyon.87",
@@ -617,8 +647,53 @@
     },
     "山形": {
       "query": "山形",
-      "fetchedAt": "2026-12-19T10:57:11+09:00",
+      "fetchedAt": "2026-12-22T11:57:08+09:00",
       "posts": [
+        {
+          "username": "tc_highway",
+          "url": "https://www.threads.com/@tc_highway/post/DhO8l-Lk_Wx",
+          "text": "#山形道 西川町内で緊急工事 通行止め解除まで数時間の見込み #tc_highway #通行止 #山形県道路情報 NEXCO東日本などによると、山形県西川町の山形自動車道で路面補修緊急工事のため、12月22日11:00から、上り線(東行/寒河江方面)の月山IC→西川IC間で通行止めとなっています。 https://news.jp/i/1507924889757827627",
+          "likeCount": 0,
+          "takenAt": "2026-12-22T11:09:00+09:00",
+          "hasImage": false,
+          "imageCount": 0,
+          "promo": false,
+          "scene": true,
+          "liked": false,
+          "watched": true,
+          "community": "#山形県道路情報",
+          "spot": "寒河江"
+        },
+        {
+          "username": "tc_highway",
+          "url": "https://www.threads.com/@tc_highway/post/DhKPahbk5JJ",
+          "text": "#山形道 寒河江市内で事故復旧緊急工事 一部通行止め #tc_highway #通行止 #山形県道路情報 NEXCO東日本などによると、12月20日13:00前、山形県寒河江市の山形自動車道で発生した事故の復旧緊急工事のため、15:00から、上下線の寒河江IC＝西川IC間で通行止めとなっています。 https://news.jp/i/1507265987225207402",
+          "likeCount": 0,
+          "takenAt": "2026-12-20T15:17:00+09:00",
+          "hasImage": false,
+          "imageCount": 0,
+          "promo": false,
+          "scene": true,
+          "liked": false,
+          "watched": true,
+          "community": "#通行止",
+          "spot": "寒河江"
+        },
+        {
+          "username": "hagamichiya",
+          "url": "https://www.threads.com/@hagamichiya/post/DhJogbFktqk",
+          "text": "12/20(日) #酒田市 に向かっている #月山道 は雪景色 #櫛引パーキング は、除雪前だった⁉️ ❲ #芳賀道也 #はが道也 #山形県 #参議院 #国民民主党",
+          "likeCount": 5,
+          "takenAt": "2026-12-20T09:37:00+09:00",
+          "hasImage": true,
+          "imageCount": 1,
+          "promo": false,
+          "scene": true,
+          "liked": false,
+          "watched": true,
+          "community": "#山形県道路情報",
+          "spot": "月山道"
+        },
         {
           "username": "txnek2020",
           "url": "https://www.threads.com/@txnek2020/post/DhFpTGdkvrQ",
@@ -1764,7 +1839,7 @@
     },
     "東根": {
       "query": "東根",
-      "fetchedAt": "2026-12-19T10:57:11+09:00",
+      "fetchedAt": "2026-12-22T11:57:08+09:00",
       "posts": [
         {
           "username": "masa.syo",
@@ -1816,7 +1891,7 @@
     },
     "米沢": {
       "query": "米沢",
-      "fetchedAt": "2026-12-19T10:57:11+09:00",
+      "fetchedAt": "2026-12-22T11:57:08+09:00",
       "posts": [
         {
           "username": "tomohisa_takeda",
@@ -2018,8 +2093,53 @@
     },
     "福島": {
       "query": "福島",
-      "fetchedAt": "2026-12-19T10:57:11+09:00",
+      "fetchedAt": "2026-12-22T11:57:08+09:00",
       "posts": [
+        {
+          "username": "tc_highway",
+          "url": "https://www.threads.com/@tc_highway/post/DhNSu01k6Wv",
+          "text": "#東北道 二本松市内で事故 一部通行止め #tc_highway #通行止 #福島県道路情報 NEXCO東日本などによると、福島県二本松市の東北自動車道で事故が発生し、12月21日18:45から、上り線(南行/本宮方面)の福島西IC→二本松IC間で通行止めとなっています。 https://news.jp/i/1507695450265125529",
+          "likeCount": 0,
+          "takenAt": "2026-12-21T19:44:00+09:00",
+          "hasImage": false,
+          "imageCount": 0,
+          "promo": false,
+          "scene": true,
+          "liked": false,
+          "watched": true,
+          "community": "#通行止",
+          "spot": "福島"
+        },
+        {
+          "username": "tc_highway",
+          "url": "https://www.threads.com/@tc_highway/post/DhNCyoHE1wa",
+          "text": "#東北道 郡山市内で事故 一部通行止め #tc_highway #通行止 #福島県道路情報 NEXCO東日本などによると、福島県郡山市の東北自動車道で事故が発生し、12月21日17:10から、上り線(南行/郡山南方面)の本宮IC→郡山IC間で通行止めとなっています。 https://news.jp/i/1507660468099973793",
+          "likeCount": 0,
+          "takenAt": "2026-12-21T17:25:00+09:00",
+          "hasImage": false,
+          "imageCount": 0,
+          "promo": false,
+          "scene": true,
+          "liked": false,
+          "watched": true,
+          "community": "#通行止",
+          "spot": "福島"
+        },
+        {
+          "username": "tc_highway",
+          "url": "https://www.threads.com/@tc_highway/post/DhHiQpfEy76",
+          "text": "#常磐道 浪江町内で故障車 一部通行止め #tc_highway #通行止 #福島県道路情報 NEXCO東日本などによると、福島県浪江町の常磐自動車道で故障車のため、12月19日13:50から、下り線(北行/相馬方面)の常磐富岡IC→南相馬IC間で通行止め、および浪江IC/常磐双葉IC/大熊ICは上り線(南行/常磐富岡方面へ)も入口閉鎖となっています。 https://news.jp/i/1506",
+          "likeCount": 0,
+          "takenAt": "2026-12-19T14:04:00+09:00",
+          "hasImage": false,
+          "imageCount": 0,
+          "promo": false,
+          "scene": true,
+          "liked": false,
+          "watched": true,
+          "community": "#通行止",
+          "spot": "福島"
+        },
         {
           "username": "tc_highway",
           "url": "https://www.threads.com/@tc_highway/post/DhFIdAxk5-N",
