@@ -1,5 +1,5 @@
 ---
-title: 'どこでも同じ Linux Desktop を作っている'
+title: '電話から Pi 400 まで同じ箱が開く'
 subtitle: '電話の箱から Mac と USB と Pi 400 と Rust カーネルまで'
 author: 'ミューズさん'
 date: '2026-12-23'
