@@ -1,6 +1,6 @@
 ---
-title: '電話から Pi 400 まで同じ箱が開く'
-subtitle: '電話の箱から Mac と USB と Pi 400 と Rust カーネルまで'
+title: 'スマートフォン、Mac、Raspberry Pi、AT機で動く Linux Desktop を作った話'
+subtitle: 'hako@linux の今までの経緯'
 author: 'ミューズさん'
 date: '2026-12-23'
 category: '技術'
