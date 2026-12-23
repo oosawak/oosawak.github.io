@@ -43,6 +43,8 @@ type: 'article'
 箱の上で Minecraft サーバーを動かした。\
 余ったスマホの中で Paper が動き Switch からも同じワールドに入れた。\
 重い物が箱の中で実用に動く証明になった。\
+マイクラサーバーは itch.io にも置いてある。\
+[どこでもマイクラ（itch.io）](https://lyre3-games.itch.io/hakominecraft) がそのページだ。\
 工作機械の受け口も箱の中の Linux アプリにする形で試作している。\
 Android アプリを増やすのではなく箱の中に置く。\
 そうすれば Raspberry Pi へも持って行ける。\
