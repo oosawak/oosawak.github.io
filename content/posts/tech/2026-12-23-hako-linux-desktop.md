@@ -34,6 +34,7 @@ type: 'article'
 電話のセンサーも箱の中から読めるようにした。\
 気圧と照度と加速度と電池の状態が取れる。\
 置きっぱなしの環境センサーとしても使える形になった。\
+![電話の中の箱の状態画面。Alpine が稼働中で接続情報と土台切り替えの記録が出ている](tech/hako-at-linux-status-v1.jpg)
 詳しい仕組みは前の記事に書いた。\
 [電話の中に立つ Linux の箱](https://oosawak.github.io/tech/#/post/hako-at-linux) がその記録だ。\
 
@@ -46,6 +47,8 @@ type: 'article'
 Android アプリを増やすのではなく箱の中に置く。\
 そうすれば Raspberry Pi へも持って行ける。\
 用途が増えるたびに箱の形が正しいか試される。\
+
+![スマホと ODIN と Switch が同じ Minecraft サーバーにつながった所](tech/dokodemo-mc-trio.jpg)
 
 ## Mac ではワンクリックの Linux になった
 
@@ -62,6 +65,10 @@ Mac で Linux を個人的に快適に使うためのワンクリックデスク
 共有メモリを Metal が直接読む形にして明示コピーを無くした所もある。\
 完全なゼロコピーではないのでそこは分けて書いておく。\
 3D の表示速度を上げる事には力を入れている。\
+
+![Mac 上の箱のデスクトップ。ターミナルと Firefox とファイル管理と Horizon が同時に開いている](tech/hako-mac-desktop-v1.png)
+Mac 版は itch.io に置いてある。\
+[hako@linux.mac（itch.io）](https://lyre3-games.itch.io/hakolinuxmac) から取得できる。\
 
 ## USB メモリと Pi 400 へ広げた
 
