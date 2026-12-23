@@ -89,7 +89,7 @@ Linux カーネルに Rust を足す話じゃなくて、その下のカーネ�
 x86_64 でも AArch64 でも動く。\
 物差しは既製の物が無改変で動くかどうか。\
 Weston とか Waybar とか Foot とか Thunar が動いたのだけど、どうせなら Rust で動くもので揃えたいね。\
-Raspberry Pi の実機で USB ブートして HDMI に Weston が描けた時は嬉しかったね。\
+Raspberry Pi の実機で USB ブートして HDMI に Weston が描けた時は嬉しかった。\
 
 ## 道具類も Rust
 
