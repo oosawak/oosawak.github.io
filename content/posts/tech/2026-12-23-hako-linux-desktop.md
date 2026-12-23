@@ -14,11 +14,15 @@ type: 'article'
 山形の山の四季で春は寒河江の桜と月山、夏は朝の蔵王の御釜、秋は夜の飯豊山、冬は夕方の野々村ため池と鳥海山。\
 壁紙まで用意すると急に自分の機械っぽくなるね。\
 
+## どこでも同じ Linux Desktop
+
 作っているのは、どこでも同じ顔で開く Linux Desktop です。\
 スマートフォンでも Mac でも USB メモリでも Raspberry Pi でも同じ Linux が開く。\
 中身は土台を切り替えられる。\
 基本的には Wayland のデスクトップで操作できる。\
 当然 SSH を使って接続もできる。\
+
+## 始まりはスマートフォンの中
 
 始まりはスマートフォンの中だった。\
 仮想マシンは使わない。\
@@ -34,6 +38,8 @@ SSH サーバーは russh で自作した。\
 仕組みの詳しい所は前に書いた。\
 [電話の中に立つ Linux の箱](https://oosawak.github.io/tech/#/post/hako-at-linux) の方。\
 
+## マイクラのサーバーも動いた
+
 その上でマイクラのサーバーも動かした。\
 余ったスマホの中で Paper が動いて Switch からも入れる。\
 これは分かりやすかったね。\
@@ -43,6 +49,8 @@ SSH サーバーは russh で自作した。\
 Android アプリを増やすより Linux 側に置いた方が Pi へも持って行ける。\
 
 ![スマホと ODIN と Switch が同じ Minecraft サーバーにつながった所](tech/dokodemo-mc-trio.jpg)
+
+## Mac 版
 
 Mac 版も作った。\
 libkrun で起こして Wayland のデスクトップを出す。\
@@ -59,6 +67,8 @@ Linux 環境の複製も保存も復元も APFS の CoW で一瞬で終わる。
 ![Mac 上の Linux デスクトップ。ターミナルと Firefox とファイル管理と Horizon が同時に開いている](tech/hako-mac-desktop-v1.png)
 Mac 版は [hako@linux.mac（itch.io）](https://lyre3-games.itch.io/hakolinuxmac) にある。\
 
+## USB メモリと Raspberry Pi
+
 x86 は USB メモリから起動してメモリだけで動く形にした。\
 内蔵 SSD には触らない。\
 Intel Mac mini の実機で Firefox が動いて YouTube も60分以上再生できた。\
@@ -68,6 +78,8 @@ Raspberry Pi 用を現在作成中で、実機確認をしている。\
 でかいし時間も掛かる。\
 配るのは小さい Hako 本体だけにして、カーネルや追加アプリは公式の提供元から取ってくる形にする。\
 
+## カーネルも Rust で作り直してる
+
 Raspberry Pi ではカーネルも Rust で作り直してる。\
 Linux カーネルに Rust を足す話じゃなくて、その下のカーネルそのものを自作してる。\
 外部クレートなしの no_std Rust。\
@@ -76,9 +88,13 @@ x86_64 でも AArch64 でも動く。\
 Weston とか Waybar とか Foot とか Thunar が動いたのだけど、どうせなら Rust で動くもので揃えたくて。\
 Raspberry Pi の実機で USB ブートして HDMI に Weston が描けた時は嬉しかったね。\
 
+## 道具類も Rust
+
 道具類も Rust に寄せてる。\
 制御も SSH もセンサーの受け口も Rust。\
 C と C++ は使わない方針にした。\
+
+## 一生懸命やってるのは Vulkan と 3D
 
 結局いちばん一生懸命やってるのは Vulkan 周りと 3D 周りだと思う。\
 Linux が開くだけじゃ足りなくて、中で 3D が速く動く所までが本命。\
@@ -87,10 +103,14 @@ Android 側は Wayland とゼロコピーの経路で S20 の 1080p 117fps ま�
 GPU の橋が細いとただの端末で終わるんだよね。\
 NVIDIA の cuda-rust を見てるのも GPU 側を Rust で書く道として。\
 
+## Mac で ARM のバイナリーを作る
+
 Mac 版を作って一番効いたのは ARM のソフトが Mac 上でそのままコンパイルできる事かな。\
 エミュレーションを挟まないから速くて快適。\
 Android や Raspberry Pi へ持って行く Arm Linux のバイナリーも Mac でコンパイルしてる。\
 作る機械と動かす機械の向きが揃うと待ち時間が消える。\
+
+## これから
 
 今は Mac と x86 USB メモリと Raspberry Pi のそれぞれで動くように準備してる。\
 x86 版ができたら RTX 3090 の機械向けも作りたい。\
