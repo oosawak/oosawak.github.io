@@ -73,7 +73,7 @@ Linux カーネルに Rust を足す話じゃなくて、その下のカーネ�
 外部クレートなしの no_std Rust。\
 x86_64 でも AArch64 でも動く。\
 物差しは既製の物が無改変で動くかどうか。\
-Weston とか Waybar とか Foot とか Thunar が通った。\
+Weston とか Waybar とか Foot とか Thunar が動いたのだけど、どうせなら Rust で動くもので揃えたくて。\
 Raspberry Pi の実機で USB ブートして HDMI に Weston が描けた時は嬉しかったね。\
 有線 LAN から Rust の SSH にも入れた。\
 未登録の鍵はちゃんと拒否される。\
