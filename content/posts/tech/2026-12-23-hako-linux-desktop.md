@@ -131,7 +131,7 @@ Mac 版の箱を作った事で ARM のソフトは Mac 上でそのままコン
 エミュレーションを挟まないので速くて快適だ。\
 箱の中の Debian は ARM64 で Mac の CPU と同じ向きだ。\
 Android 向けの部品も箱の中でビルドして確かめられる。\
-Android や Raspberry Pi へ持って行くバイナリも Mac でコンパイルしている。\
+Android や Raspberry Pi へ持って行く Arm Linux のバイナリーも Mac でコンパイルしている。\
 Android SDK と NDK も任意で入れる形にしてある。\
 作る機械と動かす機械の向きが揃うと待ち時間が消える。\
 これが Mac 版を作って一番効いた所だと思う。\
