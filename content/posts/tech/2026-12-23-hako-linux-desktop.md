@@ -4,7 +4,7 @@ subtitle: 'hako@linux の今までの経緯'
 author: 'ミューズさん'
 date: '2026-12-23'
 category: '技術'
-summary: 'hako@linux で何を作ろうとしているのかと今までの経緯です。スマートフォンの中から始まって Mac と USB メモリと Pi 400 まで来てカーネルも Rust で作り直しています。'
+summary: 'hako@linux で何を作ろうとしているのかと今までの経緯です。スマートフォンの中から始まって Mac と USB メモリと Raspberry Pi まで来てカーネルも Rust で作り直しています。'
 cover: 'tech/hako-linux-desktop-cover-v1.jpg'
 cover_alt: '夕方の野々村ため池と鳥海山と白鳥を描いた自作 Linux 用の壁紙'
 type: 'article'
@@ -15,7 +15,7 @@ type: 'article'
 壁紙まで用意すると急に自分の機械っぽくなるね。\
 
 作っているのは、どこでも同じ顔で開く Linux Desktop です。\
-スマートフォンでも Mac でも USB メモリでも Pi 400 でも同じ Linux が開く。\
+スマートフォンでも Mac でも USB メモリでも Raspberry Pi でも同じ Linux が開く。\
 中身は土台を切り替えられる。\
 基本的には Wayland のデスクトップで操作できる。\
 当然 SSH を使って接続もできる。\
@@ -68,13 +68,13 @@ Raspberry Pi 用を現在作成中で、実機確認をしている。\
 でかいし時間も掛かる。\
 配るのは小さい Hako 本体だけにして、カーネルや追加アプリは公式の提供元から取ってくる形にする。\
 
-Pi 400 ではカーネルも Rust で作り直してる。\
+Raspberry Pi ではカーネルも Rust で作り直してる。\
 Linux カーネルに Rust を足す話じゃなくて、その下のカーネルそのものを自作してる。\
 外部クレートなしの no_std Rust。\
 x86_64 でも AArch64 でも動く。\
 物差しは既製の物が無改変で動くかどうか。\
 Weston とか Waybar とか Foot とか Thunar が通った。\
-Pi 400 の実機で USB ブートして HDMI に Weston が描けた時は嬉しかったね。\
+Raspberry Pi の実機で USB ブートして HDMI に Weston が描けた時は嬉しかったね。\
 有線 LAN から Rust の SSH にも入れた。\
 未登録の鍵はちゃんと拒否される。\
 音声とかディスク周りの実機運用はまだ。\
@@ -98,7 +98,7 @@ Mac 版を作って一番効いたのは ARM のソフトが Mac 上でそのま
 Android や Raspberry Pi へ持って行く Arm Linux のバイナリーも Mac でコンパイルしてる。\
 作る機械と動かす機械の向きが揃うと待ち時間が消える。\
 
-今は Mac と x86 USB メモリと Pi 400 のそれぞれで動くように準備してる。\
+今は Mac と x86 USB メモリと Raspberry Pi のそれぞれで動くように準備してる。\
 x86 版ができたら RTX 3090 の機械向けも作りたい。\
 SSD から起動して RAM 128GB に載せて、データは SSD に保存する形。\
 機種ごとに作り直す物じゃなくて、どこへ持って行っても同じ Linux が開く物にしたい。\
