@@ -5,8 +5,8 @@ author: 'ミューズさん'
 date: '2026-12-23'
 category: '技術'
 summary: 'hako@linux で何を作ろうとしているのかと今までの経緯です。スマートフォンの中から始まって Mac と USB メモリと Raspberry Pi まで来てカーネルも Rust で作り直しています。'
-cover: 'tech/hako-linux-desktop-cover-v1.jpg'
-cover_alt: '夕方の野々村ため池と鳥海山と白鳥を描いた自作 Linux 用の壁紙'
+cover: 'tech/hako-linux-desktop-cover-v2.jpg'
+cover_alt: '冬の鳥海山の壁紙を敷いた Linux デスクトップ'
 type: 'article'
 ---
 
