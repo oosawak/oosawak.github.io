@@ -53,7 +53,13 @@
         "mime": "image/webp"
       },
       "i18n": {
-        "en": {}
+        "en": {
+          "title": "A Linux Desktop that runs on smartphones, Macs, Raspberry Pi and AT machines",
+          "subtitle": "How hako@linux got here",
+          "category": "Tech",
+          "summary": "What hako@linux is trying to be, and how it got here. It started inside a smartphone, came to Mac, USB sticks and Raspberry Pi, and the kernel is being rewritten in Rust.",
+          "cover_alt": "Wallpaper for my own Linux: Nonomura pond, Mt. Chokai and swans in the evening"
+        }
       }
     },
     {
