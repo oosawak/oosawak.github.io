@@ -77,5 +77,16 @@ jobs:
             git config user.name 'github-actions[bot]'
             git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
             git commit -m 'Update generated blog files'
+            # main may have moved while building (e.g. disaster-board data
+            # pushes, which do not trigger this workflow). Rebase the
+            # generated commit onto the latest main and retry instead of
+            # failing with a non-fast-forward push.
+            for attempt in 1 2 3; do
+              if git push origin HEAD:main; then
+                exit 0
+              fi
+              git fetch origin main
+              git rebase origin/main
+            done
             git push origin HEAD:main
           fi
