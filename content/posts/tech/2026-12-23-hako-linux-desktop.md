@@ -62,7 +62,7 @@ Mac 版は [hako@linux.mac（itch.io）](https://lyre3-games.itch.io/hakolinuxma
 x86 は USB メモリから起動してメモリだけで動く形にした。\
 内蔵 SSD には触らない。\
 Intel Mac mini の実機で Firefox が動いて YouTube も60分以上再生できた。\
-Pi 400 用も試作したけど実機確認はまだ残ってる。\
+Raspberry Pi 用を現在作成中で、実機確認をしている。\
 配り方は途中で変えた。\
 巨大な OS イメージを配るのはやめた。\
 でかいし時間も掛かる。\
