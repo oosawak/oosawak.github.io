@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-24T16:57:15+09:00",
+  "generatedAt": "2026-12-24T20:57:07+09:00",
   "places": {
     "仙台": {
       "query": "仙台",
-      "fetchedAt": "2026-12-24T16:57:15+09:00",
+      "fetchedAt": "2026-12-24T20:57:07+09:00",
       "posts": [
         {
           "username": "trafficlip",
@@ -625,7 +625,7 @@
     },
     "松島": {
       "query": "松島",
-      "fetchedAt": "2026-12-24T16:57:15+09:00",
+      "fetchedAt": "2026-12-24T20:57:07+09:00",
       "posts": [
         {
           "username": "hanapyon.87",
@@ -647,8 +647,23 @@
     },
     "山形": {
       "query": "山形",
-      "fetchedAt": "2026-12-24T16:57:15+09:00",
+      "fetchedAt": "2026-12-24T20:57:07+09:00",
       "posts": [
+        {
+          "username": "tc_highway",
+          "url": "https://www.threads.com/@tc_highway/post/DhVJHc7o219",
+          "text": "#東北中央道 山形市内で事故復旧緊急工事 一部通行止め #tc_highway #通行止 #山形県道路情報 NEXCO東日本などによると、山形県山形市の東北中央自動車道で発生した事故の復旧緊急工事のため、12月24日20:25から、上下線の山形上山IC＝山形中央IC間で通行止めとなっています。 https://news.jp/i/1508800333732511820",
+          "likeCount": 0,
+          "takenAt": "2026-12-24T20:54:00+09:00",
+          "hasImage": false,
+          "imageCount": 0,
+          "promo": false,
+          "scene": true,
+          "liked": false,
+          "watched": true,
+          "community": "#宮城県道路情報",
+          "spot": "山形"
+        },
         {
           "username": "tc_highway",
           "url": "https://www.threads.com/@tc_highway/post/DhUXjy6o_qJ",
@@ -1869,7 +1884,7 @@
     },
     "東根": {
       "query": "東根",
-      "fetchedAt": "2026-12-24T16:57:15+09:00",
+      "fetchedAt": "2026-12-24T20:57:07+09:00",
       "posts": [
         {
           "username": "masa.syo",
@@ -1921,7 +1936,7 @@
     },
     "米沢": {
       "query": "米沢",
-      "fetchedAt": "2026-12-24T16:57:15+09:00",
+      "fetchedAt": "2026-12-24T20:57:07+09:00",
       "posts": [
         {
           "username": "tomohisa_takeda",
@@ -2123,7 +2138,7 @@
     },
     "福島": {
       "query": "福島",
-      "fetchedAt": "2026-12-24T16:57:15+09:00",
+      "fetchedAt": "2026-12-24T20:57:07+09:00",
       "posts": [
         {
           "username": "tc_highway",
