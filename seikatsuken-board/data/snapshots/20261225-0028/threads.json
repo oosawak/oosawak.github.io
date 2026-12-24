@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-21T20:58:00+09:00",
+  "generatedAt": "2026-12-24T20:57:07+09:00",
   "places": {
     "仙台": {
       "query": "仙台",
-      "fetchedAt": "2026-12-21T20:58:00+09:00",
+      "fetchedAt": "2026-12-24T20:57:07+09:00",
       "posts": [
         {
           "username": "trafficlip",
@@ -625,7 +625,7 @@
     },
     "松島": {
       "query": "松島",
-      "fetchedAt": "2026-12-21T20:58:00+09:00",
+      "fetchedAt": "2026-12-24T20:57:07+09:00",
       "posts": [
         {
           "username": "hanapyon.87",
@@ -647,8 +647,68 @@
     },
     "山形": {
       "query": "山形",
-      "fetchedAt": "2026-12-21T20:58:00+09:00",
+      "fetchedAt": "2026-12-24T20:57:07+09:00",
       "posts": [
+        {
+          "username": "tc_highway",
+          "url": "https://www.threads.com/@tc_highway/post/DhVJHc7o219",
+          "text": "#東北中央道 山形市内で事故復旧緊急工事 一部通行止め #tc_highway #通行止 #山形県道路情報 NEXCO東日本などによると、山形県山形市の東北中央自動車道で発生した事故の復旧緊急工事のため、12月24日20:25から、上下線の山形上山IC＝山形中央IC間で通行止めとなっています。 https://news.jp/i/1508800333732511820",
+          "likeCount": 0,
+          "takenAt": "2026-12-24T20:54:00+09:00",
+          "hasImage": false,
+          "imageCount": 0,
+          "promo": false,
+          "scene": true,
+          "liked": false,
+          "watched": true,
+          "community": "#宮城県道路情報",
+          "spot": "山形"
+        },
+        {
+          "username": "tc_highway",
+          "url": "https://www.threads.com/@tc_highway/post/DhUXjy6o_qJ",
+          "text": "#東北中央道 山形市内で故障車 一部通行止め #tc_highway #通行止 #山形県道路情報 NEXCO東日本などによると、山形県山形市の東北中央自動車道で故障車のため、12月24日13:25から、下り線(北行/山形道方面)の山形中央IC→山形JCT間で通行止めとなっています。 https://news.jp/i/1508691071517344354",
+          "likeCount": 0,
+          "takenAt": "2026-12-24T13:41:00+09:00",
+          "hasImage": false,
+          "imageCount": 0,
+          "promo": false,
+          "scene": true,
+          "liked": false,
+          "watched": true,
+          "community": "#山形県道路情報",
+          "spot": "山形"
+        },
+        {
+          "username": "tc_highway",
+          "url": "https://www.threads.com/@tc_highway/post/DhS5Ykuk-Rs",
+          "text": "#東北道 #山形道 宮城県内で車両火災 一部通行止め #tc_highway #通行止 #宮城県道路情報 NEXCO東日本などによると、宮城県の東北自動車道で車両火災が発生し、12月23日23:23から、東北自動車道/山形自動車道で通行止めとなっています。 https://news.jp/i/1508484100621337453",
+          "likeCount": 0,
+          "takenAt": "2026-12-23T23:58:00+09:00",
+          "hasImage": false,
+          "imageCount": 0,
+          "promo": false,
+          "scene": true,
+          "liked": false,
+          "watched": true,
+          "community": "#宮城県道路情報",
+          "spot": "山形"
+        },
+        {
+          "username": "tc_highway",
+          "url": "https://www.threads.com/@tc_highway/post/DhO8l-Lk_Wx",
+          "text": "#山形道 西川町内で緊急工事 通行止め解除まで数時間の見込み #tc_highway #通行止 #山形県道路情報 NEXCO東日本などによると、山形県西川町の山形自動車道で路面補修緊急工事のため、12月22日11:00から、上り線(東行/寒河江方面)の月山IC→西川IC間で通行止めとなっています。 https://news.jp/i/1507924889757827627",
+          "likeCount": 0,
+          "takenAt": "2026-12-22T11:09:00+09:00",
+          "hasImage": false,
+          "imageCount": 0,
+          "promo": false,
+          "scene": true,
+          "liked": false,
+          "watched": true,
+          "community": "#山形県道路情報",
+          "spot": "寒河江"
+        },
         {
           "username": "tc_highway",
           "url": "https://www.threads.com/@tc_highway/post/DhKPahbk5JJ",
@@ -1824,7 +1884,7 @@
     },
     "東根": {
       "query": "東根",
-      "fetchedAt": "2026-12-21T20:58:00+09:00",
+      "fetchedAt": "2026-12-24T20:57:07+09:00",
       "posts": [
         {
           "username": "masa.syo",
@@ -1876,7 +1936,7 @@
     },
     "米沢": {
       "query": "米沢",
-      "fetchedAt": "2026-12-21T20:58:00+09:00",
+      "fetchedAt": "2026-12-24T20:57:07+09:00",
       "posts": [
         {
           "username": "tomohisa_takeda",
@@ -2078,8 +2138,38 @@
     },
     "福島": {
       "query": "福島",
-      "fetchedAt": "2026-12-21T20:58:00+09:00",
+      "fetchedAt": "2026-12-24T20:57:07+09:00",
       "posts": [
+        {
+          "username": "tc_highway",
+          "url": "https://www.threads.com/@tc_highway/post/DhUnR9aE1pN",
+          "text": "#常磐道 山元町内で事故復旧緊急工事 一部通行止め #tc_highway #通行止 #福島県道路情報 #宮城県道路情報 NEXCO東日本などによると、12月24日昼過ぎ、宮城県山元町の常磐自動車道で発生した事故の復旧緊急工事のため、15:30から、上下線の新地IC＝山元IC間で通行止めとなっています。 https://news.jp/i/1508725752791565036",
+          "likeCount": 0,
+          "takenAt": "2026-12-24T15:58:00+09:00",
+          "hasImage": false,
+          "imageCount": 0,
+          "promo": false,
+          "scene": true,
+          "liked": false,
+          "watched": true,
+          "community": "#通行止",
+          "spot": "福島"
+        },
+        {
+          "username": "mypl.aizu",
+          "url": "https://www.threads.com/@mypl.aizu/post/DhRnT9GjikU",
+          "text": "【会津 交通・安全情報】12月23日12時頃 🐻 クマ目撃 今日9:10頃、猪苗代町土湯沢の国道459号で体長約0.6mのクマ1頭が目撃されました。山林へ立ち去り、被害は確認されていません。 🚗 磐越道 新潟側 安田IC〜新津ICの事故通行止めは、10:00頃までに解除されています。 ⚠️ 国道459号 災害通行止めは新潟側・福島県側とも継続中です。 🚓 取締りの重点（指針より） 午後は国道49号",
+          "likeCount": 9,
+          "takenAt": "2026-12-23T12:01:00+09:00",
+          "hasImage": false,
+          "imageCount": 0,
+          "promo": false,
+          "scene": true,
+          "liked": false,
+          "watched": true,
+          "community": "#山形県道路情報",
+          "spot": "猪苗代"
+        },
         {
           "username": "tc_highway",
           "url": "https://www.threads.com/@tc_highway/post/DhNSu01k6Wv",
