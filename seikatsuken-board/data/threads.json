@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-24T00:57:08+09:00",
+  "generatedAt": "2026-12-24T13:57:12+09:00",
   "places": {
     "仙台": {
       "query": "仙台",
-      "fetchedAt": "2026-12-24T00:57:08+09:00",
+      "fetchedAt": "2026-12-24T13:57:12+09:00",
       "posts": [
         {
           "username": "trafficlip",
@@ -625,7 +625,7 @@
     },
     "松島": {
       "query": "松島",
-      "fetchedAt": "2026-12-24T00:57:08+09:00",
+      "fetchedAt": "2026-12-24T13:57:12+09:00",
       "posts": [
         {
           "username": "hanapyon.87",
@@ -647,8 +647,23 @@
     },
     "山形": {
       "query": "山形",
-      "fetchedAt": "2026-12-24T00:57:08+09:00",
+      "fetchedAt": "2026-12-24T13:57:12+09:00",
       "posts": [
+        {
+          "username": "tc_highway",
+          "url": "https://www.threads.com/@tc_highway/post/DhUXjy6o_qJ",
+          "text": "#東北中央道 山形市内で故障車 一部通行止め #tc_highway #通行止 #山形県道路情報 NEXCO東日本などによると、山形県山形市の東北中央自動車道で故障車のため、12月24日13:25から、下り線(北行/山形道方面)の山形中央IC→山形JCT間で通行止めとなっています。 https://news.jp/i/1508691071517344354",
+          "likeCount": 0,
+          "takenAt": "2026-12-24T13:41:00+09:00",
+          "hasImage": false,
+          "imageCount": 0,
+          "promo": false,
+          "scene": true,
+          "liked": false,
+          "watched": true,
+          "community": "#山形県道路情報",
+          "spot": "山形"
+        },
         {
           "username": "tc_highway",
           "url": "https://www.threads.com/@tc_highway/post/DhS5Ykuk-Rs",
@@ -1854,7 +1869,7 @@
     },
     "東根": {
       "query": "東根",
-      "fetchedAt": "2026-12-24T00:57:08+09:00",
+      "fetchedAt": "2026-12-24T13:57:12+09:00",
       "posts": [
         {
           "username": "masa.syo",
@@ -1906,7 +1921,7 @@
     },
     "米沢": {
       "query": "米沢",
-      "fetchedAt": "2026-12-24T00:57:08+09:00",
+      "fetchedAt": "2026-12-24T13:57:12+09:00",
       "posts": [
         {
           "username": "tomohisa_takeda",
@@ -2108,7 +2123,7 @@
     },
     "福島": {
       "query": "福島",
-      "fetchedAt": "2026-12-24T00:57:08+09:00",
+      "fetchedAt": "2026-12-24T13:57:12+09:00",
       "posts": [
         {
           "username": "mypl.aizu",
