@@ -2,27 +2,31 @@
 <Report xmlns="http://xml.kishou.go.jp/jmaxml1/" xmlns:jmx="http://xml.kishou.go.jp/jmaxml1/" xmlns:jmx_add="http://xml.kishou.go.jp/jmaxml1/addition1/">
 <Control>
 <Title>気象警報・注意報（Ｈ２７）</Title>
-<DateTime>2026-12-22T19:57:52Z</DateTime>
+<DateTime>2026-12-25T19:58:07Z</DateTime>
 <Status>通常</Status>
 <EditorialOffice>山形地方気象台</EditorialOffice>
 <PublishingOffice>山形地方気象台</PublishingOffice>
 </Control>
 <Head xmlns="http://xml.kishou.go.jp/jmaxml1/informationBasis1/">
 <Title>山形県気象警報・注意報</Title>
-<ReportDateTime>2026-12-23T04:57:00+09:00</ReportDateTime>
-<TargetDateTime>2026-12-23T04:57:00+09:00</TargetDateTime>
+<ReportDateTime>2026-12-26T04:58:00+09:00</ReportDateTime>
+<TargetDateTime>2026-12-26T04:58:00+09:00</TargetDateTime>
 <EventID/>
 <InfoType>発表</InfoType>
 <Serial/>
 <InfoKind>気象警報・注意報</InfoKind>
 <InfoKindVersion>1.2_2</InfoKindVersion>
 <Headline>
-<Text>庄内では、落雷に注意してください。村山、置賜、最上では、濃霧による視程障害に注意してください。</Text>
+<Text>山形県では、高波に警戒してください。</Text>
 <Information type="気象警報・注意報（府県予報区等）">
 <Item>
 <Kind>
-<Name>雷注意報</Name>
-<Code>14</Code>
+<Name>波浪警報</Name>
+<Code>07</Code>
+</Kind>
+<Kind>
+<Name>風雪注意報</Name>
+<Code>13</Code>
 </Kind>
 <Kind>
 <Name>濃霧注意報</Name>
@@ -63,8 +67,12 @@
 </Item>
 <Item>
 <Kind>
-<Name>雷注意報</Name>
-<Code>14</Code>
+<Name>波浪警報</Name>
+<Code>07</Code>
+</Kind>
+<Kind>
+<Name>風雪注意報</Name>
+<Code>13</Code>
 </Kind>
 <Areas codeType="気象情報／府県予報区・細分区域等">
 <Area>
@@ -149,8 +157,12 @@
 </Item>
 <Item>
 <Kind>
-<Name>雷注意報</Name>
-<Code>14</Code>
+<Name>波浪警報</Name>
+<Code>07</Code>
+</Kind>
+<Kind>
+<Name>風雪注意報</Name>
+<Code>13</Code>
 </Kind>
 <Areas codeType="気象情報／府県予報区・細分区域等">
 <Area>
@@ -161,8 +173,12 @@
 </Item>
 <Item>
 <Kind>
-<Name>雷注意報</Name>
-<Code>14</Code>
+<Name>波浪警報</Name>
+<Code>07</Code>
+</Kind>
+<Kind>
+<Name>風雪注意報</Name>
+<Code>13</Code>
 </Kind>
 <Areas codeType="気象情報／府県予報区・細分区域等">
 <Area>
@@ -211,8 +227,12 @@
 </Item>
 <Item>
 <Kind>
-<Name>雷注意報</Name>
-<Code>14</Code>
+<Name>波浪警報</Name>
+<Code>07</Code>
+</Kind>
+<Kind>
+<Name>風雪注意報</Name>
+<Code>13</Code>
 </Kind>
 <Areas codeType="気象・地震・火山情報／市町村等">
 <Area>
@@ -223,8 +243,12 @@
 </Item>
 <Item>
 <Kind>
-<Name>雷注意報</Name>
-<Code>14</Code>
+<Name>波浪警報</Name>
+<Code>07</Code>
+</Kind>
+<Kind>
+<Name>風雪注意報</Name>
+<Code>13</Code>
 </Kind>
 <Areas codeType="気象・地震・火山情報／市町村等">
 <Area>
@@ -571,8 +595,8 @@
 </Item>
 <Item>
 <Kind>
-<Name>雷注意報</Name>
-<Code>14</Code>
+<Name>風雪注意報</Name>
+<Code>13</Code>
 </Kind>
 <Areas codeType="気象・地震・火山情報／市町村等">
 <Area>
@@ -583,8 +607,8 @@
 </Item>
 <Item>
 <Kind>
-<Name>雷注意報</Name>
-<Code>14</Code>
+<Name>風雪注意報</Name>
+<Code>13</Code>
 </Kind>
 <Areas codeType="気象・地震・火山情報／市町村等">
 <Area>
@@ -595,8 +619,12 @@
 </Item>
 <Item>
 <Kind>
-<Name>雷注意報</Name>
-<Code>14</Code>
+<Name>波浪警報</Name>
+<Code>07</Code>
+</Kind>
+<Kind>
+<Name>風雪注意報</Name>
+<Code>13</Code>
 </Kind>
 <Areas codeType="気象・地震・火山情報／市町村等">
 <Area>
@@ -609,8 +637,20 @@
 <Information type="気象警報・注意報（警報注意報種別毎）">
 <Item>
 <Kind>
-<Name>雷注意報</Name>
-<Code>14</Code>
+<Name>波浪警報</Name>
+<Code>07</Code>
+</Kind>
+<Areas codeType="気象情報／府県予報区・細分区域等">
+<Area>
+<Name>庄内</Name>
+<Code>060030</Code>
+</Area>
+</Areas>
+</Item>
+<Item>
+<Kind>
+<Name>風雪注意報</Name>
+<Code>13</Code>
 </Kind>
 <Areas codeType="気象情報／府県予報区・細分区域等">
 <Area>
@@ -648,16 +688,22 @@
 <Warning type="気象警報・注意報（府県予報区等）">
 <Item>
 <Kind>
-<Name>雷注意報</Name>
-<Code>14</Code>
+<Name>波浪警報</Name>
+<Code>07</Code>
 <Status>継続</Status>
 <LastKind>
-<Name>雷注意報</Name>
-<Code>14</Code>
+<Name>波浪警報</Name>
+<Code>07</Code>
 </LastKind>
-<Addition>
-<Note>突風</Note>
-</Addition>
+</Kind>
+<Kind>
+<Name>風雪注意報</Name>
+<Code>13</Code>
+<Status>継続</Status>
+<LastKind>
+<Name>風雪注意報</Name>
+<Code>13</Code>
+</LastKind>
 </Kind>
 <Kind>
 <Name>濃霧注意報</Name>
@@ -716,23 +762,29 @@
 </Item>
 <Item>
 <Kind>
-<Name>雷注意報</Name>
-<Code>14</Code>
+<Name>波浪警報</Name>
+<Code>07</Code>
 <Status>継続</Status>
 <LastKind>
-<Name>雷注意報</Name>
-<Code>14</Code>
+<Name>波浪警報</Name>
+<Code>07</Code>
 </LastKind>
-<Addition>
-<Note>突風</Note>
-</Addition>
+</Kind>
+<Kind>
+<Name>風雪注意報</Name>
+<Code>13</Code>
+<Status>継続</Status>
+<LastKind>
+<Name>風雪注意報</Name>
+<Code>13</Code>
+</LastKind>
 </Kind>
 <Area>
 <Name>庄内</Name>
 <Code>060030</Code>
 </Area>
 <ChangeStatus>変化無</ChangeStatus>
-<FullStatus>全域</FullStatus>
+<FullStatus>一部</FullStatus>
 <EditingMark>1</EditingMark>
 </Item>
 <Item>
@@ -847,16 +899,22 @@
 </Item>
 <Item>
 <Kind>
-<Name>雷注意報</Name>
-<Code>14</Code>
+<Name>波浪警報</Name>
+<Code>07</Code>
 <Status>継続</Status>
 <LastKind>
-<Name>雷注意報</Name>
-<Code>14</Code>
+<Name>波浪警報</Name>
+<Code>07</Code>
 </LastKind>
-<Addition>
-<Note>突風</Note>
-</Addition>
+</Kind>
+<Kind>
+<Name>風雪注意報</Name>
+<Code>13</Code>
+<Status>継続</Status>
+<LastKind>
+<Name>風雪注意報</Name>
+<Code>13</Code>
+</LastKind>
 </Kind>
 <Area>
 <Name>庄内北部</Name>
@@ -868,23 +926,29 @@
 </Item>
 <Item>
 <Kind>
-<Name>雷注意報</Name>
-<Code>14</Code>
+<Name>波浪警報</Name>
+<Code>07</Code>
 <Status>継続</Status>
 <LastKind>
-<Name>雷注意報</Name>
-<Code>14</Code>
+<Name>波浪警報</Name>
+<Code>07</Code>
 </LastKind>
-<Addition>
-<Note>突風</Note>
-</Addition>
+</Kind>
+<Kind>
+<Name>風雪注意報</Name>
+<Code>13</Code>
+<Status>継続</Status>
+<LastKind>
+<Name>風雪注意報</Name>
+<Code>13</Code>
+</LastKind>
 </Kind>
 <Area>
 <Name>庄内南部</Name>
 <Code>060032</Code>
 </Area>
 <ChangeStatus>変化無</ChangeStatus>
-<FullStatus>全域</FullStatus>
+<FullStatus>一部</FullStatus>
 <EditingMark>0</EditingMark>
 </Item>
 <Item>
@@ -941,16 +1005,22 @@
 </Item>
 <Item>
 <Kind>
-<Name>雷注意報</Name>
-<Code>14</Code>
+<Name>波浪警報</Name>
+<Code>07</Code>
 <Status>継続</Status>
 <LastKind>
-<Name>雷注意報</Name>
-<Code>14</Code>
+<Name>波浪警報</Name>
+<Code>07</Code>
 </LastKind>
-<Addition>
-<Note>突風</Note>
-</Addition>
+</Kind>
+<Kind>
+<Name>風雪注意報</Name>
+<Code>13</Code>
+<Status>継続</Status>
+<LastKind>
+<Name>風雪注意報</Name>
+<Code>13</Code>
+</LastKind>
 </Kind>
 <Area>
 <Name>鶴岡市</Name>
@@ -960,16 +1030,22 @@
 </Item>
 <Item>
 <Kind>
-<Name>雷注意報</Name>
-<Code>14</Code>
+<Name>波浪警報</Name>
+<Code>07</Code>
 <Status>継続</Status>
 <LastKind>
-<Name>雷注意報</Name>
-<Code>14</Code>
+<Name>波浪警報</Name>
+<Code>07</Code>
 </LastKind>
-<Addition>
-<Note>突風</Note>
-</Addition>
+</Kind>
+<Kind>
+<Name>風雪注意報</Name>
+<Code>13</Code>
+<Status>継続</Status>
+<LastKind>
+<Name>風雪注意報</Name>
+<Code>13</Code>
+</LastKind>
 </Kind>
 <Area>
 <Name>酒田市</Name>
@@ -1427,16 +1503,13 @@
 </Item>
 <Item>
 <Kind>
-<Name>雷注意報</Name>
-<Code>14</Code>
+<Name>風雪注意報</Name>
+<Code>13</Code>
 <Status>継続</Status>
 <LastKind>
-<Name>雷注意報</Name>
-<Code>14</Code>
+<Name>風雪注意報</Name>
+<Code>13</Code>
 </LastKind>
-<Addition>
-<Note>突風</Note>
-</Addition>
 </Kind>
 <Area>
 <Name>三川町</Name>
@@ -1446,16 +1519,13 @@
 </Item>
 <Item>
 <Kind>
-<Name>雷注意報</Name>
-<Code>14</Code>
+<Name>風雪注意報</Name>
+<Code>13</Code>
 <Status>継続</Status>
 <LastKind>
-<Name>雷注意報</Name>
-<Code>14</Code>
+<Name>風雪注意報</Name>
+<Code>13</Code>
 </LastKind>
-<Addition>
-<Note>突風</Note>
-</Addition>
 </Kind>
 <Area>
 <Name>庄内町</Name>
@@ -1465,16 +1535,22 @@
 </Item>
 <Item>
 <Kind>
-<Name>雷注意報</Name>
-<Code>14</Code>
+<Name>波浪警報</Name>
+<Code>07</Code>
 <Status>継続</Status>
 <LastKind>
-<Name>雷注意報</Name>
-<Code>14</Code>
+<Name>波浪警報</Name>
+<Code>07</Code>
 </LastKind>
-<Addition>
-<Note>突風</Note>
-</Addition>
+</Kind>
+<Kind>
+<Name>風雪注意報</Name>
+<Code>13</Code>
+<Status>継続</Status>
+<LastKind>
+<Name>風雪注意報</Name>
+<Code>13</Code>
+</LastKind>
 </Kind>
 <Area>
 <Name>遊佐町</Name>
@@ -1487,49 +1563,49 @@
 <TimeSeriesInfo>
 <TimeDefines>
 <TimeDefine timeId="1">
-<DateTime>2026-12-23T03:00:00+09:00</DateTime>
+<DateTime>2026-12-26T03:00:00+09:00</DateTime>
 <Duration>PT3H</Duration>
-<Name>２３日明け方</Name>
+<Name>２６日明け方</Name>
 </TimeDefine>
 <TimeDefine timeId="2">
-<DateTime>2026-12-23T06:00:00+09:00</DateTime>
+<DateTime>2026-12-26T06:00:00+09:00</DateTime>
 <Duration>PT3H</Duration>
-<Name>２３日朝</Name>
+<Name>２６日朝</Name>
 </TimeDefine>
 <TimeDefine timeId="3">
-<DateTime>2026-12-23T09:00:00+09:00</DateTime>
+<DateTime>2026-12-26T09:00:00+09:00</DateTime>
 <Duration>PT3H</Duration>
-<Name>２３日昼前</Name>
+<Name>２６日昼前</Name>
 </TimeDefine>
 <TimeDefine timeId="4">
-<DateTime>2026-12-23T12:00:00+09:00</DateTime>
+<DateTime>2026-12-26T12:00:00+09:00</DateTime>
 <Duration>PT3H</Duration>
-<Name>２３日昼過ぎ</Name>
+<Name>２６日昼過ぎ</Name>
 </TimeDefine>
 <TimeDefine timeId="5">
-<DateTime>2026-12-23T15:00:00+09:00</DateTime>
+<DateTime>2026-12-26T15:00:00+09:00</DateTime>
 <Duration>PT3H</Duration>
-<Name>２３日夕方</Name>
+<Name>２６日夕方</Name>
 </TimeDefine>
 <TimeDefine timeId="6">
-<DateTime>2026-12-23T18:00:00+09:00</DateTime>
+<DateTime>2026-12-26T18:00:00+09:00</DateTime>
 <Duration>PT3H</Duration>
-<Name>２３日夜のはじめ頃</Name>
+<Name>２６日夜のはじめ頃</Name>
 </TimeDefine>
 <TimeDefine timeId="7">
-<DateTime>2026-12-23T21:00:00+09:00</DateTime>
+<DateTime>2026-12-26T21:00:00+09:00</DateTime>
 <Duration>PT3H</Duration>
-<Name>２３日夜遅く</Name>
+<Name>２６日夜遅く</Name>
 </TimeDefine>
 <TimeDefine timeId="8">
-<DateTime>2026-12-24T00:00:00+09:00</DateTime>
+<DateTime>2026-12-27T00:00:00+09:00</DateTime>
 <Duration>PT3H</Duration>
-<Name>２４日未明</Name>
+<Name>２７日未明</Name>
 </TimeDefine>
 <TimeDefine timeId="9">
-<DateTime>2026-12-24T03:00:00+09:00</DateTime>
+<DateTime>2026-12-27T03:00:00+09:00</DateTime>
 <Duration>PT3H</Duration>
-<Name>２４日明け方</Name>
+<Name>２７日明け方</Name>
 </TimeDefine>
 </TimeDefines>
 <Item>
@@ -1656,53 +1732,223 @@
 </Item>
 <Item>
 <Kind>
-<Name>雷注意報</Name>
-<Code>14</Code>
+<Name>波浪警報</Name>
+<Code>07</Code>
 <Property>
 <Type>危険度</Type>
 <SignificancyPart>
 <Base>
-<Significancy refID="1" type="雷危険度">
+<Significancy refID="1" type="波危険度">
 <Name>注意報級未満</Name>
 <Code>00</Code>
 </Significancy>
-<Significancy refID="2" type="雷危険度">
+<Significancy refID="2" type="波危険度">
+<Name>警報級</Name>
+<Code>30</Code>
+</Significancy>
+<Significancy refID="3" type="波危険度">
+<Name>警報級</Name>
+<Code>30</Code>
+</Significancy>
+<Significancy refID="4" type="波危険度">
 <Name>注意報級</Name>
 <Code>10</Code>
 </Significancy>
-<Significancy refID="3" type="雷危険度">
+<Significancy refID="5" type="波危険度">
 <Name>注意報級</Name>
 <Code>10</Code>
 </Significancy>
-<Significancy refID="4" type="雷危険度">
+<Significancy refID="6" type="波危険度">
 <Name>注意報級</Name>
 <Code>10</Code>
 </Significancy>
-<Significancy refID="5" type="雷危険度">
+<Significancy refID="7" type="波危険度">
 <Name>注意報級</Name>
 <Code>10</Code>
 </Significancy>
-<Significancy refID="6" type="雷危険度">
+<Significancy refID="8" type="波危険度">
 <Name>注意報級</Name>
 <Code>10</Code>
 </Significancy>
-<Significancy refID="7" type="雷危険度">
-<Name>注意報級未満</Name>
-<Code>00</Code>
+<Significancy refID="9" type="波危険度">
+<Name>注意報級</Name>
+<Code>10</Code>
 </Significancy>
-<Significancy refID="8" type="雷危険度">
-<Name>注意報級未満</Name>
-<Code>00</Code>
-</Significancy>
-<Significancy refID="9" type="雷危険度">
-<Name>注意報級未満</Name>
-<Code>00</Code>
-</Significancy>
-<Addition>
-<Note>突風</Note>
-</Addition>
 </Base>
 </SignificancyPart>
+<SubsequentSignificancyPart>
+<Base>
+<Significancy type="波危険度">
+<Name>注意報級</Name>
+<Code>10</Code>
+</Significancy>
+<Sentence>以後も注意報級</Sentence>
+</Base>
+</SubsequentSignificancyPart>
+</Property>
+<Property>
+<Type>波</Type>
+<WaveHeightPart>
+<Base>
+<jmx_eb:WaveHeight condition="値なし" refID="1" type="波高" unit="m"/>
+<jmx_eb:WaveHeight description="６メートル" refID="2" type="波高" unit="m">6</jmx_eb:WaveHeight>
+<jmx_eb:WaveHeight description="６メートル" refID="3" type="波高" unit="m">6</jmx_eb:WaveHeight>
+<jmx_eb:WaveHeight description="５メートル" refID="4" type="波高" unit="m">5</jmx_eb:WaveHeight>
+<jmx_eb:WaveHeight description="４メートル" refID="5" type="波高" unit="m">4</jmx_eb:WaveHeight>
+<jmx_eb:WaveHeight description="４メートル" refID="6" type="波高" unit="m">4</jmx_eb:WaveHeight>
+<jmx_eb:WaveHeight description="４メートル" refID="7" type="波高" unit="m">4</jmx_eb:WaveHeight>
+<jmx_eb:WaveHeight description="３メートル" refID="8" type="波高" unit="m">3</jmx_eb:WaveHeight>
+<jmx_eb:WaveHeight description="３メートル" refID="9" type="波高" unit="m">3</jmx_eb:WaveHeight>
+</Base>
+</WaveHeightPart>
+</Property>
+</Kind>
+<Kind>
+<Name>風雪注意報</Name>
+<Code>13</Code>
+<Property>
+<Type>危険度</Type>
+<SignificancyPart>
+<Base>
+<Local>
+<AreaName>陸上</AreaName>
+<Significancy refID="1" type="風危険度">
+<Name>注意報級</Name>
+<Code>10</Code>
+</Significancy>
+<Significancy refID="2" type="風危険度">
+<Name>注意報級</Name>
+<Code>10</Code>
+</Significancy>
+<Significancy refID="3" type="風危険度">
+<Name>注意報級</Name>
+<Code>10</Code>
+</Significancy>
+<Significancy refID="4" type="風危険度">
+<Name>注意報級</Name>
+<Code>10</Code>
+</Significancy>
+<Significancy refID="5" type="風危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="6" type="風危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="7" type="風危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="8" type="風危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="9" type="風危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+</Local>
+<Local>
+<AreaName>海上</AreaName>
+<Significancy refID="1" type="風危険度">
+<Name>注意報級</Name>
+<Code>10</Code>
+</Significancy>
+<Significancy refID="2" type="風危険度">
+<Name>注意報級</Name>
+<Code>10</Code>
+</Significancy>
+<Significancy refID="3" type="風危険度">
+<Name>注意報級</Name>
+<Code>10</Code>
+</Significancy>
+<Significancy refID="4" type="風危険度">
+<Name>注意報級</Name>
+<Code>10</Code>
+</Significancy>
+<Significancy refID="5" type="風危険度">
+<Name>注意報級</Name>
+<Code>10</Code>
+</Significancy>
+<Significancy refID="6" type="風危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="7" type="風危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="8" type="風危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="9" type="風危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+</Local>
+</Base>
+</SignificancyPart>
+</Property>
+<Property>
+<Type>風</Type>
+<WindDirectionPart>
+<Base>
+<Local>
+<AreaName>陸上</AreaName>
+<jmx_eb:WindDirection condition="値なし" refID="1" type="風向" unit="８方位漢字"/>
+<jmx_eb:WindDirection condition="風雪" description="北西の風" refID="2" type="風向" unit="８方位漢字">北西</jmx_eb:WindDirection>
+<jmx_eb:WindDirection condition="風雪" description="北西の風" refID="3" type="風向" unit="８方位漢字">北西</jmx_eb:WindDirection>
+<jmx_eb:WindDirection condition="風雪" description="西の風" refID="4" type="風向" unit="８方位漢字">西</jmx_eb:WindDirection>
+<jmx_eb:WindDirection condition="風雪" description="北西の風" refID="5" type="風向" unit="８方位漢字">北西</jmx_eb:WindDirection>
+<jmx_eb:WindDirection condition="値なし" refID="6" type="風向" unit="８方位漢字"/>
+<jmx_eb:WindDirection condition="値なし" refID="7" type="風向" unit="８方位漢字"/>
+<jmx_eb:WindDirection condition="値なし" refID="8" type="風向" unit="８方位漢字"/>
+<jmx_eb:WindDirection condition="値なし" refID="9" type="風向" unit="８方位漢字"/>
+</Local>
+<Local>
+<AreaName>海上</AreaName>
+<jmx_eb:WindDirection condition="値なし" refID="1" type="風向" unit="８方位漢字"/>
+<jmx_eb:WindDirection condition="風雪" description="北西の風" refID="2" type="風向" unit="８方位漢字">北西</jmx_eb:WindDirection>
+<jmx_eb:WindDirection condition="風雪" description="北西の風" refID="3" type="風向" unit="８方位漢字">北西</jmx_eb:WindDirection>
+<jmx_eb:WindDirection condition="風雪" description="北西の風" refID="4" type="風向" unit="８方位漢字">北西</jmx_eb:WindDirection>
+<jmx_eb:WindDirection condition="風雪" description="北西の風" refID="5" type="風向" unit="８方位漢字">北西</jmx_eb:WindDirection>
+<jmx_eb:WindDirection condition="値なし" refID="6" type="風向" unit="８方位漢字"/>
+<jmx_eb:WindDirection condition="値なし" refID="7" type="風向" unit="８方位漢字"/>
+<jmx_eb:WindDirection condition="値なし" refID="8" type="風向" unit="８方位漢字"/>
+<jmx_eb:WindDirection condition="値なし" refID="9" type="風向" unit="８方位漢字"/>
+</Local>
+</Base>
+</WindDirectionPart>
+<WindSpeedPart>
+<Base>
+<Local>
+<AreaName>陸上</AreaName>
+<jmx_eb:WindSpeed condition="値なし" refID="1" type="最大風速" unit="m/s"/>
+<jmx_eb:WindSpeed condition="風雪" description="１３メートル" refID="2" type="最大風速" unit="m/s">13</jmx_eb:WindSpeed>
+<jmx_eb:WindSpeed condition="風雪" description="１３メートル" refID="3" type="最大風速" unit="m/s">13</jmx_eb:WindSpeed>
+<jmx_eb:WindSpeed condition="風雪" description="１３メートル" refID="4" type="最大風速" unit="m/s">13</jmx_eb:WindSpeed>
+<jmx_eb:WindSpeed condition="風雪" description="１０メートル" refID="5" type="最大風速" unit="m/s">10</jmx_eb:WindSpeed>
+<jmx_eb:WindSpeed condition="値なし" refID="6" type="最大風速" unit="m/s"/>
+<jmx_eb:WindSpeed condition="値なし" refID="7" type="最大風速" unit="m/s"/>
+<jmx_eb:WindSpeed condition="値なし" refID="8" type="最大風速" unit="m/s"/>
+<jmx_eb:WindSpeed condition="値なし" refID="9" type="最大風速" unit="m/s"/>
+</Local>
+<Local>
+<AreaName>海上</AreaName>
+<jmx_eb:WindSpeed condition="値なし" refID="1" type="最大風速" unit="m/s"/>
+<jmx_eb:WindSpeed condition="風雪" description="１８メートル" refID="2" type="最大風速" unit="m/s">18</jmx_eb:WindSpeed>
+<jmx_eb:WindSpeed condition="風雪" description="１５メートル" refID="3" type="最大風速" unit="m/s">15</jmx_eb:WindSpeed>
+<jmx_eb:WindSpeed condition="風雪" description="１５メートル" refID="4" type="最大風速" unit="m/s">15</jmx_eb:WindSpeed>
+<jmx_eb:WindSpeed condition="風雪" description="１５メートル" refID="5" type="最大風速" unit="m/s">15</jmx_eb:WindSpeed>
+<jmx_eb:WindSpeed condition="値なし" refID="6" type="最大風速" unit="m/s"/>
+<jmx_eb:WindSpeed condition="値なし" refID="7" type="最大風速" unit="m/s"/>
+<jmx_eb:WindSpeed condition="値なし" refID="8" type="最大風速" unit="m/s"/>
+<jmx_eb:WindSpeed condition="値なし" refID="9" type="最大風速" unit="m/s"/>
+</Local>
+</Base>
+</WindSpeedPart>
 </Property>
 </Kind>
 <Area>
@@ -1712,53 +1958,223 @@
 </Item>
 <Item>
 <Kind>
-<Name>雷注意報</Name>
-<Code>14</Code>
+<Name>波浪警報</Name>
+<Code>07</Code>
 <Property>
 <Type>危険度</Type>
 <SignificancyPart>
 <Base>
-<Significancy refID="1" type="雷危険度">
+<Significancy refID="1" type="波危険度">
 <Name>注意報級未満</Name>
 <Code>00</Code>
 </Significancy>
-<Significancy refID="2" type="雷危険度">
+<Significancy refID="2" type="波危険度">
+<Name>警報級</Name>
+<Code>30</Code>
+</Significancy>
+<Significancy refID="3" type="波危険度">
+<Name>警報級</Name>
+<Code>30</Code>
+</Significancy>
+<Significancy refID="4" type="波危険度">
 <Name>注意報級</Name>
 <Code>10</Code>
 </Significancy>
-<Significancy refID="3" type="雷危険度">
+<Significancy refID="5" type="波危険度">
 <Name>注意報級</Name>
 <Code>10</Code>
 </Significancy>
-<Significancy refID="4" type="雷危険度">
+<Significancy refID="6" type="波危険度">
 <Name>注意報級</Name>
 <Code>10</Code>
 </Significancy>
-<Significancy refID="5" type="雷危険度">
+<Significancy refID="7" type="波危険度">
 <Name>注意報級</Name>
 <Code>10</Code>
 </Significancy>
-<Significancy refID="6" type="雷危険度">
+<Significancy refID="8" type="波危険度">
 <Name>注意報級</Name>
 <Code>10</Code>
 </Significancy>
-<Significancy refID="7" type="雷危険度">
-<Name>注意報級未満</Name>
-<Code>00</Code>
+<Significancy refID="9" type="波危険度">
+<Name>注意報級</Name>
+<Code>10</Code>
 </Significancy>
-<Significancy refID="8" type="雷危険度">
-<Name>注意報級未満</Name>
-<Code>00</Code>
-</Significancy>
-<Significancy refID="9" type="雷危険度">
-<Name>注意報級未満</Name>
-<Code>00</Code>
-</Significancy>
-<Addition>
-<Note>突風</Note>
-</Addition>
 </Base>
 </SignificancyPart>
+<SubsequentSignificancyPart>
+<Base>
+<Significancy type="波危険度">
+<Name>注意報級</Name>
+<Code>10</Code>
+</Significancy>
+<Sentence>以後も注意報級</Sentence>
+</Base>
+</SubsequentSignificancyPart>
+</Property>
+<Property>
+<Type>波</Type>
+<WaveHeightPart>
+<Base>
+<jmx_eb:WaveHeight condition="値なし" refID="1" type="波高" unit="m"/>
+<jmx_eb:WaveHeight description="６メートル" refID="2" type="波高" unit="m">6</jmx_eb:WaveHeight>
+<jmx_eb:WaveHeight description="６メートル" refID="3" type="波高" unit="m">6</jmx_eb:WaveHeight>
+<jmx_eb:WaveHeight description="５メートル" refID="4" type="波高" unit="m">5</jmx_eb:WaveHeight>
+<jmx_eb:WaveHeight description="４メートル" refID="5" type="波高" unit="m">4</jmx_eb:WaveHeight>
+<jmx_eb:WaveHeight description="４メートル" refID="6" type="波高" unit="m">4</jmx_eb:WaveHeight>
+<jmx_eb:WaveHeight description="４メートル" refID="7" type="波高" unit="m">4</jmx_eb:WaveHeight>
+<jmx_eb:WaveHeight description="３メートル" refID="8" type="波高" unit="m">3</jmx_eb:WaveHeight>
+<jmx_eb:WaveHeight description="３メートル" refID="9" type="波高" unit="m">3</jmx_eb:WaveHeight>
+</Base>
+</WaveHeightPart>
+</Property>
+</Kind>
+<Kind>
+<Name>風雪注意報</Name>
+<Code>13</Code>
+<Property>
+<Type>危険度</Type>
+<SignificancyPart>
+<Base>
+<Local>
+<AreaName>陸上</AreaName>
+<Significancy refID="1" type="風危険度">
+<Name>注意報級</Name>
+<Code>10</Code>
+</Significancy>
+<Significancy refID="2" type="風危険度">
+<Name>注意報級</Name>
+<Code>10</Code>
+</Significancy>
+<Significancy refID="3" type="風危険度">
+<Name>注意報級</Name>
+<Code>10</Code>
+</Significancy>
+<Significancy refID="4" type="風危険度">
+<Name>注意報級</Name>
+<Code>10</Code>
+</Significancy>
+<Significancy refID="5" type="風危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="6" type="風危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="7" type="風危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="8" type="風危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="9" type="風危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+</Local>
+<Local>
+<AreaName>海上</AreaName>
+<Significancy refID="1" type="風危険度">
+<Name>注意報級</Name>
+<Code>10</Code>
+</Significancy>
+<Significancy refID="2" type="風危険度">
+<Name>注意報級</Name>
+<Code>10</Code>
+</Significancy>
+<Significancy refID="3" type="風危険度">
+<Name>注意報級</Name>
+<Code>10</Code>
+</Significancy>
+<Significancy refID="4" type="風危険度">
+<Name>注意報級</Name>
+<Code>10</Code>
+</Significancy>
+<Significancy refID="5" type="風危険度">
+<Name>注意報級</Name>
+<Code>10</Code>
+</Significancy>
+<Significancy refID="6" type="風危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="7" type="風危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="8" type="風危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="9" type="風危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+</Local>
+</Base>
+</SignificancyPart>
+</Property>
+<Property>
+<Type>風</Type>
+<WindDirectionPart>
+<Base>
+<Local>
+<AreaName>陸上</AreaName>
+<jmx_eb:WindDirection condition="値なし" refID="1" type="風向" unit="８方位漢字"/>
+<jmx_eb:WindDirection condition="風雪" description="北西の風" refID="2" type="風向" unit="８方位漢字">北西</jmx_eb:WindDirection>
+<jmx_eb:WindDirection condition="風雪" description="北西の風" refID="3" type="風向" unit="８方位漢字">北西</jmx_eb:WindDirection>
+<jmx_eb:WindDirection condition="風雪" description="西の風" refID="4" type="風向" unit="８方位漢字">西</jmx_eb:WindDirection>
+<jmx_eb:WindDirection condition="風雪" description="北西の風" refID="5" type="風向" unit="８方位漢字">北西</jmx_eb:WindDirection>
+<jmx_eb:WindDirection condition="値なし" refID="6" type="風向" unit="８方位漢字"/>
+<jmx_eb:WindDirection condition="値なし" refID="7" type="風向" unit="８方位漢字"/>
+<jmx_eb:WindDirection condition="値なし" refID="8" type="風向" unit="８方位漢字"/>
+<jmx_eb:WindDirection condition="値なし" refID="9" type="風向" unit="８方位漢字"/>
+</Local>
+<Local>
+<AreaName>海上</AreaName>
+<jmx_eb:WindDirection condition="値なし" refID="1" type="風向" unit="８方位漢字"/>
+<jmx_eb:WindDirection condition="風雪" description="北西の風" refID="2" type="風向" unit="８方位漢字">北西</jmx_eb:WindDirection>
+<jmx_eb:WindDirection condition="風雪" description="北西の風" refID="3" type="風向" unit="８方位漢字">北西</jmx_eb:WindDirection>
+<jmx_eb:WindDirection condition="風雪" description="北西の風" refID="4" type="風向" unit="８方位漢字">北西</jmx_eb:WindDirection>
+<jmx_eb:WindDirection condition="風雪" description="北西の風" refID="5" type="風向" unit="８方位漢字">北西</jmx_eb:WindDirection>
+<jmx_eb:WindDirection condition="値なし" refID="6" type="風向" unit="８方位漢字"/>
+<jmx_eb:WindDirection condition="値なし" refID="7" type="風向" unit="８方位漢字"/>
+<jmx_eb:WindDirection condition="値なし" refID="8" type="風向" unit="８方位漢字"/>
+<jmx_eb:WindDirection condition="値なし" refID="9" type="風向" unit="８方位漢字"/>
+</Local>
+</Base>
+</WindDirectionPart>
+<WindSpeedPart>
+<Base>
+<Local>
+<AreaName>陸上</AreaName>
+<jmx_eb:WindSpeed condition="値なし" refID="1" type="最大風速" unit="m/s"/>
+<jmx_eb:WindSpeed condition="風雪" description="１３メートル" refID="2" type="最大風速" unit="m/s">13</jmx_eb:WindSpeed>
+<jmx_eb:WindSpeed condition="風雪" description="１３メートル" refID="3" type="最大風速" unit="m/s">13</jmx_eb:WindSpeed>
+<jmx_eb:WindSpeed condition="風雪" description="１３メートル" refID="4" type="最大風速" unit="m/s">13</jmx_eb:WindSpeed>
+<jmx_eb:WindSpeed condition="風雪" description="１０メートル" refID="5" type="最大風速" unit="m/s">10</jmx_eb:WindSpeed>
+<jmx_eb:WindSpeed condition="値なし" refID="6" type="最大風速" unit="m/s"/>
+<jmx_eb:WindSpeed condition="値なし" refID="7" type="最大風速" unit="m/s"/>
+<jmx_eb:WindSpeed condition="値なし" refID="8" type="最大風速" unit="m/s"/>
+<jmx_eb:WindSpeed condition="値なし" refID="9" type="最大風速" unit="m/s"/>
+</Local>
+<Local>
+<AreaName>海上</AreaName>
+<jmx_eb:WindSpeed condition="値なし" refID="1" type="最大風速" unit="m/s"/>
+<jmx_eb:WindSpeed condition="風雪" description="１８メートル" refID="2" type="最大風速" unit="m/s">18</jmx_eb:WindSpeed>
+<jmx_eb:WindSpeed condition="風雪" description="１５メートル" refID="3" type="最大風速" unit="m/s">15</jmx_eb:WindSpeed>
+<jmx_eb:WindSpeed condition="風雪" description="１５メートル" refID="4" type="最大風速" unit="m/s">15</jmx_eb:WindSpeed>
+<jmx_eb:WindSpeed condition="風雪" description="１５メートル" refID="5" type="最大風速" unit="m/s">15</jmx_eb:WindSpeed>
+<jmx_eb:WindSpeed condition="値なし" refID="6" type="最大風速" unit="m/s"/>
+<jmx_eb:WindSpeed condition="値なし" refID="7" type="最大風速" unit="m/s"/>
+<jmx_eb:WindSpeed condition="値なし" refID="8" type="最大風速" unit="m/s"/>
+<jmx_eb:WindSpeed condition="値なし" refID="9" type="最大風速" unit="m/s"/>
+</Local>
+</Base>
+</WindSpeedPart>
 </Property>
 </Kind>
 <Area>
@@ -3476,53 +3892,79 @@
 </Item>
 <Item>
 <Kind>
-<Name>雷注意報</Name>
-<Code>14</Code>
+<Name>風雪注意報</Name>
+<Code>13</Code>
 <Property>
 <Type>危険度</Type>
 <SignificancyPart>
 <Base>
-<Significancy refID="1" type="雷危険度">
+<Significancy refID="1" type="風危険度">
 <Name>注意報級未満</Name>
 <Code>00</Code>
 </Significancy>
-<Significancy refID="2" type="雷危険度">
+<Significancy refID="2" type="風危険度">
 <Name>注意報級</Name>
 <Code>10</Code>
 </Significancy>
-<Significancy refID="3" type="雷危険度">
+<Significancy refID="3" type="風危険度">
 <Name>注意報級</Name>
 <Code>10</Code>
 </Significancy>
-<Significancy refID="4" type="雷危険度">
+<Significancy refID="4" type="風危険度">
 <Name>注意報級</Name>
 <Code>10</Code>
 </Significancy>
-<Significancy refID="5" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="6" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="7" type="雷危険度">
+<Significancy refID="5" type="風危険度">
 <Name>注意報級未満</Name>
 <Code>00</Code>
 </Significancy>
-<Significancy refID="8" type="雷危険度">
+<Significancy refID="6" type="風危険度">
 <Name>注意報級未満</Name>
 <Code>00</Code>
 </Significancy>
-<Significancy refID="9" type="雷危険度">
+<Significancy refID="7" type="風危険度">
 <Name>注意報級未満</Name>
 <Code>00</Code>
 </Significancy>
-<Addition>
-<Note>突風</Note>
-</Addition>
+<Significancy refID="8" type="風危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="9" type="風危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
 </Base>
 </SignificancyPart>
+</Property>
+<Property>
+<Type>風</Type>
+<WindDirectionPart>
+<Base>
+<jmx_eb:WindDirection condition="値なし" refID="1" type="風向" unit="８方位漢字"/>
+<jmx_eb:WindDirection condition="風雪" description="北西の風" refID="2" type="風向" unit="８方位漢字">北西</jmx_eb:WindDirection>
+<jmx_eb:WindDirection condition="風雪" description="北西の風" refID="3" type="風向" unit="８方位漢字">北西</jmx_eb:WindDirection>
+<jmx_eb:WindDirection condition="風雪" description="西の風" refID="4" type="風向" unit="８方位漢字">西</jmx_eb:WindDirection>
+<jmx_eb:WindDirection condition="値なし" refID="5" type="風向" unit="８方位漢字"/>
+<jmx_eb:WindDirection condition="値なし" refID="6" type="風向" unit="８方位漢字"/>
+<jmx_eb:WindDirection condition="値なし" refID="7" type="風向" unit="８方位漢字"/>
+<jmx_eb:WindDirection condition="値なし" refID="8" type="風向" unit="８方位漢字"/>
+<jmx_eb:WindDirection condition="値なし" refID="9" type="風向" unit="８方位漢字"/>
+</Base>
+</WindDirectionPart>
+<WindSpeedPart>
+<Base>
+<jmx_eb:WindSpeed condition="値なし" refID="1" type="最大風速" unit="m/s"/>
+<jmx_eb:WindSpeed condition="風雪" description="１３メートル" refID="2" type="最大風速" unit="m/s">13</jmx_eb:WindSpeed>
+<jmx_eb:WindSpeed condition="風雪" description="１３メートル" refID="3" type="最大風速" unit="m/s">13</jmx_eb:WindSpeed>
+<jmx_eb:WindSpeed condition="風雪" description="１３メートル" refID="4" type="最大風速" unit="m/s">13</jmx_eb:WindSpeed>
+<jmx_eb:WindSpeed condition="値なし" refID="5" type="最大風速" unit="m/s"/>
+<jmx_eb:WindSpeed condition="値なし" refID="6" type="最大風速" unit="m/s"/>
+<jmx_eb:WindSpeed condition="値なし" refID="7" type="最大風速" unit="m/s"/>
+<jmx_eb:WindSpeed condition="値なし" refID="8" type="最大風速" unit="m/s"/>
+<jmx_eb:WindSpeed condition="値なし" refID="9" type="最大風速" unit="m/s"/>
+</Base>
+</WindSpeedPart>
 </Property>
 </Kind>
 <Area>
@@ -3532,53 +3974,79 @@
 </Item>
 <Item>
 <Kind>
-<Name>雷注意報</Name>
-<Code>14</Code>
+<Name>風雪注意報</Name>
+<Code>13</Code>
 <Property>
 <Type>危険度</Type>
 <SignificancyPart>
 <Base>
-<Significancy refID="1" type="雷危険度">
+<Significancy refID="1" type="風危険度">
 <Name>注意報級未満</Name>
 <Code>00</Code>
 </Significancy>
-<Significancy refID="2" type="雷危険度">
+<Significancy refID="2" type="風危険度">
 <Name>注意報級</Name>
 <Code>10</Code>
 </Significancy>
-<Significancy refID="3" type="雷危険度">
+<Significancy refID="3" type="風危険度">
 <Name>注意報級</Name>
 <Code>10</Code>
 </Significancy>
-<Significancy refID="4" type="雷危険度">
+<Significancy refID="4" type="風危険度">
 <Name>注意報級</Name>
 <Code>10</Code>
 </Significancy>
-<Significancy refID="5" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="6" type="雷危険度">
-<Name>注意報級</Name>
-<Code>10</Code>
-</Significancy>
-<Significancy refID="7" type="雷危険度">
+<Significancy refID="5" type="風危険度">
 <Name>注意報級未満</Name>
 <Code>00</Code>
 </Significancy>
-<Significancy refID="8" type="雷危険度">
+<Significancy refID="6" type="風危険度">
 <Name>注意報級未満</Name>
 <Code>00</Code>
 </Significancy>
-<Significancy refID="9" type="雷危険度">
+<Significancy refID="7" type="風危険度">
 <Name>注意報級未満</Name>
 <Code>00</Code>
 </Significancy>
-<Addition>
-<Note>突風</Note>
-</Addition>
+<Significancy refID="8" type="風危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="9" type="風危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
 </Base>
 </SignificancyPart>
+</Property>
+<Property>
+<Type>風</Type>
+<WindDirectionPart>
+<Base>
+<jmx_eb:WindDirection condition="値なし" refID="1" type="風向" unit="８方位漢字"/>
+<jmx_eb:WindDirection condition="風雪" description="北西の風" refID="2" type="風向" unit="８方位漢字">北西</jmx_eb:WindDirection>
+<jmx_eb:WindDirection condition="風雪" description="北西の風" refID="3" type="風向" unit="８方位漢字">北西</jmx_eb:WindDirection>
+<jmx_eb:WindDirection condition="風雪" description="西の風" refID="4" type="風向" unit="８方位漢字">西</jmx_eb:WindDirection>
+<jmx_eb:WindDirection condition="値なし" refID="5" type="風向" unit="８方位漢字"/>
+<jmx_eb:WindDirection condition="値なし" refID="6" type="風向" unit="８方位漢字"/>
+<jmx_eb:WindDirection condition="値なし" refID="7" type="風向" unit="８方位漢字"/>
+<jmx_eb:WindDirection condition="値なし" refID="8" type="風向" unit="８方位漢字"/>
+<jmx_eb:WindDirection condition="値なし" refID="9" type="風向" unit="８方位漢字"/>
+</Base>
+</WindDirectionPart>
+<WindSpeedPart>
+<Base>
+<jmx_eb:WindSpeed condition="値なし" refID="1" type="最大風速" unit="m/s"/>
+<jmx_eb:WindSpeed condition="風雪" description="１３メートル" refID="2" type="最大風速" unit="m/s">13</jmx_eb:WindSpeed>
+<jmx_eb:WindSpeed condition="風雪" description="１３メートル" refID="3" type="最大風速" unit="m/s">13</jmx_eb:WindSpeed>
+<jmx_eb:WindSpeed condition="風雪" description="１３メートル" refID="4" type="最大風速" unit="m/s">13</jmx_eb:WindSpeed>
+<jmx_eb:WindSpeed condition="値なし" refID="5" type="最大風速" unit="m/s"/>
+<jmx_eb:WindSpeed condition="値なし" refID="6" type="最大風速" unit="m/s"/>
+<jmx_eb:WindSpeed condition="値なし" refID="7" type="最大風速" unit="m/s"/>
+<jmx_eb:WindSpeed condition="値なし" refID="8" type="最大風速" unit="m/s"/>
+<jmx_eb:WindSpeed condition="値なし" refID="9" type="最大風速" unit="m/s"/>
+</Base>
+</WindSpeedPart>
 </Property>
 </Kind>
 <Area>
@@ -3588,53 +4056,223 @@
 </Item>
 <Item>
 <Kind>
-<Name>雷注意報</Name>
-<Code>14</Code>
+<Name>波浪警報</Name>
+<Code>07</Code>
 <Property>
 <Type>危険度</Type>
 <SignificancyPart>
 <Base>
-<Significancy refID="1" type="雷危険度">
+<Significancy refID="1" type="波危険度">
 <Name>注意報級未満</Name>
 <Code>00</Code>
 </Significancy>
-<Significancy refID="2" type="雷危険度">
+<Significancy refID="2" type="波危険度">
+<Name>警報級</Name>
+<Code>30</Code>
+</Significancy>
+<Significancy refID="3" type="波危険度">
+<Name>警報級</Name>
+<Code>30</Code>
+</Significancy>
+<Significancy refID="4" type="波危険度">
 <Name>注意報級</Name>
 <Code>10</Code>
 </Significancy>
-<Significancy refID="3" type="雷危険度">
+<Significancy refID="5" type="波危険度">
 <Name>注意報級</Name>
 <Code>10</Code>
 </Significancy>
-<Significancy refID="4" type="雷危険度">
+<Significancy refID="6" type="波危険度">
 <Name>注意報級</Name>
 <Code>10</Code>
 </Significancy>
-<Significancy refID="5" type="雷危険度">
+<Significancy refID="7" type="波危険度">
 <Name>注意報級</Name>
 <Code>10</Code>
 </Significancy>
-<Significancy refID="6" type="雷危険度">
+<Significancy refID="8" type="波危険度">
 <Name>注意報級</Name>
 <Code>10</Code>
 </Significancy>
-<Significancy refID="7" type="雷危険度">
-<Name>注意報級未満</Name>
-<Code>00</Code>
+<Significancy refID="9" type="波危険度">
+<Name>注意報級</Name>
+<Code>10</Code>
 </Significancy>
-<Significancy refID="8" type="雷危険度">
-<Name>注意報級未満</Name>
-<Code>00</Code>
-</Significancy>
-<Significancy refID="9" type="雷危険度">
-<Name>注意報級未満</Name>
-<Code>00</Code>
-</Significancy>
-<Addition>
-<Note>突風</Note>
-</Addition>
 </Base>
 </SignificancyPart>
+<SubsequentSignificancyPart>
+<Base>
+<Significancy type="波危険度">
+<Name>注意報級</Name>
+<Code>10</Code>
+</Significancy>
+<Sentence>以後も注意報級</Sentence>
+</Base>
+</SubsequentSignificancyPart>
+</Property>
+<Property>
+<Type>波</Type>
+<WaveHeightPart>
+<Base>
+<jmx_eb:WaveHeight condition="値なし" refID="1" type="波高" unit="m"/>
+<jmx_eb:WaveHeight description="６メートル" refID="2" type="波高" unit="m">6</jmx_eb:WaveHeight>
+<jmx_eb:WaveHeight description="６メートル" refID="3" type="波高" unit="m">6</jmx_eb:WaveHeight>
+<jmx_eb:WaveHeight description="５メートル" refID="4" type="波高" unit="m">5</jmx_eb:WaveHeight>
+<jmx_eb:WaveHeight description="４メートル" refID="5" type="波高" unit="m">4</jmx_eb:WaveHeight>
+<jmx_eb:WaveHeight description="４メートル" refID="6" type="波高" unit="m">4</jmx_eb:WaveHeight>
+<jmx_eb:WaveHeight description="４メートル" refID="7" type="波高" unit="m">4</jmx_eb:WaveHeight>
+<jmx_eb:WaveHeight description="３メートル" refID="8" type="波高" unit="m">3</jmx_eb:WaveHeight>
+<jmx_eb:WaveHeight description="３メートル" refID="9" type="波高" unit="m">3</jmx_eb:WaveHeight>
+</Base>
+</WaveHeightPart>
+</Property>
+</Kind>
+<Kind>
+<Name>風雪注意報</Name>
+<Code>13</Code>
+<Property>
+<Type>危険度</Type>
+<SignificancyPart>
+<Base>
+<Local>
+<AreaName>陸上</AreaName>
+<Significancy refID="1" type="風危険度">
+<Name>注意報級</Name>
+<Code>10</Code>
+</Significancy>
+<Significancy refID="2" type="風危険度">
+<Name>注意報級</Name>
+<Code>10</Code>
+</Significancy>
+<Significancy refID="3" type="風危険度">
+<Name>注意報級</Name>
+<Code>10</Code>
+</Significancy>
+<Significancy refID="4" type="風危険度">
+<Name>注意報級</Name>
+<Code>10</Code>
+</Significancy>
+<Significancy refID="5" type="風危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="6" type="風危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="7" type="風危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="8" type="風危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="9" type="風危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+</Local>
+<Local>
+<AreaName>海上</AreaName>
+<Significancy refID="1" type="風危険度">
+<Name>注意報級</Name>
+<Code>10</Code>
+</Significancy>
+<Significancy refID="2" type="風危険度">
+<Name>注意報級</Name>
+<Code>10</Code>
+</Significancy>
+<Significancy refID="3" type="風危険度">
+<Name>注意報級</Name>
+<Code>10</Code>
+</Significancy>
+<Significancy refID="4" type="風危険度">
+<Name>注意報級</Name>
+<Code>10</Code>
+</Significancy>
+<Significancy refID="5" type="風危険度">
+<Name>注意報級</Name>
+<Code>10</Code>
+</Significancy>
+<Significancy refID="6" type="風危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="7" type="風危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="8" type="風危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+<Significancy refID="9" type="風危険度">
+<Name>注意報級未満</Name>
+<Code>00</Code>
+</Significancy>
+</Local>
+</Base>
+</SignificancyPart>
+</Property>
+<Property>
+<Type>風</Type>
+<WindDirectionPart>
+<Base>
+<Local>
+<AreaName>陸上</AreaName>
+<jmx_eb:WindDirection condition="値なし" refID="1" type="風向" unit="８方位漢字"/>
+<jmx_eb:WindDirection condition="風雪" description="北西の風" refID="2" type="風向" unit="８方位漢字">北西</jmx_eb:WindDirection>
+<jmx_eb:WindDirection condition="風雪" description="北西の風" refID="3" type="風向" unit="８方位漢字">北西</jmx_eb:WindDirection>
+<jmx_eb:WindDirection condition="風雪" description="西の風" refID="4" type="風向" unit="８方位漢字">西</jmx_eb:WindDirection>
+<jmx_eb:WindDirection condition="風雪" description="北西の風" refID="5" type="風向" unit="８方位漢字">北西</jmx_eb:WindDirection>
+<jmx_eb:WindDirection condition="値なし" refID="6" type="風向" unit="８方位漢字"/>
+<jmx_eb:WindDirection condition="値なし" refID="7" type="風向" unit="８方位漢字"/>
+<jmx_eb:WindDirection condition="値なし" refID="8" type="風向" unit="８方位漢字"/>
+<jmx_eb:WindDirection condition="値なし" refID="9" type="風向" unit="８方位漢字"/>
+</Local>
+<Local>
+<AreaName>海上</AreaName>
+<jmx_eb:WindDirection condition="値なし" refID="1" type="風向" unit="８方位漢字"/>
+<jmx_eb:WindDirection condition="風雪" description="北西の風" refID="2" type="風向" unit="８方位漢字">北西</jmx_eb:WindDirection>
+<jmx_eb:WindDirection condition="風雪" description="北西の風" refID="3" type="風向" unit="８方位漢字">北西</jmx_eb:WindDirection>
+<jmx_eb:WindDirection condition="風雪" description="北西の風" refID="4" type="風向" unit="８方位漢字">北西</jmx_eb:WindDirection>
+<jmx_eb:WindDirection condition="風雪" description="北西の風" refID="5" type="風向" unit="８方位漢字">北西</jmx_eb:WindDirection>
+<jmx_eb:WindDirection condition="値なし" refID="6" type="風向" unit="８方位漢字"/>
+<jmx_eb:WindDirection condition="値なし" refID="7" type="風向" unit="８方位漢字"/>
+<jmx_eb:WindDirection condition="値なし" refID="8" type="風向" unit="８方位漢字"/>
+<jmx_eb:WindDirection condition="値なし" refID="9" type="風向" unit="８方位漢字"/>
+</Local>
+</Base>
+</WindDirectionPart>
+<WindSpeedPart>
+<Base>
+<Local>
+<AreaName>陸上</AreaName>
+<jmx_eb:WindSpeed condition="値なし" refID="1" type="最大風速" unit="m/s"/>
+<jmx_eb:WindSpeed condition="風雪" description="１３メートル" refID="2" type="最大風速" unit="m/s">13</jmx_eb:WindSpeed>
+<jmx_eb:WindSpeed condition="風雪" description="１３メートル" refID="3" type="最大風速" unit="m/s">13</jmx_eb:WindSpeed>
+<jmx_eb:WindSpeed condition="風雪" description="１３メートル" refID="4" type="最大風速" unit="m/s">13</jmx_eb:WindSpeed>
+<jmx_eb:WindSpeed condition="風雪" description="１０メートル" refID="5" type="最大風速" unit="m/s">10</jmx_eb:WindSpeed>
+<jmx_eb:WindSpeed condition="値なし" refID="6" type="最大風速" unit="m/s"/>
+<jmx_eb:WindSpeed condition="値なし" refID="7" type="最大風速" unit="m/s"/>
+<jmx_eb:WindSpeed condition="値なし" refID="8" type="最大風速" unit="m/s"/>
+<jmx_eb:WindSpeed condition="値なし" refID="9" type="最大風速" unit="m/s"/>
+</Local>
+<Local>
+<AreaName>海上</AreaName>
+<jmx_eb:WindSpeed condition="値なし" refID="1" type="最大風速" unit="m/s"/>
+<jmx_eb:WindSpeed condition="風雪" description="１８メートル" refID="2" type="最大風速" unit="m/s">18</jmx_eb:WindSpeed>
+<jmx_eb:WindSpeed condition="風雪" description="１５メートル" refID="3" type="最大風速" unit="m/s">15</jmx_eb:WindSpeed>
+<jmx_eb:WindSpeed condition="風雪" description="１５メートル" refID="4" type="最大風速" unit="m/s">15</jmx_eb:WindSpeed>
+<jmx_eb:WindSpeed condition="風雪" description="１５メートル" refID="5" type="最大風速" unit="m/s">15</jmx_eb:WindSpeed>
+<jmx_eb:WindSpeed condition="値なし" refID="6" type="最大風速" unit="m/s"/>
+<jmx_eb:WindSpeed condition="値なし" refID="7" type="最大風速" unit="m/s"/>
+<jmx_eb:WindSpeed condition="値なし" refID="8" type="最大風速" unit="m/s"/>
+<jmx_eb:WindSpeed condition="値なし" refID="9" type="最大風速" unit="m/s"/>
+</Local>
+</Base>
+</WindSpeedPart>
 </Property>
 </Kind>
 <Area>
