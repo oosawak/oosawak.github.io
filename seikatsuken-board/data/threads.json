@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-25T14:57:01+09:00",
+  "generatedAt": "2026-12-26T08:57:06+09:00",
   "places": {
     "仙台": {
       "query": "仙台",
-      "fetchedAt": "2026-12-25T14:57:01+09:00",
+      "fetchedAt": "2026-12-26T08:57:06+09:00",
       "posts": [
         {
           "username": "ohayo_sendai",
@@ -640,7 +640,7 @@
     },
     "松島": {
       "query": "松島",
-      "fetchedAt": "2026-12-25T14:57:01+09:00",
+      "fetchedAt": "2026-12-26T08:57:06+09:00",
       "posts": [
         {
           "username": "hanapyon.87",
@@ -662,8 +662,23 @@
     },
     "山形": {
       "query": "山形",
-      "fetchedAt": "2026-12-25T14:57:01+09:00",
+      "fetchedAt": "2026-12-26T08:57:06+09:00",
       "posts": [
+        {
+          "username": "pikopiko29",
+          "url": "https://www.threads.com/@pikopiko29/post/DhY5VWckp7P",
+          "text": "48号線関山峠 東根→仙台7時頃走りました。 仙台市側で事故が発生した様ですが事故処理終わっており渋滞等は有りませんでした。 天候雪、氷点下3度 路面シャーベット状積雪 これから通行を予定されている方お気を付けて下さい。 #48号線 #関山峠",
+          "likeCount": 31,
+          "takenAt": "2026-12-26T07:53:00+09:00",
+          "hasImage": false,
+          "imageCount": 0,
+          "promo": false,
+          "scene": true,
+          "liked": false,
+          "watched": true,
+          "community": "#宮城県道路情報",
+          "spot": "関山峠"
+        },
         {
           "username": "sayyes147",
           "url": "https://www.threads.com/@sayyes147/post/DhWxth7k5Ie",
@@ -1929,7 +1944,7 @@
     },
     "東根": {
       "query": "東根",
-      "fetchedAt": "2026-12-25T14:57:01+09:00",
+      "fetchedAt": "2026-12-26T08:57:06+09:00",
       "posts": [
         {
           "username": "masa.syo",
@@ -1981,7 +1996,7 @@
     },
     "米沢": {
       "query": "米沢",
-      "fetchedAt": "2026-12-25T14:57:01+09:00",
+      "fetchedAt": "2026-12-26T08:57:06+09:00",
       "posts": [
         {
           "username": "tomohisa_takeda",
@@ -2183,7 +2198,7 @@
     },
     "福島": {
       "query": "福島",
-      "fetchedAt": "2026-12-25T14:57:01+09:00",
+      "fetchedAt": "2026-12-26T08:57:06+09:00",
       "posts": [
         {
           "username": "tc_highway",
