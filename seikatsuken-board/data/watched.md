@@ -103,6 +103,9 @@ fetch_threads.py が liked と合わせて threads.json へ反映する。
 ## 松島
 
 ## 山形
+- [2026-12-25 12:08] @sayyes147 いいね16 画像つき コミュニティ:#山形県道路情報 地名:山形
+  - 上山市内も雪が降ってきて 良い感じに積もってホワイトクリスマスになっています #山形県 #上山市 #ホワイトクリスマス #雪景色
+  - https://www.threads.com/@sayyes147/post/DhWxth7k5Ie
 - [2026-12-25 11:20] @kazu.yuki.gen いいね2 動画つき コミュニティ:#宮城県道路情報 地名:山形
   - R113山形県飯豊町 道路も白くなり始めましたよ 皆さん安全運転でね
   - https://www.threads.com/@kazu.yuki.gen/post/DhWsI8kjjvM

@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-25T11:57:13+09:00",
+  "generatedAt": "2026-12-25T12:57:09+09:00",
   "places": {
     "仙台": {
       "query": "仙台",
-      "fetchedAt": "2026-12-25T11:57:13+09:00",
+      "fetchedAt": "2026-12-25T12:57:09+09:00",
       "posts": [
         {
           "username": "trafficlip",
@@ -625,7 +625,7 @@
     },
     "松島": {
       "query": "松島",
-      "fetchedAt": "2026-12-25T11:57:13+09:00",
+      "fetchedAt": "2026-12-25T12:57:09+09:00",
       "posts": [
         {
           "username": "hanapyon.87",
@@ -647,8 +647,23 @@
     },
     "山形": {
       "query": "山形",
-      "fetchedAt": "2026-12-25T11:57:13+09:00",
+      "fetchedAt": "2026-12-25T12:57:09+09:00",
       "posts": [
+        {
+          "username": "sayyes147",
+          "url": "https://www.threads.com/@sayyes147/post/DhWxth7k5Ie",
+          "text": "上山市内も雪が降ってきて 良い感じに積もってホワイトクリスマスになっています #山形県 #上山市 #ホワイトクリスマス #雪景色",
+          "likeCount": 16,
+          "takenAt": "2026-12-25T12:08:00+09:00",
+          "hasImage": true,
+          "imageCount": 1,
+          "promo": false,
+          "scene": true,
+          "liked": false,
+          "watched": true,
+          "community": "#山形県道路情報",
+          "spot": "山形"
+        },
         {
           "username": "kazu.yuki.gen",
           "url": "https://www.threads.com/@kazu.yuki.gen/post/DhWsI8kjjvM",
@@ -1899,7 +1914,7 @@
     },
     "東根": {
       "query": "東根",
-      "fetchedAt": "2026-12-25T11:57:13+09:00",
+      "fetchedAt": "2026-12-25T12:57:09+09:00",
       "posts": [
         {
           "username": "masa.syo",
@@ -1951,7 +1966,7 @@
     },
     "米沢": {
       "query": "米沢",
-      "fetchedAt": "2026-12-25T11:57:13+09:00",
+      "fetchedAt": "2026-12-25T12:57:09+09:00",
       "posts": [
         {
           "username": "tomohisa_takeda",
@@ -2153,7 +2168,7 @@
     },
     "福島": {
       "query": "福島",
-      "fetchedAt": "2026-12-25T11:57:13+09:00",
+      "fetchedAt": "2026-12-25T12:57:09+09:00",
       "posts": [
         {
           "username": "tc_highway",
