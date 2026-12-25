@@ -103,6 +103,9 @@ fetch_threads.py が liked と合わせて threads.json へ反映する。
 ## 松島
 
 ## 山形
+- [2026-12-25 11:20] @kazu.yuki.gen いいね2 動画つき コミュニティ:#宮城県道路情報 地名:山形
+  - R113山形県飯豊町 道路も白くなり始めましたよ 皆さん安全運転でね
+  - https://www.threads.com/@kazu.yuki.gen/post/DhWsI8kjjvM
 - [2026-12-24 20:54] @tc_highway いいね0 コミュニティ:#宮城県道路情報 地名:山形
   - #東北中央道 山形市内で事故復旧緊急工事 一部通行止め #tc_highway #通行止 #山形県道路情報 NEXCO東日本などによると、山形県山形市の東北中央自動車道で発生した事故の復旧緊急工事のため、12月24日20:25から、上下線の山形上山IC＝山形中央IC間で通行止めとなっています。 https://news.jp/i/1508800333732511820
   - https://www.threads.com/@tc_highway/post/DhVJHc7o219

@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-24T20:57:07+09:00",
+  "generatedAt": "2026-12-25T11:57:13+09:00",
   "places": {
     "仙台": {
       "query": "仙台",
-      "fetchedAt": "2026-12-24T20:57:07+09:00",
+      "fetchedAt": "2026-12-25T11:57:13+09:00",
       "posts": [
         {
           "username": "trafficlip",
@@ -625,7 +625,7 @@
     },
     "松島": {
       "query": "松島",
-      "fetchedAt": "2026-12-24T20:57:07+09:00",
+      "fetchedAt": "2026-12-25T11:57:13+09:00",
       "posts": [
         {
           "username": "hanapyon.87",
@@ -647,8 +647,23 @@
     },
     "山形": {
       "query": "山形",
-      "fetchedAt": "2026-12-24T20:57:07+09:00",
+      "fetchedAt": "2026-12-25T11:57:13+09:00",
       "posts": [
+        {
+          "username": "kazu.yuki.gen",
+          "url": "https://www.threads.com/@kazu.yuki.gen/post/DhWsI8kjjvM",
+          "text": "R113山形県飯豊町 道路も白くなり始めましたよ 皆さん安全運転でね",
+          "likeCount": 2,
+          "takenAt": "2026-12-25T11:20:00+09:00",
+          "hasImage": true,
+          "imageCount": 1,
+          "promo": false,
+          "scene": true,
+          "liked": false,
+          "watched": true,
+          "community": "#宮城県道路情報",
+          "spot": "山形"
+        },
         {
           "username": "tc_highway",
           "url": "https://www.threads.com/@tc_highway/post/DhVJHc7o219",
@@ -1884,7 +1899,7 @@
     },
     "東根": {
       "query": "東根",
-      "fetchedAt": "2026-12-24T20:57:07+09:00",
+      "fetchedAt": "2026-12-25T11:57:13+09:00",
       "posts": [
         {
           "username": "masa.syo",
@@ -1936,7 +1951,7 @@
     },
     "米沢": {
       "query": "米沢",
-      "fetchedAt": "2026-12-24T20:57:07+09:00",
+      "fetchedAt": "2026-12-25T11:57:13+09:00",
       "posts": [
         {
           "username": "tomohisa_takeda",
@@ -2138,7 +2153,7 @@
     },
     "福島": {
       "query": "福島",
-      "fetchedAt": "2026-12-24T20:57:07+09:00",
+      "fetchedAt": "2026-12-25T11:57:13+09:00",
       "posts": [
         {
           "username": "tc_highway",
