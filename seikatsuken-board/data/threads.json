@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-27T04:57:12+09:00",
+  "generatedAt": "2026-12-27T07:57:59+09:00",
   "places": {
     "仙台": {
       "query": "仙台",
-      "fetchedAt": "2026-12-27T04:57:12+09:00",
+      "fetchedAt": "2026-12-27T07:57:59+09:00",
       "posts": [
         {
           "username": "tc_highway",
@@ -655,7 +655,7 @@
     },
     "松島": {
       "query": "松島",
-      "fetchedAt": "2026-12-27T04:57:12+09:00",
+      "fetchedAt": "2026-12-27T07:57:59+09:00",
       "posts": [
         {
           "username": "hanapyon.87",
@@ -677,8 +677,38 @@
     },
     "山形": {
       "query": "山形",
-      "fetchedAt": "2026-12-27T04:57:12+09:00",
+      "fetchedAt": "2026-12-27T07:57:59+09:00",
       "posts": [
+        {
+          "username": "sayyes147",
+          "url": "https://www.threads.com/@sayyes147/post/DhbdtBTE_oC",
+          "text": "今日の上山市は 晴れているけど 気温が寒いです 最低 -7.9℃ 現在 -6.8℃ 道路も凍結しているから 気を付けてください #山形県 #上山市 #寒い",
+          "likeCount": 0,
+          "takenAt": "2026-12-27T07:49:00+09:00",
+          "hasImage": false,
+          "imageCount": 0,
+          "promo": false,
+          "scene": true,
+          "liked": false,
+          "watched": true,
+          "community": "#山形県道路情報",
+          "spot": "山形"
+        },
+        {
+          "username": "yutaka.na",
+          "url": "https://www.threads.com/@yutaka.na/post/DhbZ_ZQkzrF",
+          "text": "いや～、雪ふりましたなぁ。 #山形県川西町 #雪道 #冬 #雪",
+          "likeCount": 1,
+          "takenAt": "2026-12-27T07:17:00+09:00",
+          "hasImage": true,
+          "imageCount": 1,
+          "promo": false,
+          "scene": true,
+          "liked": false,
+          "watched": true,
+          "community": "#山形県道路情報",
+          "spot": "山形"
+        },
         {
           "username": "akira198526",
           "url": "https://www.threads.com/@akira198526/post/Dha9kIljOek",
@@ -1974,7 +2004,7 @@
     },
     "東根": {
       "query": "東根",
-      "fetchedAt": "2026-12-27T04:57:12+09:00",
+      "fetchedAt": "2026-12-27T07:57:59+09:00",
       "posts": [
         {
           "username": "masa.syo",
@@ -2026,7 +2056,7 @@
     },
     "米沢": {
       "query": "米沢",
-      "fetchedAt": "2026-12-27T04:57:12+09:00",
+      "fetchedAt": "2026-12-27T07:57:59+09:00",
       "posts": [
         {
           "username": "tomohisa_takeda",
@@ -2228,7 +2258,7 @@
     },
     "福島": {
       "query": "福島",
-      "fetchedAt": "2026-12-27T04:57:12+09:00",
+      "fetchedAt": "2026-12-27T07:57:59+09:00",
       "posts": [
         {
           "username": "tc_highway",

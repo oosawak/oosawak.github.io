@@ -109,6 +109,12 @@ fetch_threads.py が liked と合わせて threads.json へ反映する。
 ## 松島
 
 ## 山形
+- [2026-12-27 07:49] @sayyes147 いいね0 コミュニティ:#山形県道路情報 地名:山形
+  - 今日の上山市は 晴れているけど 気温が寒いです 最低 -7.9℃ 現在 -6.8℃ 道路も凍結しているから 気を付けてください #山形県 #上山市 #寒い
+  - https://www.threads.com/@sayyes147/post/DhbdtBTE_oC
+- [2026-12-27 07:17] @yutaka.na いいね1 動画つき コミュニティ:#山形県道路情報 地名:山形
+  - いや～、雪ふりましたなぁ。 #山形県川西町 #雪道 #冬 #雪
+  - https://www.threads.com/@yutaka.na/post/DhbZ_ZQkzrF
 - [2026-12-27 03:08] @akira198526 いいね6 画像つき コミュニティ:#山形県道路情報 地名:山形
   - 山形県ヤバイね〜😅岩手県も雪酷いけど山形も凄い😅
   - https://www.threads.com/@akira198526/post/Dha9kIljOek
