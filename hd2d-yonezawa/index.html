@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>HD-2D · 白模试走</title>
+<title>米沢城下（置賜）C案 · HD-2D</title>
 <style>
 *{box-sizing:border-box}body{margin:0;overflow:hidden;background:#bdd0d8;color:#173546;font:14px/1.45 system-ui,"PingFang SC",sans-serif}
 canvas{display:block;touch-action:none;cursor:grab}canvas:active{cursor:grabbing}
@@ -22,9 +22,9 @@ footer{left:18px;bottom:18px;padding:10px 16px;font-size:13px;gap:15px}
 button,select{font-size:13px;padding:9px 8px}select{max-width:28vw}footer{display:none}#pad{display:block}#message{bottom:12px;max-width:90vw}}
 </style></head><body>
 <aside><strong id="name"></strong><span id="where"></span></aside>
-<nav><button id="overview">鸟瞰</button><button id="walk">试走</button><button id="route">沿路走</button><select id="places" aria-label="选择地点"></select><button id="home">复位</button></nav>
-<footer><span>WASD / 方向键 移动</span><span>Shift 跑步</span><span>拖动旋转 · 滚轮缩放</span><span>空格 切换视角</span></footer>
-<div id="pad"><b></b></div><div id="message">载入白模中…</div>
+<nav><button id="overview">鳥瞰</button><button id="walk">歩く</button><button id="route">道をたどる</button><select id="places" aria-label="地点を選ぶ"></select><button id="home">最初に戻る</button></nav>
+<footer><span>WASD / 矢印キー 移動</span><span>Shift 走る</span><span>ドラッグ回転 · ホイール拡大</span><span>スペース 視点切替</span></footer>
+<div id="pad"><b></b></div><div id="message">読み込み中…</div>
 <script>/*The MIT License
 
 Copyright © 2010-2025 three.js authors
@@ -4115,10 +4115,10 @@ function check(w,paths) {
 const T=window.THREE, $=id=>document.getElementById(id)
 const {w,parts,paths}=JSON.parse($('payload').textContent)
 $('name').textContent=w.name
-document.title=w.name+' · 白模试走'
+document.title=w.name+' · HD-2D'
 const scene=new T.Scene(),cam=new T.PerspectiveCamera(32,1,.1,900)
 let render
-try{render=new T.WebGLRenderer({antialias:true})}catch(e){$('message').textContent='请开启 WebGL 2 或在 Godot 打开同目录工程';throw e}
+try{render=new T.WebGLRenderer({antialias:true})}catch(e){$('message').textContent='WebGL 2を有効にしてください';throw e}
 const canvas=render.domElement
 document.body.append(canvas)
 render.shadowMap.enabled=true;render.shadowMap.type=T.PCFSoftShadowMap
@@ -4135,12 +4135,51 @@ Object.assign(sun.shadow.camera,{left:-span,right:span,top:span,bottom:-span,nea
 sun.shadow.camera.updateProjectionMatrix()
 sun.shadow.mapSize.setScalar(2048);sun.shadow.normalBias=.035;sun.shadow.bias=-.00012
 scene.add(sun,sun.target,new T.HemisphereLight(0xecf5ff,0xa7bdcb,1.7))
+
+const CATS={"Floor_0_松川南岸": [0, 0], "Floor_1_松川橋": [3, 0], "Floor_2_米沢城下": [1, 0], "Floor_3_堀橋": [3, 1], "Floor_4_上杉神社境内": [2, 0], "Floor_5_舞鶴山石段": [4, 0], "Treads_5": [4, 0], "Floor_6_舞鶴山頂": [0, 1], "Water_0_松川": [5, 0], "Water_1_堀": [6, 0], "Solid_2_米沢牛の店": [7, 0], "Roof_2": [9, 2], "Trim_2": [11, 0], "Solid_3_米沢牛の店2": [7, 0], "Roof_3": [9, 0], "Trim_3": [11, 0], "Solid_4_酒蔵": [7, 3], "Roof_4": [9, 1], "Trim_4": [11, 0], "Solid_5_織物の店": [7, 4], "Roof_5": [9, 2], "Trim_5": [11, 0], "Solid_6_味噌蔵": [7, 3], "Roof_6": [9, 0], "Trim_6": [11, 0], "Solid_7_商家": [7, 2], "Roof_7": [9, 1], "Trim_7": [11, 0], "Solid_8_商家2": [7, 3], "Roof_8": [9, 2], "Trim_8": [11, 0], "Solid_9_商家3": [7, 1], "Roof_9": [9, 0], "Trim_9": [11, 0], "Solid_10_商家4": [7, 2], "Roof_10": [9, 1], "Trim_10": [11, 0], "Solid_11_商家5": [7, 3], "Roof_11": [9, 2], "Trim_11": [11, 0], "Solid_12_商家6": [7, 1], "Roof_12": [9, 0], "Trim_12": [11, 0], "Solid_13_商家7": [7, 2], "Roof_13": [9, 1], "Trim_13": [11, 0], "Solid_14_商家8": [7, 3], "Roof_14": [9, 2], "Trim_14": [11, 0], "Solid_15_商家9": [7, 1], "Roof_15": [9, 0], "Trim_15": [11, 0], "Solid_16_商家10": [7, 2], "Roof_16": [9, 1], "Trim_16": [11, 0], "Solid_17_商家11": [7, 3], "Roof_17": [9, 2], "Trim_17": [11, 0], "Solid_18_商家12": [7, 1], "Roof_18": [9, 0], "Trim_18": [11, 0], "Solid_19_上杉神社本殿": [8, 0], "Roof_19": [9, 1], "Trim_19": [11, 0], "Solid_20_宝物殿": [8, 1], "Roof_20": [9, 2], "Trim_20": [11, 0], "Solid_21_稽照殿": [8, 1], "Roof_21": [9, 0], "Trim_21": [11, 0], "Solid_22_鳥居柱": [12, 0], "Solid_23_鳥居柱": [12, 0], "Solid_24_鳥居笠木": [12, 0], "Solid_25_上杉謙信像台座": [13, 0], "Solid_26_松": [14, 0], "Crown_26": [10, 0], "Solid_27_松": [14, 0], "Crown_27": [10, 0], "Solid_28_松": [14, 0], "Crown_28": [10, 0], "Solid_29_松": [14, 0], "Crown_29": [10, 0], "Solid_30_松": [14, 0], "Crown_30": [10, 0], "Solid_31_松": [14, 0], "Crown_31": [10, 0], "Solid_32_松": [14, 0], "Crown_32": [10, 0], "Solid_33_松": [14, 0], "Crown_33": [10, 0], "Solid_34_松": [14, 0], "Crown_34": [10, 0], "Solid_35_松": [14, 0], "Crown_35": [10, 0], "Solid_36_松": [14, 0], "Crown_36": [10, 0], "Solid_37_松": [14, 0], "Crown_37": [10, 0], "Solid_38_松": [14, 0], "Crown_38": [10, 0], "Solid_39_松": [14, 0], "Crown_39": [10, 0], "Solid_40_松": [14, 0], "Crown_40": [10, 0], "Solid_41_松": [14, 0], "Crown_41": [10, 0], "Solid_42_松": [14, 0], "Crown_42": [10, 0], "Solid_43_松": [14, 0], "Crown_43": [10, 0], "Solid_44_松": [14, 0], "Crown_44": [10, 0], "Solid_45_松": [14, 0], "Crown_45": [10, 0], "Post_0": [11, 1], "Light_0": [15, 0], "Post_1": [11, 1], "Light_1": [15, 0], "Post_2": [11, 1], "Light_2": [15, 0], "Post_3": [11, 1], "Light_3": [15, 0], "Post_4": [11, 1], "Light_4": [15, 0], "Post_5": [11, 1], "Light_5": [15, 0], "Post_6": [11, 1], "Light_6": [15, 0], "Post_7": [11, 1], "Light_7": [15, 0], "Post_8": [11, 1], "Light_8": [15, 0], "Post_9": [11, 1], "Light_9": [15, 0]}
+const texMats=[]
+function uvFor(part,cat){
+  const P=part.positions,N=part.normals
+  const xs=P.filter((_,i)=>i%3===0),ys=P.filter((_,i)=>i%3===1),zs=P.filter((_,i)=>i%3===2)
+  const bx=[Math.min(...xs),Math.max(...xs)],by=[Math.min(...ys),Math.max(...ys)],bz=[Math.min(...zs),Math.max(...zs)]
+  const scale={0:3,1:4,2:3,3:2,4:2,5:6,6:6,9:2.4,10:2,11:1.5,12:1.5,13:2,14:1}[cat]||2
+  const uv=[]
+  for(let i=0;i<P.length;i+=3){
+    const x=P[i],y=P[i+1],z=P[i+2],nx=Math.abs(N[i]),ny=Math.abs(N[i+1]),nz=Math.abs(N[i+2])
+    if(cat===7||cat===8){
+      let u
+      if(nz>=nx&&nz>=ny)u=(x-bx[0])/Math.max(bx[1]-bx[0],.01)
+      else if(nx>=ny)u=(z-bz[0])/Math.max(bz[1]-bz[0],.01)
+      else u=(x-bx[0])/Math.max(bx[1]-bx[0],.01)
+      const v=ny<.9?(y-by[0])/Math.max(by[1]-by[0],.01):(z-bz[0])/Math.max(bz[1]-bz[0],.01)
+      uv.push(u,v)
+    }else if(ny>=nx&&ny>=nz)uv.push(x/scale,z/scale)
+    else if(nx>=nz)uv.push(z/scale,y/scale)
+    else uv.push(x/scale,y/scale)
+  }
+  return uv
+}
+const GLSL="\nvarying vec2 vTexUv;\nuniform float uCat; uniform float uVar; uniform float uTime;\nfloat hash21(vec2 p){ p=fract(p*vec2(234.34,435.345)); p+=dot(p,p+34.23); return fract(p.x*p.y); }\nfloat pnoise(vec2 p){ return hash21(floor(p)); }\nvec3 pal(float i){\n  if(i<.5) return vec3(.59,.17,.16);\n  if(i<1.5) return vec3(.17,.25,.43);\n  if(i<2.5) return vec3(.29,.38,.24);\n  if(i<3.5) return vec3(.20,.20,.23);\n  return vec3(.17,.25,.43);\n}\nvec3 facade(vec2 uv,float v){\n  vec3 base = v<.5? vec3(.48,.33,.23) : v<1.5? vec3(.93,.90,.84) : v<2.5? vec3(.38,.27,.20)\n            : v<3.5? vec3(.94,.93,.89) : vec3(.93,.89,.82);\n  if(v<.5||(v>1.5&&v<2.5)){ float b=fract(uv.x*16.); base*= .82+.18*smoothstep(0.,.12,b)*smoothstep(1.,.88,b); }\n  base*= .94+.10*pnoise(uv*vec2(90.,90.));\n  vec3 col=base;\n  // \u67f1\u3068\u6881\n  float post=min(min(abs(uv.x-.02),abs(uv.x-.35)),min(abs(uv.x-.68),abs(uv.x-.98)));\n  if(post<.018||abs(uv.y-.52)<.02) col=vec3(.24,.16,.11);\n  // 2\u968e\u683c\u5b50\u7a93\n  vec2 w=vec2(fract(uv.x*3.),uv.y);\n  if(w.x>.14&&w.x<.86&&uv.y>.62&&uv.y<.92){\n    col=vec3(.20,.23,.25);\n    if(fract(w.x*7.)<.14||fract(uv.y*9.)<.10) col=vec3(.59,.51,.39);\n    if(w.x<.4&&uv.y>.8) col=mix(col,vec3(.47,.55,.59),.6);\n  }\n  // \u5e97\u5148\u306e\u6696\u7c3e\n  if(uv.x>.10&&uv.x<.60&&uv.y>.20&&uv.y<.44){\n    col=pal(v);\n    if(fract((uv.x-.10)*5.)<.07) col*=.55;\n    if(uv.y>.40) col*=1.25;\n    vec2 c=abs(vec2(uv.x-.35,uv.y-.32));\n    if(max(c.x,c.y)<.045) col=vec3(.95,.92,.85);\n  }\n  // \u683c\u5b50\u6238\n  if(uv.x>.63&&uv.x<.92&&uv.y>.03&&uv.y<.44){\n    col=vec3(.17,.14,.12);\n    if(fract(uv.x*26.)<.22) col=vec3(.43,.35,.24);\n  }\n  if(uv.x>.10&&uv.x<.60&&uv.y<=.20) col=vec3(.23,.17,.13);\n  // \u7e26\u770b\u677f\n  if(uv.x>.94&&uv.y>.42&&uv.y<.96){\n    col=vec3(.98,.96,.92);\n    vec2 s=vec2(fract(uv.x*40.),fract(uv.y*7.));\n    if(s.x>.25&&s.x<.8&&s.y>.25&&s.y<.75&&hash21(floor(vec2(uv.x*40.,uv.y*7.)))>.35) col=vec3(.16,.13,.10);\n  }\n  if(uv.y<.035) col=vec3(.31,.29,.26);\n  return col;\n}\nvec3 shrine(vec2 uv,float v){\n  vec3 col=vec3(.95,.93,.89)*(.94+.09*pnoise(uv*80.));\n  float post=abs(fract(uv.x*4.)-.5);\n  if(post>.42) col=vec3(.66,.20,.16);\n  if(abs(uv.y-.55)<.03) col=vec3(.66,.20,.16);\n  vec2 w=vec2(fract(uv.x*4.),uv.y);\n  if(w.x>.22&&w.x<.78&&uv.y>.64&&uv.y<.92){\n    col=vec3(.98,.96,.91);\n    if(fract(w.x*6.)<.16||fract(uv.y*10.)<.12) col=vec3(.63,.51,.35);\n  }\n  if(uv.x>.38&&uv.x<.62&&uv.y>.03&&uv.y<.46){\n    col=vec3(.27,.19,.13);\n    if(abs(uv.x-.5)<.012||abs(uv.y-.46)<.02) col=vec3(.78,.63,.31);\n    if(length(vec2(uv.x-.5,uv.y-.30))<.035) col=vec3(.78,.63,.31);\n  }\n  if(v<.5&&uv.x>.42&&uv.x<.58&&uv.y>.47&&uv.y<.54) col=vec3(.16,.14,.13);\n  if(uv.y<.04) col=vec3(.38,.36,.34);\n  return col;\n}\nvec3 pattern(vec2 uv){\n  float c=uCat;\n  if(c<.5||(c>9.5&&c<10.5)){ // \u8349\u30fb\u6a39\u51a0\n    vec3 a=uVar>.5?vec3(.33,.49,.27):vec3(.48,.61,.36);\n    vec3 b=uVar>.5?vec3(.22,.38,.20):vec3(.36,.52,.28);\n    float n=pnoise(uv*36.); float m=pnoise(uv*9.+7.);\n    vec3 col=mix(a,b,step(.5,n));\n    if(c>9.5) col=mix(vec3(.24,.40,.24),vec3(.45,.62,.36),step(.45,m)*.8+.2*n);\n    if(n>.93) col*=1.35;\n    return col;\n  }\n  if(c<1.5){ // \u57ce\u4e0b\u306e\u77f3\u7573\n    vec2 g=vec2(uv.x*2.2+step(.5,fract(uv.y*3.))*.5,uv.y*3.);\n    vec2 f=fract(g); float id=hash21(floor(g));\n    vec3 col=mix(vec3(.78,.70,.56),vec3(.70,.63,.49),id);\n    col*=.92+.14*pnoise(uv*60.);\n    if(f.x<.06||f.y<.09) col=vec3(.56,.50,.40);\n    return col;\n  }\n  if(c<2.5){ float n=pnoise(uv*48.); return mix(vec3(.68,.66,.59),vec3(.80,.78,.70),step(.5,n))*(.92+.12*pnoise(uv*12.)); }\n  if(c<3.5){ // \u6a4b\u306e\u677f\n    float p=fract(uv.y*2.); vec3 col=mix(vec3(.60,.44,.29),vec3(.52,.38,.25),hash21(vec2(0.,floor(uv.y*2.))));\n    col*=.9+.16*pnoise(vec2(uv.x*8.,uv.y*90.));\n    if(p<.07) col=vec3(.36,.25,.16);\n    return col;\n  }\n  if(c<4.5){ // \u77f3\u6bb5\u30fb\u77f3\n    vec2 g=vec2(uv.x*1.6+step(.5,fract(uv.y*2.2))*.5,uv.y*2.2); vec2 f=fract(g);\n    vec3 col=mix(vec3(.62,.63,.61),vec3(.54,.55,.53),hash21(floor(g)));\n    col*=.92+.12*pnoise(uv*55.);\n    if(f.x<.05||f.y<.08) col=vec3(.41,.42,.41);\n    return col;\n  }\n  if(c<6.5){ // \u6c34\u9762\n    vec3 deep=c<5.5?vec3(.16,.40,.50):vec3(.13,.34,.29);\n    vec3 lite=c<5.5?vec3(.35,.62,.70):vec3(.30,.55,.47);\n    float w=sin((uv.x*7.+uv.y*3.)+uTime*.7)*.5+sin(uv.y*11.-uTime*.5)*.5;\n    vec3 col=mix(deep,lite,smoothstep(.55,.95,w)*.55);\n    float sp=pnoise(floor(uv*vec2(28.,28.))+floor(uTime*1.5));\n    if(sp>.965) col=mix(col,vec3(.92,.97,.98),.8);\n    float arc=fract(uv.x*2.4+step(.5,fract(uv.y*2.))*.5);\n    if(abs(fract(uv.y*2.)-.25)<.05&&arc>.15&&arc<.8) col=mix(col,vec3(.75,.90,.92),.45);\n    return col;\n  }\n  if(c<7.5) return facade(uv,uVar);\n  if(c<8.5) return shrine(uv,uVar);\n  if(c<9.5){ // \u9ed2\u74e6\n    vec2 g=vec2(uv.x*3.+step(.5,fract(uv.y*2.6))*.5,uv.y*2.6); vec2 f=fract(g);\n    vec3 col=mix(vec3(.10,.11,.13),vec3(.15,.16,.19),hash21(floor(g)));\n    col+=vec3(.10,.11,.13)*smoothstep(.75,1.,f.y);\n    if(f.x<.07||f.y<.08) col*=.55;\n    if(uVar>.5&&uVar<1.5) col*=vec3(1.08,.96,.92);\n    return col;\n  }\n  if(c<12.5){ // \u6728\u30fb\u9ce5\u5c45\n    vec3 base=c<11.5?vec3(.38,.27,.17):vec3(.70,.23,.17);\n    float grain=.82+.28*pnoise(vec2(uv.x*42.,uv.y*3.));\n    return base*grain;\n  }\n  if(c<13.5){ vec2 g=vec2(uv.x*1.4,uv.y*1.4); vec2 f=fract(g);\n    vec3 col=mix(vec3(.58,.59,.57),vec3(.48,.49,.47),hash21(floor(g)));\n    if(f.x<.06||f.y<.06) col*=.7; return col*(.92+.12*pnoise(uv*50.)); }\n  // \u5e79\n  return vec3(.36,.27,.20)*(.75+.4*pnoise(vec2(uv.x*30.,uv.y*4.)));\n}\n"
 const surfaces=[]
 for(const part of parts){
   const g=new T.BufferGeometry()
   g.setAttribute('position',new T.Float32BufferAttribute(part.positions,3))
   g.setAttribute('normal',new T.Float32BufferAttribute(part.normals,3))
-  const m=new T.Mesh(g,new T.MeshStandardMaterial({color:'#'+part.color,roughness:.96,side:T.DoubleSide}))
+  const [cat,variant]=CATS[part.name]||[13,0]
+  g.setAttribute('uv',new T.Float32BufferAttribute(uvFor(part,cat),2))
+  const mat=new T.MeshStandardMaterial({color:0xffffff,roughness:cat===5||cat===6?.35:.94,side:T.DoubleSide})
+  if(cat===15){mat.color.set('#'+part.color);mat.emissive=new T.Color(0xffb45e);mat.emissiveIntensity=.85}
+  else{
+    mat.onBeforeCompile=sh=>{
+      sh.uniforms.uCat={value:cat};sh.uniforms.uVar={value:variant};sh.uniforms.uTime={value:0}
+      mat.userData.shader=sh
+      sh.vertexShader='varying vec2 vTexUv;\n'+sh.vertexShader.replace('#include <uv_vertex>','vTexUv=uv;')
+      sh.fragmentShader=GLSL+'\n'+sh.fragmentShader.replace('#include <map_fragment>','diffuseColor.rgb=pattern(vTexUv);')
+    }
+    mat.customProgramCacheKey=()=>'yonezawa-tex'
+    texMats.push(mat)
+  }
+  const m=new T.Mesh(g,mat)
   m.castShadow=m.receiveShadow=true;m.name=part.name
   scene.add(m);surfaces.push(m)
 }
@@ -4174,13 +4213,13 @@ function view(next){
   pin.visible=mode==='overview'
 }
 function stop(){
-  tour=null;$('route').classList.remove('on');$('route').textContent='沿路走'
+  tour=null;$('route').classList.remove('on');$('route').textContent='道をたどる'
 }
 function warp(pt){
   stop();p=stand(w,...pt);hero.rotation.y=0;view('walk')
 }
 function place(i){warp(w.spots[i].slice(1));$('places').value=''}
-$('places').add(new Option('前往地点',''))
+$('places').add(new Option('地点へ行く',''))
 w.spots.forEach(([name],i)=>$('places').add(new Option((i+1)+' '+name,String(i))))
 $('places').onchange=e=>{if(e.target.value!=='')place(+e.target.value);e.target.blur()}
 $('home').onclick=()=>place(0)
@@ -4190,9 +4229,12 @@ $('route').onclick=()=>{
   const which=routeIndex++%routes.length
   const points=routes[which]
   warp(points[0]);tour={points,k:1}
-  $('route').textContent='停止 '+(which+1)+'/'+routes.length;$('route').classList.add('on')
+  $('route').textContent='止める '+(which+1)+'/'+routes.length;$('route').classList.add('on')
 }
 $('message').hidden=true;place(0);view('overview')
+const qs=new URLSearchParams(location.search)
+if(qs.has('spot'))place(Math.min(w.spots.length-1,Math.max(0,+qs.get('spot')||0)))
+else if(qs.get('view')==='walk')view('walk')
 function manual(){stop();if(mode==='overview')view('walk')}
 window.addEventListener('keydown',e=>{
   if(e.altKey||e.ctrlKey||e.metaKey||e.target.tagName==='SELECT')return
@@ -4221,7 +4263,7 @@ pad.onpointermove=e=>{
   stick=[x/d,z/d];pad.firstChild.style.transform='translate('+stick[0]*32+'px,'+stick[1]*32+'px)'
 }
 pad.onlostpointercapture=()=>{stick=[0,0];pad.firstChild.style.transform=''}
-function frame(dt){
+function frame(dt){for(const m of texMats)if(m.userData.shader)m.userData.shader.uniforms.uTime.value=performance.now()/1000
   const key=(a,b)=>Number(keys.has(a)||keys.has(b))
   const u=key('d','arrowright')-key('a','arrowleft')+stick[0],b=key('s','arrowdown')-key('w','arrowup')+stick[1]
   const last=p
@@ -4231,7 +4273,7 @@ function frame(dt){
     const n=Math.max(1,Math.ceil(len*t/Math.min(.05,w.player.radius/2)))
     for(let k=1;k<=n;k++){
       const next=stand(w,last.x+dx*t*k/n,last.z+dz*t*k/n,p.y)
-      if(!next){stop();$('message').textContent='这段路径受阻';$('message').hidden=false;break}
+      if(!next){stop();$('message').textContent='ここから先は進めません';$('message').hidden=false;break}
       p=next
     }
     if(tour&&t===1&&++tour.k===tour.points.length)stop()
@@ -4272,4 +4314,4 @@ function frame(dt){
 let prev=performance.now()
 render.setAnimationLoop(now=>{frame(Math.max(0,Math.min(.08,(now-prev)/1000)));prev=now})
 </script>
-<!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "cdf4ee53507948e4a412f503875833cd"}'></script><!-- End Cloudflare Web Analytics --></body></html>
+<script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "cdf4ee53507948e4a412f503875833cd"}'></script></body></html>
