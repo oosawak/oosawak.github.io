@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-26T18:57:00+09:00",
+  "generatedAt": "2026-12-27T04:57:12+09:00",
   "places": {
     "仙台": {
       "query": "仙台",
-      "fetchedAt": "2026-12-26T18:57:00+09:00",
+      "fetchedAt": "2026-12-27T04:57:12+09:00",
       "posts": [
         {
           "username": "tc_highway",
@@ -655,7 +655,7 @@
     },
     "松島": {
       "query": "松島",
-      "fetchedAt": "2026-12-26T18:57:00+09:00",
+      "fetchedAt": "2026-12-27T04:57:12+09:00",
       "posts": [
         {
           "username": "hanapyon.87",
@@ -677,8 +677,23 @@
     },
     "山形": {
       "query": "山形",
-      "fetchedAt": "2026-12-26T18:57:00+09:00",
+      "fetchedAt": "2026-12-27T04:57:12+09:00",
       "posts": [
+        {
+          "username": "akira198526",
+          "url": "https://www.threads.com/@akira198526/post/Dha9kIljOek",
+          "text": "山形県ヤバイね〜😅岩手県も雪酷いけど山形も凄い😅",
+          "likeCount": 6,
+          "takenAt": "2026-12-27T03:08:00+09:00",
+          "hasImage": true,
+          "imageCount": 1,
+          "promo": false,
+          "scene": true,
+          "liked": false,
+          "watched": true,
+          "community": "#山形県道路情報",
+          "spot": "山形"
+        },
         {
           "username": "pikopiko29",
           "url": "https://www.threads.com/@pikopiko29/post/DhY5VWckp7P",
@@ -1959,7 +1974,7 @@
     },
     "東根": {
       "query": "東根",
-      "fetchedAt": "2026-12-26T18:57:00+09:00",
+      "fetchedAt": "2026-12-27T04:57:12+09:00",
       "posts": [
         {
           "username": "masa.syo",
@@ -2011,7 +2026,7 @@
     },
     "米沢": {
       "query": "米沢",
-      "fetchedAt": "2026-12-26T18:57:00+09:00",
+      "fetchedAt": "2026-12-27T04:57:12+09:00",
       "posts": [
         {
           "username": "tomohisa_takeda",
@@ -2213,7 +2228,7 @@
     },
     "福島": {
       "query": "福島",
-      "fetchedAt": "2026-12-26T18:57:00+09:00",
+      "fetchedAt": "2026-12-27T04:57:12+09:00",
       "posts": [
         {
           "username": "tc_highway",
