@@ -1,0 +1,269 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1230" height="764" viewBox="0 0 1230 764" role="img">
+  <title>米沢城下（置賜）C案</title>
+  <desc>North up. Numbered stops and first positive test path. Heights in metres. Overlapping floors may obscure one another.</desc>
+  <defs>
+    <pattern id="steps" width="6" height="6" patternUnits="userSpaceOnUse"><path d="M0 0h6" stroke="#725f47" stroke-width="2"/></pattern>
+    <pattern id="across" width="6" height="6" patternUnits="userSpaceOnUse"><path d="M0 0v6" stroke="#725f47" stroke-width="2"/></pattern>
+  </defs>
+  <path fill="#fbf6e9" d="M0 0h1230v764H0z"/>
+  <path fill="#132e38" d="M888 0h342v764H888z"/>
+  <g font-family="system-ui,'PingFang SC',sans-serif">
+  <text x="39" y="47" font-size="26" font-weight="700" fill="#163940">米沢城下（置賜）C案</text>
+  <g fill="#1a4047" text-anchor="middle"><text x="841" y="30" font-size="14" font-weight="700">N</text><path d="M841 36l-7 25 7-6 7 6z"/></g>
+  <text x="920" y="44" font-size="16" fill="#bcded0" letter-spacing="2">STOPS</text>
+  <text x="1196" y="44" text-anchor="end" font-size="15" fill="#bcded0">Y / m</text>
+<g><title>松川 · -0.1m</title>
+<rect x="201.67" y="580.15" width="488.65" height="52.36" fill="#4a90a4" stroke="#367e88" stroke-width="1.5"/>
+</g>
+<g><title>堀 · -0.1m</title>
+<rect x="248.21" y="341.64" width="395.58" height="46.54" fill="#386641" stroke="#367e88" stroke-width="1.5"/>
+</g>
+<g><title>松川南岸 · 0m</title>
+<rect x="318.02" y="632.51" width="255.96" height="63.99" fill="#9db380" stroke="#9d927c" stroke-width="1"/>
+</g>
+<g><title>米沢城下 · 0m</title>
+<rect x="248.21" y="388.18" width="395.58" height="191.97" fill="#cbbf9f" stroke="#9d927c" stroke-width="1"/>
+</g>
+<g><title>上杉神社境内 · 0m</title>
+<rect x="283.12" y="190.39" width="325.77" height="151.25" fill="#a3b18a" stroke="#9d927c" stroke-width="1"/>
+</g>
+<g><title>松川橋 · 0.3m</title>
+<rect x="428.55" y="580.15" width="34.9" height="52.36" fill="#b08968" stroke="#9d927c" stroke-width="1"/>
+</g>
+<g><title>堀橋 · 0.3m</title>
+<rect x="527.44" y="341.64" width="34.9" height="46.54" fill="#a98467" stroke="#9d927c" stroke-width="1"/>
+</g>
+<g><title>舞鶴山石段 · 4m</title>
+<rect x="498.36" y="143.86" width="34.9" height="46.54" fill="#adb5bd" stroke="#9d927c" stroke-width="1"/>
+<rect x="498.36" y="143.86" width="34.9" height="46.54" fill="url(#steps)" stroke="#9d927c" stroke-width="1"/>
+</g>
+<g><title>lamp · 2.42m</title>
+<circle cx="466.36" cy="562.7" r="0.93" fill="#bc781c" fill-opacity=".78" stroke="#3b634e"/>
+</g>
+<g><title>lamp · 2.42m</title>
+<circle cx="425.64" cy="504.53" r="0.93" fill="#bc781c" fill-opacity=".78" stroke="#3b634e"/>
+</g>
+<g><title>lamp · 2.42m</title>
+<circle cx="358.74" cy="556.88" r="0.93" fill="#bc781c" fill-opacity=".78" stroke="#3b634e"/>
+</g>
+<g><title>lamp · 2.42m</title>
+<circle cx="323.84" cy="469.63" r="0.93" fill="#bc781c" fill-opacity=".78" stroke="#3b634e"/>
+</g>
+<g><title>lamp · 2.42m</title>
+<circle cx="358.74" cy="437.63" r="0.93" fill="#bc781c" fill-opacity=".78" stroke="#3b634e"/>
+</g>
+<g><title>lamp · 2.42m</title>
+<circle cx="446" cy="396.91" r="0.93" fill="#bc781c" fill-opacity=".78" stroke="#3b634e"/>
+</g>
+<g><title>lamp · 2.42m</title>
+<circle cx="515.81" cy="396.91" r="0.93" fill="#bc781c" fill-opacity=".78" stroke="#3b634e"/>
+</g>
+<g><title>lamp · 2.42m</title>
+<circle cx="568.16" cy="330.01" r="0.93" fill="#bc781c" fill-opacity=".78" stroke="#3b634e"/>
+</g>
+<g><title>lamp · 2.42m</title>
+<circle cx="492.54" cy="321.28" r="0.93" fill="#bc781c" fill-opacity=".78" stroke="#3b634e"/>
+</g>
+<g><title>lamp · 2.42m</title>
+<circle cx="422.73" cy="295.11" r="0.93" fill="#bc781c" fill-opacity=".78" stroke="#3b634e"/>
+</g>
+<g><title>舞鶴山頂 · 4m</title>
+<rect x="352.92" y="91.5" width="186.15" height="52.36" fill="#588157" stroke="#9d927c" stroke-width="1"/>
+</g>
+<g><title>商家4 · 4.5m</title>
+<rect x="364.56" y="562.7" width="52.36" height="14.54" fill="#b9956e" stroke="#786348" stroke-width="1.5"/>
+<path d="M387.1041826923077 577.25h7.271634615384616" stroke="#305865" stroke-width="5"/>
+</g>
+<g><title>商家5 · 4.5m</title>
+<rect x="475.09" y="562.7" width="52.36" height="14.54" fill="#b9956e" stroke="#786348" stroke-width="1.5"/>
+<path d="M497.62418269230767 577.25h7.271634615384616" stroke="#305865" stroke-width="5"/>
+</g>
+<g><title>商家12 · 4.5m</title>
+<rect x="259.85" y="562.7" width="46.54" height="14.54" fill="#b9956e" stroke="#786348" stroke-width="1.5"/>
+<path d="M279.4841826923077 577.25h7.271634615384616" stroke="#305865" stroke-width="5"/>
+</g>
+<g><title>松 · 4.5m</title>
+<circle cx="399.46" cy="644.14" r="11.63" fill="#4e8872" fill-opacity=".78" stroke="#3b634e"/>
+</g>
+<g><title>松 · 4.5m</title>
+<circle cx="492.54" cy="644.14" r="11.63" fill="#4e8872" fill-opacity=".78" stroke="#3b634e"/>
+</g>
+<g><title>松 · 4.5m</title>
+<circle cx="352.92" cy="655.78" r="11.63" fill="#4e8872" fill-opacity=".78" stroke="#3b634e"/>
+</g>
+<g><title>松 · 4.5m</title>
+<circle cx="539.08" cy="655.78" r="11.63" fill="#4e8872" fill-opacity=".78" stroke="#3b634e"/>
+</g>
+<g><title>松 · 4.5m</title>
+<circle cx="271.48" cy="399.82" r="11.63" fill="#4e8872" fill-opacity=".78" stroke="#3b634e"/>
+</g>
+<g><title>松 · 4.5m</title>
+<circle cx="620.52" cy="399.82" r="11.63" fill="#4e8872" fill-opacity=".78" stroke="#3b634e"/>
+</g>
+<g><title>松 · 4.5m</title>
+<circle cx="387.83" cy="330.01" r="11.63" fill="#4e8872" fill-opacity=".78" stroke="#3b634e"/>
+</g>
+<g><title>松 · 4.5m</title>
+<circle cx="585.62" cy="330.01" r="11.63" fill="#4e8872" fill-opacity=".78" stroke="#3b634e"/>
+</g>
+<g><title>松 · 4.5m</title>
+<circle cx="306.38" cy="318.38" r="11.63" fill="#4e8872" fill-opacity=".78" stroke="#3b634e"/>
+</g>
+<g><title>松 · 4.5m</title>
+<circle cx="585.62" cy="283.47" r="11.63" fill="#4e8872" fill-opacity=".78" stroke="#3b634e"/>
+</g>
+<g><title>松 · 4.5m</title>
+<circle cx="376.19" cy="283.47" r="11.63" fill="#4e8872" fill-opacity=".78" stroke="#3b634e"/>
+</g>
+<g><title>松 · 4.5m</title>
+<circle cx="562.35" cy="283.47" r="11.63" fill="#4e8872" fill-opacity=".78" stroke="#3b634e"/>
+</g>
+<g><title>松 · 4.5m</title>
+<circle cx="329.65" cy="452.17" r="11.63" fill="#4e8872" fill-opacity=".78" stroke="#3b634e"/>
+</g>
+<g><title>松 · 4.5m</title>
+<circle cx="585.62" cy="399.82" r="11.63" fill="#4e8872" fill-opacity=".78" stroke="#3b634e"/>
+</g>
+<g><title>商家2 · 5m</title>
+<rect x="259.85" y="469.63" width="46.54" height="40.72" fill="#b9956e" stroke="#786348" stroke-width="1.5"/>
+<path d="M274.12 510.35h18" stroke="#305865" stroke-width="5"/>
+</g>
+<g><title>商家8 · 5m</title>
+<rect x="539.08" y="417.27" width="58.17" height="34.9" fill="#b9956e" stroke="#786348" stroke-width="1.5"/>
+<path d="M559.4340384615384 452.17h17.451923076923077" stroke="#305865" stroke-width="5"/>
+</g>
+<g><title>商家9 · 5m</title>
+<rect x="603.07" y="521.98" width="34.9" height="46.54" fill="#b9956e" stroke="#786348" stroke-width="1.5"/>
+<path d="M611.7940384615384 568.52h17.451923076923077" stroke="#305865" stroke-width="5"/>
+</g>
+<g><title>商家11 · 5m</title>
+<rect x="603.07" y="394" width="34.9" height="46.54" fill="#b9956e" stroke="#786348" stroke-width="1.5"/>
+<path d="M611.7940384615384 440.54h17.451923076923077" stroke="#305865" stroke-width="5"/>
+</g>
+<g><title>鳥居柱 · 5.2m</title>
+<rect x="427.38" y="277.65" width="4.07" height="4.07" fill="#bc4749" stroke="#786348" stroke-width="1.5"/>
+</g>
+<g><title>鳥居柱 · 5.2m</title>
+<rect x="460.54" y="277.65" width="4.07" height="4.07" fill="#bc4749" stroke="#786348" stroke-width="1.5"/>
+</g>
+<g><title>鳥居笠木 · 5.4m</title>
+<rect x="419.82" y="277.07" width="52.36" height="5.24" fill="#bc4749" stroke="#786348" stroke-width="1.5"/>
+</g>
+<g><title>米沢牛の店2 · 5.5m</title>
+<rect x="475.09" y="475.44" width="46.54" height="34.9" fill="#b9956e" stroke="#786348" stroke-width="1.5"/>
+<path d="M489.63403846153847 510.35h17.451923076923077" stroke="#305865" stroke-width="5"/>
+</g>
+<g><title>織物の店 · 5.5m</title>
+<rect x="370.38" y="559.79" width="46.54" height="17.45" fill="#b9956e" stroke="#786348" stroke-width="1.5"/>
+<path d="M416.91 564.1570192307693v8.725961538461538" stroke="#305865" stroke-width="5"/>
+</g>
+<g><title>商家3 · 5.5m</title>
+<rect x="259.85" y="394" width="40.72" height="46.54" fill="#b9956e" stroke="#786348" stroke-width="1.5"/>
+<path d="M271.21 440.54h18" stroke="#305865" stroke-width="5"/>
+</g>
+<g><title>商家7 · 5.5m</title>
+<rect x="539.08" y="469.63" width="52.36" height="40.72" fill="#b9956e" stroke="#786348" stroke-width="1.5"/>
+<path d="M556.25 510.35h18" stroke="#305865" stroke-width="5"/>
+</g>
+<g><title>米沢牛の店 · 6m</title>
+<rect x="475.09" y="521.98" width="46.54" height="34.9" fill="#b9956e" stroke="#786348" stroke-width="1.5"/>
+<path d="M489.63403846153847 556.88h17.451923076923077" stroke="#305865" stroke-width="5"/>
+</g>
+<g><title>味噌蔵 · 6m</title>
+<rect x="370.38" y="475.44" width="46.54" height="34.9" fill="#b9956e" stroke="#786348" stroke-width="1.5"/>
+<path d="M416.91 484.16403846153844v17.451923076923077" stroke="#305865" stroke-width="5"/>
+</g>
+<g><title>商家 · 6m</title>
+<rect x="259.85" y="521.98" width="46.54" height="40.72" fill="#b9956e" stroke="#786348" stroke-width="1.5"/>
+<path d="M274.12 562.7h18" stroke="#305865" stroke-width="5"/>
+</g>
+<g><title>商家6 · 6m</title>
+<rect x="539.08" y="521.98" width="52.36" height="40.72" fill="#b9956e" stroke="#786348" stroke-width="1.5"/>
+<path d="M556.25 562.7h18" stroke="#305865" stroke-width="5"/>
+</g>
+<g><title>商家10 · 6m</title>
+<rect x="603.07" y="457.99" width="34.9" height="46.54" fill="#b9956e" stroke="#786348" stroke-width="1.5"/>
+<path d="M611.7940384615384 504.53h17.451923076923077" stroke="#305865" stroke-width="5"/>
+</g>
+<g><title>宝物殿 · 6m</title>
+<rect x="318.02" y="225.3" width="46.54" height="40.72" fill="#b9956e" stroke="#786348" stroke-width="1.5"/>
+<path d="M364.56 236.66v18" stroke="#305865" stroke-width="5"/>
+</g>
+<g><title>稽照殿 · 6m</title>
+<rect x="527.44" y="225.3" width="46.54" height="40.72" fill="#b9956e" stroke="#786348" stroke-width="1.5"/>
+<path d="M527.44 236.66v18" stroke="#305865" stroke-width="5"/>
+</g>
+<g><title>酒蔵 · 6.5m</title>
+<rect x="475.09" y="428.9" width="46.54" height="34.9" fill="#b9956e" stroke="#786348" stroke-width="1.5"/>
+<path d="M489.63403846153847 463.81h17.451923076923077" stroke="#305865" stroke-width="5"/>
+</g>
+<g><title>上杉謙信像台座 · 6.5m</title>
+<rect x="434.37" y="103.13" width="23.27" height="14.54" fill="#6c757d" stroke="#786348" stroke-width="1.5"/>
+</g>
+<g><title>松 · 8.5m</title>
+<circle cx="376.19" cy="120.59" r="11.63" fill="#4e8872" fill-opacity=".78" stroke="#3b634e"/>
+</g>
+<g><title>松 · 8.5m</title>
+<circle cx="515.81" cy="120.59" r="11.63" fill="#4e8872" fill-opacity=".78" stroke="#3b634e"/>
+</g>
+<g><title>松 · 8.5m</title>
+<circle cx="399.46" cy="103.13" r="11.63" fill="#4e8872" fill-opacity=".78" stroke="#3b634e"/>
+</g>
+<g><title>松 · 8.5m</title>
+<circle cx="492.54" cy="103.13" r="11.63" fill="#4e8872" fill-opacity=".78" stroke="#3b634e"/>
+</g>
+<g><title>松 · 8.5m</title>
+<circle cx="364.56" cy="138.04" r="11.63" fill="#4e8872" fill-opacity=".78" stroke="#3b634e"/>
+</g>
+<g><title>松 · 8.5m</title>
+<circle cx="527.44" cy="138.04" r="11.63" fill="#4e8872" fill-opacity=".78" stroke="#3b634e"/>
+</g>
+<g><title>上杉神社本殿 · 9m</title>
+<rect x="399.46" y="207.85" width="93.08" height="46.54" fill="#b9956e" stroke="#786348" stroke-width="1.5"/>
+<path d="M437 254.38h18" stroke="#305865" stroke-width="5"/>
+</g>
+<polyline points="446,667.41 446,606.33 446,539.43 341.29,539.43 341.29,492.89 341.29,423.09 446,405.63 544.89,405.63 544.89,364.91 544.89,306.74 446,295.11 515.81,295.11 515.81,190.39 515.81,167.13 515.81,132.22" fill="none" stroke="#fff8dc" stroke-width="8" stroke-linejoin="round"/>
+      <polyline points="446,667.41 446,606.33 446,539.43 341.29,539.43 341.29,492.89 341.29,423.09 446,405.63 544.89,405.63 544.89,364.91 544.89,306.74 446,295.11 515.81,295.11 515.81,190.39 515.81,167.13 515.81,132.22" fill="none" stroke="#b3462c" stroke-width="3.5" stroke-linejoin="round" stroke-dasharray="9 4"/>
+      <text x="852" y="733" fill="#9d3a26" font-size="14" text-anchor="end">ROUTE 1 · X / Z</text>
+<path d="M39 725v8h58.17v-8" stroke="#1a4047" stroke-width="2" fill="none"/><text x="107.17" y="734" font-size="14" fill="#1a4047">10 m</text>
+<circle cx="446" cy="667.41" r="14" fill="#a9341d" stroke="#fff8dc" stroke-width="2"/>
+      <text x="446" y="672.41" fill="white" text-anchor="middle" font-size="14" font-weight="700">1</text>
+      <text x="920" y="88" fill="#efaa6a" font-weight="600" font-size="15">01</text>
+      <text x="957" y="88" fill="#ffcf93" font-size="17"><title>松川橋南入口</title>松川橋南入口</text>
+      <text x="1196" y="88" text-anchor="end" font-size="16" fill="#cde0d9">0</text>
+<circle cx="446" cy="539.43" r="14" fill="#1a4047" stroke="#fff8dc" stroke-width="2"/>
+      <text x="446" y="544.43" fill="white" text-anchor="middle" font-size="14" font-weight="700">2</text>
+      <text x="920" y="129" fill="#efaa6a" font-weight="600" font-size="15">02</text>
+      <text x="957" y="129" fill="#eaf0db" font-size="17"><title>商店街</title>商店街</text>
+      <text x="1196" y="129" text-anchor="end" font-size="16" fill="#cde0d9">0</text>
+<circle cx="341.29" cy="492.89" r="14" fill="#1a4047" stroke="#fff8dc" stroke-width="2"/>
+      <text x="341.29" y="497.89" fill="white" text-anchor="middle" font-size="14" font-weight="700">3</text>
+      <text x="920" y="170" fill="#efaa6a" font-weight="600" font-size="15">03</text>
+      <text x="957" y="170" fill="#eaf0db" font-size="17"><title>路地</title>路地</text>
+      <text x="1196" y="170" text-anchor="end" font-size="16" fill="#cde0d9">0</text>
+<circle cx="341.29" cy="423.09" r="14" fill="#1a4047" stroke="#fff8dc" stroke-width="2"/>
+      <text x="341.29" y="428.09" fill="white" text-anchor="middle" font-size="14" font-weight="700">4</text>
+      <text x="920" y="211" fill="#efaa6a" font-weight="600" font-size="15">04</text>
+      <text x="957" y="211" fill="#eaf0db" font-size="17"><title>小広場</title>小広場</text>
+      <text x="1196" y="211" text-anchor="end" font-size="16" fill="#cde0d9">0</text>
+<circle cx="544.89" cy="405.63" r="14" fill="#1a4047" stroke="#fff8dc" stroke-width="2"/>
+      <text x="544.89" y="410.63" fill="white" text-anchor="middle" font-size="14" font-weight="700">5</text>
+      <text x="920" y="252" fill="#efaa6a" font-weight="600" font-size="15">05</text>
+      <text x="957" y="252" fill="#eaf0db" font-size="17"><title>堀橋南</title>堀橋南</text>
+      <text x="1196" y="252" text-anchor="end" font-size="16" fill="#cde0d9">0</text>
+<circle cx="544.89" cy="364.91" r="14" fill="#1a4047" stroke="#fff8dc" stroke-width="2"/>
+      <text x="544.89" y="369.91" fill="white" text-anchor="middle" font-size="14" font-weight="700">6</text>
+      <text x="920" y="293" fill="#efaa6a" font-weight="600" font-size="15">06</text>
+      <text x="957" y="293" fill="#eaf0db" font-size="17"><title>堀橋上</title>堀橋上</text>
+      <text x="1196" y="293" text-anchor="end" font-size="16" fill="#cde0d9">0.3</text>
+<circle cx="446" cy="295.11" r="14" fill="#1a4047" stroke="#fff8dc" stroke-width="2"/>
+      <text x="446" y="300.11" fill="white" text-anchor="middle" font-size="14" font-weight="700">7</text>
+      <text x="920" y="334" fill="#efaa6a" font-weight="600" font-size="15">07</text>
+      <text x="957" y="334" fill="#eaf0db" font-size="17"><title>神社前</title>神社前</text>
+      <text x="1196" y="334" text-anchor="end" font-size="16" fill="#cde0d9">0</text>
+<circle cx="515.81" cy="132.22" r="14" fill="#1a4047" stroke="#fff8dc" stroke-width="2"/>
+      <text x="515.81" y="137.22" fill="white" text-anchor="middle" font-size="14" font-weight="700">8</text>
+      <text x="920" y="375" fill="#efaa6a" font-weight="600" font-size="15">08</text>
+      <text x="957" y="375" fill="#eaf0db" font-size="17"><title>舞鶴山頂</title>舞鶴山頂</text>
+      <text x="1196" y="375" text-anchor="end" font-size="16" fill="#cde0d9">4</text>
+<text x="920" y="734" fill="#90b8b4" font-size="14">HD-2D  /  WORLD BUILDER</text></g></svg>
