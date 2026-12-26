@@ -6,6 +6,9 @@ place-aliases.md の地名に当たった投稿のうち、現地の状況を伝
 fetch_threads.py が liked と合わせて threads.json へ反映する。
 
 ## 仙台
+- [2026-12-26 18:47] @tc_highway いいね0 コミュニティ:#宮城県道路情報 地名:仙台
+  - #冬用タイヤ規制 #東北道 #仙台北部道路＝宮城県内で実施 #tc_highway #宮城県道路情報 NEXCO東日本などによると、東北南部で路面凍結のため、12月26日夜から、東北自動車道/仙台北部道路で冬用タイヤ規制を実施しています。 https://news.jp/i/1509493108479377479
+  - https://www.threads.com/@tc_highway/post/DhaEMhtAKxx
 - [2026-12-25 12:51] @ohayo_sendai いいね53 画像つき コミュニティ:#宮城県道路情報 地名:仙台
   - 【速報】仙台高速吹雪いてます🌨️
   - https://www.threads.com/@ohayo_sendai/post/DhW2n-Kk7At
