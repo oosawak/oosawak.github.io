@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-27T07:57:59+09:00",
+  "generatedAt": "2026-12-27T09:57:01+09:00",
   "places": {
     "仙台": {
       "query": "仙台",
-      "fetchedAt": "2026-12-27T07:57:59+09:00",
+      "fetchedAt": "2026-12-27T09:57:01+09:00",
       "posts": [
         {
           "username": "tc_highway",
@@ -11,6 +11,21 @@
           "text": "#冬用タイヤ規制 #東北道 #仙台北部道路＝宮城県内で実施 #tc_highway #宮城県道路情報 NEXCO東日本などによると、東北南部で路面凍結のため、12月26日夜から、東北自動車道/仙台北部道路で冬用タイヤ規制を実施しています。 https://news.jp/i/1509493108479377479",
           "likeCount": 0,
           "takenAt": "2026-12-26T18:47:00+09:00",
+          "hasImage": false,
+          "imageCount": 0,
+          "promo": false,
+          "scene": true,
+          "liked": false,
+          "watched": true,
+          "community": "#宮城県道路情報",
+          "spot": "仙台"
+        },
+        {
+          "username": "aneronsan",
+          "url": "https://www.threads.com/@aneronsan/post/DhY9PN4H4q0",
+          "text": "仙台西道路、仙台方面トンネル出口付近（分岐のとこ）で故障車あり。警察車両あり。一時的に車線規制あるかもです。念のため、気をつけて通行してください。週末なので特に！",
+          "likeCount": 29,
+          "takenAt": "2026-12-26T08:27:00+09:00",
           "hasImage": false,
           "imageCount": 0,
           "promo": false,
@@ -655,7 +670,7 @@
     },
     "松島": {
       "query": "松島",
-      "fetchedAt": "2026-12-27T07:57:59+09:00",
+      "fetchedAt": "2026-12-27T09:57:01+09:00",
       "posts": [
         {
           "username": "hanapyon.87",
@@ -677,7 +692,7 @@
     },
     "山形": {
       "query": "山形",
-      "fetchedAt": "2026-12-27T07:57:59+09:00",
+      "fetchedAt": "2026-12-27T09:57:01+09:00",
       "posts": [
         {
           "username": "sayyes147",
@@ -2004,7 +2019,7 @@
     },
     "東根": {
       "query": "東根",
-      "fetchedAt": "2026-12-27T07:57:59+09:00",
+      "fetchedAt": "2026-12-27T09:57:01+09:00",
       "posts": [
         {
           "username": "masa.syo",
@@ -2056,7 +2071,7 @@
     },
     "米沢": {
       "query": "米沢",
-      "fetchedAt": "2026-12-27T07:57:59+09:00",
+      "fetchedAt": "2026-12-27T09:57:01+09:00",
       "posts": [
         {
           "username": "tomohisa_takeda",
@@ -2258,7 +2273,7 @@
     },
     "福島": {
       "query": "福島",
-      "fetchedAt": "2026-12-27T07:57:59+09:00",
+      "fetchedAt": "2026-12-27T09:57:01+09:00",
       "posts": [
         {
           "username": "tc_highway",
