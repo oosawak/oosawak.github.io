@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-27T09:57:47+09:00",
+  "generatedAt": "2026-12-27T18:57:06+09:00",
   "places": {
     "仙台": {
       "query": "仙台",
-      "fetchedAt": "2026-12-27T09:57:47+09:00",
+      "fetchedAt": "2026-12-27T18:57:06+09:00",
       "posts": [
         {
           "username": "tc_highway",
@@ -655,7 +655,7 @@
     },
     "松島": {
       "query": "松島",
-      "fetchedAt": "2026-12-27T09:57:47+09:00",
+      "fetchedAt": "2026-12-27T18:57:06+09:00",
       "posts": [
         {
           "username": "hanapyon.87",
@@ -677,8 +677,23 @@
     },
     "山形": {
       "query": "山形",
-      "fetchedAt": "2026-12-27T09:57:47+09:00",
+      "fetchedAt": "2026-12-27T18:57:06+09:00",
       "posts": [
+        {
+          "username": "reko7138",
+          "url": "https://www.threads.com/@reko7138/post/DhchanZDGev",
+          "text": "山形県鶴岡市 ふわふわの雪こんもりと 玄関前とカーポート周りの除雪してきた まだまだ降ってます 🥶☃️",
+          "likeCount": 17,
+          "takenAt": "2026-12-27T17:41:00+09:00",
+          "hasImage": true,
+          "imageCount": 1,
+          "promo": false,
+          "scene": true,
+          "liked": false,
+          "watched": true,
+          "community": "#山形県道路情報",
+          "spot": "山形"
+        },
         {
           "username": "sayyes147",
           "url": "https://www.threads.com/@sayyes147/post/DhbdtBTE_oC",
@@ -2004,7 +2019,7 @@
     },
     "東根": {
       "query": "東根",
-      "fetchedAt": "2026-12-27T09:57:47+09:00",
+      "fetchedAt": "2026-12-27T18:57:06+09:00",
       "posts": [
         {
           "username": "masa.syo",
@@ -2056,7 +2071,7 @@
     },
     "米沢": {
       "query": "米沢",
-      "fetchedAt": "2026-12-27T09:57:47+09:00",
+      "fetchedAt": "2026-12-27T18:57:06+09:00",
       "posts": [
         {
           "username": "tomohisa_takeda",
@@ -2258,7 +2273,7 @@
     },
     "福島": {
       "query": "福島",
-      "fetchedAt": "2026-12-27T09:57:47+09:00",
+      "fetchedAt": "2026-12-27T18:57:06+09:00",
       "posts": [
         {
           "username": "tc_highway",
