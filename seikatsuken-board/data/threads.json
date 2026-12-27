@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-27T18:57:06+09:00",
+  "generatedAt": "2026-12-27T20:57:11+09:00",
   "places": {
     "仙台": {
       "query": "仙台",
-      "fetchedAt": "2026-12-27T18:57:06+09:00",
+      "fetchedAt": "2026-12-27T20:57:11+09:00",
       "posts": [
         {
           "username": "tc_highway",
@@ -655,7 +655,7 @@
     },
     "松島": {
       "query": "松島",
-      "fetchedAt": "2026-12-27T18:57:06+09:00",
+      "fetchedAt": "2026-12-27T20:57:11+09:00",
       "posts": [
         {
           "username": "hanapyon.87",
@@ -677,7 +677,7 @@
     },
     "山形": {
       "query": "山形",
-      "fetchedAt": "2026-12-27T18:57:06+09:00",
+      "fetchedAt": "2026-12-27T20:57:11+09:00",
       "posts": [
         {
           "username": "reko7138",
@@ -687,6 +687,21 @@
           "takenAt": "2026-12-27T17:41:00+09:00",
           "hasImage": true,
           "imageCount": 1,
+          "promo": false,
+          "scene": true,
+          "liked": false,
+          "watched": true,
+          "community": "#山形県道路情報",
+          "spot": "山形"
+        },
+        {
+          "username": "ohnuma_takahiro",
+          "url": "https://www.threads.com/@ohnuma_takahiro/post/Dhbi1ubD_cq",
+          "text": "日が照ってきた。最悪！ 山形にいらしている方運転注意ですよ。完全に凍った道路よりも今の状態が怖い",
+          "likeCount": 33,
+          "takenAt": "2026-12-27T08:34:00+09:00",
+          "hasImage": false,
+          "imageCount": 0,
           "promo": false,
           "scene": true,
           "liked": false,
@@ -2019,7 +2034,7 @@
     },
     "東根": {
       "query": "東根",
-      "fetchedAt": "2026-12-27T18:57:06+09:00",
+      "fetchedAt": "2026-12-27T20:57:11+09:00",
       "posts": [
         {
           "username": "masa.syo",
@@ -2071,7 +2086,7 @@
     },
     "米沢": {
       "query": "米沢",
-      "fetchedAt": "2026-12-27T18:57:06+09:00",
+      "fetchedAt": "2026-12-27T20:57:11+09:00",
       "posts": [
         {
           "username": "tomohisa_takeda",
@@ -2273,7 +2288,7 @@
     },
     "福島": {
       "query": "福島",
-      "fetchedAt": "2026-12-27T18:57:06+09:00",
+      "fetchedAt": "2026-12-27T20:57:11+09:00",
       "posts": [
         {
           "username": "tc_highway",
