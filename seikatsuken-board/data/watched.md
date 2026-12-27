@@ -353,6 +353,9 @@ fetch_threads.py が liked と合わせて threads.json へ反映する。
   - https://www.threads.com/@masa.syo/post/DgtPwv6gS4I
 
 ## 米沢
+- [2026-12-28 06:15] @iiyone2020 いいね2 画像つき コミュニティ:#山形県道路情報 地名:米沢市
+  - 2026年12月28日（月）に山形県米沢市（やまがたけん よねざわし）の米沢駅近くから撮ってみました😊 今朝を寒く所々、道路が凍っていました。 歩く際には十分ご注意を☃️ #山形県米沢市 #米沢駅 #米沢駅前 #米沢駅前の景色 #道路凍っている
+  - https://www.threads.com/@iiyone2020/post/Dhd3p69mQKB
 - [2026-12-18 10:03] @tomohisa_takeda いいね6 コミュニティ:#宮城県道路情報 地名:米沢
   - 東北中央自動車道 上り 米沢八幡原ICから福島JCT 下り 福島大笹生ICから米沢中央IC 事故のため全面通行止め、だそうです。 ご利用予定の方はご注意くださいー
   - https://www.threads.com/@tomohisa_takeda/post/DhEh3-SnZv9
