@@ -37,7 +37,7 @@ const WIND_DIR = ['北', '北北東', '北東', '東北東', '東', '東南東',
 
 const SECTIONS = [
   ['warnings', '警報・注意報'], ['closures', '通行止め'], ['quakes', '地震情報'],
-  ['forecast', '天気予報'], ['cameras', 'ライブカメラ'], ['posts', '現地の声'],
+  ['forecast', '天気予報'], ['snow', '雪情報'], ['cameras', 'ライブカメラ'], ['posts', '現地の声'],
   ['bears', '熊の目撃'], ['volcano', '火山情報'], ['flood', '洪水予報'],
   ['radiation', '放射線（モニタリングポスト）'], ['outage', '停電情報'], ['wbgt', '暑さ指数'],
   ['evac', '指定緊急避難場所'],
@@ -363,6 +363,49 @@ function renderVolcanoSection() {
   const top = vols.reduce((a, v) => Math.max(a, parseInt(v.level, 10) || 1), 1);
   sum.textContent = vols.map(v => `${v.name} レベル${v.level}`).join(' / ');
 }
+function renderSnowSection() {
+  const body = document.getElementById('body-snow');
+  const sum = document.getElementById('sum-snow');
+  if (!body || !sum) return;
+  const sf = state.extra?.snowForecast;
+  let html = '<h3>これからの降雪量予報（12時間）</h3>';
+  if (sf && sf.points && Object.keys(sf.points).length) {
+    html += '<div class="snow-cards">' + ['山形', '米沢', '酒田', '新庄'].filter(n => sf.points[n]).map(n =>
+      `<div class="snow-card"><div class="snow-point">${esc(n)}地点</div><div class="snow-range">${esc(sf.points[n].min)}〜${esc(sf.points[n].max)}cm</div></div>`).join('') + '</div>';
+    html += `<p class="muted">${esc(sf.issued || '')}発表。対象は${esc(sf.period || '')}。出典: 山形地方気象台「山形県降雪量予想」（<a href="${esc(sf.sourceUrl || 'https://www.jma-net.go.jp/yamagata/detail/snow.html')}" target="_blank" rel="noopener">PDF</a>）${sf.status === 'unknown' ? ' ※取得に失敗したため前回発表分を表示' : ''}</p>`;
+  } else if (sf && sf.status === 'out_of_season') {
+    html += '<p class="muted">山形県降雪量予想は実施期間外です（12月1日〜3月31日、6時・18時発表）。</p>';
+  } else {
+    html += '<p class="muted">山形県降雪量予想の取得状態が不明です。</p>';
+  }
+  html += '<p class="muted">宮城・福島には地点降雪量予想がありません（東北では青森・山形のみ）。代わりに気象庁の分布予報を見てください: ' +
+    [['宮城', 38.27, 140.87], ['山形', 38.24, 140.36], ['福島', 37.76, 140.47]].map(([n, lat, lon]) =>
+      `${n} <a href="https://www.jma.go.jp/bosai/snow/#zoom:9/lat:${lat}/lon:${lon}/colordepth:normal/elements:snowd" target="_blank" rel="noopener">今後の雪</a>・<a href="https://www.jma.go.jp/bosai/wdist/#lat:${lat}/lon:${lon}/zoom:8/colordepth:normal/elements:s3" target="_blank" rel="noopener">3時間降雪量</a>`).join(' / ') + '</p>';
+  // 積雪深の一覧（アメダス、県ごとに深い順）。観測所IDの頭2桁が県区分（34宮城・35山形・36福島）
+  const prefOf = { '34': '宮城県', '35': '山形県', '36': '福島県' };
+  const byPref = { '宮城県': [], '山形県': [], '福島県': [] };
+  for (const [id, obs] of Object.entries(state.amedas.hourly || {})) {
+    const pref = prefOf[id.slice(0, 2)];
+    const st = state.amedas.table && state.amedas.table[id];
+    if (!pref || !st || !obs.snow) continue;
+    byPref[pref].push({ name: st.kjName, depth: obs.snow[0] });
+  }
+  const obsTime = state.amedas.latestTime ? state.amedas.latestTime.slice(5, 16).replace('T', ' ').replace('-', '/') : '';
+  html += `<h3>観測地点の積雪深（アメダス${obsTime ? ' ' + esc(obsTime) + '時点の毎時値' : ''}）</h3>`;
+  let deepest = null;
+  for (const pref of ['宮城県', '山形県', '福島県']) {
+    const rows = byPref[pref].sort((a, b) => b.depth - a.depth);
+    if (rows.length && (!deepest || rows[0].depth > deepest.depth)) deepest = { pref, ...rows[0] };
+    html += `<div class="snow-pref"><b>${esc(pref)}</b> ` + (rows.length
+      ? rows.map(r => `<span class="snow-st${r.depth >= 20 ? ' deep' : ''}">${esc(r.name)} ${esc(r.depth)}cm</span>`).join(' ')
+      : '<span class="muted">積雪観測地点なし</span>') + '</div>';
+  }
+  html += '<p class="muted">出典: 気象庁アメダス（積雪の深さ）。0cmは観測地点で積雪なし。</p>';
+  body.innerHTML = html;
+  const y = sf && sf.points && sf.points['山形'];
+  sum.textContent = (y ? `山形 ${y.min}〜${y.max}cm` : '降雪量予報なし') +
+    (deepest ? ` / 最深 ${deepest.name} ${deepest.depth}cm` : '');
+}
 function threadsFor(place) {
   const e = state.threads?.places?.[place.short];
   return e ? e.posts : [];
@@ -435,6 +478,8 @@ function renderCards(places) {
       h += `<div class="temps">週間: ${fc.week.slice(0, 5).map(w => `${esc(w.date)} ${WX_ICON[w.code] || ''}${w.tmax != null && w.tmax !== '' ? ` ${esc(w.tmax)}℃` : ''}`).join(' ・ ')}</div>`;
     } else if (show('forecast')) h += '<div class="muted">予報を取得できませんでした</div>';
     if (show('forecast')) h += `<div class="amedas">アメダス ${amedasLine(st)}</div>`;
+    const sfp = state.extra?.snowForecast?.points?.[p.short];
+    if (show('snow') && sfp) h += `<div class="amedas">降雪量予報 ${esc(sfp.min)}〜${esc(sfp.max)}cm（12時間・山形地方気象台）</div>`;
     const rad = state.extra?.radiation?.places?.[p.name];
     if (show('radiation') && rad) h += `<div class="amedas">放射線 ${esc(rad.value)} μSv/h（${esc(rad.post)}・${esc(rad.at)}）</div>`;
     const wv = state.extra?.wbgt?.places?.[p.name];
@@ -745,7 +790,7 @@ async function refreshBoard(refetch = true) {
   // 表示トグル（設定画面）で選ばれていない帯は丸ごと隠す
   const band = (id, key) => { const el = document.getElementById(id); if (el) el.hidden = !show(key); };
   band('sec-warnings', 'warnings'); band('sec-closures', 'closures'); band('sec-quakes', 'quakes');
-  band('sec-flood', 'flood'); band('sec-volcano', 'volcano');
+  band('sec-flood', 'flood'); band('sec-volcano', 'volcano'); band('sec-snow', 'snow');
   // 1か所の描画失敗で全体が止まらないように、各描画を個別に守る
   const renders = [
     () => renderWarningsSection(places),
@@ -753,6 +798,7 @@ async function refreshBoard(refetch = true) {
     () => renderQuakesSection(),
     () => renderFloodSection(),
     () => renderVolcanoSection(),
+    () => renderSnowSection(),
     () => renderCards(places),
     () => renderArchive(),
     () => renderTicker(places),
