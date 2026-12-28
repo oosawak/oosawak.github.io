@@ -1,10 +1,25 @@
 {
-  "generatedAt": "2026-12-28T06:57:03+09:00",
+  "generatedAt": "2026-12-28T12:57:12+09:00",
   "places": {
     "仙台": {
       "query": "仙台",
-      "fetchedAt": "2026-12-28T06:57:03+09:00",
+      "fetchedAt": "2026-12-28T12:57:12+09:00",
       "posts": [
+        {
+          "username": "yr_z09",
+          "url": "https://www.threads.com/@yr_z09/post/Dhed4RGJSbU",
+          "text": "仙台東インター激混み🚒🔥",
+          "likeCount": 3,
+          "takenAt": "2026-12-28T11:49:00+09:00",
+          "hasImage": true,
+          "imageCount": 1,
+          "promo": false,
+          "scene": true,
+          "liked": false,
+          "watched": true,
+          "community": "道路交通情報",
+          "spot": "仙台"
+        },
         {
           "username": "tc_highway",
           "url": "https://www.threads.com/@tc_highway/post/DhaEMhtAKxx",
@@ -655,7 +670,7 @@
     },
     "松島": {
       "query": "松島",
-      "fetchedAt": "2026-12-28T06:57:03+09:00",
+      "fetchedAt": "2026-12-28T12:57:12+09:00",
       "posts": [
         {
           "username": "hanapyon.87",
@@ -677,7 +692,7 @@
     },
     "山形": {
       "query": "山形",
-      "fetchedAt": "2026-12-28T06:57:03+09:00",
+      "fetchedAt": "2026-12-28T12:57:12+09:00",
       "posts": [
         {
           "username": "reko7138",
@@ -2019,7 +2034,7 @@
     },
     "東根": {
       "query": "東根",
-      "fetchedAt": "2026-12-28T06:57:03+09:00",
+      "fetchedAt": "2026-12-28T12:57:12+09:00",
       "posts": [
         {
           "username": "masa.syo",
@@ -2071,7 +2086,7 @@
     },
     "米沢": {
       "query": "米沢",
-      "fetchedAt": "2026-12-28T06:57:03+09:00",
+      "fetchedAt": "2026-12-28T12:57:12+09:00",
       "posts": [
         {
           "username": "iiyone2020",
@@ -2288,7 +2303,7 @@
     },
     "福島": {
       "query": "福島",
-      "fetchedAt": "2026-12-28T06:57:03+09:00",
+      "fetchedAt": "2026-12-28T12:57:12+09:00",
       "posts": [
         {
           "username": "tc_highway",
