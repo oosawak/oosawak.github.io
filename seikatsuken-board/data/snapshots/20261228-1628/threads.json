@@ -1,10 +1,40 @@
 {
-  "generatedAt": "2026-12-25T14:57:01+09:00",
+  "generatedAt": "2026-12-28T12:57:12+09:00",
   "places": {
     "仙台": {
       "query": "仙台",
-      "fetchedAt": "2026-12-25T14:57:01+09:00",
+      "fetchedAt": "2026-12-28T12:57:12+09:00",
       "posts": [
+        {
+          "username": "yr_z09",
+          "url": "https://www.threads.com/@yr_z09/post/Dhed4RGJSbU",
+          "text": "仙台東インター激混み🚒🔥",
+          "likeCount": 3,
+          "takenAt": "2026-12-28T11:49:00+09:00",
+          "hasImage": true,
+          "imageCount": 1,
+          "promo": false,
+          "scene": true,
+          "liked": false,
+          "watched": true,
+          "community": "道路交通情報",
+          "spot": "仙台"
+        },
+        {
+          "username": "tc_highway",
+          "url": "https://www.threads.com/@tc_highway/post/DhaEMhtAKxx",
+          "text": "#冬用タイヤ規制 #東北道 #仙台北部道路＝宮城県内で実施 #tc_highway #宮城県道路情報 NEXCO東日本などによると、東北南部で路面凍結のため、12月26日夜から、東北自動車道/仙台北部道路で冬用タイヤ規制を実施しています。 https://news.jp/i/1509493108479377479",
+          "likeCount": 0,
+          "takenAt": "2026-12-26T18:47:00+09:00",
+          "hasImage": false,
+          "imageCount": 0,
+          "promo": false,
+          "scene": true,
+          "liked": false,
+          "watched": true,
+          "community": "#宮城県道路情報",
+          "spot": "仙台"
+        },
         {
           "username": "ohayo_sendai",
           "url": "https://www.threads.com/@ohayo_sendai/post/DhW2n-Kk7At",
@@ -640,7 +670,7 @@
     },
     "松島": {
       "query": "松島",
-      "fetchedAt": "2026-12-25T14:57:01+09:00",
+      "fetchedAt": "2026-12-28T12:57:12+09:00",
       "posts": [
         {
           "username": "hanapyon.87",
@@ -662,8 +692,83 @@
     },
     "山形": {
       "query": "山形",
-      "fetchedAt": "2026-12-25T14:57:01+09:00",
+      "fetchedAt": "2026-12-28T12:57:12+09:00",
       "posts": [
+        {
+          "username": "reko7138",
+          "url": "https://www.threads.com/@reko7138/post/DhchanZDGev",
+          "text": "山形県鶴岡市 ふわふわの雪こんもりと 玄関前とカーポート周りの除雪してきた まだまだ降ってます 🥶☃️",
+          "likeCount": 17,
+          "takenAt": "2026-12-27T17:41:00+09:00",
+          "hasImage": true,
+          "imageCount": 1,
+          "promo": false,
+          "scene": true,
+          "liked": false,
+          "watched": true,
+          "community": "#山形県道路情報",
+          "spot": "山形"
+        },
+        {
+          "username": "sayyes147",
+          "url": "https://www.threads.com/@sayyes147/post/DhbdtBTE_oC",
+          "text": "今日の上山市は 晴れているけど 気温が寒いです 最低 -7.9℃ 現在 -6.8℃ 道路も凍結しているから 気を付けてください #山形県 #上山市 #寒い",
+          "likeCount": 0,
+          "takenAt": "2026-12-27T07:49:00+09:00",
+          "hasImage": false,
+          "imageCount": 0,
+          "promo": false,
+          "scene": true,
+          "liked": false,
+          "watched": true,
+          "community": "#山形県道路情報",
+          "spot": "山形"
+        },
+        {
+          "username": "yutaka.na",
+          "url": "https://www.threads.com/@yutaka.na/post/DhbZ_ZQkzrF",
+          "text": "いや～、雪ふりましたなぁ。 #山形県川西町 #雪道 #冬 #雪",
+          "likeCount": 1,
+          "takenAt": "2026-12-27T07:17:00+09:00",
+          "hasImage": true,
+          "imageCount": 1,
+          "promo": false,
+          "scene": true,
+          "liked": false,
+          "watched": true,
+          "community": "#山形県道路情報",
+          "spot": "山形"
+        },
+        {
+          "username": "akira198526",
+          "url": "https://www.threads.com/@akira198526/post/Dha9kIljOek",
+          "text": "山形県ヤバイね〜😅岩手県も雪酷いけど山形も凄い😅",
+          "likeCount": 6,
+          "takenAt": "2026-12-27T03:08:00+09:00",
+          "hasImage": true,
+          "imageCount": 1,
+          "promo": false,
+          "scene": true,
+          "liked": false,
+          "watched": true,
+          "community": "#山形県道路情報",
+          "spot": "山形"
+        },
+        {
+          "username": "pikopiko29",
+          "url": "https://www.threads.com/@pikopiko29/post/DhY5VWckp7P",
+          "text": "48号線関山峠 東根→仙台7時頃走りました。 仙台市側で事故が発生した様ですが事故処理終わっており渋滞等は有りませんでした。 天候雪、氷点下3度 路面シャーベット状積雪 これから通行を予定されている方お気を付けて下さい。 #48号線 #関山峠",
+          "likeCount": 31,
+          "takenAt": "2026-12-26T07:53:00+09:00",
+          "hasImage": false,
+          "imageCount": 0,
+          "promo": false,
+          "scene": true,
+          "liked": false,
+          "watched": true,
+          "community": "#宮城県道路情報",
+          "spot": "関山峠"
+        },
         {
           "username": "sayyes147",
           "url": "https://www.threads.com/@sayyes147/post/DhWxth7k5Ie",
@@ -1929,7 +2034,7 @@
     },
     "東根": {
       "query": "東根",
-      "fetchedAt": "2026-12-25T14:57:01+09:00",
+      "fetchedAt": "2026-12-28T12:57:12+09:00",
       "posts": [
         {
           "username": "masa.syo",
@@ -1981,8 +2086,23 @@
     },
     "米沢": {
       "query": "米沢",
-      "fetchedAt": "2026-12-25T14:57:01+09:00",
+      "fetchedAt": "2026-12-28T12:57:12+09:00",
       "posts": [
+        {
+          "username": "iiyone2020",
+          "url": "https://www.threads.com/@iiyone2020/post/Dhd3p69mQKB",
+          "text": "2026年12月28日（月）に山形県米沢市（やまがたけん よねざわし）の米沢駅近くから撮ってみました😊 今朝を寒く所々、道路が凍っていました。 歩く際には十分ご注意を☃️ #山形県米沢市 #米沢駅 #米沢駅前 #米沢駅前の景色 #道路凍っている",
+          "likeCount": 2,
+          "takenAt": "2026-12-28T06:15:00+09:00",
+          "hasImage": true,
+          "imageCount": 1,
+          "promo": false,
+          "scene": true,
+          "liked": false,
+          "watched": true,
+          "community": "#山形県道路情報",
+          "spot": "米沢市"
+        },
         {
           "username": "tomohisa_takeda",
           "url": "https://www.threads.com/@tomohisa_takeda/post/DhEh3-SnZv9",
@@ -2183,7 +2303,7 @@
     },
     "福島": {
       "query": "福島",
-      "fetchedAt": "2026-12-25T14:57:01+09:00",
+      "fetchedAt": "2026-12-28T12:57:12+09:00",
       "posts": [
         {
           "username": "tc_highway",
