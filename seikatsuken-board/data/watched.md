@@ -112,6 +112,9 @@ fetch_threads.py が liked と合わせて threads.json へ反映する。
 ## 松島
 
 ## 山形
+- [2026-12-27 19:12] @tomohisa_takeda いいね53 画像つき コミュニティ:#山形県道路情報 地名:山形
+  - 山形市で130センチ…ぇえ…？
+  - https://www.threads.com/@tomohisa_takeda/post/Dhcr3TNHX_v
 - [2026-12-27 17:41] @reko7138 いいね17 画像つき コミュニティ:#山形県道路情報 地名:山形
   - 山形県鶴岡市 ふわふわの雪こんもりと 玄関前とカーポート周りの除雪してきた まだまだ降ってます 🥶☃️
   - https://www.threads.com/@reko7138/post/DhchanZDGev
