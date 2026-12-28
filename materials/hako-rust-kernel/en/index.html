@@ -1,0 +1,1056 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:,">
+<title>hako Rust Kernel — the glibc line and the rust-musl line</title>
+<meta name="description" content="How the two lines of a home-grown Rust kernel divide the work: a glibc-compatible Debian userland and a permissive rust-musl line, with base switching, operating rules, and the app list.">
+<link rel="canonical" href="https://oosawak.github.io/materials/hako-rust-kernel/en/">
+<meta property="og:title" content="hako Rust Kernel — the glibc line and the rust-musl line">
+<meta property="og:description" content="How the two lines of a home-grown Rust kernel divide the work: a glibc-compatible Debian userland and a permissive rust-musl line, with base switching, operating rules, and the app list.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://oosawak.github.io/materials/hako-rust-kernel/en/">
+<link rel="alternate" hreflang="ja" href="https://oosawak.github.io/materials/hako-rust-kernel/">
+<link rel="alternate" hreflang="en" href="https://oosawak.github.io/materials/hako-rust-kernel/en/">
+
+<style>
+  :root{
+    --bg:#eef1f4; --paper:#fbfcfd; --ink:#17202a; --sub:#5a6875; --line:#d5dde4;
+    --dot:#0f766e; --dot-bg:#e6f3f1; --musl:#b45309; --musl-bg:#faf0e2;
+    --stack-glibc:#35566f; --stack-glibc-bg:#e2eaf2;
+    --kernel:#263645; --kernel-ink:#f2f6f9; --chip:#e8edf1; --warn:#9a3412; --warn-bg:#fdf0e9;
+    --code-bg:#eef2f5;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#0d1319; --paper:#141d26; --ink:#e6edf3; --sub:#9fb0bf; --line:#2a3947;
+      --dot:#2dd4bf; --dot-bg:#12302c; --musl:#f0a35e; --musl-bg:#33220f;
+      --stack-glibc:#a9c8e2; --stack-glibc-bg:#1c2a38;
+      --kernel:#dbe7f0; --kernel-ink:#16222d; --chip:#1e2b37; --warn:#f5a97f; --warn-bg:#331d12;
+      --code-bg:#0f1821;
+    }
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  @media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} }
+  body{
+    margin:0; background:var(--bg); color:var(--ink);
+    font-family:"Hiragino Kaku Gothic ProN","Hiragino Sans","Noto Sans JP","Yu Gothic UI",sans-serif;
+    line-height:1.75; font-size:16px;
+    padding-bottom:max(env(safe-area-inset-bottom,0px), var(--bottom-padding,0px));
+  }
+  .wrap{max-width:1060px;margin:0 auto;padding:28px 20px 64px}
+  code,.mono{font-family:ui-monospace,"SF Mono",Menlo,Consolas,monospace;font-size:.86em;word-break:break-all}
+  code{background:var(--code-bg);padding:.1em .35em;border-radius:4px}
+
+  header{padding:10px 0 26px;border-bottom:3px solid var(--ink)}
+  .dateline{display:flex;flex-wrap:wrap;gap:8px;align-items:center;color:var(--sub);font-size:.85rem;margin-bottom:14px}
+  .dateline .tag{border:1px solid var(--line);background:var(--paper);border-radius:999px;padding:2px 12px}
+  h1{font-family:"Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",serif;font-size:clamp(1.65rem,4.6vw,2.6rem);line-height:1.35;margin:0 0 18px;font-weight:700}
+  h1 .thin{display:block;font-size:.52em;color:var(--sub);font-weight:600;margin-top:6px;letter-spacing:.02em}
+  .top-note{font-size:1.02rem;margin:0 0 16px;text-align:left}
+  .conclusion{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:20px 22px;font-size:1.02rem}
+  .conclusion strong{font-weight:700}
+  .conclusion p{margin:0}
+  .conclusion p+p{margin-top:10px}
+  .rule-line{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+  .rule-line span{background:var(--chip);border-radius:8px;padding:6px 12px;font-size:.88rem;font-weight:600}
+
+  nav{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0 4px}
+  nav a{color:var(--ink);text-decoration:none;border:1px solid var(--line);background:var(--paper);border-radius:999px;padding:7px 16px;font-size:.9rem;min-height:36px;display:inline-flex;align-items:center}
+  nav a:hover{border-color:var(--sub)}
+
+  section{margin-top:48px}
+  .sec-head{display:flex;align-items:baseline;gap:14px;border-bottom:1px solid var(--line);padding-bottom:10px;margin-bottom:22px}
+  .sec-num{font-family:ui-monospace,Menlo,monospace;font-size:.9rem;color:var(--sub);border:1px solid var(--line);background:var(--paper);border-radius:8px;padding:2px 10px;white-space:nowrap}
+  h2{font-size:1.35rem;margin:0;line-height:1.4}
+  h3{font-size:1.05rem;margin:0 0 8px}
+  p{margin:0 0 12px}
+  .sub{color:var(--sub);font-size:.92rem}
+
+  /* 構成図 */
+  .diagram{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:28px 24px 24px;margin-bottom:26px}
+  .kernel-box{max-width:520px;margin:0 auto;background:var(--kernel);color:var(--kernel-ink);border-radius:14px;padding:18px 22px;text-align:left}
+  .kernel-box .k-title{font-weight:700;font-size:1.1rem}
+  .kernel-box .k-sub{font-size:.88rem;opacity:.82;margin-top:2px}
+  .fork{position:relative;height:44px;max-width:760px;margin:0 auto}
+  .fork::before{content:"";position:absolute;left:50%;top:0;width:2px;height:22px;background:var(--sub);transform:translateX(-50%)}
+  .fork::after{content:"";position:absolute;left:25%;right:25%;top:22px;height:2px;background:var(--sub)}
+  .fork i{position:absolute;top:22px;width:2px;height:22px;background:var(--sub)}
+  .fork i:first-child{left:25%}
+  .fork i:last-child{left:75%}
+  .branches{display:grid;grid-template-columns:1fr 1fr;gap:20px;max-width:860px;margin:0 auto}
+  .branch{border-radius:14px;padding:18px 20px;border:1.5px solid}
+  .branch.dot{border-color:var(--dot);background:var(--dot-bg)}
+  .branch.musl{border-color:var(--musl);background:var(--musl-bg)}
+  .branch .b-who{font-size:.82rem;font-weight:700;letter-spacing:.06em}
+  .branch.dot .b-who{color:var(--dot)}
+  .branch.musl .b-who{color:var(--musl)}
+  .branch .b-name{font-size:1.18rem;font-weight:700;margin:2px 0 6px;line-height:1.45}
+  .branch ul{margin:8px 0 0;padding-left:1.2em;font-size:.93rem}
+  .branch li{margin:3px 0}
+  .diagram-note{text-align:left;color:var(--sub);font-size:.88rem;margin:18px 0 0}
+  .stack{max-width:860px;margin:20px auto 0}
+  .branch.switch{border-color:var(--stack-glibc);background:var(--stack-glibc-bg);text-align:left}
+  .branch.switch .b-who{color:var(--stack-glibc)}
+
+  /* 対比表 */
+  .compare{border:1px solid var(--line);border-radius:16px;overflow:hidden;background:var(--paper)}
+  .cmp-row{display:grid;grid-template-columns:170px 1fr 1fr;border-top:1px solid var(--line)}
+  .cmp-row:first-child{border-top:none}
+  .cmp-row.head{font-weight:700}
+  .cmp-cell{padding:15px 18px;font-size:.95rem}
+  .cmp-cell.label{color:var(--sub);font-weight:700;font-size:.88rem;background:var(--code-bg)}
+  .cmp-cell + .cmp-cell{border-left:1px solid var(--line)}
+  .cmp-cell .who{display:none;font-size:.78rem;font-weight:700;letter-spacing:.05em;margin-bottom:4px}
+  .who-dot{color:var(--dot)} .who-musl{color:var(--musl)}
+  .cmp-cell ul{margin:0;padding-left:1.15em}
+  .cmp-cell li{margin:3px 0}
+  .badge{display:inline-block;font-size:.78rem;font-weight:700;border-radius:999px;padding:1px 10px;vertical-align:2px;margin-left:6px;white-space:nowrap}
+  .badge.ok{background:var(--dot-bg);color:var(--dot);border:1px solid var(--dot)}
+  .badge.wait{background:var(--warn-bg);color:var(--warn);border:1px solid var(--warn)}
+
+  /* 進捗 */
+  .timeline{display:grid;gap:14px}
+  .tl-item{display:grid;grid-template-columns:150px 1fr;gap:0;background:var(--paper);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+  .tl-ver{padding:18px;background:var(--code-bg);border-right:1px solid var(--line)}
+  .tl-ver .v{font-family:ui-monospace,Menlo,monospace;font-weight:700;font-size:1.05rem}
+  .tl-ver .when{color:var(--sub);font-size:.82rem;margin-top:2px}
+  .tl-body{padding:18px 20px}
+  .tl-body ul{margin:6px 0 0;padding-left:1.2em}
+  .tl-body li{margin:3px 0}
+  .scores{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+  .score{border:1px solid var(--dot);color:var(--dot);background:var(--dot-bg);border-radius:10px;padding:5px 12px;font-size:.88rem;font-weight:700}
+  .score.plain{border-color:var(--line);color:var(--ink);background:var(--chip)}
+  .caution{margin-top:16px;background:var(--warn-bg);border:1px solid var(--warn);border-radius:14px;padding:16px 20px}
+  .caution strong{color:var(--warn)}
+  .caution p{margin:0}
+
+  /* 運用・フロー図 */
+  .flow{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:24px;margin-bottom:22px}
+  .flow-row{display:flex;align-items:stretch;gap:0}
+  .flow-row + .flow-row{margin-top:18px}
+  .node{flex:0 0 190px;border-radius:12px;padding:14px 16px;text-align:center;display:flex;flex-direction:column;justify-content:center}
+  .node .n-who{font-size:.78rem;font-weight:700;letter-spacing:.05em}
+  .node .n-name{font-weight:700;line-height:1.45;margin-top:2px}
+  .node.dot{border:1.5px solid var(--dot);background:var(--dot-bg)} .node.dot .n-who{color:var(--dot)}
+  .node.musl{border:1.5px solid var(--musl);background:var(--musl-bg)} .node.musl .n-who{color:var(--musl)}
+  .arrow{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:6px 10px;min-width:0}
+  .arrow .a-label{font-size:.86rem;text-align:center;line-height:1.55;margin-bottom:6px}
+  .arrow .a-line{width:100%;height:2px;background:var(--sub);position:relative}
+  .arrow .a-line::after{content:"";position:absolute;right:-1px;top:50%;transform:translateY(-50%);border-left:9px solid var(--sub);border-top:5px solid transparent;border-bottom:5px solid transparent}
+  .arrow.back .a-line::after{right:auto;left:-1px;border-left:none;border-right:9px solid var(--sub)}
+  .rules{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+  .rule{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:18px 20px}
+  .rule .r-num{font-family:ui-monospace,Menlo,monospace;color:var(--sub);font-size:.85rem}
+  .rule p{margin:6px 0 0;font-size:.95rem}
+
+
+  /* 未確認 */
+  .open-list{display:grid;gap:14px}
+  .open-item{background:var(--paper);border:1px dashed var(--sub);border-radius:14px;padding:18px 20px}
+  .open-item p{margin:0;font-size:.96rem}
+  .open-item ul{margin:8px 0 0;padding-left:1.2em}
+  .open-item li{margin:3px 0}
+
+  /* apps一覧 */
+  .principle{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin-bottom:22px}
+  .principle p{margin:0}
+  .app-group{margin-top:26px}
+  .app-group:first-of-type{margin-top:0}
+  .app-group h3{display:flex;flex-wrap:wrap;gap:10px;align-items:baseline;font-size:1.12rem;margin-bottom:12px}
+  .app-group h3 .g-tag{font-size:.8rem;font-weight:700;letter-spacing:.05em;border-radius:999px;padding:2px 12px}
+  .g-tag.dot{color:var(--dot);background:var(--dot-bg);border:1px solid var(--dot)}
+  .g-tag.musl{color:var(--musl);background:var(--musl-bg);border:1px solid var(--musl)}
+  .app-table{border:1px solid var(--line);border-radius:16px;overflow:hidden;background:var(--paper)}
+  .app-row{display:grid;grid-template-columns:1.15fr .95fr 1.5fr 1.7fr 1.15fr;border-top:1px solid var(--line)}
+  .app-row:first-child{border-top:none}
+  .app-row.head{background:var(--code-bg);color:var(--sub);font-weight:700;font-size:.84rem}
+  .app-cell{padding:14px 16px;font-size:.92rem;min-width:0}
+  .app-cell + .app-cell{border-left:1px solid var(--line)}
+  .app-cell .a-name{font-weight:700;line-height:1.5}
+  .app-cell .a-sub{color:var(--sub);font-size:.86rem}
+  .app-cell .cell-label{display:none;font-size:.76rem;font-weight:700;color:var(--sub);letter-spacing:.05em;margin-bottom:3px}
+  .state-ok{font-weight:700;color:var(--dot)}
+  .state-wait{font-weight:700;color:var(--warn)}
+  .sources{margin-top:24px;background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:18px 20px}
+  .sources ul{margin:8px 0 0;padding-left:1.2em;font-size:.92rem}
+  .sources li{margin:4px 0}
+
+
+  .lang-switch{display:flex;justify-content:flex-end;gap:8px;margin-bottom:14px}
+  .lang-switch button{font:inherit;font-size:.9rem;font-weight:700;cursor:pointer;border:1px solid var(--line);background:var(--paper);color:var(--sub);border-radius:999px;padding:7px 18px;min-height:36px}
+  .lang-switch button[aria-pressed="true"]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+  .lang-switch button:focus-visible{outline:2px solid var(--dot);outline-offset:2px}
+  [hidden]{display:none !important}
+  footer{margin-top:56px;border-top:1px solid var(--line);padding-top:18px;color:var(--sub);font-size:.86rem}
+  footer p{margin:0}
+
+  @media (max-width:720px){
+    .wrap{padding:20px 14px 56px}
+    .branches{grid-template-columns:1fr}
+    .fork{display:none}
+    .kernel-box{margin-bottom:16px}
+    .cmp-row{grid-template-columns:1fr}
+    .cmp-row.head{display:none}
+    .cmp-cell + .cmp-cell{border-left:none;border-top:1px solid var(--line)}
+    .cmp-cell.label{padding-bottom:8px}
+    .cmp-cell .who{display:block}
+    .tl-item{grid-template-columns:1fr}
+    .tl-ver{border-right:none;border-bottom:1px solid var(--line);padding:12px 18px;display:flex;gap:12px;align-items:baseline}
+    .rules{grid-template-columns:1fr}
+    .flow-row{flex-direction:column;align-items:stretch}
+    .node{flex:none}
+    .arrow{padding:10px 16px}
+    .arrow .a-line{width:2px;height:26px}
+    .arrow .a-line::after{right:auto;left:50%;top:auto;bottom:-1px;transform:translateX(-50%);border-left:5px solid transparent;border-right:5px solid transparent;border-top:9px solid var(--sub);border-bottom:none}
+    .arrow.back .a-line::after{left:50%;border-right:5px solid transparent}
+    .app-row{grid-template-columns:1fr}
+    .app-row.head{display:none}
+    .app-cell + .app-cell{border-left:none;border-top:1px solid var(--line)}
+    .app-cell{padding:10px 16px}
+    .app-cell .cell-label{display:block}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="lang-switch" role="group" aria-label="Language / 言語">
+    <button type="button" id="btn-ja" aria-pressed="true">日本語</button>
+    <button type="button" id="btn-en" aria-pressed="false">English</button>
+  </div>
+  <div id="content-ja" lang="ja">
+
+  <header>
+    <div class="dateline">
+      <span class="tag">2026-12-28 時点</span>
+      <span>glibc側・rust-musl側の共有をまとめた資料</span>
+    </div>
+    <h1>hako Rustカーネル
+      <span class="thin">glibc本線と rust-musl 系統 ― 2系統の分担</span>
+    </h1>
+    <p class="top-note">「共通」は共通ソースを基準にした同期を指し、両系統のバイナリが同一という意味ではない。分かれているのはユーザーランドで、カーネルの共通修正は双方で共有する。</p>
+    <div class="conclusion">
+      <p><strong>結論：</strong>「共通カーネル」とは、共通のソースを基準に同期するという意味で、両系統のバイナリまで同一という意味ではない。ユーザーランドは、glibc（Debian系）本線と、配布ライセンスを考慮したパーミッシブ構成の rust-musl 系統に分かれている。</p>
+      <p>狙いは重ね方にある。土台として常駐するのは rust-musl 側で、自作Rustカーネル＋musl＋Rustユーザーランドのパーミッシブ構成が下にいる。その上で、今までの hako と同じ土台切り替えの仕組みで glibc（Debian系）の土台へ切り替えて入れるようにする。切り替えは selector の記録を書き換えるだけで SSH接続は切れず、新しい接続・起動から glibc 側へ入る。これが出来たら、glibc 前提の既製アプリ（Chromium、Zed、Winc 等、公式配布物を利用者側取得）がパーミッシブな基盤の上で使えるようになる。glibc 側の互換性が積み上がるほど、使えるアプリが増えていく。</p>
+      <div class="rule-line">
+        <span>共通修正は共有する</span>
+        <span>系統固有の修正は無理に統合しない</span>
+        <span>glibc側ブラウザ：Chromium</span>
+        <span>rust-musl側ブラウザ：Firefox</span>
+      </div>
+    </div>
+    <nav aria-label="目次">
+      <a href="#compare">1. 2系統の対比と土台切り替え</a>
+      <a href="#progress">2. glibc側の進捗</a>
+      <a href="#operation">3. 双方向の運用</a>
+      <a href="#apps">4. apps/ 利用者側取得アプリ一覧</a>
+      <a href="#open">5. 未確認・これから</a>
+    </nav>
+  </header>
+
+  <section id="compare">
+    <div class="sec-head"><span class="sec-num">01</span><h2>2系統の対比と土台切り替え</h2></div>
+
+    <div class="diagram" role="img" aria-label="構成図：共通のソースを基準に同期する自作Rustカーネルから、glibc本線とrust-musl系統へ分かれる。両系統のバイナリまで同一ではない。土台切り替えによりUbuntu / Alpine / Debianなどのディストリビューションを切り替えて既製アプリを使う形も示す">
+      <div class="kernel-box">
+        <div class="k-title">共通ソース：自作 Rust カーネル</div>
+        <div class="k-sub">共通のソースを基準に同期する。バイナリまで同一ではない。<br>rust-musl側は本線のカーネルを定期的に追従する</div>
+      </div>
+      <div class="fork" aria-hidden="true"><i></i><i></i></div>
+      <div class="branches">
+        <div class="branch dot">
+          <div class="b-who">本線</div>
+          <div class="b-name">glibc 互換<br>Debian 系ユーザーランド</div>
+          <ul>
+            <li>Debian系の既製バイナリがそのまま動くことを目標にし、挙動はDebianとの比較試験で合わせていく</li>
+            <li>ファイルI/O、イベント・タイマー、PTY、poll/epoll等の基礎ABIの積み上げは主にこの系統が対象</li>
+            <li>アプリは公式配布物を利用者側で取得する（Chromium、Zed、Winc）。バイナリは同梱しない</li>
+          </ul>
+        </div>
+        <div class="branch musl">
+          <div class="b-who">別系統</div>
+          <div class="b-name">rust-musl 系統<br>パーミッシブ構成</div>
+          <ul>
+            <li>「Alpineっぽい100%パーミッシブ構成」を目指す</li>
+            <li>自作Rustカーネル＋musl＋Rustユーザーランドのパーミッシブ構成＋利用者側取得アプリ</li>
+            <li>本線のカーネルを定期的に追従する</li>
+          </ul>
+        </div>
+      </div>
+      <div class="stack">
+        <div class="branch switch">
+          <div class="b-who">土台切り替え</div>
+          <div class="b-name">Ubuntu / Alpine / Debian などのディストリビューション切り替え</div>
+          <ul>
+            <li>土台切り替え（selector の記録を書き換えるだけ。SSH接続は切れず、新しい接続・起動から切り替え先の土台へ入る）</li>
+            <li>切り替え先の土台で既製アプリを使う（公式配布物を利用者側取得）</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="compare">
+      <div class="cmp-row head">
+        <div class="cmp-cell label"></div>
+        <div class="cmp-cell"><span class="who-dot">glibc側（本線）</span></div>
+        <div class="cmp-cell"><span class="who-musl">rust-musl側（別系統）</span></div>
+      </div>
+      <div class="cmp-row">
+        <div class="cmp-cell label">位置づけ</div>
+        <div class="cmp-cell"><span class="who who-dot">GLIBC側</span>glibc互換／Debian系の本線。既製バイナリ互換を優先し、配布ライセンスの絞り込みはrust-musl側が担う</div>
+        <div class="cmp-cell"><span class="who who-musl">RUST-MUSL側</span>配布ライセンス面を考慮した「Alpineっぽい100%パーミッシブ構成」を目指す別系統</div>
+      </div>
+      <div class="cmp-row">
+        <div class="cmp-cell label">構成</div>
+        <div class="cmp-cell"><span class="who who-dot">GLIBC側</span>自作Rustカーネル（共通ソースを基準に同期）＋ glibc（Debian系）ユーザーランド</div>
+        <div class="cmp-cell"><span class="who who-musl">RUST-MUSL側</span>
+          <ul>
+            <li>自作Rustカーネル（MIT、共通ソースを基準に同期）</li>
+            <li>musl（MIT）</li>
+            <li>Rustユーザーランド（MIT/Apache）</li>
+            <li>利用者側取得アプリ（<code>apps/</code>）</li>
+          </ul>
+        </div>
+      </div>
+      <div class="cmp-row">
+        <div class="cmp-cell label">ブラウザ</div>
+        <div class="cmp-cell"><span class="who who-dot">GLIBC側</span>Chromium</div>
+        <div class="cmp-cell"><span class="who who-musl">RUST-MUSL側</span>Firefox</div>
+      </div>
+      <div class="cmp-row">
+        <div class="cmp-cell label">置き場所</div>
+        <div class="cmp-cell"><span class="who who-dot">GLIBC側</span>
+          ソース（2026-12-28共有時点）：<code>/Volumes/macmini/Users/oosawak/Workspace/dot/hako/source/team/dot-v251-pty-vmin-ready</code><br>
+          進捗一覧：同 <code>team/STATUS.md</code>
+        </div>
+        <div class="cmp-cell"><span class="who who-musl">RUST-MUSL側</span>private リポジトリ <code>oosawak/hako.linux.rust-musl</code></div>
+      </div>
+      <div class="cmp-row">
+        <div class="cmp-cell label">進め方</div>
+        <div class="cmp-cell"><span class="who who-dot">GLIBC側</span>
+          <ul>
+            <li>検証は「再現 → 修正 → QEMU一括回帰 → 実機フィクスチャ → Zed通常起動確認」の順で積む</li>
+            <li>未対応範囲は仮の成功値を返さず、正しいerrnoで明示的に拒否する</li>
+            <li>公式rootfsの初読込と <code>dpkg-query</code> の実成功までは記録がある。通常のinstall/removeは <code>/bin/sh</code> 起動前で停止する段階（<code>knowhow/hako-rust-kernel-userland.md</code>）</li>
+          </ul>
+        </div>
+        <div class="cmp-cell"><span class="who who-musl">RUST-MUSL側</span>
+          本線のカーネルを定期的に追従する。<br>
+          Pi 400（1920×1080）実機で動作確認済み：
+          <ul>
+            <li>元のHakoデザイン準拠の純Rustコンポジタ</li>
+            <li>DejaVu TTF</li>
+            <li>SSH経由RAMホットリロード</li>
+            <li>apps（rg / fd / ya）のRAM展開</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="progress">
+    <div class="sec-head"><span class="sec-num">02</span><h2>glibc側の進捗</h2></div>
+    <p class="sub">版数は日付付きの進捗記録として残す。</p>
+
+    <div class="timeline">
+      <div class="tl-item">
+        <div class="tl-ver"><div class="v">v242〜250</div><div class="when">2026-12-28共有</div></div>
+        <div class="tl-body">
+          <ul>
+            <li>ファイルI/O</li>
+            <li>イベント・タイマー</li>
+            <li>PTY位置指定I/O</li>
+            <li>Ctrl+W / Ctrl+R</li>
+            <li>FIONBIO修正</li>
+          </ul>
+          <div class="scores">
+            <span class="score">各一括回帰 164/164</span>
+            <span class="score plain">Pi400・x86 ビルド成功</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="tl-item">
+        <div class="tl-ver"><div class="v">v251</div><div class="when">2026-12-28共有</div></div>
+        <div class="tl-body">
+          <p style="margin:0">raw PTY の VMIN に応じた poll / epoll 入力通知を修正。</p>
+          <div class="scores">
+            <span class="score">Debian比較 56/56</span>
+            <span class="score">関連 6/6 合格</span>
+          </div>
+          <p class="sub" style="margin:12px 0 0">commit <code>fe71b19</code>（<code>fe71b1940e70b758e48a0e3167cbc29a581f1c79</code>）</p>
+        </div>
+      </div>
+
+      <div class="tl-item">
+        <div class="tl-ver"><div class="v">v252</div><div class="when">2026-12-28</div></div>
+        <div class="tl-body">
+          <p style="margin:0">2026-12-28：v252（<code>ad72201</code>）Waitid の非ブロッキング待機を修正し、QEMUで検証。実際の停止・再開通知は未達。</p>
+          <div class="scores">
+            <span class="score">Debian比較 22/22</span>
+            <span class="score">関連 5/5 合格</span>
+            <span class="score plain">停止・再開通知は未達</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="tl-item">
+        <div class="tl-ver"><div class="v">次</div><div class="when">依頼予定</div></div>
+        <div class="tl-body">
+          <p style="margin:0">Codex へ VMIN/VTIME の read / readv 待機処理を依頼予定。<strong>重複修正を避ける</strong>ため、rust-musl側ではこの部分に手を入れない。</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="caution">
+      <p><strong>注意：</strong>現在 Pi400 の利用は調整中で、<strong>実機更新・再起動を重ねない</strong>。</p>
+    </div>
+  </section>
+
+  <section id="operation">
+    <div class="sec-head"><span class="sec-num">03</span><h2>双方向の運用ルール</h2></div>
+
+    <div class="flow" role="img" aria-label="双方向運用の流れ図：glibc側からrust-musl側へは読み取りのみの定期同期、rust-musl側からglibc側へは差分パッチとSHA256SUMSを置き、取り込み要否はglibc側が判断する">
+      <div class="flow-row">
+        <div class="node dot"><span class="n-who">GLIBC 側</span><span class="n-name">glibc本線</span></div>
+        <div class="arrow">
+          <div class="a-label">本線のカーネルを読み取りのみで定期的に追従<br><span class="sub">worktree・STATUS.md・Pi 400実機運用には触れない</span></div>
+          <div class="a-line"></div>
+        </div>
+        <div class="node musl"><span class="n-who">RUST-MUSL 側</span><span class="n-name">rust-musl系統</span></div>
+      </div>
+      <div class="flow-row">
+        <div class="node dot"><span class="n-who">GLIBC 側</span><span class="n-name">本線への取り込み<br>要否を判断</span></div>
+        <div class="arrow back">
+          <div class="a-label">カーネル変更時は専用ディレクトリへ<br><strong>差分パッチ ＋ SHA256SUMS</strong> を置いて知らせる</div>
+          <div class="a-line"></div>
+        </div>
+        <div class="node musl"><span class="n-who">RUST-MUSL 側</span><span class="n-name">rust-musl側の<br>カーネル変更</span></div>
+      </div>
+    </div>
+
+    <div class="rules">
+      <div class="rule">
+        <span class="r-num">RULE 1</span>
+        <h3 style="margin-top:4px">同期は読み取りのみ</h3>
+        <p>rust-musl側は本線のカーネルを定期的に追従する。共通のソースを基準に同期する形で、両系統のバイナリまで同一になるわけではない。glibc側の worktree・STATUS.md・Pi 400 実機運用には触れず、読み取りのみで追従する。</p>
+      </div>
+      <div class="rule">
+        <span class="r-num">RULE 2</span>
+        <h3 style="margin-top:4px">逆向きはパッチで渡す</h3>
+        <p>rust-musl側でカーネル変更を行った場合は、専用ディレクトリへ差分パッチと SHA256SUMS を置いて知らせる。本線への取り込み要否は glibc側が判断する。</p>
+      </div>
+      <div class="rule">
+        <span class="r-num">RULE 3</span>
+        <h3 style="margin-top:4px">統合は無理にしない</h3>
+        <p>カーネルの共通修正は双方で共有し、別系統固有の修正は無理に統合しない。</p>
+      </div>
+    </div>
+
+    <div class="principle" style="margin-top:22px;margin-bottom:0">
+      <h3>カーネル側差分の扱い</h3>
+      <p>主なカーネル側差分は3件。性質ごとに扱いが分かれている。</p>
+      <ul style="margin:10px 0 0;padding-left:1.2em">
+        <li><strong>Waitidの非ブロッキングWNOHANG|WSTOPPEDポーリング対応</strong>（brushシェルのEOPNOTSUPP対策）：共通修正として扱い、v252で非ブロッキング待機が修正された。実際の停止・再開通知は未達。</li>
+        <li><strong>syscall 4516</strong>（initrd8.gzのSSHインプレース更新）：initrd更新機構として別扱い。</li>
+        <li><strong>raspi_xhci.rsのウォームリブート時USB MSC診断ログ</strong>（東芝0930:6545でREAD(10)がcc=3 rem=512）：USB診断として別扱い。</li>
+      </ul>
+    </div>
+  </section>
+
+
+
+  <section id="apps">
+    <div class="sec-head"><span class="sec-num">04</span><h2>apps/ 利用者側取得アプリ一覧</h2></div>
+
+    <div class="principle">
+      <p><strong>共通原則（2026-12-21決定）：</strong>巨大なOSイメージの配布は取りやめ、小さいHako本体を配る。必要なカーネル・追加アプリは公式提供元から利用者側で取得し、差分アップデートできる形にする。boot firmware は別コピーとして扱う。Firefox もこの原則で、<code>apps/</code> の利用者側取得とする。</p>
+      <p class="sub" style="margin:10px 0 0">以下は neta-cho の記録から収集した一覧。確認できた範囲はそのまま書く。ライセンスが出典に無いものは推測せず「要確認」とした。</p>
+    </div>
+
+    <div class="app-group">
+      <h3><span class="g-tag dot">本線</span>glibc側</h3>
+      <div class="app-table">
+        <div class="app-row head"><div class="app-cell">アプリ</div><div class="app-cell">役割</div><div class="app-cell">取得と同梱</div><div class="app-cell">状態</div><div class="app-cell">出典</div></div>
+
+        <div class="app-row">
+          <div class="app-cell"><div class="a-name">Google Chrome</div><div class="a-sub">159.0.8154.112（検証記録）</div></div>
+          <div class="app-cell"><span class="cell-label">役割</span>ブラウザ</div>
+          <div class="app-cell"><span class="cell-label">取得と同梱</span>公式ARM64パッケージを利用者側取得した検証記録</div>
+          <div class="app-cell"><span class="cell-label">状態</span><span class="state-ok">Pi 400実機で version 実行まで確認。</span><span class="state-wait">GUI未達</span></div>
+          <div class="app-cell"><span class="cell-label">出典</span><code>knowhow/hako-rust-kernel-userland.md</code></div>
+        </div>
+
+        <div class="app-row">
+          <div class="app-cell"><div class="a-name">Zed</div></div>
+          <div class="app-cell"><span class="cell-label">役割</span>エディタ</div>
+          <div class="app-cell"><span class="cell-label">取得と同梱</span>公式ARM64 Linux配布物を利用者側取得（GPL-3.0等）。バイナリは同梱しない</div>
+          <div class="app-cell"><span class="cell-label">状態</span><span class="state-ok">Pi 400実機で文字入力確認済み</span></div>
+          <div class="app-cell"><span class="cell-label">出典</span><code>knowhow/hako-rust-kernel-userland.md</code><br><code>reports/2026-12-22-hako-mac-default-apps.md</code></div>
+        </div>
+
+        <div class="app-row">
+          <div class="app-cell"><div class="a-name">Winc</div><div class="a-sub">0.3.1030 ARM64</div></div>
+          <div class="app-cell"><span class="cell-label">役割</span>エディタ候補</div>
+          <div class="app-cell"><span class="cell-label">取得と同梱</span>GPL-3.0-or-later。配布に同梱せず、後から入れる独立アプリ</div>
+          <div class="app-cell"><span class="cell-label">状態</span><span class="state-ok">Hako v241実機で表示・本体入力・編集保存・正常終了を確認。</span><span class="state-wait">USB入力と日本語IMEは未達</span></div>
+          <div class="app-cell"><span class="cell-label">出典</span><code>knowhow/winc-pi400-independent-editor-trial.md</code></div>
+        </div>
+
+        <div class="app-row">
+          <div class="app-cell"><div class="a-name">Alacritty</div><div class="a-sub">（Term）</div></div>
+          <div class="app-cell"><span class="cell-label">役割</span>ターミナル（従来のHako＝glibc互換版でTermとして採用）</div>
+          <div class="app-cell"><span class="cell-label">取得と同梱</span>初回セットアップ時に公式配布元（Debian署名付きAPT）から取得し、バイナリは同梱しない。ライセンスは要確認。2026-12-28報告：Pi 400の現在のinitrdにはARM64のmuslリンク版Alacrittyが入っている</div>
+          <div class="app-cell"><span class="cell-label">状態</span>2026-12-28報告：<span class="state-ok">従来Hako上では動作済み（Pi 400で起動・入力・ウィンドウのサイズ変更を確認）。</span><span class="state-wait">新しいrust-musl系全体での動作は未検証</span></div>
+          <div class="app-cell"><span class="cell-label">出典</span>2026-12-28報告<br><code>knowhow/hako-mac-default-apps-first-setup.md</code></div>
+        </div>
+
+        <div class="app-row">
+          <div class="app-cell"><div class="a-name">Marcel</div><div class="a-sub">（Files）</div></div>
+          <div class="app-cell"><span class="cell-label">役割</span>ファイル管理（Mac版HakoのDebian箱での標準アプリ）</div>
+          <div class="app-cell"><span class="cell-label">取得と同梱</span>初回セットアップ時に公式配布元から取得し、バイナリは同梱しない。別置きコンパニオン（ピン留めバイナリ＋公式ソース・LICENSE・第三者通知）。MIT本体（アイコンGPL-3.0、フォントOFL）</div>
+          <div class="app-cell"><span class="cell-label">状態</span>2026-12-28報告：<span class="state-ok">Pi 400でもFilesとして実際に起動し、ウィンドウのサイズ変更を確認済み。</span>Mac版だけの実績ではない</div>
+          <div class="app-cell"><span class="cell-label">出典</span>2026-12-28報告<br><code>knowhow/hako-mac-default-apps-first-setup.md</code></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="app-group">
+      <h3><span class="g-tag musl">別系統</span>rust-musl側</h3>
+      <div class="app-table">
+        <div class="app-row head"><div class="app-cell">アプリ</div><div class="app-cell">役割</div><div class="app-cell">取得と同梱</div><div class="app-cell">状態</div><div class="app-cell">出典</div></div>
+
+        <div class="app-row">
+          <div class="app-cell"><div class="a-name">Firefox</div></div>
+          <div class="app-cell"><span class="cell-label">役割</span>ブラウザ</div>
+          <div class="app-cell"><span class="cell-label">取得と同梱</span>MPL-2.0のため同梱せず、<code>apps/</code> の利用者側取得とする</div>
+          <div class="app-cell"><span class="cell-label">状態</span><span class="state-wait">動作確認はまだ無い</span></div>
+          <div class="app-cell"><span class="cell-label">出典</span>本人の指定</div>
+        </div>
+
+        <div class="app-row">
+          <div class="app-cell"><div class="a-name">rg / fd / ya</div></div>
+          <div class="app-cell"><span class="cell-label">役割</span>CLI道具</div>
+          <div class="app-cell"><span class="cell-label">取得と同梱</span><code>apps/</code> の利用者側取得アプリ。ライセンスは要確認</div>
+          <div class="app-cell"><span class="cell-label">状態</span><span class="state-ok">appsのRAM展開までPi 400実機確認済み</span>（rust-musl側報告、2026-12-28）</div>
+          <div class="app-cell"><span class="cell-label">出典</span>rust-musl側報告（2026-12-28）</div>
+        </div>
+
+        <div class="app-row">
+          <div class="app-cell"><div class="a-name">brush</div></div>
+          <div class="app-cell"><span class="cell-label">役割</span>シェル（互換比較用）</div>
+          <div class="app-cell"><span class="cell-label">取得と同梱</span>互換比較用として使う。ライセンスは要確認</div>
+          <div class="app-cell"><span class="cell-label">状態</span><span class="state-ok">coreutils連続実行が通った記録あり</span></div>
+          <div class="app-cell"><span class="cell-label">出典</span><code>knowhow/hako-rust-kernel-userland.md</code></div>
+        </div>
+
+        <div class="app-row">
+          <div class="app-cell"><div class="a-name">uutils / coreutils</div></div>
+          <div class="app-cell"><span class="cell-label">役割</span>既定ユーザーランド（公式uutils）</div>
+          <div class="app-cell"><span class="cell-label">取得と同梱</span>既定ユーザーランドとして置く初期方針。ライセンスは要確認</div>
+          <div class="app-cell"><span class="cell-label">状態</span>Debian rootfs・BusyBoxなしが標準、という初期方針の記録</div>
+          <div class="app-cell"><span class="cell-label">出典</span><code>knowhow/hako-rust-kernel-userland.md</code></div>
+        </div>
+
+        <div class="app-row">
+          <div class="app-cell"><div class="a-name">Weston / Waybar / Foot / Thunar / swaybg</div></div>
+          <div class="app-cell"><span class="cell-label">役割</span>既製デスクトップ部品</div>
+          <div class="app-cell"><span class="cell-label">取得と同梱</span>Alpine未改変のまま使う段階確認用。ライセンスは要確認</div>
+          <div class="app-cell"><span class="cell-label">状態</span><span class="state-ok">描画・起動・一覧・PTY等を段階確認済み。</span>ただし<strong>採用決定ではなく</strong>、Rust製で揃えたい方針がある</div>
+          <div class="app-cell"><span class="cell-label">出典</span><code>knowhow/hako-rust-kernel-userland.md</code></div>
+        </div>
+
+        <div class="app-row">
+          <div class="app-cell"><div class="a-name">FDTP</div><div class="a-sub">1.22</div></div>
+          <div class="app-cell"><span class="cell-label">役割</span>縦書き執筆エディタ候補</div>
+          <div class="app-cell"><span class="cell-label">取得と同梱</span>AGPL-3.0、C11。同梱・再配布はせず単独で試す独立アプリ候補</div>
+          <div class="app-cell"><span class="cell-label">状態</span><span class="state-ok">Debian 13.8 ARM64 VMでビルドでき、labwc＋XWaylandで縦書き・ルビ・uim/Mozc変換・保存を確認。</span><span class="state-wait">Pi 400実機は未検証</span></div>
+          <div class="app-cell"><span class="cell-label">出典</span><code>reports/2026-12-27-fdtp-pi400-trial.md</code><br><code>knowhow/fdtp-arm64-xwayland-uim-mozc.md</code></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="sources">
+      <h3>出典（neta-cho）</h3>
+      <ul>
+        <li><code>knowhow/os-image-redistribution-license-audit.md</code> ― 共通原則（2026-12-21決定）</li>
+        <li><code>knowhow/hako-rust-kernel-userland.md</code> ― Google Chrome（検証記録）、Zed、brush、uutils/coreutils、既製デスクトップ部品</li>
+        <li><code>knowhow/winc-pi400-independent-editor-trial.md</code> ― Winc</li>
+        <li><code>knowhow/hako-mac-default-apps-first-setup.md</code> / <code>reports/2026-12-22-hako-mac-default-apps.md</code> ― Alacritty、Marcel、Zed。AlacrittyとMarcelのPi 400確認は2026-12-28報告</li>
+        <li><code>reports/2026-12-27-fdtp-pi400-trial.md</code> / <code>knowhow/fdtp-arm64-xwayland-uim-mozc.md</code> ― FDTP</li>
+        <li>rust-musl側報告（2026-12-28）― rg / fd / ya のRAM展開。Firefoxの <code>apps/</code> 利用者側取得は本人の指定</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="open">
+    <div class="sec-head"><span class="sec-num">05</span><h2>未確認・これから</h2></div>
+
+    <div class="open-list">
+      <div class="open-item">
+        <h3>「100%パーミッシブ」の範囲確認<span class="badge wait">未確認</span></h3>
+        <p>どこまでを配布物に含め、どこからを利用者側取得に寄せるかは、まだ決まったこととして扱わない。</p>
+        <ul>
+          <li>DejaVu TTF の表記条件の扱い</li>
+          <li>Pi 400 の起動ファームウェアは別コピーとして扱う原則（2026-12-21決定）。DTB など残りの置き場所は未確認</li>
+        </ul>
+      </div>
+      <div class="open-item">
+        <h3>Waitid の実際の停止・再開通知<span class="badge wait">未達</span></h3>
+        <p>v252 で Waitid の非ブロッキング待機は修正され、Debian比較22/22・関連5/5に合格した。ただし、実際の停止・再開通知はまだ未達。</p>
+      </div>
+      <div class="open-item">
+        <h3>VMIN/VTIME の read / readv 待機処理<span class="badge wait">Codexへ依頼予定</span></h3>
+        <p>poll / epoll 通知修正の次として、Codex へ依頼予定。重複修正を避けるため、他系統では手を入れない。</p>
+      </div>
+      <div class="open-item">
+        <h3>Pi400 実機利用の調整<span class="badge wait">調整中</span></h3>
+        <p>現在 Pi400 の利用は調整中。実機更新・再起動を重ねない。</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>2026-12-28 に共有された glibc側・rust-musl側の報告と、アプリ一覧は neta-cho の記録をもとに作成。</p>
+  </footer>
+
+
+  </div>
+  <div id="content-en" lang="en" hidden>
+
+  <header>
+    <div class="dateline">
+      <span class="tag">As of 2026-12-28</span>
+      <span>Summary of updates shared by the glibc line and the rust-musl line</span>
+    </div>
+    <h1>hako Rust Kernel
+      <span class="thin">The glibc line and the rust-musl line — roles of the two lines</span>
+    </h1>
+    <p class="top-note">“Common” refers to synchronization against a common source base; it does not mean the binaries of the two lines are identical. What differs is the userland, and common kernel fixes are shared by both sides.</p>
+    <div class="conclusion">
+      <p><strong>Conclusion:</strong> “Common kernel” means synchronizing against a common source base; it does not mean the binaries of the two lines are identical. The userland is split between the glibc (Debian-based) main line and the rust-musl line, a permissive configuration designed with distribution licensing in mind.</p>
+      <p>The aim is in how they stack. What stays resident as the foundation is the rust-musl side: the in-house Rust kernel, musl, and the Rust userland in a permissive configuration underneath. On top of that, the same base-switching mechanism as in hako so far would let you switch into a glibc (Debian-based) base. Switching only rewrites the selector record, so SSH connections are not dropped, and new connections and launches enter the glibc side. Once this works, stock apps that assume glibc (Chromium, Zed, Winc, and others, acquired by the user from official distributions) become usable on top of the permissive foundation — and the more compatibility builds up on the glibc side, the more apps become usable.</p>
+      <div class="rule-line">
+        <span>Common fixes are shared</span>
+        <span>Line-specific fixes are not force-merged</span>
+        <span>glibc-side browser: Chromium</span>
+        <span>rust-musl-side browser: Firefox</span>
+      </div>
+    </div>
+    <nav aria-label="Contents">
+      <a href="#compare-en">1. The two lines and base switching</a>
+      <a href="#progress-en">2. Progress on the glibc line</a>
+      <a href="#operation-en">3. Two-way operating rules</a>
+      <a href="#apps-en">4. User-acquired apps under apps/</a>
+      <a href="#open-en">5. Open items and next steps</a>
+    </nav>
+  </header>
+
+  <section id="compare-en">
+    <div class="sec-head"><span class="sec-num">01</span><h2>The two lines and base switching</h2></div>
+
+    <div class="diagram" role="img" aria-label="Diagram: from the in-house Rust kernel synchronized against a common source base, the work splits into the glibc line and the rust-musl line. The binaries of the two lines are not identical. It also shows base switching between distributions such as Ubuntu, Alpine, and Debian to use stock apps">
+      <div class="kernel-box">
+        <div class="k-title">Common source: in-house Rust kernel</div>
+        <div class="k-sub">Synchronized against a common source base. The binaries are not identical.<br>The rust-musl line tracks the mainline kernel periodically</div>
+      </div>
+      <div class="fork" aria-hidden="true"><i></i><i></i></div>
+      <div class="branches">
+        <div class="branch dot">
+          <div class="b-who">MAIN LINE</div>
+          <div class="b-name">glibc-compatible<br>Debian-based userland</div>
+          <ul>
+            <li>Aims for stock Debian-based binaries to run as they are, with behavior matched through comparison tests against Debian</li>
+            <li>Building up the foundational ABI — file I/O, events and timers, PTY, poll/epoll — is mainly this line's work</li>
+            <li>Apps are acquired by the user from official distributions (Chromium, Zed, Winc); binaries are not bundled</li>
+          </ul>
+        </div>
+        <div class="branch musl">
+          <div class="b-who">SEPARATE LINE</div>
+          <div class="b-name">rust-musl line<br>Permissive configuration</div>
+          <ul>
+            <li>Aims for an “Alpine-like, 100% permissive configuration”</li>
+            <li>In-house Rust kernel + musl + Rust userland, in a permissive configuration, + user-acquired apps</li>
+            <li>Tracks the mainline kernel periodically</li>
+          </ul>
+        </div>
+      </div>
+      <div class="stack">
+        <div class="branch switch">
+          <div class="b-who">Base switching</div>
+          <div class="b-name">Switching between distributions such as Ubuntu / Alpine / Debian</div>
+          <ul>
+            <li>Base switching (only the selector record is rewritten; SSH connections are not dropped, and new connections and launches enter the base you switched to)</li>
+            <li>Use stock apps on the base you switch to (acquired by the user from official distributions)</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="compare">
+      <div class="cmp-row head">
+        <div class="cmp-cell label"></div>
+        <div class="cmp-cell"><span class="who-dot">glibc line</span></div>
+        <div class="cmp-cell"><span class="who-musl">rust-musl line</span></div>
+      </div>
+      <div class="cmp-row">
+        <div class="cmp-cell label">Positioning</div>
+        <div class="cmp-cell"><span class="who who-dot">GLIBC LINE</span>The glibc-compatible / Debian-based main line. It prioritizes stock-binary compatibility, while narrowing down distribution licensing is the rust-musl line's role</div>
+        <div class="cmp-cell"><span class="who who-musl">RUST-MUSL LINE</span>A separate line aiming for an “Alpine-like, 100% permissive configuration” with distribution licensing in mind</div>
+      </div>
+      <div class="cmp-row">
+        <div class="cmp-cell label">Configuration</div>
+        <div class="cmp-cell"><span class="who who-dot">GLIBC LINE</span>In-house Rust kernel (synchronized against a common source base) + glibc (Debian-based) userland</div>
+        <div class="cmp-cell"><span class="who who-musl">RUST-MUSL LINE</span>
+          <ul>
+            <li>In-house Rust kernel (MIT, synchronized against a common source base)</li>
+            <li>musl (MIT)</li>
+            <li>Rust userland (MIT/Apache)</li>
+            <li>User-acquired apps (<code>apps/</code>)</li>
+          </ul>
+        </div>
+      </div>
+      <div class="cmp-row">
+        <div class="cmp-cell label">Browser</div>
+        <div class="cmp-cell"><span class="who who-dot">GLIBC LINE</span>Chromium</div>
+        <div class="cmp-cell"><span class="who who-musl">RUST-MUSL LINE</span>Firefox</div>
+      </div>
+      <div class="cmp-row">
+        <div class="cmp-cell label">Location</div>
+        <div class="cmp-cell"><span class="who who-dot">GLIBC LINE</span>
+          Source (as shared on 2026-12-28): <code>/Volumes/macmini/Users/oosawak/Workspace/dot/hako/source/team/dot-v251-pty-vmin-ready</code><br>
+          Progress list: <code>team/STATUS.md</code> in the same place
+        </div>
+        <div class="cmp-cell"><span class="who who-musl">RUST-MUSL LINE</span>Private repository <code>oosawak/hako.linux.rust-musl</code></div>
+      </div>
+      <div class="cmp-row">
+        <div class="cmp-cell label">Approach</div>
+        <div class="cmp-cell"><span class="who who-dot">GLIBC LINE</span>
+          <ul>
+            <li>Verification proceeds in order: reproduce → fix → full QEMU regression → real-hardware fixture → normal Zed launch check</li>
+            <li>Unsupported areas do not return fake success values; they are refused explicitly with the correct errno</li>
+            <li>Records cover the first load of the official rootfs and a real <code>dpkg-query</code> success. Normal install/remove still stops before <code>/bin/sh</code> starts (<code>knowhow/hako-rust-kernel-userland.md</code>)</li>
+          </ul>
+        </div>
+        <div class="cmp-cell"><span class="who who-musl">RUST-MUSL LINE</span>
+          Tracks the mainline kernel periodically.<br>
+          Verified on Pi 400 (1920×1080) real hardware:
+          <ul>
+            <li>Pure-Rust compositor following the original Hako design</li>
+            <li>DejaVu TTF</li>
+            <li>RAM hot reload over SSH</li>
+            <li>RAM deployment of apps (rg / fd / ya)</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="progress-en">
+    <div class="sec-head"><span class="sec-num">02</span><h2>Progress on the glibc line</h2></div>
+    <p class="sub">Version numbers are kept as dated progress records.</p>
+
+    <div class="timeline">
+      <div class="tl-item">
+        <div class="tl-ver"><div class="v">v242–250</div><div class="when">Shared 2026-12-28</div></div>
+        <div class="tl-body">
+          <ul>
+            <li>File I/O</li>
+            <li>Events and timers</li>
+            <li>Positioned PTY I/O</li>
+            <li>Ctrl+W / Ctrl+R</li>
+            <li>FIONBIO fix</li>
+          </ul>
+          <div class="scores">
+            <span class="score">Full regression each time: 164/164</span>
+            <span class="score plain">Pi400 and x86 builds succeed</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="tl-item">
+        <div class="tl-ver"><div class="v">v251</div><div class="when">Shared 2026-12-28</div></div>
+        <div class="tl-body">
+          <p style="margin:0">Fixed poll / epoll input notification to follow VMIN on raw PTYs.</p>
+          <div class="scores">
+            <span class="score">Debian comparison 56/56</span>
+            <span class="score">Related tests 6/6 passed</span>
+          </div>
+          <p class="sub" style="margin:12px 0 0">commit <code>fe71b19</code> (<code>fe71b1940e70b758e48a0e3167cbc29a581f1c79</code>)</p>
+        </div>
+      </div>
+
+      <div class="tl-item">
+        <div class="tl-ver"><div class="v">v252</div><div class="when">2026-12-28</div></div>
+        <div class="tl-body">
+          <p style="margin:0">2026-12-28: v252 (<code>ad72201</code>) fixed non-blocking wait in Waitid, verified in QEMU. Actual stop/resume notification is not yet reached.</p>
+          <div class="scores">
+            <span class="score">Debian comparison 22/22</span>
+            <span class="score">Related tests 5/5 passed</span>
+            <span class="score plain">Stop/resume notification not yet reached</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="tl-item">
+        <div class="tl-ver"><div class="v">Next</div><div class="when">To be requested</div></div>
+        <div class="tl-body">
+          <p style="margin:0">VMIN/VTIME handling for blocking read / readv is to be requested from Codex. To <strong>avoid duplicate fixes</strong>, the rust-musl line will not touch this area.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="caution">
+      <p><strong>Note:</strong> Pi400 use is currently being coordinated, so <strong>do not repeatedly update or reboot the real hardware</strong>.</p>
+    </div>
+  </section>
+
+  <section id="operation-en">
+    <div class="sec-head"><span class="sec-num">03</span><h2>Two-way operating rules</h2></div>
+
+    <div class="flow" role="img" aria-label="Two-way operating flow diagram: from the glibc line to the rust-musl line, read-only periodic synchronization; from the rust-musl line to the glibc line, a delta patch and SHA256SUMS are placed, and the glibc line decides whether to take them into the main line">
+      <div class="flow-row">
+        <div class="node dot"><span class="n-who">GLIBC LINE</span><span class="n-name">glibc main line</span></div>
+        <div class="arrow">
+          <div class="a-label">Tracks the mainline kernel periodically, read-only<br><span class="sub">Does not touch the worktree, STATUS.md, or Pi 400 real-hardware operation</span></div>
+          <div class="a-line"></div>
+        </div>
+        <div class="node musl"><span class="n-who">RUST-MUSL LINE</span><span class="n-name">rust-musl line</span></div>
+      </div>
+      <div class="flow-row">
+        <div class="node dot"><span class="n-who">GLIBC LINE</span><span class="n-name">Decides whether to<br>take into the main line</span></div>
+        <div class="arrow back">
+          <div class="a-label">For kernel changes, place a<br><strong>delta patch + SHA256SUMS</strong> in a dedicated directory and notify</div>
+          <div class="a-line"></div>
+        </div>
+        <div class="node musl"><span class="n-who">RUST-MUSL LINE</span><span class="n-name">Kernel changes<br>on the rust-musl line</span></div>
+      </div>
+    </div>
+
+    <div class="rules">
+      <div class="rule">
+        <span class="r-num">RULE 1</span>
+        <h3 style="margin-top:4px">Synchronization is read-only</h3>
+        <p>The rust-musl line tracks the mainline kernel periodically. Synchronization is against a common source base, and the binaries of the two lines do not become identical. It does not touch the glibc line’s worktree, STATUS.md, or Pi 400 real-hardware operation, and tracks read-only.</p>
+      </div>
+      <div class="rule">
+        <span class="r-num">RULE 2</span>
+        <h3 style="margin-top:4px">The reverse direction is handed over as patches</h3>
+        <p>When the rust-musl line makes a kernel change, it places a delta patch and SHA256SUMS in a dedicated directory and notifies. The glibc line decides whether to take it into the main line.</p>
+      </div>
+      <div class="rule">
+        <span class="r-num">RULE 3</span>
+        <h3 style="margin-top:4px">No forced merging</h3>
+        <p>Common kernel fixes are shared by both sides, and line-specific fixes are not force-merged.</p>
+      </div>
+    </div>
+
+    <div class="principle" style="margin-top:22px;margin-bottom:0">
+      <h3>How kernel-side differences are handled</h3>
+      <p>There are three main kernel-side differences, and they are handled differently according to their nature.</p>
+      <ul style="margin:10px 0 0;padding-left:1.2em">
+        <li><strong>Non-blocking WNOHANG|WSTOPPED polling in Waitid</strong> (a workaround for EOPNOTSUPP in the brush shell): treated as a common fix, with the non-blocking wait fixed in v252. Actual stop/resume notification is not yet reached.</li>
+        <li><strong>syscall 4516</strong> (in-place update of initrd8.gz over SSH): handled separately as an initrd update mechanism.</li>
+        <li><strong>USB MSC diagnostic logging in raspi_xhci.rs on warm reboot</strong> (READ(10) returning cc=3 rem=512 on the Toshiba 0930:6545): handled separately as USB diagnostics.</li>
+      </ul>
+    </div>
+  </section>
+
+
+  <section id="apps-en">
+    <div class="sec-head"><span class="sec-num">04</span><h2>User-acquired apps under apps/</h2></div>
+
+    <div class="principle">
+      <p><strong>Common principle (decided 2026-12-21):</strong> Distribution of huge OS images is discontinued; a small Hako core is distributed instead. Needed kernels and additional apps are user-acquired from their official sources, in a form that allows delta updates. Boot firmware is handled as a separate copy. Firefox follows this principle and is user-acquired under <code>apps/</code>.</p>
+      <p class="sub" style="margin:10px 0 0">The list below was collected from records in neta-cho. The scope of each verification is stated as recorded. Where a source does not state a license, it is marked “to be confirmed” rather than guessed.</p>
+    </div>
+
+    <div class="app-group">
+      <h3><span class="g-tag dot">MAIN LINE</span>glibc side</h3>
+      <div class="app-table">
+        <div class="app-row head"><div class="app-cell">App</div><div class="app-cell">Role</div><div class="app-cell">Acquisition and bundling</div><div class="app-cell">Status</div><div class="app-cell">Source</div></div>
+
+        <div class="app-row">
+          <div class="app-cell"><div class="a-name">Google Chrome</div><div class="a-sub">159.0.8154.112 (verification record)</div></div>
+          <div class="app-cell"><span class="cell-label">Role</span>Browser</div>
+          <div class="app-cell"><span class="cell-label">Acquisition and bundling</span>Official ARM64 package, user-acquired as a verification record</div>
+          <div class="app-cell"><span class="cell-label">Status</span><span class="state-ok">Running <code>version</code> verified on Pi 400 real hardware.</span><span class="state-wait">GUI not yet reached</span></div>
+          <div class="app-cell"><span class="cell-label">Source</span><code>knowhow/hako-rust-kernel-userland.md</code></div>
+        </div>
+
+        <div class="app-row">
+          <div class="app-cell"><div class="a-name">Zed</div></div>
+          <div class="app-cell"><span class="cell-label">Role</span>Editor</div>
+          <div class="app-cell"><span class="cell-label">Acquisition and bundling</span>Official ARM64 Linux distribution, user-acquired (GPL-3.0, etc.). Binaries are not bundled</div>
+          <div class="app-cell"><span class="cell-label">Status</span><span class="state-ok">Text input verified on Pi 400 real hardware</span></div>
+          <div class="app-cell"><span class="cell-label">Source</span><code>knowhow/hako-rust-kernel-userland.md</code><br><code>reports/2026-12-22-hako-mac-default-apps.md</code></div>
+        </div>
+
+        <div class="app-row">
+          <div class="app-cell"><div class="a-name">Winc</div><div class="a-sub">0.3.1030 ARM64</div></div>
+          <div class="app-cell"><span class="cell-label">Role</span>Editor candidate</div>
+          <div class="app-cell"><span class="cell-label">Acquisition and bundling</span>GPL-3.0-or-later. Not bundled in the distribution; an independent app installed afterwards</div>
+          <div class="app-cell"><span class="cell-label">Status</span><span class="state-ok">On Hako v241 real hardware, display, main-body input, editing and saving, and clean exit were verified.</span><span class="state-wait">USB input and Japanese IME are not yet reached</span></div>
+          <div class="app-cell"><span class="cell-label">Source</span><code>knowhow/winc-pi400-independent-editor-trial.md</code></div>
+        </div>
+
+        <div class="app-row">
+          <div class="app-cell"><div class="a-name">Alacritty</div><div class="a-sub">(Term)</div></div>
+          <div class="app-cell"><span class="cell-label">Role</span>Terminal (adopted as the Term in the conventional Hako, the glibc-compatible edition)</div>
+          <div class="app-cell"><span class="cell-label">Acquisition and bundling</span>Acquired at first setup from the official source (Debian signed APT); binaries are not bundled. License to be confirmed. Reported 2026-12-28: the Pi 400's current initrd contains an ARM64 musl-linked build of Alacritty</div>
+          <div class="app-cell"><span class="cell-label">Status</span>Reported 2026-12-28: <span class="state-ok">already working on the conventional Hako (launch, input, and window resizing verified on the Pi 400).</span> <span class="state-wait">Operation across the new rust-musl line as a whole is not yet verified</span></div>
+          <div class="app-cell"><span class="cell-label">Source</span>Report of 2026-12-28<br><code>knowhow/hako-mac-default-apps-first-setup.md</code></div>
+        </div>
+
+        <div class="app-row">
+          <div class="app-cell"><div class="a-name">Marcel</div><div class="a-sub">(Files)</div></div>
+          <div class="app-cell"><span class="cell-label">Role</span>File management (standard app in the Debian box of Hako for Mac)</div>
+          <div class="app-cell"><span class="cell-label">Acquisition and bundling</span>Acquired at first setup from the official source; binaries are not bundled. A separately placed companion (pinned binary + official source, LICENSE, and third-party notices). MIT core (icons GPL-3.0, fonts OFL)</div>
+          <div class="app-cell"><span class="cell-label">Status</span>Reported 2026-12-28: <span class="state-ok">also actually launches as Files on the Pi 400, with window resizing verified.</span> It is not a Mac-edition-only result</div>
+          <div class="app-cell"><span class="cell-label">Source</span>Report of 2026-12-28<br><code>knowhow/hako-mac-default-apps-first-setup.md</code></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="app-group">
+      <h3><span class="g-tag musl">SEPARATE LINE</span>rust-musl side</h3>
+      <div class="app-table">
+        <div class="app-row head"><div class="app-cell">App</div><div class="app-cell">Role</div><div class="app-cell">Acquisition and bundling</div><div class="app-cell">Status</div><div class="app-cell">Source</div></div>
+
+        <div class="app-row">
+          <div class="app-cell"><div class="a-name">Firefox</div></div>
+          <div class="app-cell"><span class="cell-label">Role</span>Browser</div>
+          <div class="app-cell"><span class="cell-label">Acquisition and bundling</span>MPL-2.0, so not bundled; user-acquired under <code>apps/</code></div>
+          <div class="app-cell"><span class="cell-label">Status</span><span class="state-wait">Not verified working yet</span></div>
+          <div class="app-cell"><span class="cell-label">Source</span>Owner’s direction</div>
+        </div>
+
+        <div class="app-row">
+          <div class="app-cell"><div class="a-name">rg / fd / ya</div></div>
+          <div class="app-cell"><span class="cell-label">Role</span>CLI tools</div>
+          <div class="app-cell"><span class="cell-label">Acquisition and bundling</span>User-acquired apps under <code>apps/</code>. Licenses to be confirmed</div>
+          <div class="app-cell"><span class="cell-label">Status</span><span class="state-ok">RAM deployment of apps verified on Pi 400 real hardware</span> (rust-musl-side report, 2026-12-28)</div>
+          <div class="app-cell"><span class="cell-label">Source</span>rust-musl-side report (2026-12-28)</div>
+        </div>
+
+        <div class="app-row">
+          <div class="app-cell"><div class="a-name">brush</div></div>
+          <div class="app-cell"><span class="cell-label">Role</span>Shell (for compatibility comparison)</div>
+          <div class="app-cell"><span class="cell-label">Acquisition and bundling</span>Used for compatibility comparison. License to be confirmed</div>
+          <div class="app-cell"><span class="cell-label">Status</span><span class="state-ok">Recorded as running coreutils consecutively</span></div>
+          <div class="app-cell"><span class="cell-label">Source</span><code>knowhow/hako-rust-kernel-userland.md</code></div>
+        </div>
+
+        <div class="app-row">
+          <div class="app-cell"><div class="a-name">uutils / coreutils</div></div>
+          <div class="app-cell"><span class="cell-label">Role</span>Default userland (official uutils)</div>
+          <div class="app-cell"><span class="cell-label">Acquisition and bundling</span>Initial direction to place it as the default userland. License to be confirmed</div>
+          <div class="app-cell"><span class="cell-label">Status</span>A record of the initial direction: Debian rootfs without BusyBox as standard</div>
+          <div class="app-cell"><span class="cell-label">Source</span><code>knowhow/hako-rust-kernel-userland.md</code></div>
+        </div>
+
+        <div class="app-row">
+          <div class="app-cell"><div class="a-name">Weston / Waybar / Foot / Thunar / swaybg</div></div>
+          <div class="app-cell"><span class="cell-label">Role</span>Off-the-shelf desktop components</div>
+          <div class="app-cell"><span class="cell-label">Acquisition and bundling</span>Used unmodified from Alpine for staged verification. Licenses to be confirmed</div>
+          <div class="app-cell"><span class="cell-label">Status</span><span class="state-ok">Rendering, startup, listing, PTY, etc. verified in stages.</span> However, this is <strong>not an adoption decision</strong>; the direction is to assemble Rust-built components</div>
+          <div class="app-cell"><span class="cell-label">Source</span><code>knowhow/hako-rust-kernel-userland.md</code></div>
+        </div>
+
+        <div class="app-row">
+          <div class="app-cell"><div class="a-name">FDTP</div><div class="a-sub">1.22</div></div>
+          <div class="app-cell"><span class="cell-label">Role</span>Vertical-writing editor candidate</div>
+          <div class="app-cell"><span class="cell-label">Acquisition and bundling</span>AGPL-3.0, C11. Not bundled or redistributed; an independent-app candidate to try on its own</div>
+          <div class="app-cell"><span class="cell-label">Status</span><span class="state-ok">Builds in a Debian 13.8 ARM64 VM; vertical writing, ruby, uim/Mozc conversion, and saving verified under labwc + XWayland.</span><span class="state-wait">Not yet verified on Pi 400 real hardware</span></div>
+          <div class="app-cell"><span class="cell-label">Source</span><code>reports/2026-12-27-fdtp-pi400-trial.md</code><br><code>knowhow/fdtp-arm64-xwayland-uim-mozc.md</code></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="sources">
+      <h3>Sources (neta-cho)</h3>
+      <ul>
+        <li><code>knowhow/os-image-redistribution-license-audit.md</code> — common principle (decided 2026-12-21)</li>
+        <li><code>knowhow/hako-rust-kernel-userland.md</code> — Google Chrome (verification record), Zed, brush, uutils/coreutils, off-the-shelf desktop components</li>
+        <li><code>knowhow/winc-pi400-independent-editor-trial.md</code> — Winc</li>
+        <li><code>knowhow/hako-mac-default-apps-first-setup.md</code> / <code>reports/2026-12-22-hako-mac-default-apps.md</code> — Alacritty, Marcel, Zed. The Pi 400 verification of Alacritty and Marcel is from the report of 2026-12-28</li>
+        <li><code>reports/2026-12-27-fdtp-pi400-trial.md</code> / <code>knowhow/fdtp-arm64-xwayland-uim-mozc.md</code> — FDTP</li>
+        <li>rust-musl-side report (2026-12-28) — RAM deployment of rg / fd / ya. Handling Firefox as user-acquired under <code>apps/</code> is the owner’s direction</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="open-en">
+    <div class="sec-head"><span class="sec-num">05</span><h2>Open items and next steps</h2></div>
+
+    <div class="open-list">
+      <div class="open-item">
+        <h3>Scope of “100% permissive”<span class="badge wait">Unconfirmed</span></h3>
+        <p>What is included in the distribution and what is moved to user-acquired is not yet treated as decided.</p>
+        <ul>
+          <li>Handling of the attribution terms for DejaVu TTF</li>
+          <li>Pi 400 boot firmware is handled as a separate copy under the principle decided 2026-12-21. Where the rest, such as the DTB, belongs is unconfirmed</li>
+        </ul>
+      </div>
+      <div class="open-item">
+        <h3>Actual Waitid stop/resume notification<span class="badge wait">Not yet reached</span></h3>
+        <p>In v252, non-blocking wait in Waitid was fixed and passed Debian comparison 22/22 and related tests 5/5. Actual stop/resume notification, however, is not yet reached.</p>
+      </div>
+      <div class="open-item">
+        <h3>VMIN/VTIME handling for blocking read / readv<span class="badge wait">To be requested from Codex</span></h3>
+        <p>Following the poll / epoll notification fix, this is to be requested from Codex. To avoid duplicate fixes, other lines will not touch it.</p>
+      </div>
+      <div class="open-item">
+        <h3>Coordinating Pi400 real-hardware use<span class="badge wait">Being coordinated</span></h3>
+        <p>Pi400 use is currently being coordinated. Do not repeatedly update or reboot the real hardware.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>Based on reports shared by the glibc line and the rust-musl line on 2026-12-28, and records in neta-cho for the app list.</p>
+  </footer>
+
+  </div>
+
+</div>
+
+<script>
+(function(){
+  var titles = {
+    ja: "hako Rustカーネル ― glibc本線とrust-musl系統",
+    en: "hako Rust Kernel — The glibc Line and the rust-musl Line"
+  };
+  function currentLang(){
+    try {
+      var q = new URLSearchParams(window.location.search);
+      return q.get("lang") === "ja" ? "ja" : "en";
+    } catch(e){ return "ja"; }
+  }
+  function apply(lang, updateUrl){
+    var isEn = lang === "en";
+    document.documentElement.lang = isEn ? "en" : "ja";
+    document.title = isEn ? titles.en : titles.ja;
+    document.getElementById("content-ja").hidden = isEn;
+    document.getElementById("content-en").hidden = !isEn;
+    document.getElementById("btn-ja").setAttribute("aria-pressed", isEn ? "false" : "true");
+    document.getElementById("btn-en").setAttribute("aria-pressed", isEn ? "true" : "false");
+    if (updateUrl) {
+      try {
+        var url = new URL(window.location.href);
+        url.searchParams.set("lang", isEn ? "en" : "ja");
+        window.history.replaceState(null, "", url.toString());
+      } catch(e){}
+    }
+  }
+  document.getElementById("btn-ja").addEventListener("click", function(){ apply("ja", true); });
+  document.getElementById("btn-en").addEventListener("click", function(){ apply("en", true); });
+  apply(currentLang(), false);
+})();
+</script>
+<!-- Cloudflare Web Analytics --><script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "cdf4ee53507948e4a412f503875833cd"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
