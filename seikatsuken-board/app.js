@@ -265,12 +265,13 @@ function amedasLine(st) {
 /* ---------- data/*.json（ビューア部分） ---------- */
 async function loadLocalData() {
   const base = SNAP_BASE || 'data/';
+  const bust = SNAP_BASE ? '' : `?t=${Date.now()}`; // PagesのCDNキャッシュ（max-age=600）で古い生成データを見ないため
   const [cl, th, cam, br, ex] = await Promise.all([
-    fetchJSON(base + 'closures.json').catch(() => null),
-    fetchJSON(base + 'threads.json').catch(() => null),
-    fetchJSON(base + 'cameras.json').catch(() => ({ cameras: [] })),
-    fetchJSON(base + 'bears.json').catch(() => null),
-    fetchJSON(base + 'extra.json').catch(() => null),
+    fetchJSON(base + 'closures.json' + bust).catch(() => null),
+    fetchJSON(base + 'threads.json' + bust).catch(() => null),
+    fetchJSON(base + 'cameras.json' + bust).catch(() => ({ cameras: [] })),
+    fetchJSON(base + 'bears.json' + bust).catch(() => null),
+    fetchJSON(base + 'extra.json' + bust).catch(() => null),
   ]);
   state.closures = cl; state.threads = th; state.cameras = cam.cameras || [];
   state.bears = br;
@@ -403,7 +404,7 @@ function renderSnowSection() {
   html += '<p class="muted">出典: 気象庁アメダス（積雪の深さ）。0cmは観測地点で積雪なし。</p>';
   body.innerHTML = html;
   const y = sf && sf.points && sf.points['山形'];
-  sum.textContent = (y ? `山形 ${y.min}〜${y.max}cm` : '降雪量予報なし') +
+  sum.textContent = (y ? `山形 ${y.min}〜${y.max}cm` : (sf && sf.status === 'out_of_season' ? '降雪量予報 期間外' : '降雪量予報 状態不明')) +
     (deepest ? ` / 最深 ${deepest.name} ${deepest.depth}cm` : '');
 }
 function threadsFor(place) {
