@@ -321,20 +321,12 @@
         <div class="cmp-cell"><span class="who who-musl">RUST-MUSL側</span>Firefox</div>
       </div>
       <div class="cmp-row">
-        <div class="cmp-cell label">置き場所</div>
-        <div class="cmp-cell"><span class="who who-dot">GLIBC側</span>
-          ソース（2026-12-28共有時点）：<code>/Volumes/macmini/Users/oosawak/Workspace/dot/hako/source/team/dot-v251-pty-vmin-ready</code><br>
-          進捗一覧：同 <code>team/STATUS.md</code>
-        </div>
-        <div class="cmp-cell"><span class="who who-musl">RUST-MUSL側</span>private リポジトリ <code>oosawak/hako.linux.rust-musl</code></div>
-      </div>
-      <div class="cmp-row">
         <div class="cmp-cell label">進め方</div>
         <div class="cmp-cell"><span class="who who-dot">GLIBC側</span>
           <ul>
             <li>検証は「再現 → 修正 → QEMU一括回帰 → 実機フィクスチャ → Zed通常起動確認」の順で積む</li>
             <li>未対応範囲は仮の成功値を返さず、正しいerrnoで明示的に拒否する</li>
-            <li>公式rootfsの初読込と <code>dpkg-query</code> の実成功までは記録がある。通常のinstall/removeは <code>/bin/sh</code> 起動前で停止する段階（<code>knowhow/hako-rust-kernel-userland.md</code>）</li>
+            <li>公式rootfsの初読込と <code>dpkg-query</code> の実成功までは記録がある。通常のinstall/removeは <code>/bin/sh</code> 起動前で停止する段階（―）</li>
           </ul>
         </div>
         <div class="cmp-cell"><span class="who who-musl">RUST-MUSL側</span>
@@ -468,7 +460,7 @@
 
     <div class="principle">
       <p><strong>共通原則（2026-12-21決定）：</strong>巨大なOSイメージの配布は取りやめ、小さいHako本体を配る。必要なカーネル・追加アプリは公式提供元から利用者側で取得し、差分アップデートできる形にする。boot firmware は別コピーとして扱う。Firefox もこの原則で、<code>apps/</code> の利用者側取得とする。</p>
-      <p class="sub" style="margin:10px 0 0">以下は neta-cho の記録から収集した一覧。確認できた範囲はそのまま書く。ライセンスが出典に無いものは推測せず「要確認」とした。</p>
+      <p class="sub" style="margin:10px 0 0">以下は確認できた範囲の一覧。確認できた範囲はそのまま書く。ライセンスが出典に無いものは推測せず「要確認」とした。</p>
     </div>
 
     <div class="app-group">
@@ -481,7 +473,7 @@
           <div class="app-cell"><span class="cell-label">役割</span>ブラウザ</div>
           <div class="app-cell"><span class="cell-label">取得と同梱</span>公式ARM64パッケージを利用者側取得した検証記録</div>
           <div class="app-cell"><span class="cell-label">状態</span><span class="state-ok">Pi 400実機で version 実行まで確認。</span><span class="state-wait">GUI未達</span></div>
-          <div class="app-cell"><span class="cell-label">出典</span><code>knowhow/hako-rust-kernel-userland.md</code></div>
+          <div class="app-cell"><span class="cell-label">出典</span>―</div>
         </div>
 
         <div class="app-row">
@@ -489,7 +481,7 @@
           <div class="app-cell"><span class="cell-label">役割</span>エディタ</div>
           <div class="app-cell"><span class="cell-label">取得と同梱</span>公式ARM64 Linux配布物を利用者側取得（GPL-3.0等）。バイナリは同梱しない</div>
           <div class="app-cell"><span class="cell-label">状態</span><span class="state-ok">Pi 400実機で文字入力確認済み</span></div>
-          <div class="app-cell"><span class="cell-label">出典</span><code>knowhow/hako-rust-kernel-userland.md</code><br><code>reports/2026-12-22-hako-mac-default-apps.md</code></div>
+          <div class="app-cell"><span class="cell-label">出典</span>――</div>
         </div>
 
         <div class="app-row">
@@ -497,7 +489,7 @@
           <div class="app-cell"><span class="cell-label">役割</span>エディタ候補</div>
           <div class="app-cell"><span class="cell-label">取得と同梱</span>GPL-3.0-or-later。配布に同梱せず、後から入れる独立アプリ</div>
           <div class="app-cell"><span class="cell-label">状態</span><span class="state-ok">Hako v241実機で表示・本体入力・編集保存・正常終了を確認。</span><span class="state-wait">USB入力と日本語IMEは未達</span></div>
-          <div class="app-cell"><span class="cell-label">出典</span><code>knowhow/winc-pi400-independent-editor-trial.md</code></div>
+          <div class="app-cell"><span class="cell-label">出典</span>―</div>
         </div>
 
         <div class="app-row">
@@ -505,7 +497,7 @@
           <div class="app-cell"><span class="cell-label">役割</span>ターミナル（従来のHako＝glibc互換版でTermとして採用）</div>
           <div class="app-cell"><span class="cell-label">取得と同梱</span>初回セットアップ時に公式配布元（Debian署名付きAPT）から取得し、バイナリは同梱しない。ライセンスは要確認。2026-12-28報告：Pi 400の現在のinitrdにはARM64のmuslリンク版Alacrittyが入っている</div>
           <div class="app-cell"><span class="cell-label">状態</span>2026-12-28報告：<span class="state-ok">従来Hako上では動作済み（Pi 400で起動・入力・ウィンドウのサイズ変更を確認）。</span><span class="state-wait">新しいrust-musl系全体での動作は未検証</span></div>
-          <div class="app-cell"><span class="cell-label">出典</span>2026-12-28報告<br><code>knowhow/hako-mac-default-apps-first-setup.md</code></div>
+          <div class="app-cell"><span class="cell-label">出典</span>2026-12-28報告<br>―</div>
         </div>
 
         <div class="app-row">
@@ -513,7 +505,7 @@
           <div class="app-cell"><span class="cell-label">役割</span>ファイル管理（Mac版HakoのDebian箱での標準アプリ）</div>
           <div class="app-cell"><span class="cell-label">取得と同梱</span>初回セットアップ時に公式配布元から取得し、バイナリは同梱しない。別置きコンパニオン（ピン留めバイナリ＋公式ソース・LICENSE・第三者通知）。MIT本体（アイコンGPL-3.0、フォントOFL）</div>
           <div class="app-cell"><span class="cell-label">状態</span>2026-12-28報告：<span class="state-ok">Pi 400でもFilesとして実際に起動し、ウィンドウのサイズ変更を確認済み。</span>Mac版だけの実績ではない</div>
-          <div class="app-cell"><span class="cell-label">出典</span>2026-12-28報告<br><code>knowhow/hako-mac-default-apps-first-setup.md</code></div>
+          <div class="app-cell"><span class="cell-label">出典</span>2026-12-28報告<br>―</div>
         </div>
       </div>
     </div>
@@ -544,7 +536,7 @@
           <div class="app-cell"><span class="cell-label">役割</span>シェル（互換比較用）</div>
           <div class="app-cell"><span class="cell-label">取得と同梱</span>互換比較用として使う。ライセンスは要確認</div>
           <div class="app-cell"><span class="cell-label">状態</span><span class="state-ok">coreutils連続実行が通った記録あり</span></div>
-          <div class="app-cell"><span class="cell-label">出典</span><code>knowhow/hako-rust-kernel-userland.md</code></div>
+          <div class="app-cell"><span class="cell-label">出典</span>―</div>
         </div>
 
         <div class="app-row">
@@ -552,7 +544,7 @@
           <div class="app-cell"><span class="cell-label">役割</span>既定ユーザーランド（公式uutils）</div>
           <div class="app-cell"><span class="cell-label">取得と同梱</span>既定ユーザーランドとして置く初期方針。ライセンスは要確認</div>
           <div class="app-cell"><span class="cell-label">状態</span>Debian rootfs・BusyBoxなしが標準、という初期方針の記録</div>
-          <div class="app-cell"><span class="cell-label">出典</span><code>knowhow/hako-rust-kernel-userland.md</code></div>
+          <div class="app-cell"><span class="cell-label">出典</span>―</div>
         </div>
 
         <div class="app-row">
@@ -560,7 +552,7 @@
           <div class="app-cell"><span class="cell-label">役割</span>既製デスクトップ部品</div>
           <div class="app-cell"><span class="cell-label">取得と同梱</span>Alpine未改変のまま使う段階確認用。ライセンスは要確認</div>
           <div class="app-cell"><span class="cell-label">状態</span><span class="state-ok">描画・起動・一覧・PTY等を段階確認済み。</span>ただし<strong>採用決定ではなく</strong>、Rust製で揃えたい方針がある</div>
-          <div class="app-cell"><span class="cell-label">出典</span><code>knowhow/hako-rust-kernel-userland.md</code></div>
+          <div class="app-cell"><span class="cell-label">出典</span>―</div>
         </div>
 
         <div class="app-row">
@@ -568,21 +560,9 @@
           <div class="app-cell"><span class="cell-label">役割</span>縦書き執筆エディタ候補</div>
           <div class="app-cell"><span class="cell-label">取得と同梱</span>AGPL-3.0、C11。同梱・再配布はせず単独で試す独立アプリ候補</div>
           <div class="app-cell"><span class="cell-label">状態</span><span class="state-ok">Debian 13.8 ARM64 VMでビルドでき、labwc＋XWaylandで縦書き・ルビ・uim/Mozc変換・保存を確認。</span><span class="state-wait">Pi 400実機は未検証</span></div>
-          <div class="app-cell"><span class="cell-label">出典</span><code>reports/2026-12-27-fdtp-pi400-trial.md</code><br><code>knowhow/fdtp-arm64-xwayland-uim-mozc.md</code></div>
+          <div class="app-cell"><span class="cell-label">出典</span>――</div>
         </div>
       </div>
-    </div>
-
-    <div class="sources">
-      <h3>出典（neta-cho）</h3>
-      <ul>
-        <li><code>knowhow/os-image-redistribution-license-audit.md</code> ― 共通原則（2026-12-21決定）</li>
-        <li><code>knowhow/hako-rust-kernel-userland.md</code> ― Google Chrome（検証記録）、Zed、brush、uutils/coreutils、既製デスクトップ部品</li>
-        <li><code>knowhow/winc-pi400-independent-editor-trial.md</code> ― Winc</li>
-        <li><code>knowhow/hako-mac-default-apps-first-setup.md</code> / <code>reports/2026-12-22-hako-mac-default-apps.md</code> ― Alacritty、Marcel、Zed。AlacrittyとMarcelのPi 400確認は2026-12-28報告</li>
-        <li><code>reports/2026-12-27-fdtp-pi400-trial.md</code> / <code>knowhow/fdtp-arm64-xwayland-uim-mozc.md</code> ― FDTP</li>
-        <li>rust-musl側報告（2026-12-28）― rg / fd / ya のRAM展開。Firefoxの <code>apps/</code> 利用者側取得は本人の指定</li>
-      </ul>
     </div>
   </section>
 
@@ -614,7 +594,7 @@
   </section>
 
   <footer>
-    <p>2026-12-28 に共有された glibc側・rust-musl側の報告と、アプリ一覧は neta-cho の記録をもとに作成。</p>
+    <p>2026-12-28 に共有された glibc側・rust-musl側の報告と、アプリ一覧は確認記録をもとに作成。</p>
   </footer>
 
 
@@ -719,20 +699,12 @@
         <div class="cmp-cell"><span class="who who-musl">RUST-MUSL LINE</span>Firefox</div>
       </div>
       <div class="cmp-row">
-        <div class="cmp-cell label">Location</div>
-        <div class="cmp-cell"><span class="who who-dot">GLIBC LINE</span>
-          Source (as shared on 2026-12-28): <code>/Volumes/macmini/Users/oosawak/Workspace/dot/hako/source/team/dot-v251-pty-vmin-ready</code><br>
-          Progress list: <code>team/STATUS.md</code> in the same place
-        </div>
-        <div class="cmp-cell"><span class="who who-musl">RUST-MUSL LINE</span>Private repository <code>oosawak/hako.linux.rust-musl</code></div>
-      </div>
-      <div class="cmp-row">
         <div class="cmp-cell label">Approach</div>
         <div class="cmp-cell"><span class="who who-dot">GLIBC LINE</span>
           <ul>
             <li>Verification proceeds in order: reproduce → fix → full QEMU regression → real-hardware fixture → normal Zed launch check</li>
             <li>Unsupported areas do not return fake success values; they are refused explicitly with the correct errno</li>
-            <li>Records cover the first load of the official rootfs and a real <code>dpkg-query</code> success. Normal install/remove still stops before <code>/bin/sh</code> starts (<code>knowhow/hako-rust-kernel-userland.md</code>)</li>
+            <li>Records cover the first load of the official rootfs and a real <code>dpkg-query</code> success. Normal install/remove still stops before <code>/bin/sh</code> starts (―)</li>
           </ul>
         </div>
         <div class="cmp-cell"><span class="who who-musl">RUST-MUSL LINE</span>
@@ -865,7 +837,7 @@
 
     <div class="principle">
       <p><strong>Common principle (decided 2026-12-21):</strong> Distribution of huge OS images is discontinued; a small Hako core is distributed instead. Needed kernels and additional apps are user-acquired from their official sources, in a form that allows delta updates. Boot firmware is handled as a separate copy. Firefox follows this principle and is user-acquired under <code>apps/</code>.</p>
-      <p class="sub" style="margin:10px 0 0">The list below was collected from records in neta-cho. The scope of each verification is stated as recorded. Where a source does not state a license, it is marked “to be confirmed” rather than guessed.</p>
+      <p class="sub" style="margin:10px 0 0">The list below covers what has been confirmed. The scope of each verification is stated as recorded. Where a source does not state a license, it is marked “to be confirmed” rather than guessed.</p>
     </div>
 
     <div class="app-group">
@@ -878,7 +850,7 @@
           <div class="app-cell"><span class="cell-label">Role</span>Browser</div>
           <div class="app-cell"><span class="cell-label">Acquisition and bundling</span>Official ARM64 package, user-acquired as a verification record</div>
           <div class="app-cell"><span class="cell-label">Status</span><span class="state-ok">Running <code>version</code> verified on Pi 400 real hardware.</span><span class="state-wait">GUI not yet reached</span></div>
-          <div class="app-cell"><span class="cell-label">Source</span><code>knowhow/hako-rust-kernel-userland.md</code></div>
+          <div class="app-cell"><span class="cell-label">Source</span>―</div>
         </div>
 
         <div class="app-row">
@@ -886,7 +858,7 @@
           <div class="app-cell"><span class="cell-label">Role</span>Editor</div>
           <div class="app-cell"><span class="cell-label">Acquisition and bundling</span>Official ARM64 Linux distribution, user-acquired (GPL-3.0, etc.). Binaries are not bundled</div>
           <div class="app-cell"><span class="cell-label">Status</span><span class="state-ok">Text input verified on Pi 400 real hardware</span></div>
-          <div class="app-cell"><span class="cell-label">Source</span><code>knowhow/hako-rust-kernel-userland.md</code><br><code>reports/2026-12-22-hako-mac-default-apps.md</code></div>
+          <div class="app-cell"><span class="cell-label">Source</span>――</div>
         </div>
 
         <div class="app-row">
@@ -894,7 +866,7 @@
           <div class="app-cell"><span class="cell-label">Role</span>Editor candidate</div>
           <div class="app-cell"><span class="cell-label">Acquisition and bundling</span>GPL-3.0-or-later. Not bundled in the distribution; an independent app installed afterwards</div>
           <div class="app-cell"><span class="cell-label">Status</span><span class="state-ok">On Hako v241 real hardware, display, main-body input, editing and saving, and clean exit were verified.</span><span class="state-wait">USB input and Japanese IME are not yet reached</span></div>
-          <div class="app-cell"><span class="cell-label">Source</span><code>knowhow/winc-pi400-independent-editor-trial.md</code></div>
+          <div class="app-cell"><span class="cell-label">Source</span>―</div>
         </div>
 
         <div class="app-row">
@@ -902,7 +874,7 @@
           <div class="app-cell"><span class="cell-label">Role</span>Terminal (adopted as the Term in the conventional Hako, the glibc-compatible edition)</div>
           <div class="app-cell"><span class="cell-label">Acquisition and bundling</span>Acquired at first setup from the official source (Debian signed APT); binaries are not bundled. License to be confirmed. Reported 2026-12-28: the Pi 400's current initrd contains an ARM64 musl-linked build of Alacritty</div>
           <div class="app-cell"><span class="cell-label">Status</span>Reported 2026-12-28: <span class="state-ok">already working on the conventional Hako (launch, input, and window resizing verified on the Pi 400).</span> <span class="state-wait">Operation across the new rust-musl line as a whole is not yet verified</span></div>
-          <div class="app-cell"><span class="cell-label">Source</span>Report of 2026-12-28<br><code>knowhow/hako-mac-default-apps-first-setup.md</code></div>
+          <div class="app-cell"><span class="cell-label">Source</span>Report of 2026-12-28<br>―</div>
         </div>
 
         <div class="app-row">
@@ -910,7 +882,7 @@
           <div class="app-cell"><span class="cell-label">Role</span>File management (standard app in the Debian box of Hako for Mac)</div>
           <div class="app-cell"><span class="cell-label">Acquisition and bundling</span>Acquired at first setup from the official source; binaries are not bundled. A separately placed companion (pinned binary + official source, LICENSE, and third-party notices). MIT core (icons GPL-3.0, fonts OFL)</div>
           <div class="app-cell"><span class="cell-label">Status</span>Reported 2026-12-28: <span class="state-ok">also actually launches as Files on the Pi 400, with window resizing verified.</span> It is not a Mac-edition-only result</div>
-          <div class="app-cell"><span class="cell-label">Source</span>Report of 2026-12-28<br><code>knowhow/hako-mac-default-apps-first-setup.md</code></div>
+          <div class="app-cell"><span class="cell-label">Source</span>Report of 2026-12-28<br>―</div>
         </div>
       </div>
     </div>
@@ -941,7 +913,7 @@
           <div class="app-cell"><span class="cell-label">Role</span>Shell (for compatibility comparison)</div>
           <div class="app-cell"><span class="cell-label">Acquisition and bundling</span>Used for compatibility comparison. License to be confirmed</div>
           <div class="app-cell"><span class="cell-label">Status</span><span class="state-ok">Recorded as running coreutils consecutively</span></div>
-          <div class="app-cell"><span class="cell-label">Source</span><code>knowhow/hako-rust-kernel-userland.md</code></div>
+          <div class="app-cell"><span class="cell-label">Source</span>―</div>
         </div>
 
         <div class="app-row">
@@ -949,7 +921,7 @@
           <div class="app-cell"><span class="cell-label">Role</span>Default userland (official uutils)</div>
           <div class="app-cell"><span class="cell-label">Acquisition and bundling</span>Initial direction to place it as the default userland. License to be confirmed</div>
           <div class="app-cell"><span class="cell-label">Status</span>A record of the initial direction: Debian rootfs without BusyBox as standard</div>
-          <div class="app-cell"><span class="cell-label">Source</span><code>knowhow/hako-rust-kernel-userland.md</code></div>
+          <div class="app-cell"><span class="cell-label">Source</span>―</div>
         </div>
 
         <div class="app-row">
@@ -957,7 +929,7 @@
           <div class="app-cell"><span class="cell-label">Role</span>Off-the-shelf desktop components</div>
           <div class="app-cell"><span class="cell-label">Acquisition and bundling</span>Used unmodified from Alpine for staged verification. Licenses to be confirmed</div>
           <div class="app-cell"><span class="cell-label">Status</span><span class="state-ok">Rendering, startup, listing, PTY, etc. verified in stages.</span> However, this is <strong>not an adoption decision</strong>; the direction is to assemble Rust-built components</div>
-          <div class="app-cell"><span class="cell-label">Source</span><code>knowhow/hako-rust-kernel-userland.md</code></div>
+          <div class="app-cell"><span class="cell-label">Source</span>―</div>
         </div>
 
         <div class="app-row">
@@ -965,21 +937,9 @@
           <div class="app-cell"><span class="cell-label">Role</span>Vertical-writing editor candidate</div>
           <div class="app-cell"><span class="cell-label">Acquisition and bundling</span>AGPL-3.0, C11. Not bundled or redistributed; an independent-app candidate to try on its own</div>
           <div class="app-cell"><span class="cell-label">Status</span><span class="state-ok">Builds in a Debian 13.8 ARM64 VM; vertical writing, ruby, uim/Mozc conversion, and saving verified under labwc + XWayland.</span><span class="state-wait">Not yet verified on Pi 400 real hardware</span></div>
-          <div class="app-cell"><span class="cell-label">Source</span><code>reports/2026-12-27-fdtp-pi400-trial.md</code><br><code>knowhow/fdtp-arm64-xwayland-uim-mozc.md</code></div>
+          <div class="app-cell"><span class="cell-label">Source</span>――</div>
         </div>
       </div>
-    </div>
-
-    <div class="sources">
-      <h3>Sources (neta-cho)</h3>
-      <ul>
-        <li><code>knowhow/os-image-redistribution-license-audit.md</code> — common principle (decided 2026-12-21)</li>
-        <li><code>knowhow/hako-rust-kernel-userland.md</code> — Google Chrome (verification record), Zed, brush, uutils/coreutils, off-the-shelf desktop components</li>
-        <li><code>knowhow/winc-pi400-independent-editor-trial.md</code> — Winc</li>
-        <li><code>knowhow/hako-mac-default-apps-first-setup.md</code> / <code>reports/2026-12-22-hako-mac-default-apps.md</code> — Alacritty, Marcel, Zed. The Pi 400 verification of Alacritty and Marcel is from the report of 2026-12-28</li>
-        <li><code>reports/2026-12-27-fdtp-pi400-trial.md</code> / <code>knowhow/fdtp-arm64-xwayland-uim-mozc.md</code> — FDTP</li>
-        <li>rust-musl-side report (2026-12-28) — RAM deployment of rg / fd / ya. Handling Firefox as user-acquired under <code>apps/</code> is the owner’s direction</li>
-      </ul>
     </div>
   </section>
 
@@ -1011,7 +971,7 @@
   </section>
 
   <footer>
-    <p>Based on reports shared by the glibc line and the rust-musl line on 2026-12-28, and records in neta-cho for the app list.</p>
+    <p>Based on reports shared by the glibc line and the rust-musl line on 2026-12-28, and confirmation records for the app list.</p>
   </footer>
 
   </div>
