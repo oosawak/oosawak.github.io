@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-29T10:56:57+09:00",
+  "generatedAt": "2026-12-29T14:57:02+09:00",
   "places": {
     "仙台": {
       "query": "仙台",
-      "fetchedAt": "2026-12-29T10:56:57+09:00",
+      "fetchedAt": "2026-12-29T14:57:02+09:00",
       "posts": [
         {
           "username": "yr_z09",
@@ -670,7 +670,7 @@
     },
     "松島": {
       "query": "松島",
-      "fetchedAt": "2026-12-29T10:56:57+09:00",
+      "fetchedAt": "2026-12-29T14:57:02+09:00",
       "posts": [
         {
           "username": "hanapyon.87",
@@ -692,7 +692,7 @@
     },
     "山形": {
       "query": "山形",
-      "fetchedAt": "2026-12-29T10:56:57+09:00",
+      "fetchedAt": "2026-12-29T14:57:02+09:00",
       "posts": [
         {
           "username": "yuji_gb",
@@ -2049,7 +2049,7 @@
     },
     "東根": {
       "query": "東根",
-      "fetchedAt": "2026-12-29T10:56:57+09:00",
+      "fetchedAt": "2026-12-29T14:57:02+09:00",
       "posts": [
         {
           "username": "masa.syo",
@@ -2101,7 +2101,7 @@
     },
     "米沢": {
       "query": "米沢",
-      "fetchedAt": "2026-12-29T10:56:57+09:00",
+      "fetchedAt": "2026-12-29T14:57:02+09:00",
       "posts": [
         {
           "username": "iiyone2020",
@@ -2318,8 +2318,23 @@
     },
     "福島": {
       "query": "福島",
-      "fetchedAt": "2026-12-29T10:56:57+09:00",
+      "fetchedAt": "2026-12-29T14:57:02+09:00",
       "posts": [
+        {
+          "username": "tc_highway",
+          "url": "https://www.threads.com/@tc_highway/post/DhhU8Nqk4gR",
+          "text": "#常磐道 富岡町内で事故復旧緊急工事 一部通行止め #tc_highway #通行止 #福島県道路情報 NEXCO東日本などによると、12月29日昼前、福島県富岡町の常磐自動車道で発生した事故の復旧緊急工事のため、14:10から、上下線の広野IC＝常磐富岡IC間で通行止めとなっています。 https://news.jp/i/1510515080728691559",
+          "likeCount": 0,
+          "takenAt": "2026-12-29T14:28:00+09:00",
+          "hasImage": false,
+          "imageCount": 0,
+          "promo": false,
+          "scene": true,
+          "liked": false,
+          "watched": true,
+          "community": "#通行止",
+          "spot": "福島"
+        },
         {
           "username": "tc_highway",
           "url": "https://www.threads.com/@tc_highway/post/Dhg8U4tk-TQ",
