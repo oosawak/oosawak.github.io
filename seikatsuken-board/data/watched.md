@@ -391,6 +391,9 @@ fetch_threads.py が liked と合わせて threads.json へ反映する。
   - https://www.threads.com/@iiyone2020/post/Df9gEr0I6oD
 
 ## 福島
+- [2026-12-29 10:53] @tc_highway いいね0 コミュニティ:#宮城県道路情報 地名:福島
+  - #常磐道 山元町内で事故復旧緊急工事 一部通行止め #tc_highway #通行止 #福島県道路情報 #宮城県道路情報 NEXCO東日本などによると、12月29日未明、宮城県山元町の常磐自動車道で発生した事故の復旧緊急工事のため、10:35から、上下線の新地IC＝山元IC間で通行止めとなっています。 https://news.jp/i/1510460968358494501
+  - https://www.threads.com/@tc_highway/post/Dhg8U4tk-TQ
 - [2026-12-24 15:58] @tc_highway いいね0 コミュニティ:#通行止 地名:福島
   - #常磐道 山元町内で事故復旧緊急工事 一部通行止め #tc_highway #通行止 #福島県道路情報 #宮城県道路情報 NEXCO東日本などによると、12月24日昼過ぎ、宮城県山元町の常磐自動車道で発生した事故の復旧緊急工事のため、15:30から、上下線の新地IC＝山元IC間で通行止めとなっています。 https://news.jp/i/1508725752791565036
   - https://www.threads.com/@tc_highway/post/DhUnR9aE1pN
