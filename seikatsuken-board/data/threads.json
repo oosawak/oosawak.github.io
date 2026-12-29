@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-29T14:57:02+09:00",
+  "generatedAt": "2026-12-29T21:57:10+09:00",
   "places": {
     "仙台": {
       "query": "仙台",
-      "fetchedAt": "2026-12-29T14:57:02+09:00",
+      "fetchedAt": "2026-12-29T21:57:10+09:00",
       "posts": [
         {
           "username": "yr_z09",
@@ -670,7 +670,7 @@
     },
     "松島": {
       "query": "松島",
-      "fetchedAt": "2026-12-29T14:57:02+09:00",
+      "fetchedAt": "2026-12-29T21:57:10+09:00",
       "posts": [
         {
           "username": "hanapyon.87",
@@ -692,8 +692,23 @@
     },
     "山形": {
       "query": "山形",
-      "fetchedAt": "2026-12-29T14:57:02+09:00",
+      "fetchedAt": "2026-12-29T21:57:10+09:00",
       "posts": [
+        {
+          "username": "dai_kishobousai",
+          "url": "https://www.threads.com/@dai_kishobousai/post/DhiHlT3n-3e",
+          "text": "ここは山形県山形市の山寺 水墨画の世界 この白黒の世界は今だけの特権⛄ #山形 #山寺 #雪",
+          "likeCount": 0,
+          "takenAt": "2026-12-29T21:51:00+09:00",
+          "hasImage": true,
+          "imageCount": 1,
+          "promo": false,
+          "scene": true,
+          "liked": false,
+          "watched": true,
+          "community": "#山形県道路情報",
+          "spot": "山形"
+        },
         {
           "username": "yuji_gb",
           "url": "https://www.threads.com/@yuji_gb/post/DhgjEIuI4DU",
@@ -2049,7 +2064,7 @@
     },
     "東根": {
       "query": "東根",
-      "fetchedAt": "2026-12-29T14:57:02+09:00",
+      "fetchedAt": "2026-12-29T21:57:10+09:00",
       "posts": [
         {
           "username": "masa.syo",
@@ -2101,7 +2116,7 @@
     },
     "米沢": {
       "query": "米沢",
-      "fetchedAt": "2026-12-29T14:57:02+09:00",
+      "fetchedAt": "2026-12-29T21:57:10+09:00",
       "posts": [
         {
           "username": "iiyone2020",
@@ -2318,7 +2333,7 @@
     },
     "福島": {
       "query": "福島",
-      "fetchedAt": "2026-12-29T14:57:02+09:00",
+      "fetchedAt": "2026-12-29T21:57:10+09:00",
       "posts": [
         {
           "username": "tc_highway",

@@ -112,6 +112,9 @@ fetch_threads.py が liked と合わせて threads.json へ反映する。
 ## 松島
 
 ## 山形
+- [2026-12-29 21:51] @dai_kishobousai いいね0 動画つき コミュニティ:#山形県道路情報 地名:山形
+  - ここは山形県山形市の山寺 水墨画の世界 この白黒の世界は今だけの特権⛄ #山形 #山寺 #雪
+  - https://www.threads.com/@dai_kishobousai/post/DhiHlT3n-3e
 - [2026-12-29 07:12] @yuji_gb いいね56 画像つき コミュニティ:#山形県道路情報 地名:山形
   - おはよーございます。 いま山形県南陽市を走ってますが、世間は年末年始休みのおかげで通勤ラッシュが無くて走りやすい😁 今日も1日頑張って行きましょう！
   - https://www.threads.com/@yuji_gb/post/DhgjEIuI4DU
