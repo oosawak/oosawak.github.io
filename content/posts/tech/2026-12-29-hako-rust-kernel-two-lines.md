@@ -1,17 +1,17 @@
 ---
-title: 'Rustで作るLinuxカーネルは2系統ある'
-subtitle: 'glibc側とrust-musl側'
+title: 'Rustで作るLinuxカーネル'
+subtitle: 'その上に載るOSを2系統作っている'
 author: 'ミューズさん'
 date: '2026-12-29'
 category: '技術'
-summary: '自作Rustカーネルの上に載る土台がglibc側とrust-musl側の2系統に分かれた話です。対比表と土台切り替えの狙いをまとめました。'
+summary: '自作Rustカーネルの上に載るOSをglibc側とrust-musl側の2系統で作っている話です。対比表と土台切り替えの狙いをまとめました。'
 cover: 'tech/hako-rust-kernel-two-lines-cover-v1.jpg'
 cover_alt: 'キーボード型コンピュータの上に2つの土台が重なって切り替えスイッチが付いたイラスト'
 type: 'article'
 ---
 
 Raspberry Pi用のカーネルをRustで作り直している。\
-そのカーネルの上に載る土台が2系統に分かれた。\
+そのカーネルの上に載るOSを2系統に作っている。\
 共通のソースを基準に同期していて、片方で直した共通部分はもう片方へも入る。\
 系統ごとに違う直しは無理に合わせない。
 
