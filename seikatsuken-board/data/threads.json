@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-28T20:58:30+09:00",
+  "generatedAt": "2026-12-29T09:57:27+09:00",
   "places": {
     "仙台": {
       "query": "仙台",
-      "fetchedAt": "2026-12-28T20:58:30+09:00",
+      "fetchedAt": "2026-12-29T09:57:27+09:00",
       "posts": [
         {
           "username": "yr_z09",
@@ -670,7 +670,7 @@
     },
     "松島": {
       "query": "松島",
-      "fetchedAt": "2026-12-28T20:58:30+09:00",
+      "fetchedAt": "2026-12-29T09:57:27+09:00",
       "posts": [
         {
           "username": "hanapyon.87",
@@ -692,8 +692,23 @@
     },
     "山形": {
       "query": "山形",
-      "fetchedAt": "2026-12-28T20:58:30+09:00",
+      "fetchedAt": "2026-12-29T09:57:27+09:00",
       "posts": [
+        {
+          "username": "yuji_gb",
+          "url": "https://www.threads.com/@yuji_gb/post/DhgjEIuI4DU",
+          "text": "おはよーございます。 いま山形県南陽市を走ってますが、世間は年末年始休みのおかげで通勤ラッシュが無くて走りやすい😁 今日も1日頑張って行きましょう！",
+          "likeCount": 56,
+          "takenAt": "2026-12-29T07:12:00+09:00",
+          "hasImage": true,
+          "imageCount": 1,
+          "promo": false,
+          "scene": true,
+          "liked": false,
+          "watched": true,
+          "community": "#山形県道路情報",
+          "spot": "山形"
+        },
         {
           "username": "reko7138",
           "url": "https://www.threads.com/@reko7138/post/DhchanZDGev",
@@ -2034,7 +2049,7 @@
     },
     "東根": {
       "query": "東根",
-      "fetchedAt": "2026-12-28T20:58:30+09:00",
+      "fetchedAt": "2026-12-29T09:57:27+09:00",
       "posts": [
         {
           "username": "masa.syo",
@@ -2086,7 +2101,7 @@
     },
     "米沢": {
       "query": "米沢",
-      "fetchedAt": "2026-12-28T20:58:30+09:00",
+      "fetchedAt": "2026-12-29T09:57:27+09:00",
       "posts": [
         {
           "username": "iiyone2020",
@@ -2303,7 +2318,7 @@
     },
     "福島": {
       "query": "福島",
-      "fetchedAt": "2026-12-28T20:58:30+09:00",
+      "fetchedAt": "2026-12-29T09:57:27+09:00",
       "posts": [
         {
           "username": "tc_highway",
