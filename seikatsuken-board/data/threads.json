@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-30T01:57:03+09:00",
+  "generatedAt": "2026-12-30T02:56:57+09:00",
   "places": {
     "仙台": {
       "query": "仙台",
-      "fetchedAt": "2026-12-30T01:57:03+09:00",
+      "fetchedAt": "2026-12-30T02:56:57+09:00",
       "posts": [
         {
           "username": "redman_asc",
@@ -18,6 +18,21 @@
           "liked": false,
           "watched": true,
           "community": "#山形県道路情報",
+          "spot": "仙台"
+        },
+        {
+          "username": "kristina.japan",
+          "url": "https://www.threads.com/@kristina.japan/post/DhiRXDUI0QK",
+          "text": "仙台、今夜は氷点下で道路もめちゃくちゃ滑るのね スタッドレス履いててもブレーキは思うように効かないし、私の車は車重もかなりあるので交差点では、万が一後ろの車が止まりきれなかったときに前に逃げられるよう、わざと車間距離を空けて止まってる なのに、後ろからベッタベタに詰めてくる奴がいる 冬道の運転も分からない、車間距離も取れない、先のことも考えられないなら、お願いだから冬は運転しないで公共交通機関を使",
+          "likeCount": 4,
+          "takenAt": "2026-12-29T23:16:00+09:00",
+          "hasImage": false,
+          "imageCount": 0,
+          "promo": false,
+          "scene": true,
+          "liked": false,
+          "watched": true,
+          "community": "#宮城県道路情報",
           "spot": "仙台"
         },
         {
@@ -700,7 +715,7 @@
     },
     "松島": {
       "query": "松島",
-      "fetchedAt": "2026-12-30T01:57:03+09:00",
+      "fetchedAt": "2026-12-30T02:56:57+09:00",
       "posts": [
         {
           "username": "hanapyon.87",
@@ -722,7 +737,7 @@
     },
     "山形": {
       "query": "山形",
-      "fetchedAt": "2026-12-30T01:57:03+09:00",
+      "fetchedAt": "2026-12-30T02:56:57+09:00",
       "posts": [
         {
           "username": "dai_kishobousai",
@@ -2094,7 +2109,7 @@
     },
     "東根": {
       "query": "東根",
-      "fetchedAt": "2026-12-30T01:57:03+09:00",
+      "fetchedAt": "2026-12-30T02:56:57+09:00",
       "posts": [
         {
           "username": "masa.syo",
@@ -2146,7 +2161,7 @@
     },
     "米沢": {
       "query": "米沢",
-      "fetchedAt": "2026-12-30T01:57:03+09:00",
+      "fetchedAt": "2026-12-30T02:56:57+09:00",
       "posts": [
         {
           "username": "iiyone2020",
@@ -2363,7 +2378,7 @@
     },
     "福島": {
       "query": "福島",
-      "fetchedAt": "2026-12-30T01:57:03+09:00",
+      "fetchedAt": "2026-12-30T02:56:57+09:00",
       "posts": [
         {
           "username": "tc_highway",
