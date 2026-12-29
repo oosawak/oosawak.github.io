@@ -1,10 +1,25 @@
 {
-  "generatedAt": "2026-12-30T03:56:58+09:00",
+  "generatedAt": "2026-12-30T06:57:06+09:00",
   "places": {
     "仙台": {
       "query": "仙台",
-      "fetchedAt": "2026-12-30T03:56:58+09:00",
+      "fetchedAt": "2026-12-30T06:57:06+09:00",
       "posts": [
+        {
+          "username": "two_base_life",
+          "url": "https://www.threads.com/@two_base_life/post/Dhi8OKVk0KY",
+          "text": "今朝(12/30 午前5時)の仙台は雪です。 路面には薄っすらと雪が積もってます。 今日帰省される方や運転される方は気を付けて安全運転でね！",
+          "likeCount": 3,
+          "takenAt": "2026-12-30T05:31:00+09:00",
+          "hasImage": true,
+          "imageCount": 1,
+          "promo": false,
+          "scene": true,
+          "liked": false,
+          "watched": true,
+          "community": "#宮城県道路情報",
+          "spot": "仙台"
+        },
         {
           "username": "redman_asc",
           "url": "https://www.threads.com/@redman_asc/post/DhiU9HylFRv",
@@ -715,7 +730,7 @@
     },
     "松島": {
       "query": "松島",
-      "fetchedAt": "2026-12-30T03:56:58+09:00",
+      "fetchedAt": "2026-12-30T06:57:06+09:00",
       "posts": [
         {
           "username": "hanapyon.87",
@@ -737,7 +752,7 @@
     },
     "山形": {
       "query": "山形",
-      "fetchedAt": "2026-12-30T03:56:58+09:00",
+      "fetchedAt": "2026-12-30T06:57:06+09:00",
       "posts": [
         {
           "username": "ayanokanko",
@@ -2124,7 +2139,7 @@
     },
     "東根": {
       "query": "東根",
-      "fetchedAt": "2026-12-30T03:56:58+09:00",
+      "fetchedAt": "2026-12-30T06:57:06+09:00",
       "posts": [
         {
           "username": "masa.syo",
@@ -2176,7 +2191,7 @@
     },
     "米沢": {
       "query": "米沢",
-      "fetchedAt": "2026-12-30T03:56:58+09:00",
+      "fetchedAt": "2026-12-30T06:57:06+09:00",
       "posts": [
         {
           "username": "iiyone2020",
@@ -2393,7 +2408,7 @@
     },
     "福島": {
       "query": "福島",
-      "fetchedAt": "2026-12-30T03:56:58+09:00",
+      "fetchedAt": "2026-12-30T06:57:06+09:00",
       "posts": [
         {
           "username": "tc_highway",

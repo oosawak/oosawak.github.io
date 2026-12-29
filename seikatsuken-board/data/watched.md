@@ -6,6 +6,9 @@ place-aliases.md の地名に当たった投稿のうち、現地の状況を伝
 fetch_threads.py が liked と合わせて threads.json へ反映する。
 
 ## 仙台
+- [2026-12-30 05:31] @two_base_life いいね3 画像つき コミュニティ:#宮城県道路情報 地名:仙台
+  - 今朝(12/30 午前5時)の仙台は雪です。 路面には薄っすらと雪が積もってます。 今日帰省される方や運転される方は気を付けて安全運転でね！
+  - https://www.threads.com/@two_base_life/post/Dhi8OKVk0KY
 - [2026-12-29 23:47] @redman_asc いいね7 コミュニティ:#山形県道路情報 地名:仙台
   - 仙台道路凍結しとる
   - https://www.threads.com/@redman_asc/post/DhiU9HylFRv
