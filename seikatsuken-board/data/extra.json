@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T05:58:44+09:00",
+ "generatedAt": "2026-12-30T05:59:30+09:00",
  "volcano": {
   "status": "ok",
   "items": [
@@ -72,25 +72,25 @@
   "places": {}
  },
  "snowForecast": {
-  "status": "unknown",
-  "issued": "2026-12-29 18:00",
-  "period": "今日18時から明日06時",
+  "status": "ok",
+  "issued": "2026-12-30 06:00",
+  "period": "今日06時から今日18時",
   "points": {
    "山形": {
     "min": 0,
-    "max": 5
+    "max": 3
    },
    "米沢": {
-    "min": 5,
-    "max": 10
+    "min": 0,
+    "max": 3
    },
    "酒田": {
-    "min": 5,
-    "max": 10
+    "min": 0,
+    "max": 0
    },
    "新庄": {
-    "min": 5,
-    "max": 15
+    "min": 0,
+    "max": 3
    }
   },
   "sourceUrl": "https://www.data.jma.go.jp/yoho/data/jishin/snow_jpdd_latest.pdf"
