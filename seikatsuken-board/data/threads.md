@@ -1,6 +1,6 @@
 # 現地の声（Threads・本人のいいね）— 生活圏防災ライブボード
 
-生成日時: 2026-12-30 02:56（日本時間）
+生成日時: 2026-12-30 03:56（日本時間）
 本人が Threads で「いいね」した投稿だけを、place-aliases.md の対応で各場所に振り分けたもの。
 正本は liked.md。地名キーワード検索による収集は 2026-11-20 に廃止した。
 
@@ -153,6 +153,9 @@
   - https://www.threads.com/@hanapyon.87/post/Df82ksBI25f
 
 ## 山形
+- [2026-12-30 01:00] @ayanokanko いいね25 見張り:#山形県道路情報 地名:山形 画像つき
+  - 濡れ雪の山形県鶴岡市112号線 ハンドル取られますよー 運転気をつけて！
+  - https://www.threads.com/@ayanokanko/post/DhidRQziZBL
 - [2026-12-29 21:51] @dai_kishobousai いいね0 見張り:#山形県道路情報 地名:山形 画像つき
   - ここは山形県山形市の山寺 水墨画の世界 この白黒の世界は今だけの特権⛄ #山形 #山寺 #雪
   - https://www.threads.com/@dai_kishobousai/post/DhiHlT3n-3e

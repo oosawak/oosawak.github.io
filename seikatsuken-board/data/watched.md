@@ -121,6 +121,9 @@ fetch_threads.py が liked と合わせて threads.json へ反映する。
 ## 松島
 
 ## 山形
+- [2026-12-30 01:00] @ayanokanko いいね25 画像つき コミュニティ:#山形県道路情報 地名:山形
+  - 濡れ雪の山形県鶴岡市112号線 ハンドル取られますよー 運転気をつけて！
+  - https://www.threads.com/@ayanokanko/post/DhidRQziZBL
 - [2026-12-29 21:51] @dai_kishobousai いいね0 動画つき コミュニティ:#山形県道路情報 地名:山形
   - ここは山形県山形市の山寺 水墨画の世界 この白黒の世界は今だけの特権⛄ #山形 #山寺 #雪
   - https://www.threads.com/@dai_kishobousai/post/DhiHlT3n-3e
