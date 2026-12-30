@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-30T15:57:15+09:00",
+  "generatedAt": "2026-12-31T07:57:06+09:00",
   "places": {
     "仙台": {
       "query": "仙台",
-      "fetchedAt": "2026-12-30T15:57:15+09:00",
+      "fetchedAt": "2026-12-31T07:57:06+09:00",
       "posts": [
         {
           "username": "naoizm703",
@@ -760,7 +760,7 @@
     },
     "松島": {
       "query": "松島",
-      "fetchedAt": "2026-12-30T15:57:15+09:00",
+      "fetchedAt": "2026-12-31T07:57:06+09:00",
       "posts": [
         {
           "username": "hanapyon.87",
@@ -782,8 +782,23 @@
     },
     "山形": {
       "query": "山形",
-      "fetchedAt": "2026-12-30T15:57:15+09:00",
+      "fetchedAt": "2026-12-31T07:57:06+09:00",
       "posts": [
+        {
+          "username": "pikopiko29",
+          "url": "https://www.threads.com/@pikopiko29/post/Dhlm09qEgTf",
+          "text": "5時頃から山形県→宮城県48号線関山峠を走行しました。 天候 晴れ⁈ 気温 氷点下5度 路面状況 除雪されていて路面は見えていますが凍結、積雪、ウエットと色々。 これから通行予定される方お気を付け下さい。 #48号線 #関山峠",
+          "likeCount": 36,
+          "takenAt": "2026-12-31T06:21:00+09:00",
+          "hasImage": true,
+          "imageCount": 1,
+          "promo": false,
+          "scene": true,
+          "liked": false,
+          "watched": true,
+          "community": "#宮城県道路情報",
+          "spot": "関山峠"
+        },
         {
           "username": "tc_highway",
           "url": "https://www.threads.com/@tc_highway/post/DhjnjZ0gAIR",
@@ -2214,7 +2229,7 @@
     },
     "東根": {
       "query": "東根",
-      "fetchedAt": "2026-12-30T15:57:15+09:00",
+      "fetchedAt": "2026-12-31T07:57:06+09:00",
       "posts": [
         {
           "username": "masa.syo",
@@ -2266,7 +2281,7 @@
     },
     "米沢": {
       "query": "米沢",
-      "fetchedAt": "2026-12-30T15:57:15+09:00",
+      "fetchedAt": "2026-12-31T07:57:06+09:00",
       "posts": [
         {
           "username": "tc_highway",
@@ -2498,7 +2513,7 @@
     },
     "福島": {
       "query": "福島",
-      "fetchedAt": "2026-12-30T15:57:15+09:00",
+      "fetchedAt": "2026-12-31T07:57:06+09:00",
       "posts": [
         {
           "username": "tc_highway",
