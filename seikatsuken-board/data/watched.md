@@ -18,6 +18,9 @@ fetch_threads.py が liked と合わせて threads.json へ反映する。
 - [2026-12-29 20:56] @konamonya_kinzo いいね8 画像つき コミュニティ:#宮城県道路情報 地名:仙台市青葉区
   - 仙台市青葉区三条町 21時前、積雪2センチ。 今の所、道路は問題無さそうだけど 帰り道、積もってたら 終わるなぁ💦 なるべく平地のルートで 帰るか、歩いて帰るか。
   - https://www.threads.com/@konamonya_kinzo/post/DhiBUu0E-ng
+- [2026-12-29 20:26] @oonoda2025 いいね33 コミュニティ:#宮城県道路情報 地名:仙台
+  - 仙台も雪降ってます❄ 安全運転で帰ります🚐
+  - https://www.threads.com/@oonoda2025/post/Dhh95L0ExVV
 - [2026-12-28 11:49] @yr_z09 いいね3 画像つき コミュニティ:道路交通情報 地名:仙台
   - 仙台東インター激混み🚒🔥
   - https://www.threads.com/@yr_z09/post/Dhed4RGJSbU
