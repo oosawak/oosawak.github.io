@@ -6,6 +6,9 @@ place-aliases.md の地名に当たった投稿のうち、現地の状況を伝
 fetch_threads.py が liked と合わせて threads.json へ反映する。
 
 ## 仙台
+- [2026-12-30 10:15] @tc_highway いいね0 コミュニティ:#宮城県道路情報 地名:仙台
+  - #仙台北部道路 利府町内で故障車 一部通行止め #tc_highway #通行止 #宮城県道路情報 NEXCO東日本などによると、宮城県利府町の仙台北部道路で故障車のため、12月30日10:00から、下り線(西行/東北道方面)の利府しらかし台IC→富谷IC間で通行止めとなっています。 https://news.jp/i/1510813911179952514
+  - https://www.threads.com/@tc_highway/post/DhjczUEEwKD
 - [2026-12-30 05:31] @two_base_life いいね3 画像つき コミュニティ:#宮城県道路情報 地名:仙台
   - 今朝(12/30 午前5時)の仙台は雪です。 路面には薄っすらと雪が積もってます。 今日帰省される方や運転される方は気を付けて安全運転でね！
   - https://www.threads.com/@two_base_life/post/Dhi8OKVk0KY
@@ -124,6 +127,12 @@ fetch_threads.py が liked と合わせて threads.json へ反映する。
 ## 松島
 
 ## 山形
+- [2026-12-30 10:25] @azuma_wm いいね3 画像つき コミュニティ:#山形県道路情報 地名:山形
+  - 道の駅 米沢 6kmウォーキング🚶 積雪10cm 雪が降ったせいか昨日より暖かく感じるのは気のせいか? #道の駅米沢 #米沢 #山形県 #東北中央道 #ウォーキング
+  - https://www.threads.com/@azuma_wm/post/Dhjd68ZEplZ
+- [2026-12-30 09:37] @dajiubao_zhenyouzi いいね14 画像つき コミュニティ:#宮城県道路情報 地名:山形
+  - 宮城から秋田に向かいます！ 山形を通るので、道路状況お伝えします☺️ 1枚目 宮城県川崎町の道路状況。 ☀️晴れていて、日があたる所は雪もとけてきました。 2枚目 日陰はまだ雪道です。
+  - https://www.threads.com/@dajiubao_zhenyouzi/post/DhjYarPmWzJ
 - [2026-12-30 01:00] @ayanokanko いいね25 画像つき コミュニティ:#山形県道路情報 地名:山形
   - 濡れ雪の山形県鶴岡市112号線 ハンドル取られますよー 運転気をつけて！
   - https://www.threads.com/@ayanokanko/post/DhidRQziZBL

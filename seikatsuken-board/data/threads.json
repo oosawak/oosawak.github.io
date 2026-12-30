@@ -1,10 +1,25 @@
 {
-  "generatedAt": "2026-12-30T09:57:34+09:00",
+  "generatedAt": "2026-12-30T10:57:11+09:00",
   "places": {
     "仙台": {
       "query": "仙台",
-      "fetchedAt": "2026-12-30T09:57:34+09:00",
+      "fetchedAt": "2026-12-30T10:57:11+09:00",
       "posts": [
+        {
+          "username": "tc_highway",
+          "url": "https://www.threads.com/@tc_highway/post/DhjczUEEwKD",
+          "text": "#仙台北部道路 利府町内で故障車 一部通行止め #tc_highway #通行止 #宮城県道路情報 NEXCO東日本などによると、宮城県利府町の仙台北部道路で故障車のため、12月30日10:00から、下り線(西行/東北道方面)の利府しらかし台IC→富谷IC間で通行止めとなっています。 https://news.jp/i/1510813911179952514",
+          "likeCount": 0,
+          "takenAt": "2026-12-30T10:15:00+09:00",
+          "hasImage": false,
+          "imageCount": 0,
+          "promo": false,
+          "scene": true,
+          "liked": false,
+          "watched": true,
+          "community": "#宮城県道路情報",
+          "spot": "仙台"
+        },
         {
           "username": "two_base_life",
           "url": "https://www.threads.com/@two_base_life/post/Dhi8OKVk0KY",
@@ -730,7 +745,7 @@
     },
     "松島": {
       "query": "松島",
-      "fetchedAt": "2026-12-30T09:57:34+09:00",
+      "fetchedAt": "2026-12-30T10:57:11+09:00",
       "posts": [
         {
           "username": "hanapyon.87",
@@ -752,8 +767,38 @@
     },
     "山形": {
       "query": "山形",
-      "fetchedAt": "2026-12-30T09:57:34+09:00",
+      "fetchedAt": "2026-12-30T10:57:11+09:00",
       "posts": [
+        {
+          "username": "azuma_wm",
+          "url": "https://www.threads.com/@azuma_wm/post/Dhjd68ZEplZ",
+          "text": "道の駅 米沢 6kmウォーキング🚶 積雪10cm 雪が降ったせいか昨日より暖かく感じるのは気のせいか? #道の駅米沢 #米沢 #山形県 #東北中央道 #ウォーキング",
+          "likeCount": 3,
+          "takenAt": "2026-12-30T10:25:00+09:00",
+          "hasImage": true,
+          "imageCount": 1,
+          "promo": false,
+          "scene": true,
+          "liked": false,
+          "watched": true,
+          "community": "#山形県道路情報",
+          "spot": "山形"
+        },
+        {
+          "username": "dajiubao_zhenyouzi",
+          "url": "https://www.threads.com/@dajiubao_zhenyouzi/post/DhjYarPmWzJ",
+          "text": "宮城から秋田に向かいます！ 山形を通るので、道路状況お伝えします☺️ 1枚目 宮城県川崎町の道路状況。 ☀️晴れていて、日があたる所は雪もとけてきました。 2枚目 日陰はまだ雪道です。",
+          "likeCount": 14,
+          "takenAt": "2026-12-30T09:37:00+09:00",
+          "hasImage": true,
+          "imageCount": 1,
+          "promo": false,
+          "scene": true,
+          "liked": false,
+          "watched": true,
+          "community": "#宮城県道路情報",
+          "spot": "山形"
+        },
         {
           "username": "ayanokanko",
           "url": "https://www.threads.com/@ayanokanko/post/DhidRQziZBL",
@@ -2139,7 +2184,7 @@
     },
     "東根": {
       "query": "東根",
-      "fetchedAt": "2026-12-30T09:57:34+09:00",
+      "fetchedAt": "2026-12-30T10:57:11+09:00",
       "posts": [
         {
           "username": "masa.syo",
@@ -2191,7 +2236,7 @@
     },
     "米沢": {
       "query": "米沢",
-      "fetchedAt": "2026-12-30T09:57:34+09:00",
+      "fetchedAt": "2026-12-30T10:57:11+09:00",
       "posts": [
         {
           "username": "iiyone2020",
@@ -2408,7 +2453,7 @@
     },
     "福島": {
       "query": "福島",
-      "fetchedAt": "2026-12-30T09:57:34+09:00",
+      "fetchedAt": "2026-12-30T10:57:11+09:00",
       "posts": [
         {
           "username": "tc_highway",
