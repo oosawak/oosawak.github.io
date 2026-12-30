@@ -1,10 +1,25 @@
 {
-  "generatedAt": "2026-12-31T07:57:06+09:00",
+  "generatedAt": "2026-12-31T08:56:59+09:00",
   "places": {
     "仙台": {
       "query": "仙台",
-      "fetchedAt": "2026-12-31T07:57:06+09:00",
+      "fetchedAt": "2026-12-31T08:56:59+09:00",
       "posts": [
+        {
+          "username": "tc_highway",
+          "url": "https://www.threads.com/@tc_highway/post/Dhl271HkxmW",
+          "text": "#冬用タイヤ規制 #仙台北部道路 で実施 #tc_highway #宮城県道路情報 NEXCO東日本などによると、東北南部で路面凍結のため、12月31日朝から、仙台北部道路で冬用タイヤ規制を実施しています。 https://news.jp/i/1511152660090044775",
+          "likeCount": 0,
+          "takenAt": "2026-12-31T08:42:00+09:00",
+          "hasImage": false,
+          "imageCount": 0,
+          "promo": false,
+          "scene": true,
+          "liked": false,
+          "watched": true,
+          "community": "#宮城県道路情報",
+          "spot": "仙台"
+        },
         {
           "username": "naoizm703",
           "url": "https://www.threads.com/@naoizm703/post/DhjlVv9mDp0",
@@ -760,7 +775,7 @@
     },
     "松島": {
       "query": "松島",
-      "fetchedAt": "2026-12-31T07:57:06+09:00",
+      "fetchedAt": "2026-12-31T08:56:59+09:00",
       "posts": [
         {
           "username": "hanapyon.87",
@@ -782,7 +797,7 @@
     },
     "山形": {
       "query": "山形",
-      "fetchedAt": "2026-12-31T07:57:06+09:00",
+      "fetchedAt": "2026-12-31T08:56:59+09:00",
       "posts": [
         {
           "username": "pikopiko29",
@@ -2229,7 +2244,7 @@
     },
     "東根": {
       "query": "東根",
-      "fetchedAt": "2026-12-31T07:57:06+09:00",
+      "fetchedAt": "2026-12-31T08:56:59+09:00",
       "posts": [
         {
           "username": "masa.syo",
@@ -2281,7 +2296,7 @@
     },
     "米沢": {
       "query": "米沢",
-      "fetchedAt": "2026-12-31T07:57:06+09:00",
+      "fetchedAt": "2026-12-31T08:56:59+09:00",
       "posts": [
         {
           "username": "tc_highway",
@@ -2513,7 +2528,7 @@
     },
     "福島": {
       "query": "福島",
-      "fetchedAt": "2026-12-31T07:57:06+09:00",
+      "fetchedAt": "2026-12-31T08:56:59+09:00",
       "posts": [
         {
           "username": "tc_highway",
