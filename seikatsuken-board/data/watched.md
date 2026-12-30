@@ -6,6 +6,9 @@ place-aliases.md の地名に当たった投稿のうち、現地の状況を伝
 fetch_threads.py が liked と合わせて threads.json へ反映する。
 
 ## 仙台
+- [2026-12-30 11:30] @naoizm703 いいね7 画像つき コミュニティ:#宮城県道路情報 地名:仙台市内
+  - 仙台市内、昨日の夜から降った雪で 道路テカテカです！凄く怖😱 安全運転で🚥
+  - https://www.threads.com/@naoizm703/post/DhjlVv9mDp0
 - [2026-12-30 10:15] @tc_highway いいね0 コミュニティ:#宮城県道路情報 地名:仙台
   - #仙台北部道路 利府町内で故障車 一部通行止め #tc_highway #通行止 #宮城県道路情報 NEXCO東日本などによると、宮城県利府町の仙台北部道路で故障車のため、12月30日10:00から、下り線(西行/東北道方面)の利府しらかし台IC→富谷IC間で通行止めとなっています。 https://news.jp/i/1510813911179952514
   - https://www.threads.com/@tc_highway/post/DhjczUEEwKD
@@ -127,6 +130,9 @@ fetch_threads.py が liked と合わせて threads.json へ反映する。
 ## 松島
 
 ## 山形
+- [2026-12-30 11:49] @tc_highway いいね0 コミュニティ:#山形県道路情報 地名:月山道
+  - #山形道 鶴岡市内で故障車 一部通行止め #tc_highway #通行止 #山形県道路情報 NEXCO東日本などによると、山形県鶴岡市の山形自動車道で故障車のため、12月30日11:35から、上り線(東行/月山道路方面)の庄内あさひIC→湯殿山IC間で通行止めとなっています。 https://news.jp/i/1510837547125489697
+  - https://www.threads.com/@tc_highway/post/DhjnjZ0gAIR
 - [2026-12-30 10:25] @azuma_wm いいね3 画像つき コミュニティ:#山形県道路情報 地名:山形
   - 道の駅 米沢 6kmウォーキング🚶 積雪10cm 雪が降ったせいか昨日より暖かく感じるのは気のせいか? #道の駅米沢 #米沢 #山形県 #東北中央道 #ウォーキング
   - https://www.threads.com/@azuma_wm/post/Dhjd68ZEplZ
