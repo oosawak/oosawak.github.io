@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-28T00:14:18+09:00",
+ "generatedAt": "2026-12-31T00:13:54+09:00",
  "volcano": {
   "status": "ok",
   "items": [
@@ -37,7 +37,7 @@
    },
    "松島町": {
     "post": "鳴瀬",
-    "value": "0.058",
+    "value": "0.057",
     "at": "00:00"
    },
    "山形市": {
@@ -47,7 +47,7 @@
    },
    "東根市": {
     "post": "村山市　県環境科学研究センター",
-    "value": "0.039",
+    "value": "0.037",
     "at": "00:00"
    },
    "米沢市": {
@@ -57,18 +57,42 @@
    },
    "福島市": {
     "post": "県北保健福祉事務所",
-    "value": "0.097",
+    "value": "0.099",
     "at": "00:00"
    }
   }
  },
  "outage": {
   "status": "ok",
-  "at": "2026年12月28日 00:00 現在",
+  "at": "2026年12月31日 00:00 現在",
   "places": {}
  },
  "wbgt": {
   "status": "out_of_season",
   "places": {}
+ },
+ "snowForecast": {
+  "status": "ok",
+  "issued": "2026-12-30 18:00",
+  "period": "今日18時から明日06時",
+  "points": {
+   "山形": {
+    "min": 0,
+    "max": 0
+   },
+   "米沢": {
+    "min": 0,
+    "max": 0
+   },
+   "酒田": {
+    "min": 0,
+    "max": 0
+   },
+   "新庄": {
+    "min": 0,
+    "max": 0
+   }
+  },
+  "sourceUrl": "https://www.data.jma.go.jp/yoho/data/jishin/snow_jpdd_latest.pdf"
  }
 }
