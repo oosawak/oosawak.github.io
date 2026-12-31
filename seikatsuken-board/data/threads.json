@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-31T10:57:44+09:00",
+  "generatedAt": "2026-12-31T16:57:04+09:00",
   "places": {
     "仙台": {
       "query": "仙台",
-      "fetchedAt": "2026-12-31T10:57:44+09:00",
+      "fetchedAt": "2026-12-31T16:57:04+09:00",
       "posts": [
         {
           "username": "tc_highway",
@@ -760,7 +760,7 @@
     },
     "松島": {
       "query": "松島",
-      "fetchedAt": "2026-12-31T10:57:44+09:00",
+      "fetchedAt": "2026-12-31T16:57:04+09:00",
       "posts": [
         {
           "username": "hanapyon.87",
@@ -782,7 +782,7 @@
     },
     "山形": {
       "query": "山形",
-      "fetchedAt": "2026-12-31T10:57:44+09:00",
+      "fetchedAt": "2026-12-31T16:57:04+09:00",
       "posts": [
         {
           "username": "pikopiko29",
@@ -2229,7 +2229,7 @@
     },
     "東根": {
       "query": "東根",
-      "fetchedAt": "2026-12-31T10:57:44+09:00",
+      "fetchedAt": "2026-12-31T16:57:04+09:00",
       "posts": [
         {
           "username": "masa.syo",
@@ -2281,8 +2281,23 @@
     },
     "米沢": {
       "query": "米沢",
-      "fetchedAt": "2026-12-31T10:57:44+09:00",
+      "fetchedAt": "2026-12-31T16:57:04+09:00",
       "posts": [
+        {
+          "username": "ldh.manamana.15",
+          "url": "https://www.threads.com/@ldh.manamana.15/post/DhmgQykkv7S",
+          "text": "#山形県米沢市 #除雪",
+          "likeCount": 42,
+          "takenAt": "2026-12-31T14:43:00+09:00",
+          "hasImage": true,
+          "imageCount": 1,
+          "promo": false,
+          "scene": true,
+          "liked": false,
+          "watched": true,
+          "community": "#山形県道路情報",
+          "spot": "米沢市"
+        },
         {
           "username": "tc_highway",
           "url": "https://www.threads.com/@tc_highway/post/Dhj9z3kI6y_",
@@ -2513,7 +2528,7 @@
     },
     "福島": {
       "query": "福島",
-      "fetchedAt": "2026-12-31T10:57:44+09:00",
+      "fetchedAt": "2026-12-31T16:57:04+09:00",
       "posts": [
         {
           "username": "tc_highway",

@@ -396,6 +396,9 @@ fetch_threads.py が liked と合わせて threads.json へ反映する。
   - https://www.threads.com/@masa.syo/post/DgtPwv6gS4I
 
 ## 米沢
+- [2026-12-31 14:43] @ldh.manamana.15 いいね42 動画つき コミュニティ:#山形県道路情報 地名:米沢市
+  - #山形県米沢市 #除雪
+  - https://www.threads.com/@ldh.manamana.15/post/DhmgQykkv7S
 - [2026-12-30 15:04] @tc_highway いいね0 コミュニティ:#通行止 地名:栗子
   - #東北中央道 #栗子峠 で事故復旧緊急工事 一部通行止め #tc_highway #通行止 #福島県道路情報 #山形県道路情報 福島河川国道事務所などによると、福島/山形県境区間の東北中央自動車道[栗子峠]で発生した事故の復旧緊急工事のため、12月30日15:00から、上下線で一部通行止めとなっています。 https://news.jp/i/1510878094000291953
   - https://www.threads.com/@tc_highway/post/Dhj9z3kI6y_
