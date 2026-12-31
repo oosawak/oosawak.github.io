@@ -1,0 +1,3554 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" lang="ja">
+  <title>高頻度（随時）</title>
+  <subtitle>JMAXML publishing feed</subtitle>
+  <updated>2026-12-31T11:53:08+09:00</updated>
+  <id>https://www.data.jma.go.jp/developer/xml/feed/extra.xml#short_1798685588</id>
+  <link rel="related" href="https://www.jma.go.jp/"/>
+  <link rel="self" href="https://www.data.jma.go.jp/developer/xml/feed/extra.xml"/>
+  <link rel="hub" href="http://alert-hub.appspot.com/"/>
+  <rights type="html"><![CDATA[
+<a href="https://www.jma.go.jp/jma/kishou/info/coment.html">利用規約</a>,
+<a href="https://www.jma.go.jp/jma/en/copyright.html">Terms of Use</a>
+]]></rights>
+  <entry>
+    <title>気象特別警報・警報・注意報</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261231025301_0_VPWW53_070000.xml</id>
+    <updated>2026-12-31T02:52:59Z</updated>
+    <author>
+      <name>福島地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261231025301_0_VPWW53_070000.xml"/>
+    <content type="text">【福島県気象警報・注意報】注意報を解除します。</content>
+  </entry>
+  <entry>
+    <title>気象警報・注意報（Ｈ２７）</title>
+    <id>data/snapshots/20261231-1228/VPWW54_070000.xml</id>
+    <updated>2026-12-31T02:52:59Z</updated>
+    <author>
+      <name>福島地方気象台</name>
+    </author>
+    <link type="application/xml" href="data/snapshots/20261231-1228/VPWW54_070000.xml"/>
+    <content type="text">【福島県気象警報・注意報】注意報を解除します。</content>
+  </entry>
+  <entry>
+    <title>気象警報・注意報（Ｒ０６）（その他注意報）</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261231025246_0_VPWW61_070000.xml</id>
+    <updated>2026-12-31T02:52:45Z</updated>
+    <author>
+      <name>福島地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261231025246_0_VPWW61_070000.xml"/>
+    <content type="text">【福島県濃霧注意報】注意報を解除します。</content>
+  </entry>
+  <entry>
+    <title>気象警報・注意報（Ｈ２７）</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261231015828_0_VPWW54_472000.xml</id>
+    <updated>2026-12-31T01:58:28Z</updated>
+    <author>
+      <name>南大東島地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261231015828_0_VPWW54_472000.xml"/>
+    <content type="text">【大東島地方気象警報・注意報】大東島地方では、高波に注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象特別警報・警報・注意報</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261231015828_0_VPWW53_472000.xml</id>
+    <updated>2026-12-31T01:58:28Z</updated>
+    <author>
+      <name>南大東島地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261231015828_0_VPWW53_472000.xml"/>
+    <content type="text">【大東島地方気象警報・注意報】大東島地方では、高波に注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象特別警報・警報・注意報</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261231015827_0_VPWW53_471000.xml</id>
+    <updated>2026-12-31T01:58:26Z</updated>
+    <author>
+      <name>沖縄気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261231015827_0_VPWW53_471000.xml"/>
+    <content type="text">【沖縄本島地方気象警報・注意報】沖縄本島地方では、高波に注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象警報・注意報（Ｈ２７）</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261231015827_0_VPWW54_471000.xml</id>
+    <updated>2026-12-31T01:58:26Z</updated>
+    <author>
+      <name>沖縄気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261231015827_0_VPWW54_471000.xml"/>
+    <content type="text">【沖縄本島地方気象警報・注意報】沖縄本島地方では、高波に注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象警報・注意報（Ｈ２７）</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261231015826_0_VPWW54_460040.xml</id>
+    <updated>2026-12-31T01:58:25Z</updated>
+    <author>
+      <name>名瀬測候所</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261231015826_0_VPWW54_460040.xml"/>
+    <content type="text">【奄美地方（鹿児島県）気象警報・注意報】奄美地方では、強風や高波に注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象特別警報・警報・注意報</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261231015826_0_VPWW53_460040.xml</id>
+    <updated>2026-12-31T01:58:25Z</updated>
+    <author>
+      <name>名瀬測候所</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261231015826_0_VPWW53_460040.xml"/>
+    <content type="text">【奄美地方（鹿児島県）気象警報・注意報】奄美地方では、強風や高波に注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象警報・注意報（Ｈ２７）</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261231015825_0_VPWW54_360000.xml</id>
+    <updated>2026-12-31T01:58:24Z</updated>
+    <author>
+      <name>徳島地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261231015825_0_VPWW54_360000.xml"/>
+    <content type="text">【徳島県気象警報・注意報】南部では、強風に注意してください。徳島県では、落雷に注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象特別警報・警報・注意報</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261231015825_0_VPWW53_360000.xml</id>
+    <updated>2026-12-31T01:58:24Z</updated>
+    <author>
+      <name>徳島地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261231015825_0_VPWW53_360000.xml"/>
+    <content type="text">【徳島県気象警報・注意報】南部では、強風に注意してください。徳島県では、落雷に注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象特別警報・警報・注意報</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261231015824_0_VPWW53_390000.xml</id>
+    <updated>2026-12-31T01:58:23Z</updated>
+    <author>
+      <name>高知地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261231015824_0_VPWW53_390000.xml"/>
+    <content type="text">【高知県気象警報・注意報】東部、西部では、強風に注意してください。東部では、高波に注意してください。高知県では、落雷に注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象警報・注意報（Ｈ２７）</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261231015824_0_VPWW54_390000.xml</id>
+    <updated>2026-12-31T01:58:23Z</updated>
+    <author>
+      <name>高知地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261231015824_0_VPWW54_390000.xml"/>
+    <content type="text">【高知県気象警報・注意報】東部、西部では、強風に注意してください。東部では、高波に注意してください。高知県では、落雷に注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象特別警報・警報・注意報</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261231015822_0_VPWW53_380000.xml</id>
+    <updated>2026-12-31T01:58:21Z</updated>
+    <author>
+      <name>松山地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261231015822_0_VPWW53_380000.xml"/>
+    <content type="text">【愛媛県気象警報・注意報】南予では、強風や高波に注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象警報・注意報（Ｈ２７）</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261231015822_0_VPWW54_380000.xml</id>
+    <updated>2026-12-31T01:58:21Z</updated>
+    <author>
+      <name>松山地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261231015822_0_VPWW54_380000.xml"/>
+    <content type="text">【愛媛県気象警報・注意報】南予では、強風や高波に注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象特別警報・警報・注意報</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261231015821_0_VPWW53_450000.xml</id>
+    <updated>2026-12-31T01:58:20Z</updated>
+    <author>
+      <name>宮崎地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261231015821_0_VPWW53_450000.xml"/>
+    <content type="text">【宮崎県気象警報・注意報】宮崎県では、高波に注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象警報・注意報（Ｈ２７）</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261231015821_0_VPWW54_450000.xml</id>
+    <updated>2026-12-31T01:58:20Z</updated>
+    <author>
+      <name>宮崎地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261231015821_0_VPWW54_450000.xml"/>
+    <content type="text">【宮崎県気象警報・注意報】宮崎県では、高波に注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象警報・注意報（Ｈ２７）</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261231015820_0_VPWW54_460100.xml</id>
+    <updated>2026-12-31T01:58:18Z</updated>
+    <author>
+      <name>鹿児島地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261231015820_0_VPWW54_460100.xml"/>
+    <content type="text">【鹿児島県（奄美地方を除く）気象警報・注意報】薩摩、大隅、種子島・屋久島地方では、強風や高波、落雷に注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象特別警報・警報・注意報</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261231015820_0_VPWW53_460100.xml</id>
+    <updated>2026-12-31T01:58:18Z</updated>
+    <author>
+      <name>鹿児島地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261231015820_0_VPWW53_460100.xml"/>
+    <content type="text">【鹿児島県（奄美地方を除く）気象警報・注意報】薩摩、大隅、種子島・屋久島地方では、強風や高波、落雷に注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象特別警報・警報・注意報</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261231015818_0_VPWW53_430000.xml</id>
+    <updated>2026-12-31T01:58:17Z</updated>
+    <author>
+      <name>熊本地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261231015818_0_VPWW53_430000.xml"/>
+    <content type="text">【熊本県気象警報・注意報】天草・芦北地方では、強風に注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象警報・注意報（Ｈ２７）</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261231015818_0_VPWW54_430000.xml</id>
+    <updated>2026-12-31T01:58:17Z</updated>
+    <author>
+      <name>熊本地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261231015818_0_VPWW54_430000.xml"/>
+    <content type="text">【熊本県気象警報・注意報】天草・芦北地方では、強風に注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象警報・注意報（Ｈ２７）</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261231015817_0_VPWW54_420000.xml</id>
+    <updated>2026-12-31T01:58:16Z</updated>
+    <author>
+      <name>長崎地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261231015817_0_VPWW54_420000.xml"/>
+    <content type="text">【長崎県気象警報・注意報】長崎県では、強風に注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象特別警報・警報・注意報</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261231015817_0_VPWW53_420000.xml</id>
+    <updated>2026-12-31T01:58:16Z</updated>
+    <author>
+      <name>長崎地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261231015817_0_VPWW53_420000.xml"/>
+    <content type="text">【長崎県気象警報・注意報】長崎県では、強風に注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象警報・注意報（Ｈ２７）</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261231015816_0_VPWW54_440000.xml</id>
+    <updated>2026-12-31T01:58:15Z</updated>
+    <author>
+      <name>大分地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261231015816_0_VPWW54_440000.xml"/>
+    <content type="text">【大分県気象警報・注意報】中部、南部では、強風や高波に注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象特別警報・警報・注意報</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261231015816_0_VPWW53_440000.xml</id>
+    <updated>2026-12-31T01:58:15Z</updated>
+    <author>
+      <name>大分地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261231015816_0_VPWW53_440000.xml"/>
+    <content type="text">【大分県気象警報・注意報】中部、南部では、強風や高波に注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象警報・注意報（Ｈ２７）</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261231015813_0_VPWW54_300000.xml</id>
+    <updated>2026-12-31T01:58:12Z</updated>
+    <author>
+      <name>和歌山地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261231015813_0_VPWW54_300000.xml"/>
+    <content type="text">【和歌山県気象警報・注意報】和歌山県では、強風に注意してください。南部では、高波や落雷に注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象特別警報・警報・注意報</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261231015813_0_VPWW53_300000.xml</id>
+    <updated>2026-12-31T01:58:12Z</updated>
+    <author>
+      <name>和歌山地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261231015813_0_VPWW53_300000.xml"/>
+    <content type="text">【和歌山県気象警報・注意報】和歌山県では、強風に注意してください。南部では、高波や落雷に注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象特別警報・警報・注意報</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261231015811_0_VPWW53_280000.xml</id>
+    <updated>2026-12-31T01:58:09Z</updated>
+    <author>
+      <name>神戸地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261231015811_0_VPWW53_280000.xml"/>
+    <content type="text">【兵庫県気象警報・注意報】南部では、強風や高波に注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象警報・注意報（Ｈ２７）</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261231015811_0_VPWW54_280000.xml</id>
+    <updated>2026-12-31T01:58:09Z</updated>
+    <author>
+      <name>神戸地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261231015811_0_VPWW54_280000.xml"/>
+    <content type="text">【兵庫県気象警報・注意報】南部では、強風や高波に注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象警報・注意報（Ｈ２７）</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261231015808_0_VPWW54_350000.xml</id>
+    <updated>2026-12-31T01:58:07Z</updated>
+    <author>
+      <name>下関地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261231015808_0_VPWW54_350000.xml"/>
+    <content type="text">【山口県気象警報・注意報】東部では、強風に注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象特別警報・警報・注意報</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261231015808_0_VPWW53_350000.xml</id>
+    <updated>2026-12-31T01:58:07Z</updated>
+    <author>
+      <name>下関地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261231015808_0_VPWW53_350000.xml"/>
+    <content type="text">【山口県気象警報・注意報】東部では、強風に注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象特別警報・警報・注意報</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261231015758_0_VPWW53_070000.xml</id>
+    <updated>2026-12-31T01:57:56Z</updated>
+    <author>
+      <name>福島地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261231015758_0_VPWW53_070000.xml"/>
+    <content type="text">【福島県気象警報・注意報】会津では、濃霧による視程障害に注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象警報・注意報（Ｈ２７）</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261231015758_0_VPWW54_070000.xml</id>
+    <updated>2026-12-31T01:57:56Z</updated>
+    <author>
+      <name>福島地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261231015758_0_VPWW54_070000.xml"/>
+    <content type="text">【福島県気象警報・注意報】会津では、濃霧による視程障害に注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象警報・注意報（Ｈ２７）</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261231015755_0_VPWW54_050000.xml</id>
+    <updated>2026-12-31T01:57:54Z</updated>
+    <author>
+      <name>秋田地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261231015755_0_VPWW54_050000.xml"/>
+    <content type="text">【秋田県気象警報・注意報】秋田県では、落雷に注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象特別警報・警報・注意報</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261231015755_0_VPWW53_050000.xml</id>
+    <updated>2026-12-31T01:57:54Z</updated>
+    <author>
+      <name>秋田地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261231015755_0_VPWW53_050000.xml"/>
+    <content type="text">【秋田県気象警報・注意報】秋田県では、落雷に注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象警報・注意報（Ｈ２７）</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261231015754_0_VPWW54_020000.xml</id>
+    <updated>2026-12-31T01:57:52Z</updated>
+    <author>
+      <name>青森地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261231015754_0_VPWW54_020000.xml"/>
+    <content type="text">【青森県気象警報・注意報】津軽では、落雷に注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象特別警報・警報・注意報</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261231015754_0_VPWW53_020000.xml</id>
+    <updated>2026-12-31T01:57:52Z</updated>
+    <author>
+      <name>青森地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261231015754_0_VPWW53_020000.xml"/>
+    <content type="text">【青森県気象警報・注意報】津軽では、落雷に注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象警報・注意報（Ｈ２７）</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261231015752_0_VPWW54_017000.xml</id>
+    <updated>2026-12-31T01:57:51Z</updated>
+    <author>
+      <name>函館地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261231015752_0_VPWW54_017000.xml"/>
+    <content type="text">【渡島・檜山地方気象警報・注意報】檜山地方では、強風に注意してください。渡島・檜山地方では、電線等への着雪に注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象特別警報・警報・注意報</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261231015752_0_VPWW53_017000.xml</id>
+    <updated>2026-12-31T01:57:51Z</updated>
+    <author>
+      <name>函館地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261231015752_0_VPWW53_017000.xml"/>
+    <content type="text">【渡島・檜山地方気象警報・注意報】檜山地方では、強風に注意してください。渡島・檜山地方では、電線等への着雪に注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象警報・注意報（Ｈ２７）</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261231015751_0_VPWW54_015000.xml</id>
+    <updated>2026-12-31T01:57:50Z</updated>
+    <author>
+      <name>室蘭地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261231015751_0_VPWW54_015000.xml"/>
+    <content type="text">【胆振・日高地方気象警報・注意報】胆振・日高地方では、強風や電線等への着雪に注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象特別警報・警報・注意報</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261231015751_0_VPWW53_015000.xml</id>
+    <updated>2026-12-31T01:57:50Z</updated>
+    <author>
+      <name>室蘭地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261231015751_0_VPWW53_015000.xml"/>
+    <content type="text">【胆振・日高地方気象警報・注意報】胆振・日高地方では、強風や電線等への着雪に注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象警報・注意報（Ｈ２７）</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261231015750_0_VPWW54_016000.xml</id>
+    <updated>2026-12-31T01:57:48Z</updated>
+    <author>
+      <name>札幌管区気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261231015750_0_VPWW54_016000.xml"/>
+    <content type="text">【石狩・空知・後志地方気象警報・注意報】石狩、後志地方では、強風に注意してください。空知地方では、なだれに注意してください。石狩・空知・後志地方では、電線等への着雪に注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象特別警報・警報・注意報</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261231015750_0_VPWW53_016000.xml</id>
+    <updated>2026-12-31T01:57:48Z</updated>
+    <author>
+      <name>札幌管区気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261231015750_0_VPWW53_016000.xml"/>
+    <content type="text">【石狩・空知・後志地方気象警報・注意報】石狩、後志地方では、強風に注意してください。空知地方では、なだれに注意してください。石狩・空知・後志地方では、電線等への着雪に注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象特別警報・警報・注意報</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261231015748_0_VPWW53_013000.xml</id>
+    <updated>2026-12-31T01:57:47Z</updated>
+    <author>
+      <name>網走地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261231015748_0_VPWW53_013000.xml"/>
+    <content type="text">【網走・北見・紋別地方気象警報・注意報】網走、北見、紋別地方では、風雪に注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象警報・注意報（Ｈ２７）</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261231015748_0_VPWW54_013000.xml</id>
+    <updated>2026-12-31T01:57:47Z</updated>
+    <author>
+      <name>網走地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261231015748_0_VPWW54_013000.xml"/>
+    <content type="text">【網走・北見・紋別地方気象警報・注意報】網走、北見、紋別地方では、風雪に注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象特別警報・警報・注意報</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261231015746_0_VPWW53_011000.xml</id>
+    <updated>2026-12-31T01:57:45Z</updated>
+    <author>
+      <name>稚内地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261231015746_0_VPWW53_011000.xml"/>
+    <content type="text">【宗谷地方気象警報・注意報】宗谷地方では、風雪に注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象警報・注意報（Ｈ２７）</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261231015747_0_VPWW54_012000.xml</id>
+    <updated>2026-12-31T01:57:45Z</updated>
+    <author>
+      <name>旭川地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261231015747_0_VPWW54_012000.xml"/>
+    <content type="text">【上川・留萌地方気象警報・注意報】上川・留萌地方では、風雪に注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象特別警報・警報・注意報</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261231015747_0_VPWW53_012000.xml</id>
+    <updated>2026-12-31T01:57:45Z</updated>
+    <author>
+      <name>旭川地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261231015747_0_VPWW53_012000.xml"/>
+    <content type="text">【上川・留萌地方気象警報・注意報】上川・留萌地方では、風雪に注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象警報・注意報（Ｈ２７）</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261231015746_0_VPWW54_011000.xml</id>
+    <updated>2026-12-31T01:57:45Z</updated>
+    <author>
+      <name>稚内地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261231015746_0_VPWW54_011000.xml"/>
+    <content type="text">【宗谷地方気象警報・注意報】宗谷地方では、風雪に注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象特別警報・警報・注意報</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261231014237_0_VPWW53_300000.xml</id>
+    <updated>2026-12-31T01:42:35Z</updated>
+    <author>
+      <name>和歌山地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261231014237_0_VPWW53_300000.xml"/>
+    <content type="text">【和歌山県気象警報・注意報】和歌山県では、強風に注意してください。南部では、高波や落雷に注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象警報・注意報（Ｈ２７）</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261231014237_0_VPWW54_300000.xml</id>
+    <updated>2026-12-31T01:42:35Z</updated>
+    <author>
+      <name>和歌山地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261231014237_0_VPWW54_300000.xml"/>
+    <content type="text">【和歌山県気象警報・注意報】和歌山県では、強風に注意してください。南部では、高波や落雷に注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象警報・注意報（Ｒ０６）（暴風）</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261231014235_0_VPWW58_300000.xml</id>
+    <updated>2026-12-31T01:42:34Z</updated>
+    <author>
+      <name>和歌山地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261231014235_0_VPWW58_300000.xml"/>
+    <content type="text">【和歌山県暴風（雪）警報・注意報】和歌山県では、強風に注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象警報・注意報（Ｒ０６）（波浪）</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261231014235_0_VPWW59_300000.xml</id>
+    <updated>2026-12-31T01:42:34Z</updated>
+    <author>
+      <name>和歌山地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261231014235_0_VPWW59_300000.xml"/>
+    <content type="text">【和歌山県波浪警報・注意報】南部では、高波に注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象警報・注意報（Ｒ０６）（その他注意報）</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261231014235_0_VPWW61_300000.xml</id>
+    <updated>2026-12-31T01:42:34Z</updated>
+    <author>
+      <name>和歌山地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261231014235_0_VPWW61_300000.xml"/>
+    <content type="text">【和歌山県雷注意報】南部では、急な強い雨や落雷に注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象特別警報・警報・注意報</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261231013309_0_VPWW53_390000.xml</id>
+    <updated>2026-12-31T01:33:08Z</updated>
+    <author>
+      <name>高知地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261231013309_0_VPWW53_390000.xml"/>
+    <content type="text">【高知県気象警報・注意報】東部、西部では、強風に注意してください。東部では、高波に注意してください。高知県では、落雷に注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象警報・注意報（Ｈ２７）</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261231013309_0_VPWW54_390000.xml</id>
+    <updated>2026-12-31T01:33:08Z</updated>
+    <author>
+      <name>高知地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261231013309_0_VPWW54_390000.xml"/>
+    <content type="text">【高知県気象警報・注意報】東部、西部では、強風に注意してください。東部では、高波に注意してください。高知県では、落雷に注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象警報・注意報（Ｒ０６）（暴風）</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261231013305_0_VPWW58_390000.xml</id>
+    <updated>2026-12-31T01:33:04Z</updated>
+    <author>
+      <name>高知地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261231013305_0_VPWW58_390000.xml"/>
+    <content type="text">【高知県暴風（雪）警報・注意報】東部、西部では、強風に注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象警報・注意報（Ｒ０６）（波浪）</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261231013305_0_VPWW59_390000.xml</id>
+    <updated>2026-12-31T01:33:04Z</updated>
+    <author>
+      <name>高知地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261231013305_0_VPWW59_390000.xml"/>
+    <content type="text">【高知県波浪警報・注意報】東部では、高波に注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象警報・注意報（Ｈ２７）</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261231011923_0_VPWW54_420000.xml</id>
+    <updated>2026-12-31T01:19:22Z</updated>
+    <author>
+      <name>長崎地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261231011923_0_VPWW54_420000.xml"/>
+    <content type="text">【長崎県気象警報・注意報】長崎県では、強風に注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象特別警報・警報・注意報</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261231011923_0_VPWW53_420000.xml</id>
+    <updated>2026-12-31T01:19:22Z</updated>
+    <author>
+      <name>長崎地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261231011923_0_VPWW53_420000.xml"/>
+    <content type="text">【長崎県気象警報・注意報】長崎県では、強風に注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象警報・注意報（Ｒ０６）（暴風）</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261231011910_0_VPWW58_420000.xml</id>
+    <updated>2026-12-31T01:19:10Z</updated>
+    <author>
+      <name>長崎地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261231011910_0_VPWW58_420000.xml"/>
+    <content type="text">【長崎県暴風（雪）警報・注意報】長崎県では、強風に注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象警報・注意報（Ｈ２７）</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261231011724_0_VPWW54_360000.xml</id>
+    <updated>2026-12-31T01:17:23Z</updated>
+    <author>
+      <name>徳島地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261231011724_0_VPWW54_360000.xml"/>
+    <content type="text">【徳島県気象警報・注意報】南部では、強風に注意してください。徳島県では、落雷に注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象特別警報・警報・注意報</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261231011724_0_VPWW53_360000.xml</id>
+    <updated>2026-12-31T01:17:23Z</updated>
+    <author>
+      <name>徳島地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261231011724_0_VPWW53_360000.xml"/>
+    <content type="text">【徳島県気象警報・注意報】南部では、強風に注意してください。徳島県では、落雷に注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象警報・注意報（Ｒ０６）（暴風）</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261231011719_0_VPWW58_360000.xml</id>
+    <updated>2026-12-31T01:17:19Z</updated>
+    <author>
+      <name>徳島地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261231011719_0_VPWW58_360000.xml"/>
+    <content type="text">【徳島県暴風（雪）警報・注意報】南部では、強風に注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象警報・注意報（Ｈ２７）</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261231011653_0_VPWW54_460100.xml</id>
+    <updated>2026-12-31T01:16:51Z</updated>
+    <author>
+      <name>鹿児島地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261231011653_0_VPWW54_460100.xml"/>
+    <content type="text">【鹿児島県（奄美地方を除く）気象警報・注意報】薩摩、大隅、種子島・屋久島地方では、強風や高波、落雷に注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象特別警報・警報・注意報</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261231011653_0_VPWW53_460100.xml</id>
+    <updated>2026-12-31T01:16:51Z</updated>
+    <author>
+      <name>鹿児島地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261231011653_0_VPWW53_460100.xml"/>
+    <content type="text">【鹿児島県（奄美地方を除く）気象警報・注意報】薩摩、大隅、種子島・屋久島地方では、強風や高波、落雷に注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象警報・注意報（Ｒ０６）（波浪）</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261231011647_0_VPWW59_460100.xml</id>
+    <updated>2026-12-31T01:16:46Z</updated>
+    <author>
+      <name>鹿児島地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261231011647_0_VPWW59_460100.xml"/>
+    <content type="text">【鹿児島県（奄美地方を除く）波浪警報・注意報】薩摩、大隅、種子島・屋久島地方では、高波に注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象警報・注意報（Ｒ０６）（暴風）</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261231011647_0_VPWW58_460100.xml</id>
+    <updated>2026-12-31T01:16:46Z</updated>
+    <author>
+      <name>鹿児島地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261231011647_0_VPWW58_460100.xml"/>
+    <content type="text">【鹿児島県（奄美地方を除く）暴風（雪）警報・注意報】薩摩、大隅、種子島・屋久島地方では、強風に注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象警報・注意報（Ｈ２７）</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261231011409_0_VPWW54_450000.xml</id>
+    <updated>2026-12-31T01:14:08Z</updated>
+    <author>
+      <name>宮崎地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261231011409_0_VPWW54_450000.xml"/>
+    <content type="text">【宮崎県気象警報・注意報】宮崎県では、高波に注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象特別警報・警報・注意報</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261231011409_0_VPWW53_450000.xml</id>
+    <updated>2026-12-31T01:14:08Z</updated>
+    <author>
+      <name>宮崎地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261231011409_0_VPWW53_450000.xml"/>
+    <content type="text">【宮崎県気象警報・注意報】宮崎県では、高波に注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象警報・注意報（Ｒ０６）（波浪）</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261231011354_0_VPWW59_450000.xml</id>
+    <updated>2026-12-31T01:13:53Z</updated>
+    <author>
+      <name>宮崎地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261231011354_0_VPWW59_450000.xml"/>
+    <content type="text">【宮崎県波浪警報・注意報】南部平野部、北部平野部では、高波に注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象警報・注意報（Ｈ２７）</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261231011339_0_VPWW54_380000.xml</id>
+    <updated>2026-12-31T01:13:38Z</updated>
+    <author>
+      <name>松山地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261231011339_0_VPWW54_380000.xml"/>
+    <content type="text">【愛媛県気象警報・注意報】南予では、強風や高波に注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象特別警報・警報・注意報</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261231011339_0_VPWW53_380000.xml</id>
+    <updated>2026-12-31T01:13:38Z</updated>
+    <author>
+      <name>松山地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261231011339_0_VPWW53_380000.xml"/>
+    <content type="text">【愛媛県気象警報・注意報】南予では、強風や高波に注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象警報・注意報（Ｒ０６）（暴風）</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261231011336_0_VPWW58_380000.xml</id>
+    <updated>2026-12-31T01:13:36Z</updated>
+    <author>
+      <name>松山地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261231011336_0_VPWW58_380000.xml"/>
+    <content type="text">【愛媛県暴風（雪）警報・注意報】南予では、強風に注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象警報・注意報（Ｒ０６）（波浪）</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261231011336_0_VPWW59_380000.xml</id>
+    <updated>2026-12-31T01:13:36Z</updated>
+    <author>
+      <name>松山地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261231011336_0_VPWW59_380000.xml"/>
+    <content type="text">【愛媛県波浪警報・注意報】南予では、高波に注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象警報・注意報（Ｈ２７）</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261231011321_0_VPWW54_013000.xml</id>
+    <updated>2026-12-31T01:13:20Z</updated>
+    <author>
+      <name>網走地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261231011321_0_VPWW54_013000.xml"/>
+    <content type="text">【網走・北見・紋別地方気象警報・注意報】網走、北見、紋別地方では、風雪に注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象特別警報・警報・注意報</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261231011321_0_VPWW53_013000.xml</id>
+    <updated>2026-12-31T01:13:20Z</updated>
+    <author>
+      <name>網走地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261231011321_0_VPWW53_013000.xml"/>
+    <content type="text">【網走・北見・紋別地方気象警報・注意報】網走、北見、紋別地方では、風雪に注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象警報・注意報（Ｒ０６）（暴風）</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261231011313_0_VPWW58_013000.xml</id>
+    <updated>2026-12-31T01:13:13Z</updated>
+    <author>
+      <name>網走地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261231011313_0_VPWW58_013000.xml"/>
+    <content type="text">【網走・北見・紋別地方暴風（雪）警報・注意報】網走、北見、紋別地方では、風雪に注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象警報・注意報（Ｈ２７）</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261231011031_0_VPWW54_015000.xml</id>
+    <updated>2026-12-31T01:10:30Z</updated>
+    <author>
+      <name>室蘭地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261231011031_0_VPWW54_015000.xml"/>
+    <content type="text">【胆振・日高地方気象警報・注意報】胆振・日高地方では、強風や電線等への着雪に注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象特別警報・警報・注意報</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261231011031_0_VPWW53_015000.xml</id>
+    <updated>2026-12-31T01:10:30Z</updated>
+    <author>
+      <name>室蘭地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261231011031_0_VPWW53_015000.xml"/>
+    <content type="text">【胆振・日高地方気象警報・注意報】胆振・日高地方では、強風や電線等への着雪に注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象警報・注意報（Ｒ０６）（暴風）</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261231011022_0_VPWW58_015000.xml</id>
+    <updated>2026-12-31T01:10:22Z</updated>
+    <author>
+      <name>室蘭地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261231011022_0_VPWW58_015000.xml"/>
+    <content type="text">【胆振・日高地方暴風（雪）警報・注意報】胆振、日高地方では、強風に注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象警報・注意報（Ｈ２７）</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261231010931_0_VPWW54_020000.xml</id>
+    <updated>2026-12-31T01:09:30Z</updated>
+    <author>
+      <name>青森地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261231010931_0_VPWW54_020000.xml"/>
+    <content type="text">【青森県気象警報・注意報】津軽では、落雷に注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象特別警報・警報・注意報</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261231010931_0_VPWW53_020000.xml</id>
+    <updated>2026-12-31T01:09:30Z</updated>
+    <author>
+      <name>青森地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261231010931_0_VPWW53_020000.xml"/>
+    <content type="text">【青森県気象警報・注意報】津軽では、落雷に注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象警報・注意報（Ｒ０６）（その他注意報）</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261231010916_0_VPWW61_020000.xml</id>
+    <updated>2026-12-31T01:09:16Z</updated>
+    <author>
+      <name>青森地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261231010916_0_VPWW61_020000.xml"/>
+    <content type="text">【青森県雷・低温注意報】津軽では、急な強い雨や落雷に注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象特別警報・警報・注意報</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261231010650_0_VPWW53_150000.xml</id>
+    <updated>2026-12-31T01:06:49Z</updated>
+    <author>
+      <name>新潟地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261231010650_0_VPWW53_150000.xml"/>
+    <content type="text">【新潟県気象警報・注意報】中越では、なだれに注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象警報・注意報（Ｈ２７）</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261231010650_0_VPWW54_150000.xml</id>
+    <updated>2026-12-31T01:06:49Z</updated>
+    <author>
+      <name>新潟地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261231010650_0_VPWW54_150000.xml"/>
+    <content type="text">【新潟県気象警報・注意報】中越では、なだれに注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象警報・注意報（Ｒ０６）（その他注意報）</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261231010640_0_VPWW61_150000.xml</id>
+    <updated>2026-12-31T01:06:39Z</updated>
+    <author>
+      <name>新潟地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261231010640_0_VPWW61_150000.xml"/>
+    <content type="text">【新潟県雷・なだれ注意報】中越では、なだれに注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象警報・注意報（Ｈ２７）</title>
+    <id>data/snapshots/20261231-1228/VPWW54_060000.xml</id>
+    <updated>2026-12-31T00:48:14Z</updated>
+    <author>
+      <name>山形地方気象台</name>
+    </author>
+    <link type="application/xml" href="data/snapshots/20261231-1228/VPWW54_060000.xml"/>
+    <content type="text">【山形県気象警報・注意報】注意報を解除します。</content>
+  </entry>
+  <entry>
+    <title>気象特別警報・警報・注意報</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261231004816_0_VPWW53_060000.xml</id>
+    <updated>2026-12-31T00:48:14Z</updated>
+    <author>
+      <name>山形地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261231004816_0_VPWW53_060000.xml"/>
+    <content type="text">【山形県気象警報・注意報】注意報を解除します。</content>
+  </entry>
+  <entry>
+    <title>気象警報・注意報（Ｒ０６）（その他注意報）</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261231004810_0_VPWW61_060000.xml</id>
+    <updated>2026-12-31T00:48:10Z</updated>
+    <author>
+      <name>山形地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261231004810_0_VPWW61_060000.xml"/>
+    <content type="text">【山形県雷注意報】注意報を解除します。</content>
+  </entry>
+  <entry>
+    <title>気象特別警報・警報・注意報</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261231004253_0_VPWW53_280000.xml</id>
+    <updated>2026-12-31T00:42:51Z</updated>
+    <author>
+      <name>神戸地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261231004253_0_VPWW53_280000.xml"/>
+    <content type="text">【兵庫県気象警報・注意報】南部では、強風や高波に注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象警報・注意報（Ｈ２７）</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261231004253_0_VPWW54_280000.xml</id>
+    <updated>2026-12-31T00:42:51Z</updated>
+    <author>
+      <name>神戸地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261231004253_0_VPWW54_280000.xml"/>
+    <content type="text">【兵庫県気象警報・注意報】南部では、強風や高波に注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象警報・注意報（Ｒ０６）（波浪）</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261231004242_0_VPWW59_280000.xml</id>
+    <updated>2026-12-31T00:42:41Z</updated>
+    <author>
+      <name>神戸地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261231004242_0_VPWW59_280000.xml"/>
+    <content type="text">【兵庫県波浪警報・注意報】南部では、高波に注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象警報・注意報（Ｒ０６）（暴風）</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261231004242_0_VPWW58_280000.xml</id>
+    <updated>2026-12-31T00:42:41Z</updated>
+    <author>
+      <name>神戸地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261231004242_0_VPWW58_280000.xml"/>
+    <content type="text">【兵庫県暴風（雪）警報・注意報】南部では、強風に注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象警報・注意報（Ｈ２７）</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230231935_0_VPWW54_070000.xml</id>
+    <updated>2026-12-30T23:19:33Z</updated>
+    <author>
+      <name>福島地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230231935_0_VPWW54_070000.xml"/>
+    <content type="text">【福島県気象警報・注意報】会津では、濃霧による視程障害に注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象特別警報・警報・注意報</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230231935_0_VPWW53_070000.xml</id>
+    <updated>2026-12-30T23:19:33Z</updated>
+    <author>
+      <name>福島地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230231935_0_VPWW53_070000.xml"/>
+    <content type="text">【福島県気象警報・注意報】会津では、濃霧による視程障害に注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象警報・注意報（Ｒ０６）（その他注意報）</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230231932_0_VPWW61_070000.xml</id>
+    <updated>2026-12-30T23:19:31Z</updated>
+    <author>
+      <name>福島地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230231932_0_VPWW61_070000.xml"/>
+    <content type="text">【福島県濃霧注意報】会津では、濃霧による視程障害に注意してください。</content>
+  </entry>
+  <entry>
+    <title>府県気象解説情報</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230231149_0_VPFJ51_017000.xml</id>
+    <updated>2026-12-30T23:11:49Z</updated>
+    <author>
+      <name>函館地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230231149_0_VPFJ51_017000.xml"/>
+    <content type="text">【渡島・檜山地方気象解説情報（暴風雪・高波）】檜山奥尻島では１月１日朝から、渡島西部と檜山北部・南部では１日夕方から、ともに２日にかけて、見通しのまったくきかない猛ふぶきや吹きだまりによる交通障害、暴風、高波に警戒してください。</content>
+  </entry>
+  <entry>
+    <title>府県気象情報</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230231149_0_VPFJ50_017000.xml</id>
+    <updated>2026-12-30T23:11:49Z</updated>
+    <author>
+      <name>函館地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230231149_0_VPFJ50_017000.xml"/>
+    <content type="text">【渡島・檜山地方気象解説情報（暴風雪・高波）】檜山奥尻島では１月１日朝から、渡島西部と檜山北部・南部では１日夕方から、ともに２日にかけて、見通しのまったくきかない猛ふぶきや吹きだまりによる交通障害、暴風、高波に警戒してください。</content>
+  </entry>
+  <entry>
+    <title>気象警報・注意報（Ｈ２７）</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230230524_0_VPWW54_460040.xml</id>
+    <updated>2026-12-30T23:05:24Z</updated>
+    <author>
+      <name>名瀬測候所</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230230524_0_VPWW54_460040.xml"/>
+    <content type="text">【奄美地方（鹿児島県）気象警報・注意報】奄美地方では、強風や高波に注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象特別警報・警報・注意報</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230230525_0_VPWW53_460040.xml</id>
+    <updated>2026-12-30T23:05:24Z</updated>
+    <author>
+      <name>名瀬測候所</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230230525_0_VPWW53_460040.xml"/>
+    <content type="text">【奄美地方（鹿児島県）気象警報・注意報】奄美地方では、強風や高波に注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象警報・注意報（Ｒ０６）（その他注意報）</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230230520_0_VPWW61_460040.xml</id>
+    <updated>2026-12-30T23:05:19Z</updated>
+    <author>
+      <name>名瀬測候所</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230230520_0_VPWW61_460040.xml"/>
+    <content type="text">【奄美地方（鹿児島県）雷注意報】注意報を解除します。</content>
+  </entry>
+  <entry>
+    <title>府県気象解説情報</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230230031_0_VPFJ51_015000.xml</id>
+    <updated>2026-12-30T23:00:30Z</updated>
+    <author>
+      <name>室蘭地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230230031_0_VPFJ51_015000.xml"/>
+    <content type="text">【胆振・日高地方気象解説情報（暴風雪・高波）】日高地方では、１月１日夕方から２日にかけて、猛ふぶきや吹きだまりによる交通障害、暴風に警戒するとともに、１日夜遅くから２日にかけて高波にも警戒してください。また、胆振地方では１日夕方から２日にかけて風雪や高波に十分注意してください。</content>
+  </entry>
+  <entry>
+    <title>府県気象情報</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230230031_0_VPFJ50_015000.xml</id>
+    <updated>2026-12-30T23:00:30Z</updated>
+    <author>
+      <name>室蘭地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230230031_0_VPFJ50_015000.xml"/>
+    <content type="text">【胆振・日高地方気象解説情報（暴風雪・高波）】日高地方では、１月１日夕方から２日にかけて、猛ふぶきや吹きだまりによる交通障害、暴風に警戒するとともに、１日夜遅くから２日にかけて高波にも警戒してください。また、胆振地方では１日夕方から２日にかけて風雪や高波に十分注意してください。</content>
+  </entry>
+  <entry>
+    <title>府県気象情報</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230225815_0_VPFJ50_011000.xml</id>
+    <updated>2026-12-30T22:58:14Z</updated>
+    <author>
+      <name>稚内地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230225815_0_VPFJ50_011000.xml"/>
+    <content type="text">【宗谷地方気象解説情報（暴風雪・高波・大雪）】宗谷地方では、１月１日夜のはじめ頃から２日にかけて、猛ふぶきや車両が埋まるほどの大きな吹きだまりによる立ち往生の発生、車の運転が困難になるなどの交通障害に厳重に警戒してください。また、暴風や高波にも警戒し、１月２日は大雪による交通障害に十分注意してください。</content>
+  </entry>
+  <entry>
+    <title>府県気象解説情報</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230225815_0_VPFJ51_011000.xml</id>
+    <updated>2026-12-30T22:58:14Z</updated>
+    <author>
+      <name>稚内地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230225815_0_VPFJ51_011000.xml"/>
+    <content type="text">【宗谷地方気象解説情報（暴風雪・高波・大雪）】宗谷地方では、１月１日夜のはじめ頃から２日にかけて、猛ふぶきや車両が埋まるほどの大きな吹きだまりによる立ち往生の発生、車の運転が困難になるなどの交通障害に厳重に警戒してください。また、暴風や高波にも警戒し、１月２日は大雪による交通障害に十分注意してください。</content>
+  </entry>
+  <entry>
+    <title>府県気象情報</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230225509_0_VPFJ50_472000.xml</id>
+    <updated>2026-12-30T22:55:08Z</updated>
+    <author>
+      <name>南大東島地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230225509_0_VPFJ50_472000.xml"/>
+    <content type="text">【大東島地方気象解説情報（落雷・突風）】大東島地方では、落雷や竜巻などの激しい突風のおそれはなくなりました。</content>
+  </entry>
+  <entry>
+    <title>府県気象解説情報</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230225509_0_VPFJ51_472000.xml</id>
+    <updated>2026-12-30T22:55:08Z</updated>
+    <author>
+      <name>南大東島地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230225509_0_VPFJ51_472000.xml"/>
+    <content type="text">【大東島地方気象解説情報（落雷・突風）】大東島地方では、落雷や竜巻などの激しい突風のおそれはなくなりました。</content>
+  </entry>
+  <entry>
+    <title>気象特別警報・警報・注意報</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230224939_0_VPWW53_060000.xml</id>
+    <updated>2026-12-30T22:49:38Z</updated>
+    <author>
+      <name>山形地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230224939_0_VPWW53_060000.xml"/>
+    <content type="text">【山形県気象警報・注意報】庄内では、落雷に注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象警報・注意報（Ｈ２７）</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230224939_0_VPWW54_060000.xml</id>
+    <updated>2026-12-30T22:49:38Z</updated>
+    <author>
+      <name>山形地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230224939_0_VPWW54_060000.xml"/>
+    <content type="text">【山形県気象警報・注意報】庄内では、落雷に注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象警報・注意報（Ｒ０６）（その他注意報）</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230224925_0_VPWW61_060000.xml</id>
+    <updated>2026-12-30T22:49:25Z</updated>
+    <author>
+      <name>山形地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230224925_0_VPWW61_060000.xml"/>
+    <content type="text">【山形県雷・濃霧・低温注意報】庄内では、急な強い雨や落雷に注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象特別警報・警報・注意報</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230224923_0_VPWW53_050000.xml</id>
+    <updated>2026-12-30T22:49:22Z</updated>
+    <author>
+      <name>秋田地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230224923_0_VPWW53_050000.xml"/>
+    <content type="text">【秋田県気象警報・注意報】秋田県では、落雷に注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象警報・注意報（Ｈ２７）</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230224923_0_VPWW54_050000.xml</id>
+    <updated>2026-12-30T22:49:22Z</updated>
+    <author>
+      <name>秋田地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230224923_0_VPWW54_050000.xml"/>
+    <content type="text">【秋田県気象警報・注意報】秋田県では、落雷に注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象警報・注意報（Ｒ０６）（その他注意報）</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230224920_0_VPWW61_050000.xml</id>
+    <updated>2026-12-30T22:49:19Z</updated>
+    <author>
+      <name>秋田地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230224920_0_VPWW61_050000.xml"/>
+    <content type="text">【秋田県雷・濃霧・低温注意報】秋田県では、急な強い雨や落雷に注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象警報・注意報（Ｈ２７）</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230224842_0_VPWW54_472000.xml</id>
+    <updated>2026-12-30T22:48:41Z</updated>
+    <author>
+      <name>南大東島地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230224842_0_VPWW54_472000.xml"/>
+    <content type="text">【大東島地方気象警報・注意報】大東島地方では、高波に注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象特別警報・警報・注意報</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230224842_0_VPWW53_472000.xml</id>
+    <updated>2026-12-30T22:48:41Z</updated>
+    <author>
+      <name>南大東島地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230224842_0_VPWW53_472000.xml"/>
+    <content type="text">【大東島地方気象警報・注意報】大東島地方では、高波に注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象警報・注意報（Ｒ０６）（暴風）</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230224836_0_VPWW58_472000.xml</id>
+    <updated>2026-12-30T22:48:35Z</updated>
+    <author>
+      <name>南大東島地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230224836_0_VPWW58_472000.xml"/>
+    <content type="text">【大東島地方暴風（雪）警報・注意報】注意報を解除します。</content>
+  </entry>
+  <entry>
+    <title>気象警報・注意報（Ｒ０６）（その他注意報）</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230224836_0_VPWW61_472000.xml</id>
+    <updated>2026-12-30T22:48:35Z</updated>
+    <author>
+      <name>南大東島地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230224836_0_VPWW61_472000.xml"/>
+    <content type="text">【大東島地方雷注意報】注意報を解除します。</content>
+  </entry>
+  <entry>
+    <title>気象警報・注意報（Ｈ２７）</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230222519_0_VPWW54_440000.xml</id>
+    <updated>2026-12-30T22:25:18Z</updated>
+    <author>
+      <name>大分地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230222519_0_VPWW54_440000.xml"/>
+    <content type="text">【大分県気象警報・注意報】中部、南部では、強風や高波に注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象特別警報・警報・注意報</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230222519_0_VPWW53_440000.xml</id>
+    <updated>2026-12-30T22:25:18Z</updated>
+    <author>
+      <name>大分地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230222519_0_VPWW53_440000.xml"/>
+    <content type="text">【大分県気象警報・注意報】中部、南部では、強風や高波に注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象警報・注意報（Ｒ０６）（暴風）</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230222509_0_VPWW58_440000.xml</id>
+    <updated>2026-12-30T22:25:08Z</updated>
+    <author>
+      <name>大分地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230222509_0_VPWW58_440000.xml"/>
+    <content type="text">【大分県暴風（雪）警報・注意報】中部、南部では、強風に注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象警報・注意報（Ｒ０６）（波浪）</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230222508_0_VPWW59_440000.xml</id>
+    <updated>2026-12-30T22:25:08Z</updated>
+    <author>
+      <name>大分地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230222508_0_VPWW59_440000.xml"/>
+    <content type="text">【大分県波浪警報・注意報】中部、南部では、高波に注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象特別警報・警報・注意報</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230222233_0_VPWW53_011000.xml</id>
+    <updated>2026-12-30T22:22:32Z</updated>
+    <author>
+      <name>稚内地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230222233_0_VPWW53_011000.xml"/>
+    <content type="text">【宗谷地方気象警報・注意報】宗谷地方では、風雪に注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象警報・注意報（Ｈ２７）</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230222233_0_VPWW54_011000.xml</id>
+    <updated>2026-12-30T22:22:32Z</updated>
+    <author>
+      <name>稚内地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230222233_0_VPWW54_011000.xml"/>
+    <content type="text">【宗谷地方気象警報・注意報】宗谷地方では、風雪に注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象警報・注意報（Ｒ０６）（その他注意報）</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230222220_0_VPWW61_011000.xml</id>
+    <updated>2026-12-30T22:22:19Z</updated>
+    <author>
+      <name>稚内地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230222220_0_VPWW61_011000.xml"/>
+    <content type="text">【宗谷地方着氷注意報】注意報を解除します。</content>
+  </entry>
+  <entry>
+    <title>気象警報・注意報（Ｒ０６）（暴風）</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230222220_0_VPWW58_011000.xml</id>
+    <updated>2026-12-30T22:22:19Z</updated>
+    <author>
+      <name>稚内地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230222220_0_VPWW58_011000.xml"/>
+    <content type="text">【宗谷地方暴風（雪）警報・注意報】宗谷地方では、風雪に注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象警報・注意報（Ｈ２７）</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230221718_0_VPWW54_013000.xml</id>
+    <updated>2026-12-30T22:17:17Z</updated>
+    <author>
+      <name>網走地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230221718_0_VPWW54_013000.xml"/>
+    <content type="text">【網走・北見・紋別地方気象警報・注意報】注意報を解除します。</content>
+  </entry>
+  <entry>
+    <title>気象特別警報・警報・注意報</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230221718_0_VPWW53_013000.xml</id>
+    <updated>2026-12-30T22:17:17Z</updated>
+    <author>
+      <name>網走地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230221718_0_VPWW53_013000.xml"/>
+    <content type="text">【網走・北見・紋別地方気象警報・注意報】注意報を解除します。</content>
+  </entry>
+  <entry>
+    <title>気象警報・注意報（Ｒ０６）（波浪）</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230221716_0_VPWW59_013000.xml</id>
+    <updated>2026-12-30T22:17:16Z</updated>
+    <author>
+      <name>網走地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230221716_0_VPWW59_013000.xml"/>
+    <content type="text">【網走・北見・紋別地方波浪警報・注意報】注意報を解除します。</content>
+  </entry>
+  <entry>
+    <title>気象警報・注意報（Ｒ０６）（その他注意報）</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230221716_0_VPWW61_013000.xml</id>
+    <updated>2026-12-30T22:17:16Z</updated>
+    <author>
+      <name>網走地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230221716_0_VPWW61_013000.xml"/>
+    <content type="text">【網走・北見・紋別地方着氷注意報】注意報を解除します。</content>
+  </entry>
+  <entry>
+    <title>気象特別警報・警報・注意報</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230221620_0_VPWW53_200000.xml</id>
+    <updated>2026-12-30T22:16:18Z</updated>
+    <author>
+      <name>長野地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230221620_0_VPWW53_200000.xml"/>
+    <content type="text">【長野県気象警報・注意報】注意報を解除します。</content>
+  </entry>
+  <entry>
+    <title>気象警報・注意報（Ｈ２７）</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230221620_0_VPWW54_200000.xml</id>
+    <updated>2026-12-30T22:16:18Z</updated>
+    <author>
+      <name>長野地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230221620_0_VPWW54_200000.xml"/>
+    <content type="text">【長野県気象警報・注意報】注意報を解除します。</content>
+  </entry>
+  <entry>
+    <title>気象警報・注意報（Ｒ０６）（その他注意報）</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230221610_0_VPWW61_200000.xml</id>
+    <updated>2026-12-30T22:16:09Z</updated>
+    <author>
+      <name>長野地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230221610_0_VPWW61_200000.xml"/>
+    <content type="text">【長野県濃霧注意報】注意報を解除します。</content>
+  </entry>
+  <entry>
+    <title>気象特別警報・警報・注意報</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230221335_0_VPWW53_014100.xml</id>
+    <updated>2026-12-30T22:13:34Z</updated>
+    <author>
+      <name>釧路地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230221335_0_VPWW53_014100.xml"/>
+    <content type="text">【釧路・根室地方気象警報・注意報】注意報を解除します。</content>
+  </entry>
+  <entry>
+    <title>気象警報・注意報（Ｈ２７）</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230221335_0_VPWW54_014100.xml</id>
+    <updated>2026-12-30T22:13:34Z</updated>
+    <author>
+      <name>釧路地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230221335_0_VPWW54_014100.xml"/>
+    <content type="text">【釧路・根室地方気象警報・注意報】注意報を解除します。</content>
+  </entry>
+  <entry>
+    <title>気象警報・注意報（Ｒ０６）（その他注意報）</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230221333_0_VPWW61_014100.xml</id>
+    <updated>2026-12-30T22:13:33Z</updated>
+    <author>
+      <name>釧路地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230221333_0_VPWW61_014100.xml"/>
+    <content type="text">【釧路・根室地方着氷注意報】注意報を解除します。</content>
+  </entry>
+  <entry>
+    <title>気象警報・注意報（Ｒ０６）（波浪）</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230221333_0_VPWW59_014100.xml</id>
+    <updated>2026-12-30T22:13:33Z</updated>
+    <author>
+      <name>釧路地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230221333_0_VPWW59_014100.xml"/>
+    <content type="text">【釧路・根室地方波浪警報・注意報】注意報を解除します。</content>
+  </entry>
+  <entry>
+    <title>気象警報・注意報（Ｈ２７）</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230220827_0_VPWW54_017000.xml</id>
+    <updated>2026-12-30T22:08:26Z</updated>
+    <author>
+      <name>函館地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230220827_0_VPWW54_017000.xml"/>
+    <content type="text">【渡島・檜山地方気象警報・注意報】檜山地方では、強風に注意してください。渡島・檜山地方では、電線等への着雪に注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象特別警報・警報・注意報</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230220827_0_VPWW53_017000.xml</id>
+    <updated>2026-12-30T22:08:26Z</updated>
+    <author>
+      <name>函館地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230220827_0_VPWW53_017000.xml"/>
+    <content type="text">【渡島・檜山地方気象警報・注意報】檜山地方では、強風に注意してください。渡島・檜山地方では、電線等への着雪に注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象警報・注意報（Ｈ２７）</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230220306_0_VPWW54_420000.xml</id>
+    <updated>2026-12-30T22:03:05Z</updated>
+    <author>
+      <name>長崎地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230220306_0_VPWW54_420000.xml"/>
+    <content type="text">【長崎県気象警報・注意報】五島では、強風に注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象特別警報・警報・注意報</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230220306_0_VPWW53_420000.xml</id>
+    <updated>2026-12-30T22:03:05Z</updated>
+    <author>
+      <name>長崎地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230220306_0_VPWW53_420000.xml"/>
+    <content type="text">【長崎県気象警報・注意報】五島では、強風に注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象警報・注意報（Ｒ０６）（暴風）</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230220252_0_VPWW58_420000.xml</id>
+    <updated>2026-12-30T22:02:51Z</updated>
+    <author>
+      <name>長崎地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230220252_0_VPWW58_420000.xml"/>
+    <content type="text">【長崎県暴風（雪）警報・注意報】五島では、強風に注意してください。</content>
+  </entry>
+  <entry>
+    <title>府県気象解説情報</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230214924_0_VPFJ51_180000.xml</id>
+    <updated>2026-12-30T21:49:24Z</updated>
+    <author>
+      <name>福井地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230214924_0_VPFJ51_180000.xml"/>
+    <content type="text">【福井県気象解説情報（高波・大雪・風雪）】福井県では、１月１日昼過ぎから２日にかけて高波に警戒してください。また、１日昼前から昼過ぎにかけて雪を伴った強風に、２日から３日頃にかけて大雪による交通障害に注意・警戒してください。</content>
+  </entry>
+  <entry>
+    <title>府県気象情報</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230214924_0_VPFJ50_180000.xml</id>
+    <updated>2026-12-30T21:49:24Z</updated>
+    <author>
+      <name>福井地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230214924_0_VPFJ50_180000.xml"/>
+    <content type="text">【福井県気象解説情報（高波・大雪・風雪）】福井県では、１月１日昼過ぎから２日にかけて高波に警戒してください。また、１日昼前から昼過ぎにかけて雪を伴った強風に、２日から３日頃にかけて大雪による交通障害に注意・警戒してください。</content>
+  </entry>
+  <entry>
+    <title>気象特別警報・警報・注意報</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230214121_0_VPWW53_012000.xml</id>
+    <updated>2026-12-30T21:41:19Z</updated>
+    <author>
+      <name>旭川地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230214121_0_VPWW53_012000.xml"/>
+    <content type="text">【上川・留萌地方気象警報・注意報】上川・留萌地方では、風雪に注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象警報・注意報（Ｈ２７）</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230214121_0_VPWW54_012000.xml</id>
+    <updated>2026-12-30T21:41:19Z</updated>
+    <author>
+      <name>旭川地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230214121_0_VPWW54_012000.xml"/>
+    <content type="text">【上川・留萌地方気象警報・注意報】上川・留萌地方では、風雪に注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象警報・注意報（Ｒ０６）（暴風）</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230214118_0_VPWW58_012000.xml</id>
+    <updated>2026-12-30T21:41:17Z</updated>
+    <author>
+      <name>旭川地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230214118_0_VPWW58_012000.xml"/>
+    <content type="text">【上川・留萌地方暴風（雪）警報・注意報】上川、留萌地方では、風雪に注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象特別警報・警報・注意報</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230213635_0_VPWW53_016000.xml</id>
+    <updated>2026-12-30T21:36:33Z</updated>
+    <author>
+      <name>札幌管区気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230213635_0_VPWW53_016000.xml"/>
+    <content type="text">【石狩・空知・後志地方気象警報・注意報】石狩、後志地方では、強風に注意してください。空知地方では、なだれに注意してください。石狩・空知・後志地方では、電線等への着雪に注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象警報・注意報（Ｈ２７）</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230213635_0_VPWW54_016000.xml</id>
+    <updated>2026-12-30T21:36:33Z</updated>
+    <author>
+      <name>札幌管区気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230213635_0_VPWW54_016000.xml"/>
+    <content type="text">【石狩・空知・後志地方気象警報・注意報】石狩、後志地方では、強風に注意してください。空知地方では、なだれに注意してください。石狩・空知・後志地方では、電線等への着雪に注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象警報・注意報（Ｒ０６）（その他注意報）</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230213628_0_VPWW61_016000.xml</id>
+    <updated>2026-12-30T21:36:27Z</updated>
+    <author>
+      <name>札幌管区気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230213628_0_VPWW61_016000.xml"/>
+    <content type="text">【石狩・空知・後志地方なだれ・着雪注意報】空知地方では、なだれに注意してください。石狩、空知、後志地方では、電線等への着雪に注意してください。</content>
+  </entry>
+  <entry>
+    <title>府県気象情報</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230213509_0_VPFJ50_150000.xml</id>
+    <updated>2026-12-30T21:35:09Z</updated>
+    <author>
+      <name>新潟地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230213509_0_VPFJ50_150000.xml"/>
+    <content type="text">【新潟県気象解説情報（暴風雪・高波・大雪）】佐渡では１月１日昼過ぎから夜遅くにかけて、下越では１日夕方から夜遅くにかけて雪を伴った暴風に警戒してください。佐渡では１日昼過ぎから２日にかけて、下越では１日夕方から２日にかけて、中越と上越では１日夕方から夜遅くにかけて高波に、中越と上越では２日は大雪による交通障害に警戒してください。</content>
+  </entry>
+  <entry>
+    <title>府県気象解説情報</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230213509_0_VPFJ51_150000.xml</id>
+    <updated>2026-12-30T21:35:09Z</updated>
+    <author>
+      <name>新潟地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230213509_0_VPFJ51_150000.xml"/>
+    <content type="text">【新潟県気象解説情報（暴風雪・高波・大雪）】佐渡では１月１日昼過ぎから夜遅くにかけて、下越では１日夕方から夜遅くにかけて雪を伴った暴風に警戒してください。佐渡では１日昼過ぎから２日にかけて、下越では１日夕方から２日にかけて、中越と上越では１日夕方から夜遅くにかけて高波に、中越と上越では２日は大雪による交通障害に警戒してください。</content>
+  </entry>
+  <entry>
+    <title>府県気象情報</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230213221_0_VPFJ50_160000.xml</id>
+    <updated>2026-12-30T21:32:20Z</updated>
+    <author>
+      <name>富山地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230213221_0_VPFJ50_160000.xml"/>
+    <content type="text">【富山県気象解説情報（大雪・強風・高波）】富山県では、１月１日夜のはじめ頃から２日にかけて大雪による交通障害に、海上では、１日昼前から夜のはじめ頃にかけて強風に注意・警戒してください。また、東部では、１日昼過ぎから２日にかけて高波に注意・警戒してください。</content>
+  </entry>
+  <entry>
+    <title>府県気象解説情報</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230213221_0_VPFJ51_160000.xml</id>
+    <updated>2026-12-30T21:32:20Z</updated>
+    <author>
+      <name>富山地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230213221_0_VPFJ51_160000.xml"/>
+    <content type="text">【富山県気象解説情報（大雪・強風・高波）】富山県では、１月１日夜のはじめ頃から２日にかけて大雪による交通障害に、海上では、１日昼前から夜のはじめ頃にかけて強風に注意・警戒してください。また、東部では、１日昼過ぎから２日にかけて高波に注意・警戒してください。</content>
+  </entry>
+  <entry>
+    <title>府県気象情報</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230213119_0_VPFJ50_120000.xml</id>
+    <updated>2026-12-30T21:31:18Z</updated>
+    <author>
+      <name>銚子地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230213119_0_VPFJ50_120000.xml"/>
+    <content type="text">【千葉県気象解説情報（強風・高波）】千葉県の海上では、１月１日朝から夕方にかけて、非常に強い風が吹き、１日昼前から夜遅くにかけて、しけとなる見込みです。北東部と南部では、１月１日昼前から昼過ぎにかけて強風に、１日昼過ぎから夕方にかけて高波に注意・警戒してください。</content>
+  </entry>
+  <entry>
+    <title>府県気象解説情報</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230213119_0_VPFJ51_120000.xml</id>
+    <updated>2026-12-30T21:31:18Z</updated>
+    <author>
+      <name>銚子地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230213119_0_VPFJ51_120000.xml"/>
+    <content type="text">【千葉県気象解説情報（強風・高波）】千葉県の海上では、１月１日朝から夕方にかけて、非常に強い風が吹き、１日昼前から夜遅くにかけて、しけとなる見込みです。北東部と南部では、１月１日昼前から昼過ぎにかけて強風に、１日昼過ぎから夕方にかけて高波に注意・警戒してください。</content>
+  </entry>
+  <entry>
+    <title>府県気象解説情報</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230213002_0_VPFJ51_170000.xml</id>
+    <updated>2026-12-30T21:30:02Z</updated>
+    <author>
+      <name>金沢地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230213002_0_VPFJ51_170000.xml"/>
+    <content type="text">【石川県気象解説情報（高波・強風・大雪）】石川県では、１月１日昼過ぎから２日にかけて高波に警戒し、１日昼前から昼過ぎにかけて強風に注意・警戒してください。また、２日は大雪による交通障害に注意・警戒してください。</content>
+  </entry>
+  <entry>
+    <title>府県気象情報</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230213002_0_VPFJ50_170000.xml</id>
+    <updated>2026-12-30T21:30:02Z</updated>
+    <author>
+      <name>金沢地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230213002_0_VPFJ50_170000.xml"/>
+    <content type="text">【石川県気象解説情報（高波・強風・大雪）】石川県では、１月１日昼過ぎから２日にかけて高波に警戒し、１日昼前から昼過ぎにかけて強風に注意・警戒してください。また、２日は大雪による交通障害に注意・警戒してください。</content>
+  </entry>
+  <entry>
+    <title>府県気象情報</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230212450_0_VPFJ50_012000.xml</id>
+    <updated>2026-12-30T21:24:49Z</updated>
+    <author>
+      <name>旭川地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230212450_0_VPFJ50_012000.xml"/>
+    <content type="text">【上川・留萌地方気象解説情報（暴風雪・高波・大雪）】留萌地方では１月１日夜のはじめ頃から２日にかけて、猛ふぶきや車両が埋まるほどの大きな吹きだまりによる立ち往生の発生、車の運転が困難になるなどの交通障害、暴風、高波に、上川地方では大雪による交通障害に警戒してください。</content>
+  </entry>
+  <entry>
+    <title>府県気象解説情報</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230212450_0_VPFJ51_012000.xml</id>
+    <updated>2026-12-30T21:24:49Z</updated>
+    <author>
+      <name>旭川地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230212450_0_VPFJ51_012000.xml"/>
+    <content type="text">【上川・留萌地方気象解説情報（暴風雪・高波・大雪）】留萌地方では１月１日夜のはじめ頃から２日にかけて、猛ふぶきや車両が埋まるほどの大きな吹きだまりによる立ち往生の発生、車の運転が困難になるなどの交通障害、暴風、高波に、上川地方では大雪による交通障害に警戒してください。</content>
+  </entry>
+  <entry>
+    <title>気象警報・注意報（Ｈ２７）</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230212222_0_VPWW54_015000.xml</id>
+    <updated>2026-12-30T21:22:21Z</updated>
+    <author>
+      <name>室蘭地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230212222_0_VPWW54_015000.xml"/>
+    <content type="text">【胆振・日高地方気象警報・注意報】胆振・日高地方では、電線等への着雪に注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象特別警報・警報・注意報</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230212222_0_VPWW53_015000.xml</id>
+    <updated>2026-12-30T21:22:21Z</updated>
+    <author>
+      <name>室蘭地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230212222_0_VPWW53_015000.xml"/>
+    <content type="text">【胆振・日高地方気象警報・注意報】胆振・日高地方では、電線等への着雪に注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象警報・注意報（Ｒ０６）（その他注意報）</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230212210_0_VPWW61_015000.xml</id>
+    <updated>2026-12-30T21:22:09Z</updated>
+    <author>
+      <name>室蘭地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230212210_0_VPWW61_015000.xml"/>
+    <content type="text">【胆振・日高地方着雪注意報】胆振、日高地方では、電線等への着雪に注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象警報・注意報（Ｈ２７）</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230212140_0_VPWW54_360000.xml</id>
+    <updated>2026-12-30T21:21:39Z</updated>
+    <author>
+      <name>徳島地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230212140_0_VPWW54_360000.xml"/>
+    <content type="text">【徳島県気象警報・注意報】徳島県では、落雷に注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象特別警報・警報・注意報</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230212140_0_VPWW53_360000.xml</id>
+    <updated>2026-12-30T21:21:39Z</updated>
+    <author>
+      <name>徳島地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230212140_0_VPWW53_360000.xml"/>
+    <content type="text">【徳島県気象警報・注意報】徳島県では、落雷に注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象特別警報・警報・注意報</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230212139_0_VPWW53_390000.xml</id>
+    <updated>2026-12-30T21:21:38Z</updated>
+    <author>
+      <name>高知地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230212139_0_VPWW53_390000.xml"/>
+    <content type="text">【高知県気象警報・注意報】西部では、強風に注意してください。高知県では、落雷に注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象警報・注意報（Ｈ２７）</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230212139_0_VPWW54_390000.xml</id>
+    <updated>2026-12-30T21:21:38Z</updated>
+    <author>
+      <name>高知地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230212139_0_VPWW54_390000.xml"/>
+    <content type="text">【高知県気象警報・注意報】西部では、強風に注意してください。高知県では、落雷に注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象警報・注意報（Ｒ０６）（その他注意報）</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230212138_0_VPWW61_360000.xml</id>
+    <updated>2026-12-30T21:21:38Z</updated>
+    <author>
+      <name>徳島地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230212138_0_VPWW61_360000.xml"/>
+    <content type="text">【徳島県雷注意報】徳島県では、急な強い雨や落雷に注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象警報・注意報（Ｒ０６）（その他注意報）</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230212137_0_VPWW61_390000.xml</id>
+    <updated>2026-12-30T21:21:37Z</updated>
+    <author>
+      <name>高知地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230212137_0_VPWW61_390000.xml"/>
+    <content type="text">【高知県雷注意報】高知県では、急な強い雨や落雷に注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象警報・注意報（Ｒ０６）（暴風）</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230212138_0_VPWW58_390000.xml</id>
+    <updated>2026-12-30T21:21:37Z</updated>
+    <author>
+      <name>高知地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230212138_0_VPWW58_390000.xml"/>
+    <content type="text">【高知県暴風（雪）警報・注意報】西部では、強風に注意してください。</content>
+  </entry>
+  <entry>
+    <title>府県気象解説情報</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230211915_0_VPFJ51_140000.xml</id>
+    <updated>2026-12-30T21:19:14Z</updated>
+    <author>
+      <name>横浜地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230211915_0_VPFJ51_140000.xml"/>
+    <content type="text">【神奈川県気象解説情報（高波）】神奈川県では、１月１日は海上を中心に非常に強い風が吹き、波が高くなるでしょう。東京湾（三浦半島）では、１日昼前から昼過ぎにかけて高波に注意・警戒してください。</content>
+  </entry>
+  <entry>
+    <title>府県気象情報</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230211915_0_VPFJ50_140000.xml</id>
+    <updated>2026-12-30T21:19:14Z</updated>
+    <author>
+      <name>横浜地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230211915_0_VPFJ50_140000.xml"/>
+    <content type="text">【神奈川県気象解説情報（高波）】神奈川県では、１月１日は海上を中心に非常に強い風が吹き、波が高くなるでしょう。東京湾（三浦半島）では、１日昼前から昼過ぎにかけて高波に注意・警戒してください。</content>
+  </entry>
+  <entry>
+    <title>府県気象解説情報</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230211430_0_VPFJ51_080000.xml</id>
+    <updated>2026-12-30T21:14:29Z</updated>
+    <author>
+      <name>水戸地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230211430_0_VPFJ51_080000.xml"/>
+    <content type="text">【茨城県気象解説情報（強風・高波）】茨城県では、１月１日昼過ぎから夕方にかけて、強風やうねりを伴った高波に十分注意してください。</content>
+  </entry>
+  <entry>
+    <title>府県気象情報</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230211430_0_VPFJ50_080000.xml</id>
+    <updated>2026-12-30T21:14:29Z</updated>
+    <author>
+      <name>水戸地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230211430_0_VPFJ50_080000.xml"/>
+    <content type="text">【茨城県気象解説情報（強風・高波）】茨城県では、１月１日昼過ぎから夕方にかけて、強風やうねりを伴った高波に十分注意してください。</content>
+  </entry>
+  <entry>
+    <title>府県気象情報</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230211008_0_VPFJ50_100000.xml</id>
+    <updated>2026-12-30T21:10:08Z</updated>
+    <author>
+      <name>前橋地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230211008_0_VPFJ50_100000.xml"/>
+    <content type="text">【群馬県気象解説情報（大雪）】北部の山地では、１月１日夜のはじめ頃から夜遅くにかけて、大雪や路面の凍結による交通障害に警戒してください。</content>
+  </entry>
+  <entry>
+    <title>府県気象解説情報</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230211008_0_VPFJ51_100000.xml</id>
+    <updated>2026-12-30T21:10:08Z</updated>
+    <author>
+      <name>前橋地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230211008_0_VPFJ51_100000.xml"/>
+    <content type="text">【群馬県気象解説情報（大雪）】北部の山地では、１月１日夜のはじめ頃から夜遅くにかけて、大雪や路面の凍結による交通障害に警戒してください。</content>
+  </entry>
+  <entry>
+    <title>府県気象情報</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230210409_0_VPFJ50_040000.xml</id>
+    <updated>2026-12-30T21:04:09Z</updated>
+    <author>
+      <name>仙台管区気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230210409_0_VPFJ50_040000.xml"/>
+    <content type="text">【宮城県気象解説情報（風雪）】東部では、１月１日昼前から夜遅くにかけて、雪を伴った西よりの強い風による交通障害や建物への被害に十分注意してください。</content>
+  </entry>
+  <entry>
+    <title>府県気象解説情報</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230210409_0_VPFJ51_040000.xml</id>
+    <updated>2026-12-30T21:04:09Z</updated>
+    <author>
+      <name>仙台管区気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230210409_0_VPFJ51_040000.xml"/>
+    <content type="text">【宮城県気象解説情報（風雪）】東部では、１月１日昼前から夜遅くにかけて、雪を伴った西よりの強い風による交通障害や建物への被害に十分注意してください。</content>
+  </entry>
+  <entry>
+    <title>府県気象情報</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230210347_0_VPFJ50_200000.xml</id>
+    <updated>2026-12-30T21:03:47Z</updated>
+    <author>
+      <name>長野地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230210347_0_VPFJ50_200000.xml"/>
+    <content type="text">【長野県気象解説情報（大雪）】１月１日昼過ぎから夜遅くにかけて、北部の山沿いと中野飯山地域では大雪や路面の凍結による交通障害に警戒してください。</content>
+  </entry>
+  <entry>
+    <title>府県気象解説情報</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230210347_0_VPFJ51_200000.xml</id>
+    <updated>2026-12-30T21:03:47Z</updated>
+    <author>
+      <name>長野地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230210347_0_VPFJ51_200000.xml"/>
+    <content type="text">【長野県気象解説情報（大雪）】１月１日昼過ぎから夜遅くにかけて、北部の山沿いと中野飯山地域では大雪や路面の凍結による交通障害に警戒してください。</content>
+  </entry>
+  <entry>
+    <title>府県気象情報</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230210337_0_VPFJ50_060000.xml</id>
+    <updated>2026-12-30T21:03:36Z</updated>
+    <author>
+      <name>山形地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230210337_0_VPFJ50_060000.xml"/>
+    <content type="text">【山形県気象解説情報（暴風雪・高波・大雪）】庄内では、強い冬型の気圧配置の影響により、１月１日昼過ぎから２日にかけて、暴風雪や高波に警戒してください。また、山形県では、１月２日から４日頃にかけて、大雪に十分注意してください。</content>
+  </entry>
+  <entry>
+    <title>府県気象解説情報</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230210336_0_VPFJ51_060000.xml</id>
+    <updated>2026-12-30T21:03:36Z</updated>
+    <author>
+      <name>山形地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230210336_0_VPFJ51_060000.xml"/>
+    <content type="text">【山形県気象解説情報（暴風雪・高波・大雪）】庄内では、強い冬型の気圧配置の影響により、１月１日昼過ぎから２日にかけて、暴風雪や高波に警戒してください。また、山形県では、１月２日から４日頃にかけて、大雪に十分注意してください。</content>
+  </entry>
+  <entry>
+    <title>府県気象解説情報</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230205903_0_VPFJ51_030000.xml</id>
+    <updated>2026-12-30T20:59:02Z</updated>
+    <author>
+      <name>盛岡地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230205903_0_VPFJ51_030000.xml"/>
+    <content type="text">【岩手県気象解説情報（風雪）】岩手県では、１月１日昼前から２日にかけて、雪を伴って西よりの強い風が吹く見込みです。風雪に十分注意してください。</content>
+  </entry>
+  <entry>
+    <title>府県気象情報</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230205903_0_VPFJ50_030000.xml</id>
+    <updated>2026-12-30T20:59:02Z</updated>
+    <author>
+      <name>盛岡地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230205903_0_VPFJ50_030000.xml"/>
+    <content type="text">【岩手県気象解説情報（風雪）】岩手県では、１月１日昼前から２日にかけて、雪を伴って西よりの強い風が吹く見込みです。風雪に十分注意してください。</content>
+  </entry>
+  <entry>
+    <title>府県気象情報</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230205725_0_VPFJ50_220000.xml</id>
+    <updated>2026-12-30T20:57:24Z</updated>
+    <author>
+      <name>静岡地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230205725_0_VPFJ50_220000.xml"/>
+    <content type="text">【静岡県気象解説情報（強風）】静岡県では、冬型の気圧配置が強まるため、１月１日は海上を中心に非常に強い風が吹く見込みです。伊豆南では強風に注意・警戒してください。</content>
+  </entry>
+  <entry>
+    <title>府県気象解説情報</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230205725_0_VPFJ51_220000.xml</id>
+    <updated>2026-12-30T20:57:24Z</updated>
+    <author>
+      <name>静岡地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230205725_0_VPFJ51_220000.xml"/>
+    <content type="text">【静岡県気象解説情報（強風）】静岡県では、冬型の気圧配置が強まるため、１月１日は海上を中心に非常に強い風が吹く見込みです。伊豆南では強風に注意・警戒してください。</content>
+  </entry>
+  <entry>
+    <title>府県気象情報</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230205529_0_VPFJ50_050000.xml</id>
+    <updated>2026-12-30T20:55:28Z</updated>
+    <author>
+      <name>秋田地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230205529_0_VPFJ50_050000.xml"/>
+    <content type="text">【秋田県気象解説情報（暴風雪・高波）】沿岸では、強い冬型の気圧配置の影響により、１月１日昼過ぎから２日にかけて、大荒れや大しけとなる見込みです。暴風雪や高波に警戒してください。</content>
+  </entry>
+  <entry>
+    <title>府県気象解説情報</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230205529_0_VPFJ51_050000.xml</id>
+    <updated>2026-12-30T20:55:28Z</updated>
+    <author>
+      <name>秋田地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230205529_0_VPFJ51_050000.xml"/>
+    <content type="text">【秋田県気象解説情報（暴風雪・高波）】沿岸では、強い冬型の気圧配置の影響により、１月１日昼過ぎから２日にかけて、大荒れや大しけとなる見込みです。暴風雪や高波に警戒してください。</content>
+  </entry>
+  <entry>
+    <title>府県気象情報</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230205339_0_VPFJ50_240000.xml</id>
+    <updated>2026-12-30T20:53:38Z</updated>
+    <author>
+      <name>津地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230205339_0_VPFJ50_240000.xml"/>
+    <content type="text">【三重県気象解説情報（大雪）】三重県では、冬型の気圧配置が強まるため、１月１日から２日にかけて北中部を中心に降雪が強まり、大雪となる所があるでしょう。大雪や路面凍結による交通障害に注意・警戒してください。</content>
+  </entry>
+  <entry>
+    <title>府県気象解説情報</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230205338_0_VPFJ51_240000.xml</id>
+    <updated>2026-12-30T20:53:38Z</updated>
+    <author>
+      <name>津地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230205338_0_VPFJ51_240000.xml"/>
+    <content type="text">【三重県気象解説情報（大雪）】三重県では、冬型の気圧配置が強まるため、１月１日から２日にかけて北中部を中心に降雪が強まり、大雪となる所があるでしょう。大雪や路面凍結による交通障害に注意・警戒してください。</content>
+  </entry>
+  <entry>
+    <title>府県気象情報</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230205314_0_VPFJ50_210000.xml</id>
+    <updated>2026-12-30T20:53:13Z</updated>
+    <author>
+      <name>岐阜地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230205314_0_VPFJ50_210000.xml"/>
+    <content type="text">【岐阜県気象解説情報（大雪）】岐阜県では、冬型の気圧配置が強まるため、１月１日から３日頃にかけて山地を中心に降雪が強まり、大雪となる所があるでしょう。大雪や路面凍結による交通障害に注意・警戒してください。</content>
+  </entry>
+  <entry>
+    <title>府県気象解説情報</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230205314_0_VPFJ51_210000.xml</id>
+    <updated>2026-12-30T20:53:13Z</updated>
+    <author>
+      <name>岐阜地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230205314_0_VPFJ51_210000.xml"/>
+    <content type="text">【岐阜県気象解説情報（大雪）】岐阜県では、冬型の気圧配置が強まるため、１月１日から３日頃にかけて山地を中心に降雪が強まり、大雪となる所があるでしょう。大雪や路面凍結による交通障害に注意・警戒してください。</content>
+  </entry>
+  <entry>
+    <title>府県気象解説情報</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230205310_0_VPFJ51_230000.xml</id>
+    <updated>2026-12-30T20:53:09Z</updated>
+    <author>
+      <name>名古屋地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230205310_0_VPFJ51_230000.xml"/>
+    <content type="text">【愛知県気象解説情報（大雪・強風）】愛知県では、冬型の気圧配置が強まるため、１月１日から２日にかけて大雪となる所があるでしょう。また、１日は海上を中心に非常に強い風が吹き、荒れた天気となる見込みです。大雪や路面凍結による交通障害、強風に注意・警戒してください。</content>
+  </entry>
+  <entry>
+    <title>府県気象情報</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230205310_0_VPFJ50_230000.xml</id>
+    <updated>2026-12-30T20:53:09Z</updated>
+    <author>
+      <name>名古屋地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230205310_0_VPFJ50_230000.xml"/>
+    <content type="text">【愛知県気象解説情報（大雪・強風）】愛知県では、冬型の気圧配置が強まるため、１月１日から２日にかけて大雪となる所があるでしょう。また、１日は海上を中心に非常に強い風が吹き、荒れた天気となる見込みです。大雪や路面凍結による交通障害、強風に注意・警戒してください。</content>
+  </entry>
+  <entry>
+    <title>府県気象解説情報</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230205017_0_VPFJ51_130000.xml</id>
+    <updated>2026-12-30T20:50:17Z</updated>
+    <author>
+      <name>気象庁</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230205017_0_VPFJ51_130000.xml"/>
+    <content type="text">【東京都気象解説情報（高波・強風・落雷）】伊豆諸島南部では１月１日昼過ぎから夜遅くにかけて高波に警戒してください。伊豆諸島北部では１日昼前から夕方にかけて強風に、１日昼過ぎから夕方にかけて高波に注意・警戒してください。</content>
+  </entry>
+  <entry>
+    <title>府県気象情報</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230205017_0_VPFJ50_130000.xml</id>
+    <updated>2026-12-30T20:50:17Z</updated>
+    <author>
+      <name>気象庁</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230205017_0_VPFJ50_130000.xml"/>
+    <content type="text">【東京都気象解説情報（高波・強風・落雷）】伊豆諸島南部では１月１日昼過ぎから夜遅くにかけて高波に警戒してください。伊豆諸島北部では１日昼前から夕方にかけて強風に、１日昼過ぎから夕方にかけて高波に注意・警戒してください。</content>
+  </entry>
+  <entry>
+    <title>府県気象情報</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230205005_0_VPFJ50_260000.xml</id>
+    <updated>2026-12-30T20:50:04Z</updated>
+    <author>
+      <name>京都地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230205005_0_VPFJ50_260000.xml"/>
+    <content type="text">【京都府気象解説情報（高波・風雪・大雪）】北部では、１月１日昼過ぎから夜遅くにかけて高波に警戒し、１月１日明け方から夕方にかけて強風や雪による見通しの悪化に十分注意してください。京都府では、１月１日夕方から夜遅くにかけて、積雪や路面の凍結による交通障害に十分注意してください。</content>
+  </entry>
+  <entry>
+    <title>府県気象解説情報</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230205005_0_VPFJ51_260000.xml</id>
+    <updated>2026-12-30T20:50:04Z</updated>
+    <author>
+      <name>京都地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230205005_0_VPFJ51_260000.xml"/>
+    <content type="text">【京都府気象解説情報（高波・風雪・大雪）】北部では、１月１日昼過ぎから夜遅くにかけて高波に警戒し、１月１日明け方から夕方にかけて強風や雪による見通しの悪化に十分注意してください。京都府では、１月１日夕方から夜遅くにかけて、積雪や路面の凍結による交通障害に十分注意してください。</content>
+  </entry>
+  <entry>
+    <title>府県気象情報</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230204743_0_VPFJ50_070000.xml</id>
+    <updated>2026-12-30T20:47:43Z</updated>
+    <author>
+      <name>福島地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230204743_0_VPFJ50_070000.xml"/>
+    <content type="text">【福島県気象解説情報（大雪・風雪）】強い冬型の気圧配置の影響により、会津では、１月１日夜のはじめ頃から３日頃にかけて、大雪となる所がある見込みです。また、中通りと浜通りでは、１月１日昼前から夜遅くにかけて、雪を伴った西よりの強い風となるでしょう。大雪による交通障害や風雪に十分注意してください。</content>
+  </entry>
+  <entry>
+    <title>府県気象解説情報</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230204743_0_VPFJ51_070000.xml</id>
+    <updated>2026-12-30T20:47:43Z</updated>
+    <author>
+      <name>福島地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230204743_0_VPFJ51_070000.xml"/>
+    <content type="text">【福島県気象解説情報（大雪・風雪）】強い冬型の気圧配置の影響により、会津では、１月１日夜のはじめ頃から３日頃にかけて、大雪となる所がある見込みです。また、中通りと浜通りでは、１月１日昼前から夜遅くにかけて、雪を伴った西よりの強い風となるでしょう。大雪による交通障害や風雪に十分注意してください。</content>
+  </entry>
+  <entry>
+    <title>府県気象情報</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230204518_0_VPFJ50_280000.xml</id>
+    <updated>2026-12-30T20:45:17Z</updated>
+    <author>
+      <name>神戸地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230204518_0_VPFJ50_280000.xml"/>
+    <content type="text">【兵庫県気象解説情報（高波・風雪・大雪）】北部では、１月１日昼過ぎから夜遅くにかけて高波に警戒してください。南部でも１月１日朝から夜のはじめ頃にかけて高波に十分注意してください。兵庫県では、１月１日明け方から夜のはじめ頃にかけて強風や雪による見通しの悪化に十分注意してください。また、北部では１月１日昼過ぎから夜遅くにかけて積雪や路面の凍結による交通障害に十分注意してください。</content>
+  </entry>
+  <entry>
+    <title>府県気象解説情報</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230204518_0_VPFJ51_280000.xml</id>
+    <updated>2026-12-30T20:45:17Z</updated>
+    <author>
+      <name>神戸地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230204518_0_VPFJ51_280000.xml"/>
+    <content type="text">【兵庫県気象解説情報（高波・風雪・大雪）】北部では、１月１日昼過ぎから夜遅くにかけて高波に警戒してください。南部でも１月１日朝から夜のはじめ頃にかけて高波に十分注意してください。兵庫県では、１月１日明け方から夜のはじめ頃にかけて強風や雪による見通しの悪化に十分注意してください。また、北部では１月１日昼過ぎから夜遅くにかけて積雪や路面の凍結による交通障害に十分注意してください。</content>
+  </entry>
+  <entry>
+    <title>地方気象解説情報</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230204444_0_VPCJ51_130000.xml</id>
+    <updated>2026-12-30T20:44:43Z</updated>
+    <author>
+      <name>気象庁</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230204444_0_VPCJ51_130000.xml"/>
+    <content type="text">【関東甲信地方気象解説情報（大雪・高波・強風）】強い冬型の気圧配置となる影響で、長野県と関東地方北部では、１月１日から２日にかけて大雪となる所があるでしょう。１日は積雪や路面の凍結による交通障害に警戒し、２日にかけて注意・警戒してください。伊豆諸島では、１日は高波に警戒し、関東地方でも注意・警戒してください。また、関東地方と伊豆諸島では、強風にも注意・警戒してください。</content>
+  </entry>
+  <entry>
+    <title>地方気象情報</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230204444_0_VPCJ50_130000.xml</id>
+    <updated>2026-12-30T20:44:43Z</updated>
+    <author>
+      <name>気象庁</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230204444_0_VPCJ50_130000.xml"/>
+    <content type="text">【関東甲信地方気象解説情報（大雪・高波・強風）】強い冬型の気圧配置となる影響で、長野県と関東地方北部では、１月１日から２日にかけて大雪となる所があるでしょう。１日は積雪や路面の凍結による交通障害に警戒し、２日にかけて注意・警戒してください。伊豆諸島では、１日は高波に警戒し、関東地方でも注意・警戒してください。また、関東地方と伊豆諸島では、強風にも注意・警戒してください。</content>
+  </entry>
+  <entry>
+    <title>府県気象情報</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230204230_0_VPFJ50_020000.xml</id>
+    <updated>2026-12-30T20:42:30Z</updated>
+    <author>
+      <name>青森地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230204230_0_VPFJ50_020000.xml"/>
+    <content type="text">【青森県気象解説情報（高波・風雪）】冬型の気圧配置が強まるため、津軽の外海では、１月１日夜のはじめ頃から２日にかけて大しけとなる見込みです。また、青森県では、１月１日昼前から２日午前中にかけて、雪を伴い西よりの風が強いでしょう。高波に警戒し、風雪に十分注意してください。</content>
+  </entry>
+  <entry>
+    <title>府県気象解説情報</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230204230_0_VPFJ51_020000.xml</id>
+    <updated>2026-12-30T20:42:30Z</updated>
+    <author>
+      <name>青森地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230204230_0_VPFJ51_020000.xml"/>
+    <content type="text">【青森県気象解説情報（高波・風雪）】冬型の気圧配置が強まるため、津軽の外海では、１月１日夜のはじめ頃から２日にかけて大しけとなる見込みです。また、青森県では、１月１日昼前から２日午前中にかけて、雪を伴い西よりの風が強いでしょう。高波に警戒し、風雪に十分注意してください。</content>
+  </entry>
+  <entry>
+    <title>地方気象情報</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230203532_0_VPCJ50_270000.xml</id>
+    <updated>2026-12-30T20:35:31Z</updated>
+    <author>
+      <name>大阪管区気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230203532_0_VPCJ50_270000.xml"/>
+    <content type="text">【近畿地方気象解説情報（高波・風雪・大雪）】近畿北部では、１月１日昼過ぎから夜遅くにかけて高波に警戒してください。近畿北部では、１月１日明け方から夕方にかけて、近畿中部では、１月１日朝から夜のはじめ頃にかけて、強風や雪による見通しの悪化に、近畿北部では、１月１日昼過ぎから夜遅くにかけて、近畿中部では１月１日夕方から夜遅くにかけて、積雪や路面の凍結による交通障害に十分注意してください。</content>
+  </entry>
+  <entry>
+    <title>地方気象解説情報</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230203532_0_VPCJ51_270000.xml</id>
+    <updated>2026-12-30T20:35:31Z</updated>
+    <author>
+      <name>大阪管区気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230203532_0_VPCJ51_270000.xml"/>
+    <content type="text">【近畿地方気象解説情報（高波・風雪・大雪）】近畿北部では、１月１日昼過ぎから夜遅くにかけて高波に警戒してください。近畿北部では、１月１日明け方から夕方にかけて、近畿中部では、１月１日朝から夜のはじめ頃にかけて、強風や雪による見通しの悪化に、近畿北部では、１月１日昼過ぎから夜遅くにかけて、近畿中部では１月１日夕方から夜遅くにかけて、積雪や路面の凍結による交通障害に十分注意してください。</content>
+  </entry>
+  <entry>
+    <title>地方気象情報</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230203051_0_VPCJ50_150000.xml</id>
+    <updated>2026-12-30T20:30:50Z</updated>
+    <author>
+      <name>新潟地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230203051_0_VPCJ50_150000.xml"/>
+    <content type="text">【北陸地方気象解説情報（高波・風雪・大雪）】北陸地方では、１月１日昼過ぎから２日にかけて高波に警戒してください。また、１日昼前から２日にかけて雪を伴った強風に、１日夕方から４日頃にかけて大雪による交通障害に注意・警戒してください。</content>
+  </entry>
+  <entry>
+    <title>地方気象解説情報</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230203050_0_VPCJ51_150000.xml</id>
+    <updated>2026-12-30T20:30:50Z</updated>
+    <author>
+      <name>新潟地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230203050_0_VPCJ51_150000.xml"/>
+    <content type="text">【北陸地方気象解説情報（高波・風雪・大雪）】北陸地方では、１月１日昼過ぎから２日にかけて高波に警戒してください。また、１日昼前から２日にかけて雪を伴った強風に、１日夕方から４日頃にかけて大雪による交通障害に注意・警戒してください。</content>
+  </entry>
+  <entry>
+    <title>府県気象情報</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230203039_0_VPFJ50_380000.xml</id>
+    <updated>2026-12-30T20:30:39Z</updated>
+    <author>
+      <name>松山地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230203039_0_VPFJ50_380000.xml"/>
+    <content type="text">【愛媛県気象解説情報（強風・高波）】中予と南予では１月１日明け方から昼過ぎにかけて、東予では１月１日朝から昼前にかけて、強風、高波に十分注意してください。</content>
+  </entry>
+  <entry>
+    <title>府県気象解説情報</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230203039_0_VPFJ51_380000.xml</id>
+    <updated>2026-12-30T20:30:39Z</updated>
+    <author>
+      <name>松山地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230203039_0_VPFJ51_380000.xml"/>
+    <content type="text">【愛媛県気象解説情報（強風・高波）】中予と南予では１月１日明け方から昼過ぎにかけて、東予では１月１日朝から昼前にかけて、強風、高波に十分注意してください。</content>
+  </entry>
+  <entry>
+    <title>府県気象情報</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230203037_0_VPFJ50_370000.xml</id>
+    <updated>2026-12-30T20:30:36Z</updated>
+    <author>
+      <name>高松地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230203037_0_VPFJ50_370000.xml"/>
+    <content type="text">【香川県気象解説情報（強風・高波）】香川県では１月１日朝から昼前にかけて、強風、高波に十分注意してください。</content>
+  </entry>
+  <entry>
+    <title>府県気象解説情報</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230203037_0_VPFJ51_370000.xml</id>
+    <updated>2026-12-30T20:30:36Z</updated>
+    <author>
+      <name>高松地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230203037_0_VPFJ51_370000.xml"/>
+    <content type="text">【香川県気象解説情報（強風・高波）】香川県では１月１日朝から昼前にかけて、強風、高波に十分注意してください。</content>
+  </entry>
+  <entry>
+    <title>府県気象解説情報</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230201050_0_VPFJ51_320000.xml</id>
+    <updated>2026-12-30T20:10:49Z</updated>
+    <author>
+      <name>松江地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230201050_0_VPFJ51_320000.xml"/>
+    <content type="text">【島根県気象解説情報（高波・風雪）】隠岐では、１月１日昼前から夜遅くにかけて、東部と西部では昼過ぎから夜のはじめ頃にかけて高波に警戒してください。また、１日明け方から昼過ぎにかけて強風や雪による見通しの悪化に十分注意してください。</content>
+  </entry>
+  <entry>
+    <title>府県気象情報</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230201050_0_VPFJ50_320000.xml</id>
+    <updated>2026-12-30T20:10:49Z</updated>
+    <author>
+      <name>松江地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230201050_0_VPFJ50_320000.xml"/>
+    <content type="text">【島根県気象解説情報（高波・風雪）】隠岐では、１月１日昼前から夜遅くにかけて、東部と西部では昼過ぎから夜のはじめ頃にかけて高波に警戒してください。また、１日明け方から昼過ぎにかけて強風や雪による見通しの悪化に十分注意してください。</content>
+  </entry>
+  <entry>
+    <title>府県気象情報</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230201006_0_VPFJ50_310000.xml</id>
+    <updated>2026-12-30T20:10:05Z</updated>
+    <author>
+      <name>鳥取地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230201006_0_VPFJ50_310000.xml"/>
+    <content type="text">【鳥取県気象解説情報（高波・風雪）】鳥取県では、１月１日昼過ぎから夜遅くにかけて高波に警戒してください。また、１日明け方から夕方にかけて強風や雪による見通しの悪化に十分注意してください。</content>
+  </entry>
+  <entry>
+    <title>府県気象解説情報</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230201006_0_VPFJ51_310000.xml</id>
+    <updated>2026-12-30T20:10:05Z</updated>
+    <author>
+      <name>鳥取地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230201006_0_VPFJ51_310000.xml"/>
+    <content type="text">【鳥取県気象解説情報（高波・風雪）】鳥取県では、１月１日昼過ぎから夜遅くにかけて高波に警戒してください。また、１日明け方から夕方にかけて強風や雪による見通しの悪化に十分注意してください。</content>
+  </entry>
+  <entry>
+    <title>地方気象情報</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230200747_0_VPCJ50_230000.xml</id>
+    <updated>2026-12-30T20:07:47Z</updated>
+    <author>
+      <name>名古屋地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230200747_0_VPCJ50_230000.xml"/>
+    <content type="text">【東海地方気象解説情報（大雪・強風）】冬型の気圧配置が強まるため、１月１日から３日頃にかけて岐阜県を中心に降雪が強まり、大雪となる所があるでしょう。また、１日は東海地方の海上を中心に非常に強い風が吹き、荒れた天気となる見込みです。大雪や路面凍結による交通障害、強風に注意・警戒してください。</content>
+  </entry>
+  <entry>
+    <title>地方気象解説情報</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230200747_0_VPCJ51_230000.xml</id>
+    <updated>2026-12-30T20:07:47Z</updated>
+    <author>
+      <name>名古屋地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230200747_0_VPCJ51_230000.xml"/>
+    <content type="text">【東海地方気象解説情報（大雪・強風）】冬型の気圧配置が強まるため、１月１日から３日頃にかけて岐阜県を中心に降雪が強まり、大雪となる所があるでしょう。また、１日は東海地方の海上を中心に非常に強い風が吹き、荒れた天気となる見込みです。大雪や路面凍結による交通障害、強風に注意・警戒してください。</content>
+  </entry>
+  <entry>
+    <title>府県気象解説情報</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230200734_0_VPFJ51_350000.xml</id>
+    <updated>2026-12-30T20:07:33Z</updated>
+    <author>
+      <name>下関地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230200734_0_VPFJ51_350000.xml"/>
+    <content type="text">【山口県気象解説情報（暴風雪・高波）】山口県の海上では、１月１日明け方から夕方にかけて、雪を伴った暴風に、瀬戸内側では高波に警戒してください。</content>
+  </entry>
+  <entry>
+    <title>府県気象情報</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230200734_0_VPFJ50_350000.xml</id>
+    <updated>2026-12-30T20:07:33Z</updated>
+    <author>
+      <name>下関地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230200734_0_VPFJ50_350000.xml"/>
+    <content type="text">【山口県気象解説情報（暴風雪・高波）】山口県の海上では、１月１日明け方から夕方にかけて、雪を伴った暴風に、瀬戸内側では高波に警戒してください。</content>
+  </entry>
+  <entry>
+    <title>府県気象解説情報</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230200638_0_VPFJ51_430000.xml</id>
+    <updated>2026-12-30T20:06:38Z</updated>
+    <author>
+      <name>熊本地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230200638_0_VPFJ51_430000.xml"/>
+    <content type="text">【熊本県気象解説情報（暴風雪）】熊本県の沿岸の海域では、１月１日未明から昼前にかけて雪を伴った暴風に警戒してください。</content>
+  </entry>
+  <entry>
+    <title>府県気象情報</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230200638_0_VPFJ50_430000.xml</id>
+    <updated>2026-12-30T20:06:38Z</updated>
+    <author>
+      <name>熊本地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230200638_0_VPFJ50_430000.xml"/>
+    <content type="text">【熊本県気象解説情報（暴風雪）】熊本県の沿岸の海域では、１月１日未明から昼前にかけて雪を伴った暴風に警戒してください。</content>
+  </entry>
+  <entry>
+    <title>府県気象解説情報</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230200636_0_VPFJ51_440000.xml</id>
+    <updated>2026-12-30T20:06:36Z</updated>
+    <author>
+      <name>大分地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230200636_0_VPFJ51_440000.xml"/>
+    <content type="text">【大分県気象解説情報（暴風雪・高波）】大分県の沿岸の海域では、１月１日明け方から夕方にかけて雪を伴った暴風や高波に警戒してください。</content>
+  </entry>
+  <entry>
+    <title>府県気象情報</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230200636_0_VPFJ50_440000.xml</id>
+    <updated>2026-12-30T20:06:36Z</updated>
+    <author>
+      <name>大分地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230200636_0_VPFJ50_440000.xml"/>
+    <content type="text">【大分県気象解説情報（暴風雪・高波）】大分県の沿岸の海域では、１月１日明け方から夕方にかけて雪を伴った暴風や高波に警戒してください。</content>
+  </entry>
+  <entry>
+    <title>府県気象情報</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230200533_0_VPFJ50_400000.xml</id>
+    <updated>2026-12-30T20:05:32Z</updated>
+    <author>
+      <name>福岡管区気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230200533_0_VPFJ50_400000.xml"/>
+    <content type="text">【福岡県気象解説情報（暴風雪）】福岡地方と北九州地方の沿岸の海域では、１月１日明け方から昼前にかけて、雪を伴った暴風に警戒してください。</content>
+  </entry>
+  <entry>
+    <title>府県気象解説情報</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230200533_0_VPFJ51_400000.xml</id>
+    <updated>2026-12-30T20:05:32Z</updated>
+    <author>
+      <name>福岡管区気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230200533_0_VPFJ51_400000.xml"/>
+    <content type="text">【福岡県気象解説情報（暴風雪）】福岡地方と北九州地方の沿岸の海域では、１月１日明け方から昼前にかけて、雪を伴った暴風に警戒してください。</content>
+  </entry>
+  <entry>
+    <title>府県気象情報</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230200439_0_VPFJ50_420000.xml</id>
+    <updated>2026-12-30T20:04:38Z</updated>
+    <author>
+      <name>長崎地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230200439_0_VPFJ50_420000.xml"/>
+    <content type="text">【長崎県気象解説情報（暴風雪）】長崎県の海上では、１月１日未明から昼前にかけて雪を伴った暴風に警戒してください。</content>
+  </entry>
+  <entry>
+    <title>府県気象解説情報</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230200438_0_VPFJ51_420000.xml</id>
+    <updated>2026-12-30T20:04:38Z</updated>
+    <author>
+      <name>長崎地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230200438_0_VPFJ51_420000.xml"/>
+    <content type="text">【長崎県気象解説情報（暴風雪）】長崎県の海上では、１月１日未明から昼前にかけて雪を伴った暴風に警戒してください。</content>
+  </entry>
+  <entry>
+    <title>地方気象情報</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230200229_0_VPCJ50_370000.xml</id>
+    <updated>2026-12-30T20:02:28Z</updated>
+    <author>
+      <name>高松地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230200229_0_VPCJ50_370000.xml"/>
+    <content type="text">【四国地方気象解説情報（強風・高波）】四国地方では、１月１日明け方から昼過ぎにかけて強風、高波に十分注意してください。</content>
+  </entry>
+  <entry>
+    <title>地方気象解説情報</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230200229_0_VPCJ51_370000.xml</id>
+    <updated>2026-12-30T20:02:28Z</updated>
+    <author>
+      <name>高松地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230200229_0_VPCJ51_370000.xml"/>
+    <content type="text">【四国地方気象解説情報（強風・高波）】四国地方では、１月１日明け方から昼過ぎにかけて強風、高波に十分注意してください。</content>
+  </entry>
+  <entry>
+    <title>地方気象情報</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230200046_0_VPCJ50_016000.xml</id>
+    <updated>2026-12-30T20:00:45Z</updated>
+    <author>
+      <name>札幌管区気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230200046_0_VPCJ50_016000.xml"/>
+    <content type="text">【北海道地方気象解説情報（暴風雪・高波・大雪）】北海道地方では、１月１日から２日にかけて、猛ふぶきや車両が埋まるほどの大きな吹きだまりによる立ち往生の発生、車の運転が困難になるなどの交通障害に厳重に警戒してください。また、暴風や高波、大雪にも警戒が必要です。</content>
+  </entry>
+  <entry>
+    <title>地方気象解説情報</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230200046_0_VPCJ51_016000.xml</id>
+    <updated>2026-12-30T20:00:45Z</updated>
+    <author>
+      <name>札幌管区気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230200046_0_VPCJ51_016000.xml"/>
+    <content type="text">【北海道地方気象解説情報（暴風雪・高波・大雪）】北海道地方では、１月１日から２日にかけて、猛ふぶきや車両が埋まるほどの大きな吹きだまりによる立ち往生の発生、車の運転が困難になるなどの交通障害に厳重に警戒してください。また、暴風や高波、大雪にも警戒が必要です。</content>
+  </entry>
+  <entry>
+    <title>地方気象情報</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230200038_0_VPCJ50_400000.xml</id>
+    <updated>2026-12-30T20:00:36Z</updated>
+    <author>
+      <name>福岡管区気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230200038_0_VPCJ50_400000.xml"/>
+    <content type="text">【九州北部地方（山口県を含む）気象解説情報（暴風雪・高波）】九州北部地方の沿岸の海域では、１月１日未明から夕方にかけて雪を伴った暴風に、１日明け方から夕方にかけて高波に警戒してください。</content>
+  </entry>
+  <entry>
+    <title>地方気象解説情報</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230200037_0_VPCJ51_400000.xml</id>
+    <updated>2026-12-30T20:00:36Z</updated>
+    <author>
+      <name>福岡管区気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230200037_0_VPCJ51_400000.xml"/>
+    <content type="text">【九州北部地方（山口県を含む）気象解説情報（暴風雪・高波）】九州北部地方の沿岸の海域では、１月１日未明から夕方にかけて雪を伴った暴風に、１日明け方から夕方にかけて高波に警戒してください。</content>
+  </entry>
+  <entry>
+    <title>地方気象情報</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230200020_0_VPCJ50_340000.xml</id>
+    <updated>2026-12-30T20:00:19Z</updated>
+    <author>
+      <name>広島地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230200020_0_VPCJ50_340000.xml"/>
+    <content type="text">【中国地方気象解説情報（高波・風雪）】山陰では、１月１日昼前から夜遅くにかけて高波に警戒してください。また、１日明け方から夕方にかけて強風や雪による見通しの悪化に十分注意してください。</content>
+  </entry>
+  <entry>
+    <title>地方気象解説情報</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230200020_0_VPCJ51_340000.xml</id>
+    <updated>2026-12-30T20:00:19Z</updated>
+    <author>
+      <name>広島地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230200020_0_VPCJ51_340000.xml"/>
+    <content type="text">【中国地方気象解説情報（高波・風雪）】山陰では、１月１日昼前から夜遅くにかけて高波に警戒してください。また、１日明け方から夕方にかけて強風や雪による見通しの悪化に十分注意してください。</content>
+  </entry>
+  <entry>
+    <title>地方気象情報</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230200013_0_VPCJ50_040000.xml</id>
+    <updated>2026-12-30T20:00:11Z</updated>
+    <author>
+      <name>仙台管区気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230200013_0_VPCJ50_040000.xml"/>
+    <content type="text">【東北地方気象解説情報（暴風雪・高波・大雪）】東北日本海側では、強い冬型の気圧配置の影響により、大荒れや大しけとなるでしょう。１月１日昼過ぎから２日にかけて暴風雪に警戒し、１月１日夕方から２日にかけて高波に警戒してください。また、１月１日夜のはじめ頃から４日頃にかけて、大雪に十分注意してください。</content>
+  </entry>
+  <entry>
+    <title>地方気象解説情報</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230200012_0_VPCJ51_040000.xml</id>
+    <updated>2026-12-30T20:00:11Z</updated>
+    <author>
+      <name>仙台管区気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230200012_0_VPCJ51_040000.xml"/>
+    <content type="text">【東北地方気象解説情報（暴風雪・高波・大雪）】東北日本海側では、強い冬型の気圧配置の影響により、大荒れや大しけとなるでしょう。１月１日昼過ぎから２日にかけて暴風雪に警戒し、１月１日夕方から２日にかけて高波に警戒してください。また、１月１日夜のはじめ頃から４日頃にかけて、大雪に十分注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象警報・注意報（Ｈ２７）</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230195834_0_VPWW54_472000.xml</id>
+    <updated>2026-12-30T19:58:33Z</updated>
+    <author>
+      <name>南大東島地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230195834_0_VPWW54_472000.xml"/>
+    <content type="text">【大東島地方気象警報・注意報】大東島地方では、強風や高波、竜巻などの激しい突風、落雷に注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象特別警報・警報・注意報</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230195834_0_VPWW53_472000.xml</id>
+    <updated>2026-12-30T19:58:33Z</updated>
+    <author>
+      <name>南大東島地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230195834_0_VPWW53_472000.xml"/>
+    <content type="text">【大東島地方気象警報・注意報】大東島地方では、強風や高波、竜巻などの激しい突風、落雷に注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象警報・注意報（Ｈ２７）</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230195833_0_VPWW54_471000.xml</id>
+    <updated>2026-12-30T19:58:31Z</updated>
+    <author>
+      <name>沖縄気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230195833_0_VPWW54_471000.xml"/>
+    <content type="text">【沖縄本島地方気象警報・注意報】沖縄本島地方では、高波に注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象特別警報・警報・注意報</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230195833_0_VPWW53_471000.xml</id>
+    <updated>2026-12-30T19:58:31Z</updated>
+    <author>
+      <name>沖縄気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230195833_0_VPWW53_471000.xml"/>
+    <content type="text">【沖縄本島地方気象警報・注意報】沖縄本島地方では、高波に注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象警報・注意報（Ｈ２７）</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230195831_0_VPWW54_460040.xml</id>
+    <updated>2026-12-30T19:58:30Z</updated>
+    <author>
+      <name>名瀬測候所</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230195831_0_VPWW54_460040.xml"/>
+    <content type="text">【奄美地方（鹿児島県）気象警報・注意報】奄美地方では、強風や高波、落雷に注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象特別警報・警報・注意報</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230195831_0_VPWW53_460040.xml</id>
+    <updated>2026-12-30T19:58:30Z</updated>
+    <author>
+      <name>名瀬測候所</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230195831_0_VPWW53_460040.xml"/>
+    <content type="text">【奄美地方（鹿児島県）気象警報・注意報】奄美地方では、強風や高波、落雷に注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象警報・注意報（Ｈ２７）</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230195828_0_VPWW54_460100.xml</id>
+    <updated>2026-12-30T19:58:27Z</updated>
+    <author>
+      <name>鹿児島地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230195828_0_VPWW54_460100.xml"/>
+    <content type="text">【鹿児島県（奄美地方を除く）気象警報・注意報】薩摩、大隅、種子島・屋久島地方では、強風や高波、落雷に注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象特別警報・警報・注意報</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230195828_0_VPWW53_460100.xml</id>
+    <updated>2026-12-30T19:58:27Z</updated>
+    <author>
+      <name>鹿児島地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230195828_0_VPWW53_460100.xml"/>
+    <content type="text">【鹿児島県（奄美地方を除く）気象警報・注意報】薩摩、大隅、種子島・屋久島地方では、強風や高波、落雷に注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象警報・注意報（Ｈ２７）</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230195827_0_VPWW54_430000.xml</id>
+    <updated>2026-12-30T19:58:25Z</updated>
+    <author>
+      <name>熊本地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230195827_0_VPWW54_430000.xml"/>
+    <content type="text">【熊本県気象警報・注意報】天草・芦北地方では、強風に注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象特別警報・警報・注意報</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230195827_0_VPWW53_430000.xml</id>
+    <updated>2026-12-30T19:58:25Z</updated>
+    <author>
+      <name>熊本地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230195827_0_VPWW53_430000.xml"/>
+    <content type="text">【熊本県気象警報・注意報】天草・芦北地方では、強風に注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象警報・注意報（Ｈ２７）</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230195820_0_VPWW54_350000.xml</id>
+    <updated>2026-12-30T19:58:18Z</updated>
+    <author>
+      <name>下関地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230195820_0_VPWW54_350000.xml"/>
+    <content type="text">【山口県気象警報・注意報】東部では、強風に注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象特別警報・警報・注意報</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230195820_0_VPWW53_350000.xml</id>
+    <updated>2026-12-30T19:58:18Z</updated>
+    <author>
+      <name>下関地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230195820_0_VPWW53_350000.xml"/>
+    <content type="text">【山口県気象警報・注意報】東部では、強風に注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象特別警報・警報・注意報</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230195813_0_VPWW53_210000.xml</id>
+    <updated>2026-12-30T19:58:12Z</updated>
+    <author>
+      <name>岐阜地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230195813_0_VPWW53_210000.xml"/>
+    <content type="text">【岐阜県気象警報・注意報】岐阜県では、なだれに注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象警報・注意報（Ｈ２７）</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230195813_0_VPWW54_210000.xml</id>
+    <updated>2026-12-30T19:58:12Z</updated>
+    <author>
+      <name>岐阜地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230195813_0_VPWW54_210000.xml"/>
+    <content type="text">【岐阜県気象警報・注意報】岐阜県では、なだれに注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象特別警報・警報・注意報</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230195809_0_VPWW53_200000.xml</id>
+    <updated>2026-12-30T19:58:06Z</updated>
+    <author>
+      <name>長野地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230195809_0_VPWW53_200000.xml"/>
+    <content type="text">【長野県気象警報・注意報】北部では、濃霧による視程障害に注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象警報・注意報（Ｈ２７）</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230195808_0_VPWW54_200000.xml</id>
+    <updated>2026-12-30T19:58:06Z</updated>
+    <author>
+      <name>長野地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230195808_0_VPWW54_200000.xml"/>
+    <content type="text">【長野県気象警報・注意報】北部では、濃霧による視程障害に注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象警報・注意報（Ｈ２７）</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230195806_0_VPWW54_150000.xml</id>
+    <updated>2026-12-30T19:58:05Z</updated>
+    <author>
+      <name>新潟地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230195806_0_VPWW54_150000.xml"/>
+    <content type="text">【新潟県気象警報・注意報】佐渡では、落雷に注意してください。中越では、なだれに注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象特別警報・警報・注意報</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230195806_0_VPWW53_150000.xml</id>
+    <updated>2026-12-30T19:58:05Z</updated>
+    <author>
+      <name>新潟地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230195806_0_VPWW53_150000.xml"/>
+    <content type="text">【新潟県気象警報・注意報】佐渡では、落雷に注意してください。中越では、なだれに注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象警報・注意報（Ｈ２７）</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230195803_0_VPWW54_060000.xml</id>
+    <updated>2026-12-30T19:58:02Z</updated>
+    <author>
+      <name>山形地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230195803_0_VPWW54_060000.xml"/>
+    <content type="text">【山形県気象警報・注意報】庄内では、落雷に注意してください。村山、置賜、最上では、濃霧による視程障害や低温に注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象特別警報・警報・注意報</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230195803_0_VPWW53_060000.xml</id>
+    <updated>2026-12-30T19:58:02Z</updated>
+    <author>
+      <name>山形地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230195803_0_VPWW53_060000.xml"/>
+    <content type="text">【山形県気象警報・注意報】庄内では、落雷に注意してください。村山、置賜、最上では、濃霧による視程障害や低温に注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象警報・注意報（Ｈ２７）</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230195802_0_VPWW54_030000.xml</id>
+    <updated>2026-12-30T19:58:00Z</updated>
+    <author>
+      <name>盛岡地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230195802_0_VPWW54_030000.xml"/>
+    <content type="text">【岩手県気象警報・注意報】岩手県では、低温に注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象特別警報・警報・注意報</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230195802_0_VPWW53_030000.xml</id>
+    <updated>2026-12-30T19:58:00Z</updated>
+    <author>
+      <name>盛岡地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230195802_0_VPWW53_030000.xml"/>
+    <content type="text">【岩手県気象警報・注意報】岩手県では、低温に注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象特別警報・警報・注意報</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230195800_0_VPWW53_050000.xml</id>
+    <updated>2026-12-30T19:57:59Z</updated>
+    <author>
+      <name>秋田地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230195800_0_VPWW53_050000.xml"/>
+    <content type="text">【秋田県気象警報・注意報】秋田県では、落雷や濃霧による視程障害、低温に注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象警報・注意報（Ｈ２７）</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230195800_0_VPWW54_050000.xml</id>
+    <updated>2026-12-30T19:57:59Z</updated>
+    <author>
+      <name>秋田地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230195800_0_VPWW54_050000.xml"/>
+    <content type="text">【秋田県気象警報・注意報】秋田県では、落雷や濃霧による視程障害、低温に注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象特別警報・警報・注意報</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230195759_0_VPWW53_020000.xml</id>
+    <updated>2026-12-30T19:57:58Z</updated>
+    <author>
+      <name>青森地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230195759_0_VPWW53_020000.xml"/>
+    <content type="text">【青森県気象警報・注意報】津軽では、落雷に注意してください。青森県では、低温に注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象警報・注意報（Ｈ２７）</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230195759_0_VPWW54_020000.xml</id>
+    <updated>2026-12-30T19:57:58Z</updated>
+    <author>
+      <name>青森地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230195759_0_VPWW54_020000.xml"/>
+    <content type="text">【青森県気象警報・注意報】津軽では、落雷に注意してください。青森県では、低温に注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象特別警報・警報・注意報</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230195757_0_VPWW53_017000.xml</id>
+    <updated>2026-12-30T19:57:57Z</updated>
+    <author>
+      <name>函館地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230195757_0_VPWW53_017000.xml"/>
+    <content type="text">【渡島・檜山地方気象警報・注意報】檜山地方では、強風に注意してください。渡島・檜山地方では、電線等への着雪に注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象警報・注意報（Ｈ２７）</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230195757_0_VPWW54_017000.xml</id>
+    <updated>2026-12-30T19:57:57Z</updated>
+    <author>
+      <name>函館地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230195757_0_VPWW54_017000.xml"/>
+    <content type="text">【渡島・檜山地方気象警報・注意報】檜山地方では、強風に注意してください。渡島・檜山地方では、電線等への着雪に注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象警報・注意報（Ｈ２７）</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230195756_0_VPWW54_015000.xml</id>
+    <updated>2026-12-30T19:57:56Z</updated>
+    <author>
+      <name>室蘭地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230195756_0_VPWW54_015000.xml"/>
+    <content type="text">【胆振・日高地方気象警報・注意報】注意報を解除します。</content>
+  </entry>
+  <entry>
+    <title>気象特別警報・警報・注意報</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230195756_0_VPWW53_015000.xml</id>
+    <updated>2026-12-30T19:57:56Z</updated>
+    <author>
+      <name>室蘭地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230195756_0_VPWW53_015000.xml"/>
+    <content type="text">【胆振・日高地方気象警報・注意報】注意報を解除します。</content>
+  </entry>
+  <entry>
+    <title>気象特別警報・警報・注意報</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230195755_0_VPWW53_014100.xml</id>
+    <updated>2026-12-30T19:57:55Z</updated>
+    <author>
+      <name>釧路地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230195755_0_VPWW53_014100.xml"/>
+    <content type="text">【釧路・根室地方気象警報・注意報】根室地方では、高波に注意してください。釧路・根室地方では、着氷に注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象警報・注意報（Ｈ２７）</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230195755_0_VPWW54_014100.xml</id>
+    <updated>2026-12-30T19:57:55Z</updated>
+    <author>
+      <name>釧路地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230195755_0_VPWW54_014100.xml"/>
+    <content type="text">【釧路・根室地方気象警報・注意報】根室地方では、高波に注意してください。釧路・根室地方では、着氷に注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象特別警報・警報・注意報</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230195754_0_VPWW53_016000.xml</id>
+    <updated>2026-12-30T19:57:53Z</updated>
+    <author>
+      <name>札幌管区気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230195754_0_VPWW53_016000.xml"/>
+    <content type="text">【石狩・空知・後志地方気象警報・注意報】石狩、後志地方では、強風に注意してください。空知地方では、なだれに注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象警報・注意報（Ｈ２７）</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230195754_0_VPWW54_016000.xml</id>
+    <updated>2026-12-30T19:57:53Z</updated>
+    <author>
+      <name>札幌管区気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230195754_0_VPWW54_016000.xml"/>
+    <content type="text">【石狩・空知・後志地方気象警報・注意報】石狩、後志地方では、強風に注意してください。空知地方では、なだれに注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象特別警報・警報・注意報</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230195753_0_VPWW53_013000.xml</id>
+    <updated>2026-12-30T19:57:52Z</updated>
+    <author>
+      <name>網走地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230195753_0_VPWW53_013000.xml"/>
+    <content type="text">【網走・北見・紋別地方気象警報・注意報】網走地方では、高波に注意してください。網走、紋別地方では、着氷に注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象警報・注意報（Ｈ２７）</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230195753_0_VPWW54_013000.xml</id>
+    <updated>2026-12-30T19:57:52Z</updated>
+    <author>
+      <name>網走地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230195753_0_VPWW54_013000.xml"/>
+    <content type="text">【網走・北見・紋別地方気象警報・注意報】網走地方では、高波に注意してください。網走、紋別地方では、着氷に注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象特別警報・警報・注意報</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230195751_0_VPWW53_011000.xml</id>
+    <updated>2026-12-30T19:57:50Z</updated>
+    <author>
+      <name>稚内地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230195751_0_VPWW53_011000.xml"/>
+    <content type="text">【宗谷地方気象警報・注意報】宗谷地方では、着氷に注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象警報・注意報（Ｈ２７）</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230195751_0_VPWW54_011000.xml</id>
+    <updated>2026-12-30T19:57:50Z</updated>
+    <author>
+      <name>稚内地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230195751_0_VPWW54_011000.xml"/>
+    <content type="text">【宗谷地方気象警報・注意報】宗谷地方では、着氷に注意してください。</content>
+  </entry>
+  <entry>
+    <title>府県気象解説情報</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230195545_0_VPFJ51_460040.xml</id>
+    <updated>2026-12-30T19:55:45Z</updated>
+    <author>
+      <name>名瀬測候所</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230195545_0_VPFJ51_460040.xml"/>
+    <content type="text">【奄美地方（鹿児島県）気象解説情報（高波・強風）】奄美地方では、１月１日明け方から１日夕方にかけて高波に十分注意してください。</content>
+  </entry>
+  <entry>
+    <title>府県気象情報</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230195545_0_VPFJ50_460040.xml</id>
+    <updated>2026-12-30T19:55:45Z</updated>
+    <author>
+      <name>名瀬測候所</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230195545_0_VPFJ50_460040.xml"/>
+    <content type="text">【奄美地方（鹿児島県）気象解説情報（高波・強風）】奄美地方では、１月１日明け方から１日夕方にかけて高波に十分注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象警報・注意報（Ｒ０６）（その他注意報）</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230195451_0_VPWW61_015000.xml</id>
+    <updated>2026-12-30T19:54:50Z</updated>
+    <author>
+      <name>室蘭地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230195451_0_VPWW61_015000.xml"/>
+    <content type="text">【胆振・日高地方低温注意報】注意報を解除します。</content>
+  </entry>
+  <entry>
+    <title>府県気象情報</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230195407_0_VPFJ50_460100.xml</id>
+    <updated>2026-12-30T19:54:07Z</updated>
+    <author>
+      <name>鹿児島地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230195407_0_VPFJ50_460100.xml"/>
+    <content type="text">【鹿児島県（奄美地方を除く）気象解説情報（暴風・高波）】薩摩、大隅地方の海上では、１月１日明け方から昼前にかけて暴風に警戒してください。また、薩摩、大隅、種子島・屋久島地方では、１月１日明け方から夕方にかけて高波に十分注意してください。</content>
+  </entry>
+  <entry>
+    <title>府県気象解説情報</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230195407_0_VPFJ51_460100.xml</id>
+    <updated>2026-12-30T19:54:07Z</updated>
+    <author>
+      <name>鹿児島地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230195407_0_VPFJ51_460100.xml"/>
+    <content type="text">【鹿児島県（奄美地方を除く）気象解説情報（暴風・高波）】薩摩、大隅地方の海上では、１月１日明け方から昼前にかけて暴風に警戒してください。また、薩摩、大隅、種子島・屋久島地方では、１月１日明け方から夕方にかけて高波に十分注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象特別警報・警報・注意報</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230195321_0_VPWW53_017000.xml</id>
+    <updated>2026-12-30T19:53:20Z</updated>
+    <author>
+      <name>函館地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230195321_0_VPWW53_017000.xml"/>
+    <content type="text">【渡島・檜山地方気象警報・注意報】檜山地方では、強風に注意してください。渡島・檜山地方では、電線等への着雪に注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象警報・注意報（Ｈ２７）</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230195321_0_VPWW54_017000.xml</id>
+    <updated>2026-12-30T19:53:20Z</updated>
+    <author>
+      <name>函館地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230195321_0_VPWW54_017000.xml"/>
+    <content type="text">【渡島・檜山地方気象警報・注意報】檜山地方では、強風に注意してください。渡島・檜山地方では、電線等への着雪に注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象警報・注意報（Ｒ０６）（その他注意報）</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230195315_0_VPWW61_017000.xml</id>
+    <updated>2026-12-30T19:53:14Z</updated>
+    <author>
+      <name>函館地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230195315_0_VPWW61_017000.xml"/>
+    <content type="text">【渡島・檜山地方着雪注意報】渡島、檜山地方では、電線等への着雪に注意してください。</content>
+  </entry>
+  <entry>
+    <title>地方気象解説情報</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230195309_0_VPCJ51_460100.xml</id>
+    <updated>2026-12-30T19:53:09Z</updated>
+    <author>
+      <name>鹿児島地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230195309_0_VPCJ51_460100.xml"/>
+    <content type="text">【九州南部・奄美地方気象解説情報（暴風・高波）】鹿児島県（奄美地方を除く）の海上では、１月１日明け方から昼前にかけて暴風に警戒してください。また、鹿児島県の沿岸の海域では、１月１日明け方から夕方にかけて高波に十分注意してください。</content>
+  </entry>
+  <entry>
+    <title>地方気象情報</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230195309_0_VPCJ50_460100.xml</id>
+    <updated>2026-12-30T19:53:09Z</updated>
+    <author>
+      <name>鹿児島地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230195309_0_VPCJ50_460100.xml"/>
+    <content type="text">【九州南部・奄美地方気象解説情報（暴風・高波）】鹿児島県（奄美地方を除く）の海上では、１月１日明け方から昼前にかけて暴風に警戒してください。また、鹿児島県の沿岸の海域では、１月１日明け方から夕方にかけて高波に十分注意してください。</content>
+  </entry>
+  <entry>
+    <title>全般気象解説情報</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230195144_0_VPZJ51_010000.xml</id>
+    <updated>2026-12-30T19:51:43Z</updated>
+    <author>
+      <name>気象庁</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230195144_0_VPZJ51_010000.xml"/>
+    <content type="text">【全般気象解説情報（暴風雪・高波・大雪）】１月１日から２日は、日本付近は強い冬型の気圧配置となるでしょう。このため、北日本から西日本では、大荒れや大しけとなる所があり、北日本と東日本では警報級の大雪となる所があります。暴風雪や高波、大雪による交通障害に警戒してください。</content>
+  </entry>
+  <entry>
+    <title>全般気象情報</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230195144_0_VPZJ50_010000.xml</id>
+    <updated>2026-12-30T19:51:43Z</updated>
+    <author>
+      <name>気象庁</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230195144_0_VPZJ50_010000.xml"/>
+    <content type="text">【全般気象解説情報（暴風雪・高波・大雪）】１月１日から２日は、日本付近は強い冬型の気圧配置となるでしょう。このため、北日本から西日本では、大荒れや大しけとなる所があり、北日本と東日本では警報級の大雪となる所があります。暴風雪や高波、大雪による交通障害に警戒してください。</content>
+  </entry>
+  <entry>
+    <title>府県気象解説情報</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230194520_0_VPFJ51_471000.xml</id>
+    <updated>2026-12-30T19:45:20Z</updated>
+    <author>
+      <name>沖縄気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230194520_0_VPFJ51_471000.xml"/>
+    <content type="text">【沖縄本島地方気象解説情報（落雷・突風）】沖縄本島地方では、落雷や竜巻などの激しい突風のおそれはなくなりました。</content>
+  </entry>
+  <entry>
+    <title>府県気象情報</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230194520_0_VPFJ50_471000.xml</id>
+    <updated>2026-12-30T19:45:20Z</updated>
+    <author>
+      <name>沖縄気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230194520_0_VPFJ50_471000.xml"/>
+    <content type="text">【沖縄本島地方気象解説情報（落雷・突風）】沖縄本島地方では、落雷や竜巻などの激しい突風のおそれはなくなりました。</content>
+  </entry>
+  <entry>
+    <title>気象特別警報・警報・注意報</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230194459_0_VPWW53_350000.xml</id>
+    <updated>2026-12-30T19:44:58Z</updated>
+    <author>
+      <name>下関地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230194459_0_VPWW53_350000.xml"/>
+    <content type="text">【山口県気象警報・注意報】東部では、強風に注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象警報・注意報（Ｈ２７）</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230194459_0_VPWW54_350000.xml</id>
+    <updated>2026-12-30T19:44:58Z</updated>
+    <author>
+      <name>下関地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230194459_0_VPWW54_350000.xml"/>
+    <content type="text">【山口県気象警報・注意報】東部では、強風に注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象警報・注意報（Ｒ０６）（暴風）</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230194453_0_VPWW58_350000.xml</id>
+    <updated>2026-12-30T19:44:53Z</updated>
+    <author>
+      <name>下関地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230194453_0_VPWW58_350000.xml"/>
+    <content type="text">【山口県暴風（雪）警報・注意報】東部では、強風に注意してください。</content>
+  </entry>
+  <entry>
+    <title>府県気象解説情報</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230194408_0_VPFJ51_472000.xml</id>
+    <updated>2026-12-30T19:44:07Z</updated>
+    <author>
+      <name>南大東島地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230194408_0_VPFJ51_472000.xml"/>
+    <content type="text">【大東島地方気象解説情報（落雷・突風）】大東島地方では、３１日昼前にかけて、落雷や竜巻などの激しい突風、急な強い雨に十分注意してください。</content>
+  </entry>
+  <entry>
+    <title>府県気象情報</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230194408_0_VPFJ50_472000.xml</id>
+    <updated>2026-12-30T19:44:07Z</updated>
+    <author>
+      <name>南大東島地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230194408_0_VPFJ50_472000.xml"/>
+    <content type="text">【大東島地方気象解説情報（落雷・突風）】大東島地方では、３１日昼前にかけて、落雷や竜巻などの激しい突風、急な強い雨に十分注意してください。</content>
+  </entry>
+  <entry>
+    <title>地方気象情報</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230193528_0_VPCJ50_471000.xml</id>
+    <updated>2026-12-30T19:35:27Z</updated>
+    <author>
+      <name>沖縄気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230193528_0_VPCJ50_471000.xml"/>
+    <content type="text">【沖縄地方気象解説情報（落雷・突風）】大東島地方では、３１日は落雷や竜巻などの激しい突風、急な強い雨に十分注意してください。なお、沖縄本島地方と宮古島地方では、落雷や竜巻などの激しい突風のおそれはなくなりました。</content>
+  </entry>
+  <entry>
+    <title>地方気象解説情報</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230193528_0_VPCJ51_471000.xml</id>
+    <updated>2026-12-30T19:35:27Z</updated>
+    <author>
+      <name>沖縄気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230193528_0_VPCJ51_471000.xml"/>
+    <content type="text">【沖縄地方気象解説情報（落雷・突風）】大東島地方では、３１日は落雷や竜巻などの激しい突風、急な強い雨に十分注意してください。なお、沖縄本島地方と宮古島地方では、落雷や竜巻などの激しい突風のおそれはなくなりました。</content>
+  </entry>
+  <entry>
+    <title>気象特別警報・警報・注意報</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230192114_0_VPWW53_460040.xml</id>
+    <updated>2026-12-30T19:21:13Z</updated>
+    <author>
+      <name>名瀬測候所</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230192114_0_VPWW53_460040.xml"/>
+    <content type="text">【奄美地方（鹿児島県）気象警報・注意報】奄美地方では、強風や高波、落雷に注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象警報・注意報（Ｈ２７）</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230192114_0_VPWW54_460040.xml</id>
+    <updated>2026-12-30T19:21:13Z</updated>
+    <author>
+      <name>名瀬測候所</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230192114_0_VPWW54_460040.xml"/>
+    <content type="text">【奄美地方（鹿児島県）気象警報・注意報】奄美地方では、強風や高波、落雷に注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象警報・注意報（Ｒ０６）（暴風）</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230192037_0_VPWW58_460040.xml</id>
+    <updated>2026-12-30T19:20:36Z</updated>
+    <author>
+      <name>名瀬測候所</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230192037_0_VPWW58_460040.xml"/>
+    <content type="text">【奄美地方（鹿児島県）暴風（雪）警報・注意報】奄美地方では、強風に注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象警報・注意報（Ｒ０６）（波浪）</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230192037_0_VPWW59_460040.xml</id>
+    <updated>2026-12-30T19:20:36Z</updated>
+    <author>
+      <name>名瀬測候所</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230192037_0_VPWW59_460040.xml"/>
+    <content type="text">【奄美地方（鹿児島県）波浪警報・注意報】奄美地方では、高波に注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象警報・注意報（Ｒ０６）（その他注意報）</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230192037_0_VPWW61_460040.xml</id>
+    <updated>2026-12-30T19:20:36Z</updated>
+    <author>
+      <name>名瀬測候所</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230192037_0_VPWW61_460040.xml"/>
+    <content type="text">【奄美地方（鹿児島県）雷注意報】奄美地方では、急な強い雨や落雷に注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象警報・注意報（Ｈ２７）</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230191835_0_VPWW54_460100.xml</id>
+    <updated>2026-12-30T19:18:33Z</updated>
+    <author>
+      <name>鹿児島地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230191835_0_VPWW54_460100.xml"/>
+    <content type="text">【鹿児島県（奄美地方を除く）気象警報・注意報】薩摩、大隅、種子島・屋久島地方では、強風や高波、落雷に注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象特別警報・警報・注意報</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230191835_0_VPWW53_460100.xml</id>
+    <updated>2026-12-30T19:18:33Z</updated>
+    <author>
+      <name>鹿児島地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230191835_0_VPWW53_460100.xml"/>
+    <content type="text">【鹿児島県（奄美地方を除く）気象警報・注意報】薩摩、大隅、種子島・屋久島地方では、強風や高波、落雷に注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象警報・注意報（Ｒ０６）（暴風）</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230191830_0_VPWW58_460100.xml</id>
+    <updated>2026-12-30T19:18:29Z</updated>
+    <author>
+      <name>鹿児島地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230191830_0_VPWW58_460100.xml"/>
+    <content type="text">【鹿児島県（奄美地方を除く）暴風（雪）警報・注意報】薩摩、大隅、種子島・屋久島地方では、強風に注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象警報・注意報（Ｒ０６）（波浪）</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230191830_0_VPWW59_460100.xml</id>
+    <updated>2026-12-30T19:18:29Z</updated>
+    <author>
+      <name>鹿児島地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230191830_0_VPWW59_460100.xml"/>
+    <content type="text">【鹿児島県（奄美地方を除く）波浪警報・注意報】薩摩、大隅、種子島・屋久島地方では、高波に注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象特別警報・警報・注意報</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230191322_0_VPWW53_013000.xml</id>
+    <updated>2026-12-30T19:13:21Z</updated>
+    <author>
+      <name>網走地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230191322_0_VPWW53_013000.xml"/>
+    <content type="text">【網走・北見・紋別地方気象警報・注意報】網走地方では、高波に注意してください。網走、紋別地方では、着氷に注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象警報・注意報（Ｈ２７）</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230191322_0_VPWW54_013000.xml</id>
+    <updated>2026-12-30T19:13:21Z</updated>
+    <author>
+      <name>網走地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230191322_0_VPWW54_013000.xml"/>
+    <content type="text">【網走・北見・紋別地方気象警報・注意報】網走地方では、高波に注意してください。網走、紋別地方では、着氷に注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象警報・注意報（Ｒ０６）（その他注意報）</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230191307_0_VPWW61_013000.xml</id>
+    <updated>2026-12-30T19:13:07Z</updated>
+    <author>
+      <name>網走地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230191307_0_VPWW61_013000.xml"/>
+    <content type="text">【網走・北見・紋別地方低温・着氷注意報】網走、紋別地方では、着氷に注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象特別警報・警報・注意報</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230191106_0_VPWW53_011000.xml</id>
+    <updated>2026-12-30T19:11:05Z</updated>
+    <author>
+      <name>稚内地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230191106_0_VPWW53_011000.xml"/>
+    <content type="text">【宗谷地方気象警報・注意報】宗谷地方では、着氷に注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象警報・注意報（Ｈ２７）</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230191106_0_VPWW54_011000.xml</id>
+    <updated>2026-12-30T19:11:05Z</updated>
+    <author>
+      <name>稚内地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230191106_0_VPWW54_011000.xml"/>
+    <content type="text">【宗谷地方気象警報・注意報】宗谷地方では、着氷に注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象警報・注意報（Ｒ０６）（その他注意報）</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230191104_0_VPWW61_011000.xml</id>
+    <updated>2026-12-30T19:11:04Z</updated>
+    <author>
+      <name>稚内地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230191104_0_VPWW61_011000.xml"/>
+    <content type="text">【宗谷地方なだれ・低温・着氷注意報】宗谷地方では、着氷に注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象特別警報・警報・注意報</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230190946_0_VPWW53_014030.xml</id>
+    <updated>2026-12-30T19:09:45Z</updated>
+    <author>
+      <name>帯広測候所</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230190946_0_VPWW53_014030.xml"/>
+    <content type="text">【十勝地方気象警報・注意報】注意報を解除します。</content>
+  </entry>
+  <entry>
+    <title>気象警報・注意報（Ｈ２７）</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230190946_0_VPWW54_014030.xml</id>
+    <updated>2026-12-30T19:09:45Z</updated>
+    <author>
+      <name>帯広測候所</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230190946_0_VPWW54_014030.xml"/>
+    <content type="text">【十勝地方気象警報・注意報】注意報を解除します。</content>
+  </entry>
+  <entry>
+    <title>気象警報・注意報（Ｒ０６）（その他注意報）</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230190942_0_VPWW61_014030.xml</id>
+    <updated>2026-12-30T19:09:42Z</updated>
+    <author>
+      <name>帯広測候所</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230190942_0_VPWW61_014030.xml"/>
+    <content type="text">【十勝地方低温注意報】注意報を解除します。</content>
+  </entry>
+  <entry>
+    <title>気象警報・注意報（Ｈ２７）</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230190919_0_VPWW54_471000.xml</id>
+    <updated>2026-12-30T19:09:18Z</updated>
+    <author>
+      <name>沖縄気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230190919_0_VPWW54_471000.xml"/>
+    <content type="text">【沖縄本島地方気象警報・注意報】沖縄本島地方では、高波に注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象特別警報・警報・注意報</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230190919_0_VPWW53_471000.xml</id>
+    <updated>2026-12-30T19:09:18Z</updated>
+    <author>
+      <name>沖縄気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230190919_0_VPWW53_471000.xml"/>
+    <content type="text">【沖縄本島地方気象警報・注意報】沖縄本島地方では、高波に注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象警報・注意報（Ｒ０６）（暴風）</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230190912_0_VPWW58_471000.xml</id>
+    <updated>2026-12-30T19:09:12Z</updated>
+    <author>
+      <name>沖縄気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230190912_0_VPWW58_471000.xml"/>
+    <content type="text">【沖縄本島地方暴風（雪）警報・注意報】注意報を解除します。</content>
+  </entry>
+  <entry>
+    <title>気象警報・注意報（Ｒ０６）（波浪）</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230190912_0_VPWW59_471000.xml</id>
+    <updated>2026-12-30T19:09:12Z</updated>
+    <author>
+      <name>沖縄気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230190912_0_VPWW59_471000.xml"/>
+    <content type="text">【沖縄本島地方波浪警報・注意報】沖縄本島地方では、高波に注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象警報・注意報（Ｒ０６）（その他注意報）</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230190912_0_VPWW61_471000.xml</id>
+    <updated>2026-12-30T19:09:12Z</updated>
+    <author>
+      <name>沖縄気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230190912_0_VPWW61_471000.xml"/>
+    <content type="text">【沖縄本島地方雷注意報】注意報を解除します。</content>
+  </entry>
+  <entry>
+    <title>気象特別警報・警報・注意報</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230190834_0_VPWW53_472000.xml</id>
+    <updated>2026-12-30T19:08:34Z</updated>
+    <author>
+      <name>南大東島地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230190834_0_VPWW53_472000.xml"/>
+    <content type="text">【大東島地方気象警報・注意報】大東島地方では、強風や高波、竜巻などの激しい突風、落雷に注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象警報・注意報（Ｈ２７）</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230190834_0_VPWW54_472000.xml</id>
+    <updated>2026-12-30T19:08:34Z</updated>
+    <author>
+      <name>南大東島地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230190834_0_VPWW54_472000.xml"/>
+    <content type="text">【大東島地方気象警報・注意報】大東島地方では、強風や高波、竜巻などの激しい突風、落雷に注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象警報・注意報（Ｒ０６）（波浪）</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230190831_0_VPWW59_472000.xml</id>
+    <updated>2026-12-30T19:08:30Z</updated>
+    <author>
+      <name>南大東島地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230190831_0_VPWW59_472000.xml"/>
+    <content type="text">【大東島地方波浪警報・注意報】大東島地方では、高波に注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象警報・注意報（Ｒ０６）（暴風）</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230190831_0_VPWW58_472000.xml</id>
+    <updated>2026-12-30T19:08:30Z</updated>
+    <author>
+      <name>南大東島地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230190831_0_VPWW58_472000.xml"/>
+    <content type="text">【大東島地方暴風（雪）警報・注意報】大東島地方では、強風に注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象特別警報・警報・注意報</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230190816_0_VPWW53_014100.xml</id>
+    <updated>2026-12-30T19:08:15Z</updated>
+    <author>
+      <name>釧路地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230190816_0_VPWW53_014100.xml"/>
+    <content type="text">【釧路・根室地方気象警報・注意報】根室地方では、高波に注意してください。釧路・根室地方では、着氷に注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象警報・注意報（Ｈ２７）</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230190816_0_VPWW54_014100.xml</id>
+    <updated>2026-12-30T19:08:15Z</updated>
+    <author>
+      <name>釧路地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230190816_0_VPWW54_014100.xml"/>
+    <content type="text">【釧路・根室地方気象警報・注意報】根室地方では、高波に注意してください。釧路・根室地方では、着氷に注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象警報・注意報（Ｒ０６）（その他注意報）</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230190808_0_VPWW61_014100.xml</id>
+    <updated>2026-12-30T19:08:07Z</updated>
+    <author>
+      <name>釧路地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230190808_0_VPWW61_014100.xml"/>
+    <content type="text">【釧路・根室地方低温・着氷注意報】根室、釧路地方では、着氷に注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象特別警報・警報・注意報</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230184740_0_VPWW53_473000.xml</id>
+    <updated>2026-12-30T18:47:39Z</updated>
+    <author>
+      <name>宮古島地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230184740_0_VPWW53_473000.xml"/>
+    <content type="text">【宮古島地方気象警報・注意報】注意報を解除します。</content>
+  </entry>
+  <entry>
+    <title>気象警報・注意報（Ｈ２７）</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230184740_0_VPWW54_473000.xml</id>
+    <updated>2026-12-30T18:47:39Z</updated>
+    <author>
+      <name>宮古島地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230184740_0_VPWW54_473000.xml"/>
+    <content type="text">【宮古島地方気象警報・注意報】注意報を解除します。</content>
+  </entry>
+  <entry>
+    <title>気象警報・注意報（Ｒ０６）（波浪）</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230184724_0_VPWW59_473000.xml</id>
+    <updated>2026-12-30T18:47:24Z</updated>
+    <author>
+      <name>宮古島地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230184724_0_VPWW59_473000.xml"/>
+    <content type="text">【宮古島地方波浪警報・注意報】注意報を解除します。</content>
+  </entry>
+  <entry>
+    <title>気象警報・注意報（Ｈ２７）</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230184225_0_VPWW54_016000.xml</id>
+    <updated>2026-12-30T18:42:24Z</updated>
+    <author>
+      <name>札幌管区気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230184225_0_VPWW54_016000.xml"/>
+    <content type="text">【石狩・空知・後志地方気象警報・注意報】石狩、後志地方では、強風に注意してください。空知地方では、なだれに注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象特別警報・警報・注意報</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230184225_0_VPWW53_016000.xml</id>
+    <updated>2026-12-30T18:42:24Z</updated>
+    <author>
+      <name>札幌管区気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230184225_0_VPWW53_016000.xml"/>
+    <content type="text">【石狩・空知・後志地方気象警報・注意報】石狩、後志地方では、強風に注意してください。空知地方では、なだれに注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象警報・注意報（Ｒ０６）（暴風）</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230184212_0_VPWW58_016000.xml</id>
+    <updated>2026-12-30T18:42:12Z</updated>
+    <author>
+      <name>札幌管区気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230184212_0_VPWW58_016000.xml"/>
+    <content type="text">【石狩・空知・後志地方暴風（雪）警報・注意報】石狩、後志地方では、強風に注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象警報・注意報（Ｈ２７）</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230182716_0_VPWW54_020000.xml</id>
+    <updated>2026-12-30T18:27:15Z</updated>
+    <author>
+      <name>青森地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230182716_0_VPWW54_020000.xml"/>
+    <content type="text">【青森県気象警報・注意報】津軽では、落雷に注意してください。青森県では、低温に注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象特別警報・警報・注意報</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230182716_0_VPWW53_020000.xml</id>
+    <updated>2026-12-30T18:27:15Z</updated>
+    <author>
+      <name>青森地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230182716_0_VPWW53_020000.xml"/>
+    <content type="text">【青森県気象警報・注意報】津軽では、落雷に注意してください。青森県では、低温に注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象警報・注意報（Ｒ０６）（その他注意報）</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230182708_0_VPWW61_020000.xml</id>
+    <updated>2026-12-30T18:27:07Z</updated>
+    <author>
+      <name>青森地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230182708_0_VPWW61_020000.xml"/>
+    <content type="text">【青森県雷・低温注意報】津軽では、急な強い雨や落雷に注意してください。青森県では、低温に注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象警報・注意報（Ｈ２７）</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230182701_0_VPWW54_060000.xml</id>
+    <updated>2026-12-30T18:26:59Z</updated>
+    <author>
+      <name>山形地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230182701_0_VPWW54_060000.xml"/>
+    <content type="text">【山形県気象警報・注意報】庄内では、落雷に注意してください。村山、置賜、最上では、濃霧による視程障害や低温に注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象特別警報・警報・注意報</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230182701_0_VPWW53_060000.xml</id>
+    <updated>2026-12-30T18:26:59Z</updated>
+    <author>
+      <name>山形地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230182701_0_VPWW53_060000.xml"/>
+    <content type="text">【山形県気象警報・注意報】庄内では、落雷に注意してください。村山、置賜、最上では、濃霧による視程障害や低温に注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象警報・注意報（Ｒ０６）（その他注意報）</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230182646_0_VPWW61_060000.xml</id>
+    <updated>2026-12-30T18:26:46Z</updated>
+    <author>
+      <name>山形地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230182646_0_VPWW61_060000.xml"/>
+    <content type="text">【山形県雷・濃霧・低温注意報】庄内では、急な強い雨や落雷に注意してください。村山、置賜、最上では、濃霧による視程障害や低温に注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象警報・注意報（Ｈ２７）</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230182645_0_VPWW54_050000.xml</id>
+    <updated>2026-12-30T18:26:44Z</updated>
+    <author>
+      <name>秋田地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230182645_0_VPWW54_050000.xml"/>
+    <content type="text">【秋田県気象警報・注意報】秋田県では、落雷や濃霧による視程障害、低温に注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象特別警報・警報・注意報</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230182645_0_VPWW53_050000.xml</id>
+    <updated>2026-12-30T18:26:44Z</updated>
+    <author>
+      <name>秋田地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230182645_0_VPWW53_050000.xml"/>
+    <content type="text">【秋田県気象警報・注意報】秋田県では、落雷や濃霧による視程障害、低温に注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象警報・注意報（Ｒ０６）（その他注意報）</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230182642_0_VPWW61_050000.xml</id>
+    <updated>2026-12-30T18:26:41Z</updated>
+    <author>
+      <name>秋田地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230182642_0_VPWW61_050000.xml"/>
+    <content type="text">【秋田県雷・濃霧・低温注意報】秋田県では、急な強い雨や落雷、濃霧による視程障害、低温に注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象警報・注意報（Ｈ２７）</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230180132_0_VPWW54_460040.xml</id>
+    <updated>2026-12-30T18:01:31Z</updated>
+    <author>
+      <name>名瀬測候所</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230180132_0_VPWW54_460040.xml"/>
+    <content type="text">【奄美地方（鹿児島県）気象警報・注意報】奄美地方では、強風や高波、竜巻などの激しい突風、落雷に注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象特別警報・警報・注意報</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230180132_0_VPWW53_460040.xml</id>
+    <updated>2026-12-30T18:01:31Z</updated>
+    <author>
+      <name>名瀬測候所</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230180132_0_VPWW53_460040.xml"/>
+    <content type="text">【奄美地方（鹿児島県）気象警報・注意報】奄美地方では、強風や高波、竜巻などの激しい突風、落雷に注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象警報・注意報（Ｒ０６）（大雨）</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230180056_0_VPWW55_460040.xml</id>
+    <updated>2026-12-30T18:00:55Z</updated>
+    <author>
+      <name>名瀬測候所</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230180056_0_VPWW55_460040.xml"/>
+    <content type="text">【奄美地方（鹿児島県）大雨警報・注意報】注意報を解除します。</content>
+  </entry>
+  <entry>
+    <title>気象警報・注意報（Ｒ０６）（土砂）</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230180056_0_VPWW56_460040.xml</id>
+    <updated>2026-12-30T18:00:55Z</updated>
+    <author>
+      <name>名瀬測候所</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230180056_0_VPWW56_460040.xml"/>
+    <content type="text">【奄美地方（鹿児島県）土砂災害警報・注意報】注意報を解除します。</content>
+  </entry>
+  <entry>
+    <title>気象警報・注意報（Ｈ２７）</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230175520_0_VPWW54_017000.xml</id>
+    <updated>2026-12-30T17:55:19Z</updated>
+    <author>
+      <name>函館地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230175520_0_VPWW54_017000.xml"/>
+    <content type="text">【渡島・檜山地方気象警報・注意報】檜山地方では、強風に注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象特別警報・警報・注意報</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230175520_0_VPWW53_017000.xml</id>
+    <updated>2026-12-30T17:55:19Z</updated>
+    <author>
+      <name>函館地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230175520_0_VPWW53_017000.xml"/>
+    <content type="text">【渡島・檜山地方気象警報・注意報】檜山地方では、強風に注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象警報・注意報（Ｒ０６）（暴風）</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230175507_0_VPWW58_017000.xml</id>
+    <updated>2026-12-30T17:55:06Z</updated>
+    <author>
+      <name>函館地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230175507_0_VPWW58_017000.xml"/>
+    <content type="text">【渡島・檜山地方暴風（雪）警報・注意報】檜山地方では、強風に注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象特別警報・警報・注意報</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230173637_0_VPWW53_430000.xml</id>
+    <updated>2026-12-30T17:36:36Z</updated>
+    <author>
+      <name>熊本地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230173637_0_VPWW53_430000.xml"/>
+    <content type="text">【熊本県気象警報・注意報】天草・芦北地方では、強風に注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象警報・注意報（Ｈ２７）</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230173637_0_VPWW54_430000.xml</id>
+    <updated>2026-12-30T17:36:36Z</updated>
+    <author>
+      <name>熊本地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230173637_0_VPWW54_430000.xml"/>
+    <content type="text">【熊本県気象警報・注意報】天草・芦北地方では、強風に注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象警報・注意報（Ｒ０６）（暴風）</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261230173622_0_VPWW58_430000.xml</id>
+    <updated>2026-12-30T17:36:22Z</updated>
+    <author>
+      <name>熊本地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261230173622_0_VPWW58_430000.xml"/>
+    <content type="text">【熊本県暴風（雪）警報・注意報】天草・芦北地方では、強風に注意してください。</content>
+  </entry>
+</feed>
