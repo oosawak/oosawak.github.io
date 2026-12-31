@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-31T16:57:04+09:00",
+  "generatedAt": "2026-12-31T20:57:35+09:00",
   "places": {
     "仙台": {
       "query": "仙台",
-      "fetchedAt": "2026-12-31T16:57:04+09:00",
+      "fetchedAt": "2026-12-31T20:57:35+09:00",
       "posts": [
         {
           "username": "tc_highway",
@@ -760,7 +760,7 @@
     },
     "松島": {
       "query": "松島",
-      "fetchedAt": "2026-12-31T16:57:04+09:00",
+      "fetchedAt": "2026-12-31T20:57:35+09:00",
       "posts": [
         {
           "username": "hanapyon.87",
@@ -782,8 +782,23 @@
     },
     "山形": {
       "query": "山形",
-      "fetchedAt": "2026-12-31T16:57:04+09:00",
+      "fetchedAt": "2026-12-31T20:57:35+09:00",
       "posts": [
+        {
+          "username": "hyodo_kishoyohoshi",
+          "url": "https://www.threads.com/@hyodo_kishoyohoshi/post/DhmYWQDGIom",
+          "text": "山形県の 元日から2日の朝までと 2日から3日朝までの 降雪量予想 山形市内などもかなり積もりそうですね 街中も景色が一変しそうです 帰省や旅行中の方もご注意ください スキー場には嬉しいお年玉ですね #蔵王温泉PR大使",
+          "likeCount": 46,
+          "takenAt": "2026-12-31T13:34:00+09:00",
+          "hasImage": true,
+          "imageCount": 1,
+          "promo": false,
+          "scene": true,
+          "liked": false,
+          "watched": true,
+          "community": "#山形県道路情報",
+          "spot": "山形"
+        },
         {
           "username": "pikopiko29",
           "url": "https://www.threads.com/@pikopiko29/post/Dhlm09qEgTf",
@@ -2229,7 +2244,7 @@
     },
     "東根": {
       "query": "東根",
-      "fetchedAt": "2026-12-31T16:57:04+09:00",
+      "fetchedAt": "2026-12-31T20:57:35+09:00",
       "posts": [
         {
           "username": "masa.syo",
@@ -2281,7 +2296,7 @@
     },
     "米沢": {
       "query": "米沢",
-      "fetchedAt": "2026-12-31T16:57:04+09:00",
+      "fetchedAt": "2026-12-31T20:57:35+09:00",
       "posts": [
         {
           "username": "ldh.manamana.15",
@@ -2528,7 +2543,7 @@
     },
     "福島": {
       "query": "福島",
-      "fetchedAt": "2026-12-31T16:57:04+09:00",
+      "fetchedAt": "2026-12-31T20:57:35+09:00",
       "posts": [
         {
           "username": "tc_highway",
