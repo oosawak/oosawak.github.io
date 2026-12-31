@@ -15,6 +15,9 @@ fetch_threads.py が liked と合わせて threads.json へ反映する。
 - [2026-12-30 10:15] @tc_highway いいね0 コミュニティ:#宮城県道路情報 地名:仙台
   - #仙台北部道路 利府町内で故障車 一部通行止め #tc_highway #通行止 #宮城県道路情報 NEXCO東日本などによると、宮城県利府町の仙台北部道路で故障車のため、12月30日10:00から、下り線(西行/東北道方面)の利府しらかし台IC→富谷IC間で通行止めとなっています。 https://news.jp/i/1510813911179952514
   - https://www.threads.com/@tc_highway/post/DhjczUEEwKD
+- [2026-12-30 09:36] @wichigo_0ly いいね31 コミュニティ:#宮城県道路情報 地名:仙台
+  - 昨日の夜北仙台辺り めちゃめちゃ凍結してました⚠️ 宮城の凍結情報ください🙇‍♀️笑
+  - https://www.threads.com/@wichigo_0ly/post/DhjYSSLjbqd
 - [2026-12-30 05:31] @two_base_life いいね3 画像つき コミュニティ:#宮城県道路情報 地名:仙台
   - 今朝(12/30 午前5時)の仙台は雪です。 路面には薄っすらと雪が積もってます。 今日帰省される方や運転される方は気を付けて安全運転でね！
   - https://www.threads.com/@two_base_life/post/Dhi8OKVk0KY
