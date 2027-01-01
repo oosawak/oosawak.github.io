@@ -134,6 +134,9 @@ fetch_threads.py が liked と合わせて threads.json へ反映する。
 ## 松島
 
 ## 山形
+- [2027-01-02 01:15] @office_m3 いいね4 コミュニティ:#宮城県道路情報 地名:山形
+  - 山形市： 本日（1月2日）、1時より特定幹線道路の除雪を行っ ております。
+  - https://www.threads.com/@office_m3/post/DhqNZ5OmZvt
 - [2027-01-01 10:57] @tc_highway いいね1 コミュニティ:#山形県道路情報 地名:山形
   - #冬用タイヤ規制 #山形道＝山形県庄内で実施 #tc_highway #山形県道路情報 NEXCO東日本などによると、東北南部で路面凍結のため、1月1日昼前から、山形自動車道で冬用タイヤ規制を実施しています。 https://news.jp/i/1511549153922466070
   - https://www.threads.com/@tc_highway/post/DhorKwCk2Km
