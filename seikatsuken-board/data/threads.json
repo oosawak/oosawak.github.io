@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-31T20:57:35+09:00",
+  "generatedAt": "2027-01-01T11:56:58+09:00",
   "places": {
     "仙台": {
       "query": "仙台",
-      "fetchedAt": "2026-12-31T20:57:35+09:00",
+      "fetchedAt": "2027-01-01T11:56:58+09:00",
       "posts": [
         {
           "username": "tc_highway",
@@ -760,7 +760,7 @@
     },
     "松島": {
       "query": "松島",
-      "fetchedAt": "2026-12-31T20:57:35+09:00",
+      "fetchedAt": "2027-01-01T11:56:58+09:00",
       "posts": [
         {
           "username": "hanapyon.87",
@@ -782,8 +782,23 @@
     },
     "山形": {
       "query": "山形",
-      "fetchedAt": "2026-12-31T20:57:35+09:00",
+      "fetchedAt": "2027-01-01T11:56:58+09:00",
       "posts": [
+        {
+          "username": "tc_highway",
+          "url": "https://www.threads.com/@tc_highway/post/DhorKwCk2Km",
+          "text": "#冬用タイヤ規制 #山形道＝山形県庄内で実施 #tc_highway #山形県道路情報 NEXCO東日本などによると、東北南部で路面凍結のため、1月1日昼前から、山形自動車道で冬用タイヤ規制を実施しています。 https://news.jp/i/1511549153922466070",
+          "likeCount": 1,
+          "takenAt": "2027-01-01T10:57:00+09:00",
+          "hasImage": false,
+          "imageCount": 0,
+          "promo": false,
+          "scene": true,
+          "liked": false,
+          "watched": true,
+          "community": "#山形県道路情報",
+          "spot": "山形"
+        },
         {
           "username": "hyodo_kishoyohoshi",
           "url": "https://www.threads.com/@hyodo_kishoyohoshi/post/DhmYWQDGIom",
@@ -2244,7 +2259,7 @@
     },
     "東根": {
       "query": "東根",
-      "fetchedAt": "2026-12-31T20:57:35+09:00",
+      "fetchedAt": "2027-01-01T11:56:58+09:00",
       "posts": [
         {
           "username": "masa.syo",
@@ -2296,7 +2311,7 @@
     },
     "米沢": {
       "query": "米沢",
-      "fetchedAt": "2026-12-31T20:57:35+09:00",
+      "fetchedAt": "2027-01-01T11:56:58+09:00",
       "posts": [
         {
           "username": "ldh.manamana.15",
@@ -2543,7 +2558,7 @@
     },
     "福島": {
       "query": "福島",
-      "fetchedAt": "2026-12-31T20:57:35+09:00",
+      "fetchedAt": "2027-01-01T11:56:58+09:00",
       "posts": [
         {
           "username": "tc_highway",
