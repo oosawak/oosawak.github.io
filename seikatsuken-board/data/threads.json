@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2027-01-01T14:57:01+09:00",
+  "generatedAt": "2027-01-01T20:56:58+09:00",
   "places": {
     "仙台": {
       "query": "仙台",
-      "fetchedAt": "2027-01-01T14:57:01+09:00",
+      "fetchedAt": "2027-01-01T20:56:58+09:00",
       "posts": [
         {
           "username": "takekoma.inari",
@@ -775,7 +775,7 @@
     },
     "松島": {
       "query": "松島",
-      "fetchedAt": "2027-01-01T14:57:01+09:00",
+      "fetchedAt": "2027-01-01T20:56:58+09:00",
       "posts": [
         {
           "username": "hanapyon.87",
@@ -797,7 +797,7 @@
     },
     "山形": {
       "query": "山形",
-      "fetchedAt": "2027-01-01T14:57:01+09:00",
+      "fetchedAt": "2027-01-01T20:56:58+09:00",
       "posts": [
         {
           "username": "tc_highway",
@@ -2274,7 +2274,7 @@
     },
     "東根": {
       "query": "東根",
-      "fetchedAt": "2027-01-01T14:57:01+09:00",
+      "fetchedAt": "2027-01-01T20:56:58+09:00",
       "posts": [
         {
           "username": "masa.syo",
@@ -2326,8 +2326,23 @@
     },
     "米沢": {
       "query": "米沢",
-      "fetchedAt": "2027-01-01T14:57:01+09:00",
+      "fetchedAt": "2027-01-01T20:56:58+09:00",
       "posts": [
+        {
+          "username": "tc_highway",
+          "url": "https://www.threads.com/@tc_highway/post/DhpqnM6ABoY",
+          "text": "#東北中央道 #栗子峠 で事故復旧緊急工事 一部通行止め #tc_highway #通行止 #福島県道路情報 #山形県道路情報 福島河川国道事務所などによると、福島/山形県境区間の東北中央自動車道で発生した事故の復旧緊急工事のため、1月1日20:00から、上下線で一部通行止めとなっています。 https://news.jp/i/1511688689415061699",
+          "likeCount": 0,
+          "takenAt": "2027-01-01T20:11:00+09:00",
+          "hasImage": false,
+          "imageCount": 0,
+          "promo": false,
+          "scene": true,
+          "liked": false,
+          "watched": true,
+          "community": "#通行止",
+          "spot": "栗子"
+        },
         {
           "username": "ldh.manamana.15",
           "url": "https://www.threads.com/@ldh.manamana.15/post/DhmgQykkv7S",
@@ -2573,7 +2588,7 @@
     },
     "福島": {
       "query": "福島",
-      "fetchedAt": "2027-01-01T14:57:01+09:00",
+      "fetchedAt": "2027-01-01T20:56:58+09:00",
       "posts": [
         {
           "username": "tc_highway",
