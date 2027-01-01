@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2027-01-02T02:57:06+09:00",
+  "generatedAt": "2027-01-02T08:57:01+09:00",
   "places": {
     "仙台": {
       "query": "仙台",
-      "fetchedAt": "2027-01-02T02:57:06+09:00",
+      "fetchedAt": "2027-01-02T08:57:01+09:00",
       "posts": [
         {
           "username": "takekoma.inari",
@@ -775,7 +775,7 @@
     },
     "松島": {
       "query": "松島",
-      "fetchedAt": "2027-01-02T02:57:06+09:00",
+      "fetchedAt": "2027-01-02T08:57:01+09:00",
       "posts": [
         {
           "username": "hanapyon.87",
@@ -797,8 +797,23 @@
     },
     "山形": {
       "query": "山形",
-      "fetchedAt": "2027-01-02T02:57:06+09:00",
+      "fetchedAt": "2027-01-02T08:57:01+09:00",
       "posts": [
+        {
+          "username": "suguru_sakana",
+          "url": "https://www.threads.com/@suguru_sakana/post/Dhq6eG9n1nK",
+          "text": "E13 山形高速道路 尾花沢〜村山本飯田上り区間 軽自動車単独事故あり 吹雪で見えないのでお気を付けください。",
+          "likeCount": 19,
+          "takenAt": "2027-01-02T07:49:00+09:00",
+          "hasImage": false,
+          "imageCount": 0,
+          "promo": false,
+          "scene": true,
+          "liked": false,
+          "watched": true,
+          "community": "#山形県道路情報",
+          "spot": "山形"
+        },
         {
           "username": "office_m3",
           "url": "https://www.threads.com/@office_m3/post/DhqNZ5OmZvt",
@@ -2289,7 +2304,7 @@
     },
     "東根": {
       "query": "東根",
-      "fetchedAt": "2027-01-02T02:57:06+09:00",
+      "fetchedAt": "2027-01-02T08:57:01+09:00",
       "posts": [
         {
           "username": "masa.syo",
@@ -2341,7 +2356,7 @@
     },
     "米沢": {
       "query": "米沢",
-      "fetchedAt": "2027-01-02T02:57:06+09:00",
+      "fetchedAt": "2027-01-02T08:57:01+09:00",
       "posts": [
         {
           "username": "tc_highway",
@@ -2603,7 +2618,7 @@
     },
     "福島": {
       "query": "福島",
-      "fetchedAt": "2027-01-02T02:57:06+09:00",
+      "fetchedAt": "2027-01-02T08:57:01+09:00",
       "posts": [
         {
           "username": "tc_highway",

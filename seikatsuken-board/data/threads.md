@@ -1,6 +1,6 @@
 # 現地の声（Threads・本人のいいね）— 生活圏防災ライブボード
 
-生成日時: 2027-01-02 02:57（日本時間）
+生成日時: 2027-01-02 08:57（日本時間）
 本人が Threads で「いいね」した投稿だけを、place-aliases.md の対応で各場所に振り分けたもの。
 正本は liked.md。地名キーワード検索による収集は 2026-11-20 に廃止した。
 
@@ -165,6 +165,9 @@
   - https://www.threads.com/@hanapyon.87/post/Df82ksBI25f
 
 ## 山形
+- [2027-01-02 07:49] @suguru_sakana いいね19 見張り:#山形県道路情報 地名:山形
+  - E13 山形高速道路 尾花沢〜村山本飯田上り区間 軽自動車単独事故あり 吹雪で見えないのでお気を付けください。
+  - https://www.threads.com/@suguru_sakana/post/Dhq6eG9n1nK
 - [2027-01-02 01:15] @office_m3 いいね4 見張り:#宮城県道路情報 地名:山形
   - 山形市： 本日（1月2日）、1時より特定幹線道路の除雪を行っ ております。
   - https://www.threads.com/@office_m3/post/DhqNZ5OmZvt
