@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-01T23:13:44+09:00",
+ "generatedAt": "2027-01-01T23:28:55+09:00",
  "volcano": {
   "status": "ok",
   "items": [
@@ -28,7 +28,7 @@
   "items": []
  },
  "radiation": {
-  "status": "ok",
+  "status": "unknown",
   "places": {
    "仙台市": {
     "post": "仙台市　県環境放射線監視センター",
@@ -64,7 +64,7 @@
  },
  "outage": {
   "status": "ok",
-  "at": "2027年1月1日 23:00 現在",
+  "at": "2027年1月1日 23:15 現在",
   "places": {}
  },
  "wbgt": {
