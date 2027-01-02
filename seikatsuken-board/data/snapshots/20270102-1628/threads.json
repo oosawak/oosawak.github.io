@@ -1,10 +1,40 @@
 {
-  "generatedAt": "2026-12-30T15:57:15+09:00",
+  "generatedAt": "2027-01-02T13:57:12+09:00",
   "places": {
     "仙台": {
       "query": "仙台",
-      "fetchedAt": "2026-12-30T15:57:15+09:00",
+      "fetchedAt": "2027-01-02T13:57:12+09:00",
       "posts": [
+        {
+          "username": "takekoma.inari",
+          "url": "https://www.threads.com/@takekoma.inari/post/DhoxBqpFstV",
+          "text": "【臨時駐車場・渋滞の状況】 11時３５分現在、岩沼小学校・岩沼南小学校・岩沼中学校・市役所などの近隣駐車場が満車となっております🅿️🈵 また旧四号線は中央四丁目付近から渋滞となっております💦 お手数ですが、岩沼北中学校・TOYOTIRE仙台工場などの離れた駐車場へ駐車をお願いいたします🚗 そして、岩沼市内の方々には多大なるご迷惑ご不便をおかけしており、申し訳ございません。 ご理解ご協力の程、どうぞ",
+          "likeCount": 10,
+          "takenAt": "2027-01-01T11:48:00+09:00",
+          "hasImage": true,
+          "imageCount": 1,
+          "promo": false,
+          "scene": true,
+          "liked": false,
+          "watched": true,
+          "community": "#宮城県道路情報",
+          "spot": "仙台"
+        },
+        {
+          "username": "tc_highway",
+          "url": "https://www.threads.com/@tc_highway/post/Dhl271HkxmW",
+          "text": "#冬用タイヤ規制 #仙台北部道路 で実施 #tc_highway #宮城県道路情報 NEXCO東日本などによると、東北南部で路面凍結のため、12月31日朝から、仙台北部道路で冬用タイヤ規制を実施しています。 https://news.jp/i/1511152660090044775",
+          "likeCount": 0,
+          "takenAt": "2026-12-31T08:42:00+09:00",
+          "hasImage": false,
+          "imageCount": 0,
+          "promo": false,
+          "scene": true,
+          "liked": false,
+          "watched": true,
+          "community": "#宮城県道路情報",
+          "spot": "仙台"
+        },
         {
           "username": "naoizm703",
           "url": "https://www.threads.com/@naoizm703/post/DhjlVv9mDp0",
@@ -22,27 +52,12 @@
         },
         {
           "username": "tc_highway",
-          "url": "https://www.threads.com/@tc_highway/post/DhjczUEEwKD",
+          "url": "https://www.threads.com/@two_base_life/post/Dhi8OKVk0KY",
           "text": "#仙台北部道路 利府町内で故障車 一部通行止め #tc_highway #通行止 #宮城県道路情報 NEXCO東日本などによると、宮城県利府町の仙台北部道路で故障車のため、12月30日10:00から、下り線(西行/東北道方面)の利府しらかし台IC→富谷IC間で通行止めとなっています。 https://news.jp/i/1510813911179952514",
           "likeCount": 0,
           "takenAt": "2026-12-30T10:15:00+09:00",
           "hasImage": false,
           "imageCount": 0,
-          "promo": false,
-          "scene": true,
-          "liked": false,
-          "watched": true,
-          "community": "#宮城県道路情報",
-          "spot": "仙台"
-        },
-        {
-          "username": "two_base_life",
-          "url": "https://www.threads.com/@two_base_life/post/Dhi8OKVk0KY",
-          "text": "今朝(12/30 午前5時)の仙台は雪です。 路面には薄っすらと雪が積もってます。 今日帰省される方や運転される方は気を付けて安全運転でね！",
-          "likeCount": 3,
-          "takenAt": "2026-12-30T05:31:00+09:00",
-          "hasImage": true,
-          "imageCount": 1,
           "promo": false,
           "scene": true,
           "liked": false,
@@ -760,7 +775,7 @@
     },
     "松島": {
       "query": "松島",
-      "fetchedAt": "2026-12-30T15:57:15+09:00",
+      "fetchedAt": "2027-01-02T13:57:12+09:00",
       "posts": [
         {
           "username": "hanapyon.87",
@@ -782,8 +797,98 @@
     },
     "山形": {
       "query": "山形",
-      "fetchedAt": "2026-12-30T15:57:15+09:00",
+      "fetchedAt": "2027-01-02T13:57:12+09:00",
       "posts": [
+        {
+          "username": "suguru_sakana",
+          "url": "https://www.threads.com/@suguru_sakana/post/Dhq6eG9n1nK",
+          "text": "E13 山形高速道路 尾花沢〜村山本飯田上り区間 軽自動車単独事故あり 吹雪で見えないのでお気を付けください。",
+          "likeCount": 19,
+          "takenAt": "2027-01-02T07:49:00+09:00",
+          "hasImage": false,
+          "imageCount": 0,
+          "promo": false,
+          "scene": true,
+          "liked": false,
+          "watched": true,
+          "community": "#山形県道路情報",
+          "spot": "山形"
+        },
+        {
+          "username": "yahagi20021225",
+          "url": "https://www.threads.com/@yahagi20021225/post/Dhq6OPRGYsi",
+          "text": "【村山市内】👉雪かき中です💦 山形県村山市某所、昨日16:00から今朝07:00までの15時間の新積雪量は15センチ(筆者調査)なり 🖊️05:00頃より除雪車が近隣で稼働中 大雪の予想がされているのを踏まえたら想定内の量か 明日や明後日の同時間帯の積雪量も気になるところです",
+          "likeCount": 14,
+          "takenAt": "2027-01-02T07:47:00+09:00",
+          "hasImage": true,
+          "imageCount": 1,
+          "promo": false,
+          "scene": true,
+          "liked": false,
+          "watched": true,
+          "community": "#山形県道路情報",
+          "spot": "山形"
+        },
+        {
+          "username": "office_m3",
+          "url": "https://www.threads.com/@office_m3/post/DhqNZ5OmZvt",
+          "text": "山形市： 本日（1月2日）、1時より特定幹線道路の除雪を行っ ております。",
+          "likeCount": 4,
+          "takenAt": "2027-01-02T01:15:00+09:00",
+          "hasImage": false,
+          "imageCount": 0,
+          "promo": false,
+          "scene": true,
+          "liked": false,
+          "watched": true,
+          "community": "#宮城県道路情報",
+          "spot": "山形"
+        },
+        {
+          "username": "tc_highway",
+          "url": "https://www.threads.com/@tc_highway/post/DhorKwCk2Km",
+          "text": "#冬用タイヤ規制 #山形道＝山形県庄内で実施 #tc_highway #山形県道路情報 NEXCO東日本などによると、東北南部で路面凍結のため、1月1日昼前から、山形自動車道で冬用タイヤ規制を実施しています。 https://news.jp/i/1511549153922466070",
+          "likeCount": 1,
+          "takenAt": "2027-01-01T10:57:00+09:00",
+          "hasImage": false,
+          "imageCount": 0,
+          "promo": false,
+          "scene": true,
+          "liked": false,
+          "watched": true,
+          "community": "#山形県道路情報",
+          "spot": "山形"
+        },
+        {
+          "username": "hyodo_kishoyohoshi",
+          "url": "https://www.threads.com/@hyodo_kishoyohoshi/post/DhmYWQDGIom",
+          "text": "山形県の 元日から2日の朝までと 2日から3日朝までの 降雪量予想 山形市内などもかなり積もりそうですね 街中も景色が一変しそうです 帰省や旅行中の方もご注意ください スキー場には嬉しいお年玉ですね #蔵王温泉PR大使",
+          "likeCount": 46,
+          "takenAt": "2026-12-31T13:34:00+09:00",
+          "hasImage": true,
+          "imageCount": 1,
+          "promo": false,
+          "scene": true,
+          "liked": false,
+          "watched": true,
+          "community": "#山形県道路情報",
+          "spot": "山形"
+        },
+        {
+          "username": "pikopiko29",
+          "url": "https://www.threads.com/@pikopiko29/post/Dhlm09qEgTf",
+          "text": "5時頃から山形県→宮城県48号線関山峠を走行しました。 天候 晴れ⁈ 気温 氷点下5度 路面状況 除雪されていて路面は見えていますが凍結、積雪、ウエットと色々。 これから通行予定される方お気を付け下さい。 #48号線 #関山峠",
+          "likeCount": 36,
+          "takenAt": "2026-12-31T06:21:00+09:00",
+          "hasImage": true,
+          "imageCount": 1,
+          "promo": false,
+          "scene": true,
+          "liked": false,
+          "watched": true,
+          "community": "#宮城県道路情報",
+          "spot": "関山峠"
+        },
         {
           "username": "tc_highway",
           "url": "https://www.threads.com/@tc_highway/post/DhjnjZ0gAIR",
@@ -2214,7 +2319,7 @@
     },
     "東根": {
       "query": "東根",
-      "fetchedAt": "2026-12-30T15:57:15+09:00",
+      "fetchedAt": "2027-01-02T13:57:12+09:00",
       "posts": [
         {
           "username": "masa.syo",
@@ -2266,8 +2371,38 @@
     },
     "米沢": {
       "query": "米沢",
-      "fetchedAt": "2026-12-30T15:57:15+09:00",
+      "fetchedAt": "2027-01-02T13:57:12+09:00",
       "posts": [
+        {
+          "username": "tc_highway",
+          "url": "https://www.threads.com/@tc_highway/post/DhpqnM6ABoY",
+          "text": "#東北中央道 #栗子峠 で事故復旧緊急工事 一部通行止め #tc_highway #通行止 #福島県道路情報 #山形県道路情報 福島河川国道事務所などによると、福島/山形県境区間の東北中央自動車道で発生した事故の復旧緊急工事のため、1月1日20:00から、上下線で一部通行止めとなっています。 https://news.jp/i/1511688689415061699",
+          "likeCount": 0,
+          "takenAt": "2027-01-01T20:11:00+09:00",
+          "hasImage": false,
+          "imageCount": 0,
+          "promo": false,
+          "scene": true,
+          "liked": false,
+          "watched": true,
+          "community": "#通行止",
+          "spot": "栗子"
+        },
+        {
+          "username": "ldh.manamana.15",
+          "url": "https://www.threads.com/@ldh.manamana.15/post/DhmgQykkv7S",
+          "text": "#山形県米沢市 #除雪",
+          "likeCount": 42,
+          "takenAt": "2026-12-31T14:43:00+09:00",
+          "hasImage": true,
+          "imageCount": 1,
+          "promo": false,
+          "scene": true,
+          "liked": false,
+          "watched": true,
+          "community": "#山形県道路情報",
+          "spot": "米沢市"
+        },
         {
           "username": "tc_highway",
           "url": "https://www.threads.com/@tc_highway/post/Dhj9z3kI6y_",
@@ -2498,8 +2633,23 @@
     },
     "福島": {
       "query": "福島",
-      "fetchedAt": "2026-12-30T15:57:15+09:00",
+      "fetchedAt": "2027-01-02T13:57:12+09:00",
       "posts": [
+        {
+          "username": "tc_highway",
+          "url": "https://www.threads.com/@tc_highway/post/DhpE0YCEw6R",
+          "text": "#常磐道 南相馬市内で事故 一部通行止め #tc_highway #通行止 #福島県道路情報 NEXCO東日本などによると、福島県南相馬市の常磐自動車道で事故が発生し、1月1日14:28から、下り線(北行/新地方面)の南相馬IC→相馬IC間で通行止めとなっています。 https://news.jp/i/1511605601415676768",
+          "likeCount": 0,
+          "takenAt": "2027-01-01T14:41:00+09:00",
+          "hasImage": false,
+          "imageCount": 0,
+          "promo": false,
+          "scene": true,
+          "liked": false,
+          "watched": true,
+          "community": "#宮城県道路情報",
+          "spot": "福島"
+        },
         {
           "username": "tc_highway",
           "url": "https://www.threads.com/@tc_highway/post/DhhU8Nqk4gR",
