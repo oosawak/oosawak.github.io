@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2027-01-02T08:57:01+09:00",
+  "generatedAt": "2027-01-02T13:57:12+09:00",
   "places": {
     "仙台": {
       "query": "仙台",
-      "fetchedAt": "2027-01-02T08:57:01+09:00",
+      "fetchedAt": "2027-01-02T13:57:12+09:00",
       "posts": [
         {
           "username": "takekoma.inari",
@@ -775,7 +775,7 @@
     },
     "松島": {
       "query": "松島",
-      "fetchedAt": "2027-01-02T08:57:01+09:00",
+      "fetchedAt": "2027-01-02T13:57:12+09:00",
       "posts": [
         {
           "username": "hanapyon.87",
@@ -797,7 +797,7 @@
     },
     "山形": {
       "query": "山形",
-      "fetchedAt": "2027-01-02T08:57:01+09:00",
+      "fetchedAt": "2027-01-02T13:57:12+09:00",
       "posts": [
         {
           "username": "suguru_sakana",
@@ -807,6 +807,21 @@
           "takenAt": "2027-01-02T07:49:00+09:00",
           "hasImage": false,
           "imageCount": 0,
+          "promo": false,
+          "scene": true,
+          "liked": false,
+          "watched": true,
+          "community": "#山形県道路情報",
+          "spot": "山形"
+        },
+        {
+          "username": "yahagi20021225",
+          "url": "https://www.threads.com/@yahagi20021225/post/Dhq6OPRGYsi",
+          "text": "【村山市内】👉雪かき中です💦 山形県村山市某所、昨日16:00から今朝07:00までの15時間の新積雪量は15センチ(筆者調査)なり 🖊️05:00頃より除雪車が近隣で稼働中 大雪の予想がされているのを踏まえたら想定内の量か 明日や明後日の同時間帯の積雪量も気になるところです",
+          "likeCount": 14,
+          "takenAt": "2027-01-02T07:47:00+09:00",
+          "hasImage": true,
+          "imageCount": 1,
           "promo": false,
           "scene": true,
           "liked": false,
@@ -2304,7 +2319,7 @@
     },
     "東根": {
       "query": "東根",
-      "fetchedAt": "2027-01-02T08:57:01+09:00",
+      "fetchedAt": "2027-01-02T13:57:12+09:00",
       "posts": [
         {
           "username": "masa.syo",
@@ -2356,7 +2371,7 @@
     },
     "米沢": {
       "query": "米沢",
-      "fetchedAt": "2027-01-02T08:57:01+09:00",
+      "fetchedAt": "2027-01-02T13:57:12+09:00",
       "posts": [
         {
           "username": "tc_highway",
@@ -2618,7 +2633,7 @@
     },
     "福島": {
       "query": "福島",
-      "fetchedAt": "2027-01-02T08:57:01+09:00",
+      "fetchedAt": "2027-01-02T13:57:12+09:00",
       "posts": [
         {
           "username": "tc_highway",
